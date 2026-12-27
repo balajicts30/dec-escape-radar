@@ -69,8 +69,9 @@
 
       const dests = (data && data.destinations) ? data.destinations : [];
       const map = L.map("appsScriptMap", { scrollWheelZoom: false }).setView([10.9, 78.45], 7);
-      L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
-        attribution: "&copy; OSM &copy; CARTO"
+      L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png", {
+        attribution: "&copy; OpenTopoMap (CC-BY-SA)",
+        maxZoom: 16
       }).addTo(map);
       const layer = L.layerGroup().addTo(map);
 

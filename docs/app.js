@@ -182,7 +182,7 @@
     mobileMapPanEnabled: false,
     map: null,
     activeTileLayer: null,
-    currentTileKey: "osm",
+    currentTileKey: "topo",
     tileErrorCount: 0,
     markersLayer: null,
     markerById: {},
@@ -1010,9 +1010,9 @@
         zoomControl: true,
       }).setView([centerCfg.lat, centerCfg.lon], centerCfg.zoom);
 
-      L.tileLayer(TILE_PROVIDERS.voyager.url, {
-        attribution: TILE_PROVIDERS.voyager.attribution,
-        maxZoom: 18,
+      L.tileLayer(TILE_PROVIDERS.topo.url, {
+        attribution: TILE_PROVIDERS.topo.attribution,
+        maxZoom: TILE_PROVIDERS.topo.maxZoom,
       }).addTo(state.calendar.wxMap);
 
       state.calendar.wxMarkersLayer = L.layerGroup().addTo(state.calendar.wxMap);
@@ -1210,7 +1210,7 @@
     }).setView([centerCfg.lat, centerCfg.lon], centerCfg.zoom);
 
     state.markersLayer = L.layerGroup().addTo(state.map);
-    setMapTileStyle("osm");
+    setMapTileStyle("topo");
     syncMapTouchDragMode();
 
     window.addEventListener("resize", syncMapTouchDragMode);
@@ -1247,7 +1247,7 @@
     layer.on("tileerror", () => {
       state.tileErrorCount += 1;
       if (state.tileErrorCount === 6) {
-        const fallbackOrder = ["voyager", "satellite", "topo"];
+        const fallbackOrder = ["osm", "voyager", "satellite"];
         const nextKey = fallbackOrder.find((k) => k !== state.currentTileKey);
         if (nextKey) {
           document.getElementById("mapTileStyleSelect").value = nextKey;
