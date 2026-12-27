@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="rvBg" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="55%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+    <linearGradient id="rvSweep" x1="32" y1="8" x2="54" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="rvRoad" x1="20" y1="54" x2="36" y2="24" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="url(#rvBg)" stroke="#34d399" stroke-width="2"/>
+  <!-- Concentric Radar Rings -->
+  <circle cx="32" cy="31" r="21" stroke="#34d399" stroke-opacity="0.28" stroke-width="1.4" stroke-dasharray="3 3"/>
+  <circle cx="32" cy="31" r="13.5" stroke="#5eead4" stroke-opacity="0.4" stroke-width="1.3"/>
+  <!-- Radar Sweep Sector -->
+  <path d="M32 31 L32 10 A21 21 0 0 1 51.5 23.5 Z" fill="url(#rvSweep)"/>
+  <!-- Winding Vazhi (Path) leading to calm horizon -->
+  <path d="M18 52 C22 43, 28 42, 31 35 C33.5 29.5, 29 25, 35 19" stroke="url(#rvRoad)" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+  <!-- Target Beacon Pin -->
+  <circle cx="36" cy="18" r="4.2" fill="#fbbf24" stroke="#022c22" stroke-width="1.6"/>
+  <circle cx="44" cy="24" r="2.2" fill="#34d399"/>
+</svg>

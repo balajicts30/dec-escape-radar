@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
+  "version": "3.0.0",
   "window": {
     "start_date": "2026-12-24",
     "end_date": "2026-12-31",
@@ -122,7 +122,39 @@
       "state": "DL",
       "lat": 28.6139,
       "lon": 77.2090,
-      "corridor": "NH44 Chandigarh–Shimla / Kiratpur–Manali Expressway"
+      "corridor": "NH44 North Corridor / Delhi Ring & Airport Hub"
+    },
+    "srinagar": {
+      "id": "srinagar",
+      "name": "Srinagar / Jammu",
+      "state": "JK",
+      "lat": 34.0837,
+      "lon": 74.7973,
+      "corridor": "NH44 Srinagar–Banihal / Tangmarg–Gulmarg Highway"
+    },
+    "guwahati": {
+      "id": "guwahati",
+      "name": "Guwahati",
+      "state": "AS",
+      "lat": 26.1445,
+      "lon": 91.7362,
+      "corridor": "NH27 Brahmaputra / NH6 Guwahati–Shillong Gateway"
+    },
+    "kolkata": {
+      "id": "kolkata",
+      "name": "Kolkata",
+      "state": "WB",
+      "lat": 22.5726,
+      "lon": 88.3639,
+      "corridor": "NH12 Siliguri–Sikkim & Port Blair Flight Gateway"
+    },
+    "portblair": {
+      "id": "portblair",
+      "name": "Sri Vijaya Puram (Port Blair)",
+      "state": "AN",
+      "lat": 11.6234,
+      "lon": 92.7265,
+      "corridor": "Andaman Trunk Road (NH4) & Phoenix/Haddo Ferry Jetty"
     }
   }
 }

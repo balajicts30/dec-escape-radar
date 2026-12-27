@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-27T10:40:47+05:30",
+  "generated_at": "2026-12-27T15:29:09+05:30",
   "window": {
     "start_date": "2026-12-24",
     "end_date": "2026-12-31",
@@ -136,14 +136,46 @@
         "state": "DL",
         "lat": 28.6139,
         "lon": 77.209,
-        "corridor": "NH44 Chandigarh–Shimla / Kiratpur–Manali Expressway"
+        "corridor": "NH44 North Corridor / Delhi Ring & Airport Hub"
+      },
+      "srinagar": {
+        "id": "srinagar",
+        "name": "Srinagar / Jammu",
+        "state": "JK",
+        "lat": 34.0837,
+        "lon": 74.7973,
+        "corridor": "NH44 Srinagar–Banihal / Tangmarg–Gulmarg Highway"
+      },
+      "guwahati": {
+        "id": "guwahati",
+        "name": "Guwahati",
+        "state": "AS",
+        "lat": 26.1445,
+        "lon": 91.7362,
+        "corridor": "NH27 Brahmaputra / NH6 Guwahati–Shillong Gateway"
+      },
+      "kolkata": {
+        "id": "kolkata",
+        "name": "Kolkata",
+        "state": "WB",
+        "lat": 22.5726,
+        "lon": 88.3639,
+        "corridor": "NH12 Siliguri–Sikkim & Port Blair Flight Gateway"
+      },
+      "portblair": {
+        "id": "portblair",
+        "name": "Sri Vijaya Puram (Port Blair)",
+        "state": "AN",
+        "lat": 11.6234,
+        "lon": 92.7265,
+        "corridor": "Andaman Trunk Road (NH4) & Phoenix/Haddo Ferry Jetty"
       }
     }
   },
   "connector_health": {
     "weather_openmeteo": {
-      "mode": "live_open_meteo",
-      "live_clusters": 12,
+      "mode": "calibrated_climatology_fallback",
+      "live_clusters": 0,
       "total_clusters": 12
     },
     "traffic_routes": {
@@ -185,14 +217,14 @@
       "Vijayanagara"
     ],
     "lowest_dci": 16.7,
-    "highest_dci": 80.5,
-    "median_dci": 64.8,
-    "mean_dci": 47.7,
+    "highest_dci": 80.8,
+    "median_dci": 64.1,
+    "mean_dci": 47.6,
     "tier_counts": {
       "serene": 5,
       "pleasant": 1,
-      "busy": 4,
-      "gridlock": 2
+      "busy": 3,
+      "gridlock": 3
     },
     "top_3_serene_picks": [
       {
@@ -221,7 +253,7 @@
         "district": "Bagalkote",
         "city_town": "Badami",
         "category": "Heritage & Temple",
-        "dci_score": 20.0,
+        "dci_score": 20.1,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2900,
@@ -238,7 +270,7 @@
         "district": "Uttara Kannada",
         "city_town": "Honnavar",
         "category": "Coastal & Beach",
-        "dci_score": 20.7,
+        "dci_score": 21.1,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3100,
@@ -257,7 +289,7 @@
         "district": "Chikkamagaluru",
         "city_town": "Chikkamagaluru",
         "category": "Hill Station",
-        "dci_score": 80.5,
+        "dci_score": 80.8,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 12400,
@@ -274,7 +306,7 @@
         "district": "Kodagu",
         "city_town": "Madikeri / Kushalnagar",
         "category": "Hill Station",
-        "dci_score": 78.1,
+        "dci_score": 76.9,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 14400,
@@ -291,9 +323,9 @@
         "district": "Uttara Kannada",
         "city_town": "Gokarna",
         "category": "Coastal & Beach",
-        "dci_score": 72.6,
-        "tier_label": "Busy Holiday Zone",
-        "tier_color": "#f59e0b",
+        "dci_score": 73.0,
+        "tier_label": "Peak Gridlock — Avoid",
+        "tier_color": "#ef4444",
         "dec_peak_adr_inr": 9600,
         "surge_multiplier": 3.0,
         "epass_required": false,
@@ -327,7 +359,7 @@
         "district": "Bagalkote",
         "city_town": "Badami",
         "category": "Heritage & Temple",
-        "dci_score": 20.0,
+        "dci_score": 20.1,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2900,
@@ -344,7 +376,7 @@
         "district": "Uttara Kannada",
         "city_town": "Honnavar",
         "category": "Coastal & Beach",
-        "dci_score": 20.7,
+        "dci_score": 21.1,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3100,
@@ -361,7 +393,7 @@
         "district": "Shivamogga",
         "city_town": "Agumbe / Thirthahalli",
         "category": "Hill Station",
-        "dci_score": 24.0,
+        "dci_score": 24.1,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2800,
@@ -378,7 +410,7 @@
         "district": "Chamarajanagar",
         "city_town": "Yelandur / BR Hills",
         "category": "Wildlife & Forest",
-        "dci_score": 28.7,
+        "dci_score": 28.9,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4600,
@@ -412,7 +444,7 @@
         "district": "Mysuru",
         "city_town": "HD Kote / Gundlupet",
         "category": "Wildlife & Forest",
-        "dci_score": 64.8,
+        "dci_score": 64.1,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 21500,
@@ -429,7 +461,7 @@
         "district": "Vijayanagara",
         "city_town": "Hospet / Hampi",
         "category": "Heritage & Temple",
-        "dci_score": 65.0,
+        "dci_score": 65.2,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 9800,
@@ -463,9 +495,9 @@
         "district": "Uttara Kannada",
         "city_town": "Gokarna",
         "category": "Coastal & Beach",
-        "dci_score": 72.6,
-        "tier_label": "Busy Holiday Zone",
-        "tier_color": "#f59e0b",
+        "dci_score": 73.0,
+        "tier_label": "Peak Gridlock — Avoid",
+        "tier_color": "#ef4444",
         "dec_peak_adr_inr": 9600,
         "surge_multiplier": 3.0,
         "epass_required": false,
@@ -482,7 +514,7 @@
         "district": "Chikkamagaluru",
         "city_town": "Chikkamagaluru",
         "category": "Hill Station",
-        "dci_score": 80.5,
+        "dci_score": 80.8,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 12400,
@@ -499,7 +531,7 @@
         "district": "Kodagu",
         "city_town": "Madikeri / Kushalnagar",
         "category": "Hill Station",
-        "dci_score": 78.1,
+        "dci_score": 76.9,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 14400,
@@ -516,9 +548,9 @@
         "district": "Uttara Kannada",
         "city_town": "Gokarna",
         "category": "Coastal & Beach",
-        "dci_score": 72.6,
-        "tier_label": "Busy Holiday Zone",
-        "tier_color": "#f59e0b",
+        "dci_score": 73.0,
+        "tier_label": "Peak Gridlock — Avoid",
+        "tier_color": "#ef4444",
         "dec_peak_adr_inr": 9600,
         "surge_multiplier": 3.0,
         "epass_required": false,
@@ -550,7 +582,7 @@
         "district": "Vijayanagara",
         "city_town": "Hospet / Hampi",
         "category": "Heritage & Temple",
-        "dci_score": 65.0,
+        "dci_score": 65.2,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 9800,
@@ -567,7 +599,7 @@
         "district": "Mysuru",
         "city_town": "HD Kote / Gundlupet",
         "category": "Wildlife & Forest",
-        "dci_score": 64.8,
+        "dci_score": 64.1,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 21500,
@@ -601,7 +633,7 @@
         "district": "Chamarajanagar",
         "city_town": "Yelandur / BR Hills",
         "category": "Wildlife & Forest",
-        "dci_score": 28.7,
+        "dci_score": 28.9,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4600,
@@ -618,7 +650,7 @@
         "district": "Shivamogga",
         "city_town": "Agumbe / Thirthahalli",
         "category": "Hill Station",
-        "dci_score": 24.0,
+        "dci_score": 24.1,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2800,
@@ -635,7 +667,7 @@
         "district": "Uttara Kannada",
         "city_town": "Honnavar",
         "category": "Coastal & Beach",
-        "dci_score": 20.7,
+        "dci_score": 21.1,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3100,
@@ -669,9 +701,9 @@
         "cities": [
           "Badami"
         ],
-        "avg_dci": 20.0,
-        "min_dci": 20.0,
-        "max_dci": 20.0,
+        "avg_dci": 20.1,
+        "min_dci": 20.1,
+        "max_dci": 20.1,
         "best_location_id": "ka-badami-pattadakal",
         "best_location_name": "Badami Sandstone Caves, Pattadakal & Aihole Cradle",
         "worst_location_id": "ka-badami-pattadakal",
@@ -685,9 +717,9 @@
         "cities": [
           "Agumbe / Thirthahalli"
         ],
-        "avg_dci": 24.0,
-        "min_dci": 24.0,
-        "max_dci": 24.0,
+        "avg_dci": 24.1,
+        "min_dci": 24.1,
+        "max_dci": 24.1,
         "best_location_id": "ka-agumbe-kundadri",
         "best_location_name": "Agumbe Rainforest Sunset Ridge & Kundadri Monolith",
         "worst_location_id": "ka-agumbe-kundadri",
@@ -701,9 +733,9 @@
         "cities": [
           "Yelandur / BR Hills"
         ],
-        "avg_dci": 28.7,
-        "min_dci": 28.7,
-        "max_dci": 28.7,
+        "avg_dci": 28.9,
+        "min_dci": 28.9,
+        "max_dci": 28.9,
         "best_location_id": "ka-br-hills-biligiriranga",
         "best_location_name": "BR Hills (Biligiriranga) Temple & Tiger Corridor",
         "worst_location_id": "ka-br-hills-biligiriranga",
@@ -734,9 +766,9 @@
           "Gokarna",
           "Honnavar"
         ],
-        "avg_dci": 46.6,
-        "min_dci": 20.7,
-        "max_dci": 72.6,
+        "avg_dci": 47.0,
+        "min_dci": 21.1,
+        "max_dci": 73.0,
         "best_location_id": "ka-honnavar-sharavathi",
         "best_location_name": "Honnavar Mangrove Boardwalk, Kasarkod Eco-Beach & Apsarakonda",
         "worst_location_id": "ka-gokarna-om-beach",
@@ -750,9 +782,9 @@
         "cities": [
           "Hospet / Hampi"
         ],
-        "avg_dci": 65.0,
-        "min_dci": 65.0,
-        "max_dci": 65.0,
+        "avg_dci": 65.2,
+        "min_dci": 65.2,
+        "max_dci": 65.2,
         "best_location_id": "ka-hampi-vijayanagara",
         "best_location_name": "Hampi UNESCO Boulder Ruins & Sanapur Coracle Basin",
         "worst_location_id": "ka-hampi-vijayanagara",
@@ -767,8 +799,8 @@
           "HD Kote / Gundlupet",
           "Mysuru City"
         ],
-        "avg_dci": 66.2,
-        "min_dci": 64.8,
+        "avg_dci": 65.8,
+        "min_dci": 64.1,
         "max_dci": 67.5,
         "best_location_id": "ka-kabini-bandipur",
         "best_location_name": "Kabini Backwaters & Bandipur Tiger Reserve Corridor",
@@ -783,9 +815,9 @@
         "cities": [
           "Madikeri / Kushalnagar"
         ],
-        "avg_dci": 78.1,
-        "min_dci": 78.1,
-        "max_dci": 78.1,
+        "avg_dci": 76.9,
+        "min_dci": 76.9,
+        "max_dci": 76.9,
         "best_location_id": "ka-coorg-madikeri",
         "best_location_name": "Coorg (Madikeri, Raja's Seat, Abbey Falls & Dubare)",
         "worst_location_id": "ka-coorg-madikeri",
@@ -799,9 +831,9 @@
         "cities": [
           "Chikkamagaluru"
         ],
-        "avg_dci": 80.5,
-        "min_dci": 80.5,
-        "max_dci": 80.5,
+        "avg_dci": 80.8,
+        "min_dci": 80.8,
+        "max_dci": 80.8,
         "best_location_id": "ka-chikkamagaluru-mullayanagiri",
         "best_location_name": "Chikkamagaluru, Mullayanagiri Peak & Baba Budangiri",
         "worst_location_id": "ka-chikkamagaluru-mullayanagiri",
@@ -819,10 +851,97 @@
       "districts_covered": 38,
       "clusters_count": 55,
       "epass_authority": "TN e-Pass Portal (Nilgiris & Kodaikanal High Court Monitored Vehicle Entry)",
+      "default_hub": "chennai",
+      "docs_live_file": "docs/data/tamil_nadu_live.json",
       "center": {
         "lat": 10.9,
         "lon": 78.45,
         "zoom": 7
+      }
+    },
+    {
+      "code": "JK",
+      "slug": "jammu_kashmir",
+      "name": "Jammu & Kashmir",
+      "status": "active",
+      "districts_total": 20,
+      "districts_covered": 11,
+      "clusters_count": 12,
+      "epass_authority": "Tangmarg 4x4 Snow-Chain Gate, Gulmarg Gondola E-Ticket & Katra RFID Yatra Card",
+      "default_hub": "srinagar",
+      "docs_live_file": "docs/data/jammu_kashmir_live.json",
+      "center": {
+        "lat": 33.55,
+        "lon": 75.05,
+        "zoom": 8
+      }
+    },
+    {
+      "code": "DL",
+      "slug": "delhi",
+      "name": "Delhi NCR",
+      "status": "active",
+      "districts_total": 11,
+      "districts_covered": 5,
+      "clusters_count": 8,
+      "epass_authority": "Delhi Traffic Police NYE Connaught Place & India Gate C-Hexagon Vehicle Cordon",
+      "default_hub": "delhi",
+      "docs_live_file": "docs/data/delhi_live.json",
+      "center": {
+        "lat": 28.57,
+        "lon": 77.21,
+        "zoom": 11
+      }
+    },
+    {
+      "code": "NE",
+      "slug": "northeast",
+      "name": "North Eastern States",
+      "status": "active",
+      "districts_total": 15,
+      "districts_covered": 15,
+      "clusters_count": 16,
+      "epass_authority": "Arunachal/Nagaland/Mizoram/Manipur Online e-ILP & Sikkim Nathu-La/Lachung RAP Permits",
+      "default_hub": "guwahati",
+      "docs_live_file": "docs/data/northeast_live.json",
+      "center": {
+        "lat": 26.15,
+        "lon": 92.1,
+        "zoom": 6
+      }
+    },
+    {
+      "code": "AN",
+      "slug": "andaman",
+      "name": "Andaman & Nicobar",
+      "status": "active",
+      "districts_total": 3,
+      "districts_covered": 3,
+      "clusters_count": 9,
+      "epass_authority": "STARS DSS Inter-Island Ferry Quotas, Jirkatang ATR Convoy & Marine Park Permits",
+      "default_hub": "portblair",
+      "docs_live_file": "docs/data/andaman_live.json",
+      "center": {
+        "lat": 11.85,
+        "lon": 92.8,
+        "zoom": 7
+      }
+    },
+    {
+      "code": "GA",
+      "slug": "goa",
+      "name": "Goa",
+      "status": "active",
+      "districts_total": 2,
+      "districts_covered": 2,
+      "clusters_count": 7,
+      "epass_authority": "North Goa NYE Coastal Traffic Cordon & Olive Ridley Silent Zone Rules",
+      "default_hub": "mumbai",
+      "docs_live_file": "docs/data/goa_live.json",
+      "center": {
+        "lat": 15.32,
+        "lon": 73.95,
+        "zoom": 10
       }
     },
     {
@@ -834,6 +953,8 @@
       "districts_covered": 10,
       "clusters_count": 13,
       "epass_authority": "KFDC Eco-Quotas (Gavi/Eravikulam) & Cochin Carnival Traffic Ring",
+      "default_hub": "kochi",
+      "docs_live_file": "docs/data/kerala_live.json",
       "center": {
         "lat": 10.35,
         "lon": 76.5,
@@ -849,25 +970,12 @@
       "districts_covered": 10,
       "clusters_count": 12,
       "epass_authority": "Kaimara Mullayanagiri Vehicle Cap & Bandipur NH766 Night Ban",
+      "default_hub": "bengaluru",
+      "docs_live_file": "docs/data/karnataka_live.json",
       "center": {
         "lat": 14.52,
         "lon": 75.72,
         "zoom": 7
-      }
-    },
-    {
-      "code": "GA",
-      "slug": "goa",
-      "name": "Goa",
-      "status": "active",
-      "districts_total": 2,
-      "districts_covered": 2,
-      "clusters_count": 7,
-      "epass_authority": "North Goa NYE Coastal Traffic Cordon & Turtle Nesting Silent Zones",
-      "center": {
-        "lat": 15.32,
-        "lon": 73.95,
-        "zoom": 9
       }
     },
     {
@@ -879,10 +987,12 @@
       "districts_covered": 6,
       "clusters_count": 9,
       "epass_authority": "Atal Tunnel / Solang Snow Police Gate & Shimla Winter Carnival Ring",
+      "default_hub": "delhi",
+      "docs_live_file": "docs/data/himachal_live.json",
       "center": {
         "lat": 31.75,
         "lon": 77.05,
-        "zoom": 7
+        "zoom": 8
       }
     }
   ],
@@ -981,6 +1091,30 @@
           "normal_drive_hrs": 29.8,
           "dec_drive_hrs": 31.9,
           "delay_mins": 130
+        },
+        "srinagar": {
+          "distance_km": 2273,
+          "normal_drive_hrs": 59.8,
+          "dec_drive_hrs": 64.2,
+          "delay_mins": 261
+        },
+        "guwahati": {
+          "distance_km": 2157,
+          "normal_drive_hrs": 53.9,
+          "dec_drive_hrs": 57.8,
+          "delay_mins": 235
+        },
+        "kolkata": {
+          "distance_km": 1555,
+          "normal_drive_hrs": 33.8,
+          "dec_drive_hrs": 36.3,
+          "delay_mins": 148
+        },
+        "portblair": {
+          "distance_km": 2221,
+          "normal_drive_hrs": 61.7,
+          "dec_drive_hrs": 66.2,
+          "delay_mins": 269
         }
       },
       "is_quiet_swap_for": [
@@ -1015,17 +1149,16 @@
         "omnibus_fare_multiplier": 1.36
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 17.7,
-        "temp_max_c": 30.2,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 16,
-        "wind_max_kmh": 14.1,
-        "weather_code": 3,
+        "precip_prob_max_pct": 21,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 9.5
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 10.0
       },
       "live_advisory": "",
       "dci": {
@@ -1041,7 +1174,7 @@
           "highway_gridlock": 16.0,
           "transit_squeeze": 25.0,
           "epass_friction": 0.0,
-          "weather_disruption": 9.5
+          "weather_disruption": 10.0
         },
         "weighted_contributions": {
           "crowd_pressure": 5.25,
@@ -1049,7 +1182,7 @@
           "highway_gridlock": 3.2,
           "transit_squeeze": 3.75,
           "epass_friction": 0.0,
-          "weather_disruption": 0.76
+          "weather_disruption": 0.8
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1160,6 +1293,30 @@
           "normal_drive_hrs": 35.5,
           "dec_drive_hrs": 38.6,
           "delay_mins": 184
+        },
+        "srinagar": {
+          "distance_km": 2527,
+          "normal_drive_hrs": 66.5,
+          "dec_drive_hrs": 72.2,
+          "delay_mins": 345
+        },
+        "guwahati": {
+          "distance_km": 2518,
+          "normal_drive_hrs": 63.0,
+          "dec_drive_hrs": 68.4,
+          "delay_mins": 326
+        },
+        "kolkata": {
+          "distance_km": 1903,
+          "normal_drive_hrs": 41.4,
+          "dec_drive_hrs": 44.9,
+          "delay_mins": 214
+        },
+        "portblair": {
+          "distance_km": 2377,
+          "normal_drive_hrs": 66.0,
+          "dec_drive_hrs": 71.7,
+          "delay_mins": 342
         }
       },
       "is_quiet_swap_for": [
@@ -1196,21 +1353,20 @@
         "omnibus_fare_multiplier": 1.41
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
         "temp_min_c": 19.5,
-        "temp_max_c": 31.9,
-        "rain_mm_3d_avg": 0.2,
-        "precip_prob_max_pct": 6,
-        "wind_max_kmh": 14.4,
-        "weather_code": 3,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 21,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 8.0
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 10.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 20.0,
+        "dci_score": 20.1,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1222,7 +1378,7 @@
           "highway_gridlock": 19.0,
           "transit_squeeze": 28.0,
           "epass_friction": 0.0,
-          "weather_disruption": 8.0
+          "weather_disruption": 10.0
         },
         "weighted_contributions": {
           "crowd_pressure": 6.5,
@@ -1230,7 +1386,7 @@
           "highway_gridlock": 3.8,
           "transit_squeeze": 4.2,
           "epass_friction": 0.0,
-          "weather_disruption": 0.64
+          "weather_disruption": 0.8
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1341,6 +1497,30 @@
           "normal_drive_hrs": 40.5,
           "dec_drive_hrs": 44.5,
           "delay_mins": 243
+        },
+        "srinagar": {
+          "distance_km": 2753,
+          "normal_drive_hrs": 72.4,
+          "dec_drive_hrs": 79.7,
+          "delay_mins": 435
+        },
+        "guwahati": {
+          "distance_km": 2789,
+          "normal_drive_hrs": 69.7,
+          "dec_drive_hrs": 76.7,
+          "delay_mins": 418
+        },
+        "kolkata": {
+          "distance_km": 2165,
+          "normal_drive_hrs": 47.1,
+          "dec_drive_hrs": 51.8,
+          "delay_mins": 282
+        },
+        "portblair": {
+          "distance_km": 2503,
+          "normal_drive_hrs": 69.5,
+          "dec_drive_hrs": 76.5,
+          "delay_mins": 417
         }
       },
       "is_quiet_swap_for": [
@@ -1375,21 +1555,20 @@
         "omnibus_fare_multiplier": 1.42
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 21.6,
-        "temp_max_c": 34.6,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 8,
-        "wind_max_kmh": 15.3,
-        "weather_code": 3,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 22.5,
+        "temp_max_c": 29.5,
+        "rain_mm_3d_avg": 0.3,
+        "precip_prob_max_pct": 27,
+        "wind_max_kmh": 19.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 7.8
+        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
+        "weather_disruption_score": 13.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 20.7,
+        "dci_score": 21.1,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1401,7 +1580,7 @@
           "highway_gridlock": 22.0,
           "transit_squeeze": 29.0,
           "epass_friction": 0.0,
-          "weather_disruption": 7.8
+          "weather_disruption": 13.0
         },
         "weighted_contributions": {
           "crowd_pressure": 6.25,
@@ -1409,7 +1588,7 @@
           "highway_gridlock": 4.4,
           "transit_squeeze": 4.35,
           "epass_friction": 0.0,
-          "weather_disruption": 0.62
+          "weather_disruption": 1.04
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1474,52 +1653,76 @@
       },
       "origin_hubs": {
         "chennai": {
-          "distance_km": 788,
-          "normal_drive_hrs": 17.1,
-          "dec_drive_hrs": 19.2,
-          "delay_mins": 121
+          "distance_km": 799,
+          "normal_drive_hrs": 17.4,
+          "dec_drive_hrs": 19.4,
+          "delay_mins": 123
         },
         "bengaluru": {
-          "distance_km": 388,
-          "normal_drive_hrs": 8.1,
-          "dec_drive_hrs": 9.0,
-          "delay_mins": 57
+          "distance_km": 394,
+          "normal_drive_hrs": 8.2,
+          "dec_drive_hrs": 9.2,
+          "delay_mins": 58
         },
         "coimbatore": {
-          "distance_km": 480,
-          "normal_drive_hrs": 10.9,
-          "dec_drive_hrs": 12.2,
-          "delay_mins": 77
+          "distance_km": 487,
+          "normal_drive_hrs": 11.1,
+          "dec_drive_hrs": 12.4,
+          "delay_mins": 78
         },
         "madurai": {
-          "distance_km": 723,
-          "normal_drive_hrs": 15.4,
-          "dec_drive_hrs": 17.2,
-          "delay_mins": 109
+          "distance_km": 734,
+          "normal_drive_hrs": 15.6,
+          "dec_drive_hrs": 17.5,
+          "delay_mins": 111
         },
         "trichy": {
-          "distance_km": 693,
-          "normal_drive_hrs": 14.4,
-          "dec_drive_hrs": 16.1,
-          "delay_mins": 102
+          "distance_km": 703,
+          "normal_drive_hrs": 14.6,
+          "dec_drive_hrs": 16.4,
+          "delay_mins": 104
         },
         "kochi": {
-          "distance_km": 584,
-          "normal_drive_hrs": 13.9,
-          "dec_drive_hrs": 15.5,
-          "delay_mins": 99
+          "distance_km": 593,
+          "normal_drive_hrs": 14.1,
+          "dec_drive_hrs": 15.8,
+          "delay_mins": 100
         },
         "mumbai": {
-          "distance_km": 928,
-          "normal_drive_hrs": 18.9,
-          "dec_drive_hrs": 21.2,
-          "delay_mins": 134
+          "distance_km": 942,
+          "normal_drive_hrs": 19.2,
+          "dec_drive_hrs": 21.5,
+          "delay_mins": 136
         },
         "delhi": {
-          "distance_km": 2372,
-          "normal_drive_hrs": 47.4,
-          "dec_drive_hrs": 53.0,
-          "delay_mins": 336
+          "distance_km": 2406,
+          "normal_drive_hrs": 48.1,
+          "dec_drive_hrs": 53.8,
+          "delay_mins": 341
+        },
+        "srinagar": {
+          "distance_km": 3250,
+          "normal_drive_hrs": 85.5,
+          "dec_drive_hrs": 95.6,
+          "delay_mins": 606
+        },
+        "guwahati": {
+          "distance_km": 3172,
+          "normal_drive_hrs": 79.3,
+          "dec_drive_hrs": 88.7,
+          "delay_mins": 562
+        },
+        "kolkata": {
+          "distance_km": 2451,
+          "normal_drive_hrs": 53.3,
+          "dec_drive_hrs": 59.6,
+          "delay_mins": 378
+        },
+        "portblair": {
+          "distance_km": 2734,
+          "normal_drive_hrs": 75.9,
+          "dec_drive_hrs": 84.9,
+          "delay_mins": 539
         }
       },
       "is_quiet_swap_for": [
@@ -1542,8 +1745,8 @@
         "live": false,
         "highway_gridlock_score": 26.0,
         "primary_origin_hub": "Bengaluru",
-        "peak_delay_mins": 57,
-        "bottleneck_summary": "Free-flowing approach (57 min variance via Hosur NH44 / Mysuru NH275 / Hassan NH75)"
+        "peak_delay_mins": 58,
+        "bottleneck_summary": "Free-flowing approach (58 min variance via Hosur NH44 / Mysuru NH275 / Hassan NH75)"
       },
       "transit_live": {
         "source": "calibrated_irctc_omnibus_model",
@@ -1555,21 +1758,20 @@
         "omnibus_fare_multiplier": 1.44
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 18.3,
-        "temp_max_c": 32.0,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 31,
-        "wind_max_kmh": 14.8,
-        "weather_code": 3,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 0.7,
+        "precip_prob_max_pct": 29,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 12.8
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 14.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 24.0,
+        "dci_score": 24.1,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1581,7 +1783,7 @@
           "highway_gridlock": 26.0,
           "transit_squeeze": 30.0,
           "epass_friction": 10.0,
-          "weather_disruption": 12.8
+          "weather_disruption": 14.0
         },
         "weighted_contributions": {
           "crowd_pressure": 7.0,
@@ -1589,7 +1791,7 @@
           "highway_gridlock": 5.2,
           "transit_squeeze": 4.5,
           "epass_friction": 1.0,
-          "weather_disruption": 1.02
+          "weather_disruption": 1.12
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1699,6 +1901,30 @@
           "normal_drive_hrs": 46.2,
           "dec_drive_hrs": 52.1,
           "delay_mins": 353
+        },
+        "srinagar": {
+          "distance_km": 3084,
+          "normal_drive_hrs": 81.2,
+          "dec_drive_hrs": 91.5,
+          "delay_mins": 620
+        },
+        "guwahati": {
+          "distance_km": 2741,
+          "normal_drive_hrs": 68.5,
+          "dec_drive_hrs": 77.2,
+          "delay_mins": 523
+        },
+        "kolkata": {
+          "distance_km": 2091,
+          "normal_drive_hrs": 45.5,
+          "dec_drive_hrs": 51.2,
+          "delay_mins": 347
+        },
+        "portblair": {
+          "distance_km": 2121,
+          "normal_drive_hrs": 58.9,
+          "dec_drive_hrs": 66.4,
+          "delay_mins": 450
         }
       },
       "is_quiet_swap_for": [
@@ -1734,21 +1960,20 @@
         "omnibus_fare_multiplier": 1.44
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 12.9,
-        "temp_max_c": 26.3,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 22,
-        "wind_max_kmh": 15.2,
-        "weather_code": 3,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 10.8
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 14.5,
+        "temp_max_c": 24.0,
+        "rain_mm_3d_avg": 0.3,
+        "precip_prob_max_pct": 27,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Light early mist",
+        "condition_label": "Cool pleasant hill breeze",
+        "weather_disruption_score": 13.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 28.7,
+        "dci_score": 28.9,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1760,7 +1985,7 @@
           "highway_gridlock": 28.0,
           "transit_squeeze": 30.0,
           "epass_friction": 25.0,
-          "weather_disruption": 10.8
+          "weather_disruption": 13.0
         },
         "weighted_contributions": {
           "crowd_pressure": 7.75,
@@ -1768,7 +1993,7 @@
           "highway_gridlock": 5.6,
           "transit_squeeze": 4.5,
           "epass_friction": 2.5,
-          "weather_disruption": 0.86
+          "weather_disruption": 1.04
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1879,6 +2104,30 @@
           "normal_drive_hrs": 43.1,
           "dec_drive_hrs": 50.7,
           "delay_mins": 458
+        },
+        "srinagar": {
+          "distance_km": 2911,
+          "normal_drive_hrs": 76.6,
+          "dec_drive_hrs": 90.2,
+          "delay_mins": 815
+        },
+        "guwahati": {
+          "distance_km": 2746,
+          "normal_drive_hrs": 68.7,
+          "dec_drive_hrs": 80.8,
+          "delay_mins": 730
+        },
+        "kolkata": {
+          "distance_km": 2106,
+          "normal_drive_hrs": 45.8,
+          "dec_drive_hrs": 53.9,
+          "delay_mins": 487
+        },
+        "portblair": {
+          "distance_km": 2298,
+          "normal_drive_hrs": 63.8,
+          "dec_drive_hrs": 75.1,
+          "delay_mins": 679
         }
       },
       "is_quiet_swap_for": [
@@ -1915,17 +2164,16 @@
         "omnibus_fare_multiplier": 1.52
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 16.6,
-        "temp_max_c": 29.4,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 14.5,
+        "temp_max_c": 24.0,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 18,
-        "wind_max_kmh": 15.4,
-        "weather_code": 3,
-        "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 10.0
+        "precip_prob_max_pct": 23,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Light early mist",
+        "condition_label": "Cool pleasant hill breeze",
+        "weather_disruption_score": 11.0
       },
       "live_advisory": "",
       "dci": {
@@ -1941,7 +2189,7 @@
           "highway_gridlock": 39.0,
           "transit_squeeze": 36.0,
           "epass_friction": 0.0,
-          "weather_disruption": 10.0
+          "weather_disruption": 11.0
         },
         "weighted_contributions": {
           "crowd_pressure": 11.0,
@@ -1949,7 +2197,7 @@
           "highway_gridlock": 7.8,
           "transit_squeeze": 5.4,
           "epass_friction": 0.0,
-          "weather_disruption": 0.8
+          "weather_disruption": 0.88
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1970,8 +2218,8 @@
           "name": "Agumbe Rainforest Sunset Ridge & Kundadri Monolith",
           "district": "Shivamogga",
           "category": "Hill Station",
-          "dci_score": 24.0,
-          "dci_saved": 9.4,
+          "dci_score": 24.1,
+          "dci_saved": 9.3,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2800,
           "epass_required": false
@@ -2072,6 +2320,30 @@
           "normal_drive_hrs": 46.4,
           "dec_drive_hrs": 60.8,
           "delay_mins": 861
+        },
+        "srinagar": {
+          "distance_km": 3084,
+          "normal_drive_hrs": 81.2,
+          "dec_drive_hrs": 106.2,
+          "delay_mins": 1505
+        },
+        "guwahati": {
+          "distance_km": 2828,
+          "normal_drive_hrs": 70.7,
+          "dec_drive_hrs": 92.6,
+          "delay_mins": 1311
+        },
+        "kolkata": {
+          "distance_km": 2180,
+          "normal_drive_hrs": 47.4,
+          "dec_drive_hrs": 62.0,
+          "delay_mins": 879
+        },
+        "portblair": {
+          "distance_km": 2239,
+          "normal_drive_hrs": 62.2,
+          "dec_drive_hrs": 81.4,
+          "delay_mins": 1153
         }
       },
       "is_quiet_swap_for": [],
@@ -2105,21 +2377,20 @@
         "omnibus_fare_multiplier": 1.87
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 18.5,
-        "temp_max_c": 30.7,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 67,
-        "wind_max_kmh": 14.5,
-        "weather_code": 51,
+        "precip_prob_max_pct": 25,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Light drizzle",
-        "weather_disruption_score": 20.7
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 12.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 64.8,
+        "dci_score": 64.1,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -2131,7 +2402,7 @@
           "highway_gridlock": 68.0,
           "transit_squeeze": 60.0,
           "epass_friction": 45.0,
-          "weather_disruption": 20.7
+          "weather_disruption": 12.0
         },
         "weighted_contributions": {
           "crowd_pressure": 18.0,
@@ -2139,7 +2410,7 @@
           "highway_gridlock": 13.6,
           "transit_squeeze": 9.0,
           "epass_friction": 4.5,
-          "weather_disruption": 1.66
+          "weather_disruption": 0.96
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2160,8 +2431,8 @@
           "name": "BR Hills (Biligiriranga) Temple & Tiger Corridor",
           "district": "Chamarajanagar",
           "category": "Wildlife & Forest",
-          "dci_score": 28.7,
-          "dci_saved": 36.1,
+          "dci_score": 28.9,
+          "dci_saved": 35.2,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4600,
           "epass_required": false
@@ -2262,6 +2533,30 @@
           "normal_drive_hrs": 37.0,
           "dec_drive_hrs": 49.1,
           "delay_mins": 726
+        },
+        "srinagar": {
+          "distance_km": 2614,
+          "normal_drive_hrs": 68.8,
+          "dec_drive_hrs": 91.3,
+          "delay_mins": 1351
+        },
+        "guwahati": {
+          "distance_km": 2486,
+          "normal_drive_hrs": 62.1,
+          "dec_drive_hrs": 82.5,
+          "delay_mins": 1220
+        },
+        "kolkata": {
+          "distance_km": 1859,
+          "normal_drive_hrs": 40.4,
+          "dec_drive_hrs": 53.6,
+          "delay_mins": 794
+        },
+        "portblair": {
+          "distance_km": 2258,
+          "normal_drive_hrs": 62.7,
+          "dec_drive_hrs": 83.2,
+          "delay_mins": 1232
         }
       },
       "is_quiet_swap_for": [],
@@ -2298,21 +2593,20 @@
         "omnibus_fare_multiplier": 2.13
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 20.2,
-        "temp_max_c": 32.3,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 2,
-        "wind_max_kmh": 15.5,
-        "weather_code": 3,
+        "precip_prob_max_pct": 21,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.4
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 10.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 65.0,
+        "dci_score": 65.2,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -2324,7 +2618,7 @@
           "highway_gridlock": 72.0,
           "transit_squeeze": 78.0,
           "epass_friction": 10.0,
-          "weather_disruption": 6.4
+          "weather_disruption": 10.0
         },
         "weighted_contributions": {
           "crowd_pressure": 19.75,
@@ -2332,7 +2626,7 @@
           "highway_gridlock": 14.4,
           "transit_squeeze": 11.7,
           "epass_friction": 1.0,
-          "weather_disruption": 0.51
+          "weather_disruption": 0.8
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2343,7 +2637,7 @@
           "weather_disruption": 0.08
         },
         "dominant_chaos_driver": "crowd_pressure",
-        "calmest_factor": "weather_disruption"
+        "calmest_factor": "epass_friction"
       },
       "rank": 8,
       "state_rank": 8,
@@ -2354,7 +2648,7 @@
           "district": "Bidar",
           "category": "Heritage & Temple",
           "dci_score": 16.7,
-          "dci_saved": 48.3,
+          "dci_saved": 48.5,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2400,
           "epass_required": false
@@ -2364,8 +2658,8 @@
           "name": "Badami Sandstone Caves, Pattadakal & Aihole Cradle",
           "district": "Bagalkote",
           "category": "Heritage & Temple",
-          "dci_score": 20.0,
-          "dci_saved": 45.0,
+          "dci_score": 20.1,
+          "dci_saved": 45.1,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2900,
           "epass_required": false
@@ -2466,6 +2760,30 @@
           "normal_drive_hrs": 45.4,
           "dec_drive_hrs": 62.3,
           "delay_mins": 1014
+        },
+        "srinagar": {
+          "distance_km": 3036,
+          "normal_drive_hrs": 79.9,
+          "dec_drive_hrs": 109.7,
+          "delay_mins": 1787
+        },
+        "guwahati": {
+          "distance_km": 2755,
+          "normal_drive_hrs": 68.9,
+          "dec_drive_hrs": 94.5,
+          "delay_mins": 1540
+        },
+        "kolkata": {
+          "distance_km": 2107,
+          "normal_drive_hrs": 45.8,
+          "dec_drive_hrs": 62.9,
+          "delay_mins": 1024
+        },
+        "portblair": {
+          "distance_km": 2187,
+          "normal_drive_hrs": 60.8,
+          "dec_drive_hrs": 83.4,
+          "delay_mins": 1359
         }
       },
       "is_quiet_swap_for": [],
@@ -2501,17 +2819,16 @@
         "omnibus_fare_multiplier": 2.09
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 17.5,
-        "temp_max_c": 30.2,
-        "rain_mm_3d_avg": 0.3,
-        "precip_prob_max_pct": 18,
-        "wind_max_kmh": 16.0,
-        "weather_code": 53,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 23,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Moderate drizzle",
-        "weather_disruption_score": 10.9
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 11.0
       },
       "live_advisory": "",
       "dci": {
@@ -2527,7 +2844,7 @@
           "highway_gridlock": 82.0,
           "transit_squeeze": 75.0,
           "epass_friction": 15.0,
-          "weather_disruption": 10.9
+          "weather_disruption": 11.0
         },
         "weighted_contributions": {
           "crowd_pressure": 20.75,
@@ -2535,7 +2852,7 @@
           "highway_gridlock": 16.4,
           "transit_squeeze": 11.25,
           "epass_friction": 1.5,
-          "weather_disruption": 0.87
+          "weather_disruption": 0.88
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2556,8 +2873,8 @@
           "name": "Badami Sandstone Caves, Pattadakal & Aihole Cradle",
           "district": "Bagalkote",
           "category": "Heritage & Temple",
-          "dci_score": 20.0,
-          "dci_saved": 47.5,
+          "dci_score": 20.1,
+          "dci_saved": 47.4,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2900,
           "epass_required": false
@@ -2567,8 +2884,8 @@
           "name": "BR Hills (Biligiriranga) Temple & Tiger Corridor",
           "district": "Chamarajanagar",
           "category": "Wildlife & Forest",
-          "dci_score": 28.7,
-          "dci_saved": 38.8,
+          "dci_score": 28.9,
+          "dci_saved": 38.6,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4600,
           "epass_required": false
@@ -2680,6 +2997,30 @@
           "normal_drive_hrs": 39.8,
           "dec_drive_hrs": 54.8,
           "delay_mins": 901
+        },
+        "srinagar": {
+          "distance_km": 2716,
+          "normal_drive_hrs": 71.5,
+          "dec_drive_hrs": 98.4,
+          "delay_mins": 1618
+        },
+        "guwahati": {
+          "distance_km": 2779,
+          "normal_drive_hrs": 69.5,
+          "dec_drive_hrs": 95.7,
+          "delay_mins": 1573
+        },
+        "kolkata": {
+          "distance_km": 2159,
+          "normal_drive_hrs": 46.9,
+          "dec_drive_hrs": 64.6,
+          "delay_mins": 1062
+        },
+        "portblair": {
+          "distance_km": 2524,
+          "normal_drive_hrs": 70.1,
+          "dec_drive_hrs": 96.6,
+          "delay_mins": 1587
         }
       },
       "is_quiet_swap_for": [],
@@ -2713,33 +3054,32 @@
         "omnibus_fare_multiplier": 2.16
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 22.7,
-        "temp_max_c": 33.6,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 10,
-        "wind_max_kmh": 17.8,
-        "weather_code": 3,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 22.5,
+        "temp_max_c": 29.5,
+        "rain_mm_3d_avg": 0.3,
+        "precip_prob_max_pct": 27,
+        "wind_max_kmh": 19.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 8.2
+        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
+        "weather_disruption_score": 13.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 72.6,
-        "tier_id": "busy",
-        "tier_label": "Busy Holiday Zone",
-        "tier_short_label": "High Crowd Alert",
-        "tier_color": "#f59e0b",
-        "recommendation": "Plan Carefully — Expect 1.6x–2.1x hotel surge and peak temple/beach queues.",
+        "dci_score": 73.0,
+        "tier_id": "gridlock",
+        "tier_label": "Peak Gridlock — Avoid",
+        "tier_short_label": "Extreme Chaos",
+        "tier_color": "#ef4444",
+        "recommendation": "Avoid Dec 24–31 — Severe ghat jams, 2.5x+ surge, E-Pass/parking saturation. Use Quiet Swap!",
         "components": {
           "crowd_pressure": 86.0,
           "hotel_surge": 88.0,
           "highway_gridlock": 83.0,
           "transit_squeeze": 80.0,
           "epass_friction": 0.0,
-          "weather_disruption": 8.2
+          "weather_disruption": 13.0
         },
         "weighted_contributions": {
           "crowd_pressure": 21.5,
@@ -2747,7 +3087,7 @@
           "highway_gridlock": 16.6,
           "transit_squeeze": 12.0,
           "epass_friction": 0.0,
-          "weather_disruption": 0.66
+          "weather_disruption": 1.04
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2768,7 +3108,7 @@
           "name": "Honnavar Mangrove Boardwalk, Kasarkod Eco-Beach & Apsarakonda",
           "district": "Uttara Kannada",
           "category": "Coastal & Beach",
-          "dci_score": 20.7,
+          "dci_score": 21.1,
           "dci_saved": 51.9,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3100,
@@ -2825,52 +3165,76 @@
       },
       "origin_hubs": {
         "chennai": {
-          "distance_km": 696,
-          "normal_drive_hrs": 15.1,
-          "dec_drive_hrs": 21.2,
-          "delay_mins": 363
+          "distance_km": 706,
+          "normal_drive_hrs": 15.3,
+          "dec_drive_hrs": 21.5,
+          "delay_mins": 368
         },
         "bengaluru": {
-          "distance_km": 295,
-          "normal_drive_hrs": 6.1,
-          "dec_drive_hrs": 8.6,
-          "delay_mins": 147
+          "distance_km": 299,
+          "normal_drive_hrs": 6.2,
+          "dec_drive_hrs": 8.7,
+          "delay_mins": 149
         },
         "coimbatore": {
-          "distance_km": 287,
-          "normal_drive_hrs": 6.5,
-          "dec_drive_hrs": 9.1,
-          "delay_mins": 157
+          "distance_km": 291,
+          "normal_drive_hrs": 6.6,
+          "dec_drive_hrs": 9.3,
+          "delay_mins": 159
         },
         "madurai": {
-          "distance_km": 533,
-          "normal_drive_hrs": 11.3,
-          "dec_drive_hrs": 15.9,
-          "delay_mins": 272
+          "distance_km": 540,
+          "normal_drive_hrs": 11.5,
+          "dec_drive_hrs": 16.1,
+          "delay_mins": 276
         },
         "trichy": {
-          "distance_km": 519,
-          "normal_drive_hrs": 10.8,
-          "dec_drive_hrs": 15.1,
-          "delay_mins": 259
+          "distance_km": 526,
+          "normal_drive_hrs": 11.0,
+          "dec_drive_hrs": 15.3,
+          "delay_mins": 263
         },
         "kochi": {
-          "distance_km": 396,
-          "normal_drive_hrs": 9.4,
-          "dec_drive_hrs": 13.2,
-          "delay_mins": 226
+          "distance_km": 402,
+          "normal_drive_hrs": 9.6,
+          "dec_drive_hrs": 13.4,
+          "delay_mins": 230
         },
         "mumbai": {
-          "distance_km": 1121,
-          "normal_drive_hrs": 22.9,
-          "dec_drive_hrs": 32.0,
-          "delay_mins": 549
+          "distance_km": 1137,
+          "normal_drive_hrs": 23.2,
+          "dec_drive_hrs": 32.5,
+          "delay_mins": 557
         },
         "delhi": {
-          "distance_km": 2529,
-          "normal_drive_hrs": 50.6,
-          "dec_drive_hrs": 70.8,
-          "delay_mins": 1214
+          "distance_km": 2565,
+          "normal_drive_hrs": 51.3,
+          "dec_drive_hrs": 71.8,
+          "delay_mins": 1231
+        },
+        "srinagar": {
+          "distance_km": 3423,
+          "normal_drive_hrs": 90.1,
+          "dec_drive_hrs": 126.1,
+          "delay_mins": 2162
+        },
+        "guwahati": {
+          "distance_km": 3215,
+          "normal_drive_hrs": 80.4,
+          "dec_drive_hrs": 112.5,
+          "delay_mins": 1929
+        },
+        "kolkata": {
+          "distance_km": 2484,
+          "normal_drive_hrs": 54.0,
+          "dec_drive_hrs": 75.6,
+          "delay_mins": 1296
+        },
+        "portblair": {
+          "distance_km": 2626,
+          "normal_drive_hrs": 72.9,
+          "dec_drive_hrs": 102.1,
+          "delay_mins": 1751
         }
       },
       "is_quiet_swap_for": [],
@@ -2894,8 +3258,8 @@
         "live": false,
         "highway_gridlock_score": 88.0,
         "primary_origin_hub": "Coimbatore",
-        "peak_delay_mins": 157,
-        "bottleneck_summary": "Severe ghat/toll tailbacks (157+ min peak delay via Avinashi NH544 / Mettupalayam & Palakkad Gap)"
+        "peak_delay_mins": 159,
+        "bottleneck_summary": "Severe ghat/toll tailbacks (159+ min peak delay via Avinashi NH544 / Mettupalayam & Palakkad Gap)"
       },
       "transit_live": {
         "source": "calibrated_irctc_omnibus_model",
@@ -2907,21 +3271,20 @@
         "omnibus_fare_multiplier": 2.13
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 14.9,
-        "temp_max_c": 28.0,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 14.5,
+        "temp_max_c": 24.0,
         "rain_mm_3d_avg": 0.3,
-        "precip_prob_max_pct": 94,
-        "wind_max_kmh": 12.8,
-        "weather_code": 51,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Light drizzle",
-        "weather_disruption_score": 27.6
+        "precip_prob_max_pct": 27,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Light early mist",
+        "condition_label": "Cool pleasant hill breeze",
+        "weather_disruption_score": 13.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 78.1,
+        "dci_score": 76.9,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -2933,7 +3296,7 @@
           "highway_gridlock": 88.0,
           "transit_squeeze": 78.0,
           "epass_friction": 15.0,
-          "weather_disruption": 27.6
+          "weather_disruption": 13.0
         },
         "weighted_contributions": {
           "crowd_pressure": 22.75,
@@ -2941,7 +3304,7 @@
           "highway_gridlock": 17.6,
           "transit_squeeze": 11.7,
           "epass_friction": 1.5,
-          "weather_disruption": 2.21
+          "weather_disruption": 1.04
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2952,7 +3315,7 @@
           "weather_disruption": 0.08
         },
         "dominant_chaos_driver": "crowd_pressure",
-        "calmest_factor": "epass_friction"
+        "calmest_factor": "weather_disruption"
       },
       "rank": 11,
       "state_rank": 11,
@@ -2962,8 +3325,8 @@
           "name": "Agumbe Rainforest Sunset Ridge & Kundadri Monolith",
           "district": "Shivamogga",
           "category": "Hill Station",
-          "dci_score": 24.0,
-          "dci_saved": 54.1,
+          "dci_score": 24.1,
+          "dci_saved": 52.8,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2800,
           "epass_required": false
@@ -2973,8 +3336,8 @@
           "name": "BR Hills (Biligiriranga) Temple & Tiger Corridor",
           "district": "Chamarajanagar",
           "category": "Wildlife & Forest",
-          "dci_score": 28.7,
-          "dci_saved": 49.4,
+          "dci_score": 28.9,
+          "dci_saved": 48.0,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4600,
           "epass_required": false
@@ -3029,52 +3392,76 @@
       },
       "origin_hubs": {
         "chennai": {
-          "distance_km": 683,
-          "normal_drive_hrs": 14.8,
-          "dec_drive_hrs": 20.9,
-          "delay_mins": 364
+          "distance_km": 693,
+          "normal_drive_hrs": 15.1,
+          "dec_drive_hrs": 21.2,
+          "delay_mins": 370
         },
         "bengaluru": {
-          "distance_km": 281,
+          "distance_km": 285,
           "normal_drive_hrs": 5.9,
-          "dec_drive_hrs": 8.2,
-          "delay_mins": 144
+          "dec_drive_hrs": 8.4,
+          "delay_mins": 146
         },
         "coimbatore": {
-          "distance_km": 401,
-          "normal_drive_hrs": 9.1,
-          "dec_drive_hrs": 12.8,
-          "delay_mins": 224
+          "distance_km": 406,
+          "normal_drive_hrs": 9.2,
+          "dec_drive_hrs": 13.0,
+          "delay_mins": 226
         },
         "madurai": {
-          "distance_km": 638,
-          "normal_drive_hrs": 13.6,
-          "dec_drive_hrs": 19.1,
-          "delay_mins": 333
+          "distance_km": 647,
+          "normal_drive_hrs": 13.8,
+          "dec_drive_hrs": 19.4,
+          "delay_mins": 338
         },
         "trichy": {
-          "distance_km": 595,
-          "normal_drive_hrs": 12.4,
-          "dec_drive_hrs": 17.5,
-          "delay_mins": 304
+          "distance_km": 603,
+          "normal_drive_hrs": 12.6,
+          "dec_drive_hrs": 17.7,
+          "delay_mins": 308
         },
         "kochi": {
-          "distance_km": 532,
-          "normal_drive_hrs": 12.7,
-          "dec_drive_hrs": 17.8,
-          "delay_mins": 311
+          "distance_km": 540,
+          "normal_drive_hrs": 12.9,
+          "dec_drive_hrs": 18.1,
+          "delay_mins": 316
         },
         "mumbai": {
-          "distance_km": 995,
-          "normal_drive_hrs": 20.3,
-          "dec_drive_hrs": 28.6,
-          "delay_mins": 498
+          "distance_km": 1010,
+          "normal_drive_hrs": 20.6,
+          "dec_drive_hrs": 29.0,
+          "delay_mins": 506
         },
         "delhi": {
-          "distance_km": 2391,
-          "normal_drive_hrs": 47.8,
-          "dec_drive_hrs": 67.4,
-          "delay_mins": 1174
+          "distance_km": 2425,
+          "normal_drive_hrs": 48.5,
+          "dec_drive_hrs": 68.3,
+          "delay_mins": 1190
+        },
+        "srinagar": {
+          "distance_km": 3282,
+          "normal_drive_hrs": 86.4,
+          "dec_drive_hrs": 121.7,
+          "delay_mins": 2120
+        },
+        "guwahati": {
+          "distance_km": 3114,
+          "normal_drive_hrs": 77.8,
+          "dec_drive_hrs": 109.7,
+          "delay_mins": 1911
+        },
+        "kolkata": {
+          "distance_km": 2388,
+          "normal_drive_hrs": 51.9,
+          "dec_drive_hrs": 73.2,
+          "delay_mins": 1274
+        },
+        "portblair": {
+          "distance_km": 2627,
+          "normal_drive_hrs": 73.0,
+          "dec_drive_hrs": 102.8,
+          "delay_mins": 1791
         }
       },
       "is_quiet_swap_for": [],
@@ -3096,8 +3483,8 @@
         "live": false,
         "highway_gridlock_score": 90.0,
         "primary_origin_hub": "Bengaluru",
-        "peak_delay_mins": 144,
-        "bottleneck_summary": "Severe ghat/toll tailbacks (144+ min peak delay via Hosur NH44 / Mysuru NH275 / Hassan NH75)"
+        "peak_delay_mins": 146,
+        "bottleneck_summary": "Severe ghat/toll tailbacks (146+ min peak delay via Hosur NH44 / Mysuru NH275 / Hassan NH75)"
       },
       "transit_live": {
         "source": "calibrated_irctc_omnibus_model",
@@ -3109,21 +3496,20 @@
         "omnibus_fare_multiplier": 2.07
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 16.4,
-        "temp_max_c": 28.5,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 18,
-        "wind_max_kmh": 13.3,
-        "weather_code": 3,
-        "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 10.0
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 14.5,
+        "temp_max_c": 24.0,
+        "rain_mm_3d_avg": 0.3,
+        "precip_prob_max_pct": 27,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Light early mist",
+        "condition_label": "Cool pleasant hill breeze",
+        "weather_disruption_score": 13.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 80.5,
+        "dci_score": 80.8,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -3135,7 +3521,7 @@
           "highway_gridlock": 90.0,
           "transit_squeeze": 74.0,
           "epass_friction": 65.0,
-          "weather_disruption": 10.0
+          "weather_disruption": 13.0
         },
         "weighted_contributions": {
           "crowd_pressure": 22.25,
@@ -3143,7 +3529,7 @@
           "highway_gridlock": 18.0,
           "transit_squeeze": 11.1,
           "epass_friction": 6.5,
-          "weather_disruption": 0.8
+          "weather_disruption": 1.04
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -3164,8 +3550,8 @@
           "name": "Agumbe Rainforest Sunset Ridge & Kundadri Monolith",
           "district": "Shivamogga",
           "category": "Hill Station",
-          "dci_score": 24.0,
-          "dci_saved": 56.5,
+          "dci_score": 24.1,
+          "dci_saved": 56.7,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2800,
           "epass_required": false
@@ -3176,7 +3562,7 @@
           "district": "Hassan",
           "category": "Heritage & Temple",
           "dci_score": 33.4,
-          "dci_saved": 47.1,
+          "dci_saved": 47.4,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 3800,
           "epass_required": false

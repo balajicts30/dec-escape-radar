@@ -1,0 +1,1622 @@
+{
+  "schema_version": "3.0.0",
+  "state_code": "JK",
+  "state_name": "Jammu & Kashmir",
+  "season_window": "Dec 24 – Dec 31",
+  "districts_count": 11,
+  "destinations_count": 12,
+  "generated_baseline": "2026-12-01",
+  "destinations": [
+    {
+      "id": "jk-basohli-ranjit-sagar",
+      "state_code": "JK",
+      "state_name": "Jammu & Kashmir",
+      "name": "Basohli Miniature Art Town & Ranjit Sagar Fjord",
+      "district": "Kathua",
+      "city_town": "Basohli",
+      "micro_locations": [
+        "Atal Setu Cable-Stayed Bridge",
+        "Purthu Mini-Goa Cove",
+        "Basohli Painting Ateliers",
+        "Ranjit Sagar Reservoir"
+      ],
+      "region": "Jammu Shivalik Lake Belt",
+      "coordinates": {
+        "lat": 32.5015,
+        "lon": 75.817
+      },
+      "category": "Backwaters & Wetland",
+      "elevation_m": 580,
+      "baseline_metrics": {
+        "crowd_pressure": 19,
+        "hotel_surge": 17,
+        "highway_gridlock": 16,
+        "transit_squeeze": 24,
+        "epass_friction": 0,
+        "weather_disruption": 14
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2200,
+        "dec_peak_adr_inr": 2600,
+        "surge_multiplier": 1.18,
+        "est_occupancy_pct": 42
+      },
+      "transit_baseline": {
+        "nearest_rail": "Pathankot Cantt (48 km)",
+        "nearest_airport": "Jammu (118 km) / Pathankot (50 km)",
+        "rail_waitlist_pressure": 24,
+        "omnibus_fare_multiplier": 1.35
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 3133,
+          "normal_drive_hrs": 68.1,
+          "dec_drive_hrs": 73.1,
+          "delay_mins": 297
+        },
+        "bengaluru": {
+          "distance_km": 3094,
+          "normal_drive_hrs": 64.5,
+          "dec_drive_hrs": 69.1,
+          "delay_mins": 281
+        },
+        "coimbatore": {
+          "distance_km": 3396,
+          "normal_drive_hrs": 77.2,
+          "dec_drive_hrs": 82.8,
+          "delay_mins": 337
+        },
+        "madurai": {
+          "distance_km": 3581,
+          "normal_drive_hrs": 76.2,
+          "dec_drive_hrs": 81.7,
+          "delay_mins": 332
+        },
+        "trichy": {
+          "distance_km": 3454,
+          "normal_drive_hrs": 72.0,
+          "dec_drive_hrs": 77.2,
+          "delay_mins": 314
+        },
+        "kochi": {
+          "distance_km": 3564,
+          "normal_drive_hrs": 84.9,
+          "dec_drive_hrs": 91.0,
+          "delay_mins": 370
+        },
+        "mumbai": {
+          "distance_km": 2160,
+          "normal_drive_hrs": 44.1,
+          "dec_drive_hrs": 47.3,
+          "delay_mins": 192
+        },
+        "delhi": {
+          "distance_km": 642,
+          "normal_drive_hrs": 12.8,
+          "dec_drive_hrs": 13.8,
+          "delay_mins": 56
+        },
+        "srinagar": {
+          "distance_km": 284,
+          "normal_drive_hrs": 7.5,
+          "dec_drive_hrs": 8.0,
+          "delay_mins": 33
+        },
+        "guwahati": {
+          "distance_km": 2407,
+          "normal_drive_hrs": 60.2,
+          "dec_drive_hrs": 64.6,
+          "delay_mins": 263
+        },
+        "kolkata": {
+          "distance_km": 2351,
+          "normal_drive_hrs": 51.1,
+          "dec_drive_hrs": 54.8,
+          "delay_mins": 223
+        },
+        "portblair": {
+          "distance_km": 4109,
+          "normal_drive_hrs": 114.1,
+          "dec_drive_hrs": 122.4,
+          "delay_mins": 498
+        }
+      },
+      "is_quiet_swap_for": [
+        "jk-patnitop-nathatop",
+        "jk-katra-vaishno-devi"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Zero Snow Blockade",
+        "Fjord Views",
+        "GI Basohli Art"
+      ],
+      "highlights": [
+        "Mild 19°C Winter Sun",
+        "No Black-Ice"
+      ],
+      "summary": "Vast turquoise Himalayan reservoir framed by snow peaks in the distance and GI-tagged Pahari miniature painting guilds.",
+      "insider_tip": "Walk across Atal Setu bridge at sunset and stay near Purthu lakeside cottages."
+    },
+    {
+      "id": "jk-mansar-surinsar",
+      "state_code": "JK",
+      "state_name": "Jammu & Kashmir",
+      "name": "Mansar & Surinsar Twin Sacred Wetlands",
+      "district": "Samba",
+      "city_town": "Mansar",
+      "micro_locations": [
+        "Mansar Ramsar Lake",
+        "Surinsar Lotus Sanctuary",
+        "Sheshnag Shrine",
+        "Wildlife Deer Park"
+      ],
+      "region": "Jammu Foothills",
+      "coordinates": {
+        "lat": 32.6975,
+        "lon": 75.1481
+      },
+      "category": "Backwaters & Wetland",
+      "elevation_m": 665,
+      "baseline_metrics": {
+        "crowd_pressure": 23,
+        "hotel_surge": 19,
+        "highway_gridlock": 21,
+        "transit_squeeze": 25,
+        "epass_friction": 0,
+        "weather_disruption": 14
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2100,
+        "dec_peak_adr_inr": 2550,
+        "surge_multiplier": 1.21,
+        "est_occupancy_pct": 43
+      },
+      "transit_baseline": {
+        "nearest_rail": "Udhampur (38 km) / Jammu Tawi (62 km)",
+        "nearest_airport": "Jammu (62 km)",
+        "rail_waitlist_pressure": 25,
+        "omnibus_fare_multiplier": 1.36
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 3184,
+          "normal_drive_hrs": 69.2,
+          "dec_drive_hrs": 75.8,
+          "delay_mins": 396
+        },
+        "bengaluru": {
+          "distance_km": 3135,
+          "normal_drive_hrs": 65.3,
+          "dec_drive_hrs": 71.5,
+          "delay_mins": 374
+        },
+        "coimbatore": {
+          "distance_km": 3433,
+          "normal_drive_hrs": 78.0,
+          "dec_drive_hrs": 85.5,
+          "delay_mins": 447
+        },
+        "madurai": {
+          "distance_km": 3622,
+          "normal_drive_hrs": 77.1,
+          "dec_drive_hrs": 84.4,
+          "delay_mins": 441
+        },
+        "trichy": {
+          "distance_km": 3497,
+          "normal_drive_hrs": 72.9,
+          "dec_drive_hrs": 79.8,
+          "delay_mins": 417
+        },
+        "kochi": {
+          "distance_km": 3598,
+          "normal_drive_hrs": 85.7,
+          "dec_drive_hrs": 93.8,
+          "delay_mins": 491
+        },
+        "mumbai": {
+          "distance_km": 2175,
+          "normal_drive_hrs": 44.4,
+          "dec_drive_hrs": 48.6,
+          "delay_mins": 254
+        },
+        "delhi": {
+          "distance_km": 703,
+          "normal_drive_hrs": 14.1,
+          "dec_drive_hrs": 15.4,
+          "delay_mins": 81
+        },
+        "srinagar": {
+          "distance_km": 224,
+          "normal_drive_hrs": 5.9,
+          "dec_drive_hrs": 6.5,
+          "delay_mins": 34
+        },
+        "guwahati": {
+          "distance_km": 2501,
+          "normal_drive_hrs": 62.5,
+          "dec_drive_hrs": 68.5,
+          "delay_mins": 358
+        },
+        "kolkata": {
+          "distance_km": 2440,
+          "normal_drive_hrs": 53.0,
+          "dec_drive_hrs": 58.1,
+          "delay_mins": 304
+        },
+        "portblair": {
+          "distance_km": 4191,
+          "normal_drive_hrs": 116.4,
+          "dec_drive_hrs": 127.5,
+          "delay_mins": 667
+        }
+      },
+      "is_quiet_swap_for": [
+        "jk-katra-vaishno-devi",
+        "jk-patnitop-nathatop"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Ramsar Winter Birding",
+        "1.5 Hrs from Jammu",
+        "Family"
+      ],
+      "highlights": [
+        "Zero Highway Snow Jam",
+        "Easy Day Loop"
+      ],
+      "summary": "Ramsar-listed forested twin lakes 60 km from Jammu offering calm winter birding while NH44 mountain tunnels queue up.",
+      "insider_tip": "Take the scenic Jammu–Surinsar–Mansar forest bypass road early morning."
+    },
+    {
+      "id": "jk-bhaderwah-jai-valley",
+      "state_code": "JK",
+      "state_name": "Jammu & Kashmir",
+      "name": "Bhaderwah (Mini Kashmir) & Jai Cedar Valley",
+      "district": "Doda",
+      "city_town": "Bhaderwah",
+      "micro_locations": [
+        "Jai Valley Meadows",
+        "Gatha Fish Pond Lake",
+        "Vasuki Nag Temple",
+        "Chinta Valley"
+      ],
+      "region": "Chenab Valley",
+      "coordinates": {
+        "lat": 32.9803,
+        "lon": 75.7137
+      },
+      "category": "Hill Station",
+      "elevation_m": 1613,
+      "baseline_metrics": {
+        "crowd_pressure": 25,
+        "hotel_surge": 22,
+        "highway_gridlock": 26,
+        "transit_squeeze": 30,
+        "epass_friction": 0,
+        "weather_disruption": 22
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2400,
+        "dec_peak_adr_inr": 3000,
+        "surge_multiplier": 1.25,
+        "est_occupancy_pct": 46
+      },
+      "transit_baseline": {
+        "nearest_rail": "Udhampur (122 km)",
+        "nearest_airport": "Jammu (190 km)",
+        "rail_waitlist_pressure": 30,
+        "omnibus_fare_multiplier": 1.44
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass (Padri Pass Snow Check)"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 3210,
+          "normal_drive_hrs": 69.8,
+          "dec_drive_hrs": 78.0,
+          "delay_mins": 495
+        },
+        "bengaluru": {
+          "distance_km": 3171,
+          "normal_drive_hrs": 66.1,
+          "dec_drive_hrs": 73.9,
+          "delay_mins": 468
+        },
+        "coimbatore": {
+          "distance_km": 3473,
+          "normal_drive_hrs": 78.9,
+          "dec_drive_hrs": 88.3,
+          "delay_mins": 560
+        },
+        "madurai": {
+          "distance_km": 3657,
+          "normal_drive_hrs": 77.8,
+          "dec_drive_hrs": 87.0,
+          "delay_mins": 552
+        },
+        "trichy": {
+          "distance_km": 3530,
+          "normal_drive_hrs": 73.5,
+          "dec_drive_hrs": 82.2,
+          "delay_mins": 521
+        },
+        "kochi": {
+          "distance_km": 3640,
+          "normal_drive_hrs": 86.7,
+          "dec_drive_hrs": 96.9,
+          "delay_mins": 615
+        },
+        "mumbai": {
+          "distance_km": 2232,
+          "normal_drive_hrs": 45.6,
+          "dec_drive_hrs": 50.9,
+          "delay_mins": 323
+        },
+        "delhi": {
+          "distance_km": 719,
+          "normal_drive_hrs": 14.4,
+          "dec_drive_hrs": 16.1,
+          "delay_mins": 102
+        },
+        "srinagar": {
+          "distance_km": 212,
+          "normal_drive_hrs": 7.4,
+          "dec_drive_hrs": 8.3,
+          "delay_mins": 53
+        },
+        "guwahati": {
+          "distance_km": 2447,
+          "normal_drive_hrs": 61.2,
+          "dec_drive_hrs": 68.4,
+          "delay_mins": 434
+        },
+        "kolkata": {
+          "distance_km": 2409,
+          "normal_drive_hrs": 52.4,
+          "dec_drive_hrs": 58.6,
+          "delay_mins": 371
+        },
+        "portblair": {
+          "distance_km": 4175,
+          "normal_drive_hrs": 116.0,
+          "dec_drive_hrs": 129.7,
+          "delay_mins": 822
+        }
+      },
+      "is_quiet_swap_for": [
+        "jk-gulmarg-gondola",
+        "jk-patnitop-nathatop"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Unspoiled Snow Cedars",
+        "Zero Tout Culture",
+        "Quiet Meadows"
+      ],
+      "highlights": [
+        "1/10th of Gulmarg Prices"
+      ],
+      "summary": "Pristine deodar-ringed snow meadows in the Chenab basin delivering authentic winter Kashmir scenery without Gondola scalping.",
+      "insider_tip": "Keep base in Bhaderwah town and take local cabs up to Jai Valley snow line."
+    },
+    {
+      "id": "jk-daksum-sinthan-foothills",
+      "state_code": "JK",
+      "state_name": "Jammu & Kashmir",
+      "name": "Daksum Bringhi Trout Gorge & Kokernag Springs",
+      "district": "Anantnag",
+      "city_town": "Kokernag / Daksum",
+      "micro_locations": [
+        "Bringhi River Pine Trail",
+        "Kokernag Botanical Trout Springs",
+        "Achabal Mughal Garden"
+      ],
+      "region": "South Kashmir Valley",
+      "coordinates": {
+        "lat": 33.6119,
+        "lon": 75.4358
+      },
+      "category": "Waterfall & Gorge",
+      "elevation_m": 2438,
+      "baseline_metrics": {
+        "crowd_pressure": 24,
+        "hotel_surge": 24,
+        "highway_gridlock": 23,
+        "transit_squeeze": 30,
+        "epass_friction": 0,
+        "weather_disruption": 24
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2800,
+        "dec_peak_adr_inr": 3600,
+        "surge_multiplier": 1.29,
+        "est_occupancy_pct": 47
+      },
+      "transit_baseline": {
+        "nearest_rail": "Anantnag (42 km)",
+        "nearest_airport": "Srinagar (88 km)",
+        "rail_waitlist_pressure": 30,
+        "omnibus_fare_multiplier": 1.44
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass (Upper Sinthan Closed in Heavy Snow)"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 3315,
+          "normal_drive_hrs": 72.1,
+          "dec_drive_hrs": 79.6,
+          "delay_mins": 452
+        },
+        "bengaluru": {
+          "distance_km": 3274,
+          "normal_drive_hrs": 68.2,
+          "dec_drive_hrs": 75.3,
+          "delay_mins": 428
+        },
+        "coimbatore": {
+          "distance_km": 3574,
+          "normal_drive_hrs": 81.2,
+          "dec_drive_hrs": 89.7,
+          "delay_mins": 510
+        },
+        "madurai": {
+          "distance_km": 3760,
+          "normal_drive_hrs": 80.0,
+          "dec_drive_hrs": 88.4,
+          "delay_mins": 502
+        },
+        "trichy": {
+          "distance_km": 3634,
+          "normal_drive_hrs": 75.7,
+          "dec_drive_hrs": 83.6,
+          "delay_mins": 475
+        },
+        "kochi": {
+          "distance_km": 3741,
+          "normal_drive_hrs": 89.1,
+          "dec_drive_hrs": 98.4,
+          "delay_mins": 559
+        },
+        "mumbai": {
+          "distance_km": 2323,
+          "normal_drive_hrs": 47.4,
+          "dec_drive_hrs": 52.4,
+          "delay_mins": 297
+        },
+        "delhi": {
+          "distance_km": 825,
+          "normal_drive_hrs": 16.5,
+          "dec_drive_hrs": 18.2,
+          "delay_mins": 103
+        },
+        "srinagar": {
+          "distance_km": 112,
+          "normal_drive_hrs": 2.9,
+          "dec_drive_hrs": 3.3,
+          "delay_mins": 18
+        },
+        "guwahati": {
+          "distance_km": 2520,
+          "normal_drive_hrs": 63.0,
+          "dec_drive_hrs": 69.6,
+          "delay_mins": 395
+        },
+        "kolkata": {
+          "distance_km": 2502,
+          "normal_drive_hrs": 54.4,
+          "dec_drive_hrs": 60.1,
+          "delay_mins": 341
+        },
+        "portblair": {
+          "distance_km": 4275,
+          "normal_drive_hrs": 118.8,
+          "dec_drive_hrs": 131.2,
+          "delay_mins": 745
+        }
+      },
+      "is_quiet_swap_for": [
+        "jk-pahalgam-betaab-aru",
+        "jk-gulmarg-gondola"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Silent Snow Pines",
+        "Winter Trout Streams",
+        "Zero Pony Touts"
+      ],
+      "highlights": [
+        "South Kashmir's Quietest Valley"
+      ],
+      "summary": "Snow-dusted conifer gorge along the crystalline Bringhi river—serene winter walking trails 40 minutes from Anantnag.",
+      "insider_tip": "Pair Kokernag's steaming freshwater winter springs with afternoon tea in Daksum forest huts."
+    },
+    {
+      "id": "jk-doodhpathri-yusmarg",
+      "state_code": "JK",
+      "state_name": "Jammu & Kashmir",
+      "name": "Doodhpathri & Yusmarg Frozen Pine Meadows",
+      "district": "Budgam",
+      "city_town": "Khan Sahib / Chrari Sharief",
+      "micro_locations": [
+        "Shaliganga Frozen Stream",
+        "Doodhpathri Bowl",
+        "Nilnag Pine Trail",
+        "Charar-e-Sharief"
+      ],
+      "region": "Pir Panjal Slopes",
+      "coordinates": {
+        "lat": 33.8686,
+        "lon": 74.5681
+      },
+      "category": "Hill Station",
+      "elevation_m": 2730,
+      "baseline_metrics": {
+        "crowd_pressure": 36,
+        "hotel_surge": 35,
+        "highway_gridlock": 34,
+        "transit_squeeze": 34,
+        "epass_friction": 15,
+        "weather_disruption": 26
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3200,
+        "dec_peak_adr_inr": 4400,
+        "surge_multiplier": 1.38,
+        "est_occupancy_pct": 55
+      },
+      "transit_baseline": {
+        "nearest_rail": "Budgam (38 km)",
+        "nearest_airport": "Srinagar (44 km)",
+        "rail_waitlist_pressure": 34,
+        "omnibus_fare_multiplier": 1.49
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Winter Tangnar Snow Chain Check"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 3383,
+          "normal_drive_hrs": 73.5,
+          "dec_drive_hrs": 84.9,
+          "delay_mins": 682
+        },
+        "bengaluru": {
+          "distance_km": 3328,
+          "normal_drive_hrs": 69.3,
+          "dec_drive_hrs": 80.0,
+          "delay_mins": 643
+        },
+        "coimbatore": {
+          "distance_km": 3625,
+          "normal_drive_hrs": 82.4,
+          "dec_drive_hrs": 95.1,
+          "delay_mins": 764
+        },
+        "madurai": {
+          "distance_km": 3815,
+          "normal_drive_hrs": 81.2,
+          "dec_drive_hrs": 93.7,
+          "delay_mins": 753
+        },
+        "trichy": {
+          "distance_km": 3693,
+          "normal_drive_hrs": 76.9,
+          "dec_drive_hrs": 88.8,
+          "delay_mins": 713
+        },
+        "kochi": {
+          "distance_km": 3788,
+          "normal_drive_hrs": 90.2,
+          "dec_drive_hrs": 104.1,
+          "delay_mins": 836
+        },
+        "mumbai": {
+          "distance_km": 2348,
+          "normal_drive_hrs": 47.9,
+          "dec_drive_hrs": 55.3,
+          "delay_mins": 444
+        },
+        "delhi": {
+          "distance_km": 903,
+          "normal_drive_hrs": 18.1,
+          "dec_drive_hrs": 20.9,
+          "delay_mins": 167
+        },
+        "srinagar": {
+          "distance_km": 45,
+          "normal_drive_hrs": 1.6,
+          "dec_drive_hrs": 1.8,
+          "delay_mins": 15
+        },
+        "guwahati": {
+          "distance_km": 2640,
+          "normal_drive_hrs": 66.0,
+          "dec_drive_hrs": 76.2,
+          "delay_mins": 612
+        },
+        "kolkata": {
+          "distance_km": 2615,
+          "normal_drive_hrs": 56.8,
+          "dec_drive_hrs": 65.6,
+          "delay_mins": 527
+        },
+        "portblair": {
+          "distance_km": 4380,
+          "normal_drive_hrs": 121.7,
+          "dec_drive_hrs": 140.5,
+          "delay_mins": 1128
+        }
+      },
+      "is_quiet_swap_for": [
+        "jk-gulmarg-gondola",
+        "jk-sonamarg-thajiwas"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "1.5 Hrs from Srinagar",
+        "Open Snow Meadows",
+        "No Gondola Queue"
+      ],
+      "highlights": [
+        "Save ₹12,000/nt vs Gulmarg"
+      ],
+      "summary": "Bowl-shaped alpine snow pastures just 44 km from Srinagar airport—ideal snow play without Tangmarg–Gulmarg's 3-hour chain jam.",
+      "insider_tip": "Hire a snow-chained cab from Srinagar and return before 4:00 PM dusk freeze."
+    },
+    {
+      "id": "jk-sanasar-meadow",
+      "state_code": "JK",
+      "state_name": "Jammu & Kashmir",
+      "name": "Sanasar Paragliding Cup & Shanta Ridge",
+      "district": "Ramban",
+      "city_town": "Sanasar",
+      "micro_locations": [
+        "Sanasar Cup Meadow",
+        "Shankh Pal Trek",
+        "Naina Devi Cedar Forest"
+      ],
+      "region": "Patnitop Western Spur",
+      "coordinates": {
+        "lat": 33.1244,
+        "lon": 75.2589
+      },
+      "category": "Hill Station",
+      "elevation_m": 2050,
+      "baseline_metrics": {
+        "crowd_pressure": 33,
+        "hotel_surge": 34,
+        "highway_gridlock": 32,
+        "transit_squeeze": 30,
+        "epass_friction": 0,
+        "weather_disruption": 22
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2900,
+        "dec_peak_adr_inr": 4000,
+        "surge_multiplier": 1.38,
+        "est_occupancy_pct": 54
+      },
+      "transit_baseline": {
+        "nearest_rail": "Udhampur (64 km)",
+        "nearest_airport": "Jammu (130 km)",
+        "rail_waitlist_pressure": 30,
+        "omnibus_fare_multiplier": 1.44
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 3246,
+          "normal_drive_hrs": 70.6,
+          "dec_drive_hrs": 80.8,
+          "delay_mins": 616
+        },
+        "bengaluru": {
+          "distance_km": 3200,
+          "normal_drive_hrs": 66.7,
+          "dec_drive_hrs": 76.4,
+          "delay_mins": 582
+        },
+        "coimbatore": {
+          "distance_km": 3499,
+          "normal_drive_hrs": 79.5,
+          "dec_drive_hrs": 91.1,
+          "delay_mins": 694
+        },
+        "madurai": {
+          "distance_km": 3687,
+          "normal_drive_hrs": 78.4,
+          "dec_drive_hrs": 89.9,
+          "delay_mins": 685
+        },
+        "trichy": {
+          "distance_km": 3562,
+          "normal_drive_hrs": 74.2,
+          "dec_drive_hrs": 85.0,
+          "delay_mins": 648
+        },
+        "kochi": {
+          "distance_km": 3665,
+          "normal_drive_hrs": 87.3,
+          "dec_drive_hrs": 100.0,
+          "delay_mins": 762
+        },
+        "mumbai": {
+          "distance_km": 2244,
+          "normal_drive_hrs": 45.8,
+          "dec_drive_hrs": 52.5,
+          "delay_mins": 400
+        },
+        "delhi": {
+          "distance_km": 760,
+          "normal_drive_hrs": 15.2,
+          "dec_drive_hrs": 17.4,
+          "delay_mins": 133
+        },
+        "srinagar": {
+          "distance_km": 163,
+          "normal_drive_hrs": 5.7,
+          "dec_drive_hrs": 6.6,
+          "delay_mins": 50
+        },
+        "guwahati": {
+          "distance_km": 2511,
+          "normal_drive_hrs": 62.8,
+          "dec_drive_hrs": 71.9,
+          "delay_mins": 548
+        },
+        "kolkata": {
+          "distance_km": 2470,
+          "normal_drive_hrs": 53.7,
+          "dec_drive_hrs": 61.5,
+          "delay_mins": 469
+        },
+        "portblair": {
+          "distance_km": 4232,
+          "normal_drive_hrs": 117.6,
+          "dec_drive_hrs": 134.7,
+          "delay_mins": 1026
+        }
+      },
+      "is_quiet_swap_for": [
+        "jk-patnitop-nathatop"
+      ],
+      "recommended_quiet_swaps": [
+        "jk-mansar-surinsar"
+      ],
+      "best_for": [
+        "Quiet Cedar Bowl",
+        "20km Past Patnitop Crowd"
+      ],
+      "highlights": [
+        "Open Parking & Calm Homestays"
+      ],
+      "summary": "Cup-shaped cedar meadow 20 km beyond Patnitop where 85% of weekend highway excursionists stop short.",
+      "insider_tip": "Drive straight past Patnitop Padora chowk before 10:00 AM to enjoy Sanasar's silent snow-fringed pines."
+    },
+    {
+      "id": "jk-patnitop-nathatop",
+      "state_code": "JK",
+      "state_name": "Jammu & Kashmir",
+      "name": "Patnitop Cedar Plateau & Nathatop Snow Point",
+      "district": "Udhampur",
+      "city_town": "Patnitop / Kud",
+      "micro_locations": [
+        "Nathatop Snow View",
+        "Skyview Gondola Sanget",
+        "Padora Enclave",
+        "Kud Patisa Market"
+      ],
+      "region": "Pir Panjal NH44",
+      "coordinates": {
+        "lat": 33.0836,
+        "lon": 75.3292
+      },
+      "category": "Hill Station",
+      "elevation_m": 2024,
+      "baseline_metrics": {
+        "crowd_pressure": 68,
+        "hotel_surge": 66,
+        "highway_gridlock": 66,
+        "transit_squeeze": 58,
+        "epass_friction": 15,
+        "weather_disruption": 25
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3600,
+        "dec_peak_adr_inr": 7900,
+        "surge_multiplier": 2.19,
+        "est_occupancy_pct": 77
+      },
+      "transit_baseline": {
+        "nearest_rail": "Udhampur (46 km)",
+        "nearest_airport": "Jammu (112 km)",
+        "rail_waitlist_pressure": 58,
+        "omnibus_fare_multiplier": 1.84
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Nathatop Slippery Road Police Gate"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 3237,
+          "normal_drive_hrs": 70.4,
+          "dec_drive_hrs": 91.5,
+          "delay_mins": 1267
+        },
+        "bengaluru": {
+          "distance_km": 3192,
+          "normal_drive_hrs": 66.5,
+          "dec_drive_hrs": 86.5,
+          "delay_mins": 1197
+        },
+        "coimbatore": {
+          "distance_km": 3492,
+          "normal_drive_hrs": 79.4,
+          "dec_drive_hrs": 103.2,
+          "delay_mins": 1429
+        },
+        "madurai": {
+          "distance_km": 3679,
+          "normal_drive_hrs": 78.3,
+          "dec_drive_hrs": 101.8,
+          "delay_mins": 1409
+        },
+        "trichy": {
+          "distance_km": 3554,
+          "normal_drive_hrs": 74.0,
+          "dec_drive_hrs": 96.3,
+          "delay_mins": 1333
+        },
+        "kochi": {
+          "distance_km": 3658,
+          "normal_drive_hrs": 87.1,
+          "dec_drive_hrs": 113.2,
+          "delay_mins": 1568
+        },
+        "mumbai": {
+          "distance_km": 2239,
+          "normal_drive_hrs": 45.7,
+          "dec_drive_hrs": 59.4,
+          "delay_mins": 822
+        },
+        "delhi": {
+          "distance_km": 750,
+          "normal_drive_hrs": 15.0,
+          "dec_drive_hrs": 19.5,
+          "delay_mins": 270
+        },
+        "srinagar": {
+          "distance_km": 173,
+          "normal_drive_hrs": 6.1,
+          "dec_drive_hrs": 7.9,
+          "delay_mins": 109
+        },
+        "guwahati": {
+          "distance_km": 2500,
+          "normal_drive_hrs": 62.5,
+          "dec_drive_hrs": 81.2,
+          "delay_mins": 1125
+        },
+        "kolkata": {
+          "distance_km": 2459,
+          "normal_drive_hrs": 53.5,
+          "dec_drive_hrs": 69.5,
+          "delay_mins": 962
+        },
+        "portblair": {
+          "distance_km": 4221,
+          "normal_drive_hrs": 117.2,
+          "dec_drive_hrs": 152.4,
+          "delay_mins": 2111
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "jk-sanasar-meadow",
+        "jk-bhaderwah-jai-valley",
+        "jk-mansar-surinsar",
+        "jk-basohli-ranjit-sagar"
+      ],
+      "best_for": [
+        "Jammu-Punjab Weekend Snow Rush",
+        "2.2x Hotel Surge"
+      ],
+      "highlights": [
+        "Use Sanget Ropeway to Bypass Ghat Cars"
+      ],
+      "summary": "Jammu province's primary snow viewpoint draws heavy Punjab & Delhi cars onto the narrow Patnitop–Nathatop ridge.",
+      "insider_tip": "Park down at Sanget valley and take the Skyview Gondola, or drive 20 km further to calm Sanasar."
+    },
+    {
+      "id": "jk-sonamarg-thajiwas",
+      "state_code": "JK",
+      "state_name": "Jammu & Kashmir",
+      "name": "Sonamarg Zoji-La Gateway & Thajiwas Glacier Base",
+      "district": "Ganderbal",
+      "city_town": "Sonamarg / Gagangir",
+      "micro_locations": [
+        "Z-Morh Gagangir Tunnel Approach",
+        "Thajiwas Sledge Trail",
+        "Sindh Frozen River"
+      ],
+      "region": "Sindh Valley",
+      "coordinates": {
+        "lat": 34.3033,
+        "lon": 75.2931
+      },
+      "category": "Waterfall & Gorge",
+      "elevation_m": 2730,
+      "baseline_metrics": {
+        "crowd_pressure": 72,
+        "hotel_surge": 74,
+        "highway_gridlock": 78,
+        "transit_squeeze": 68,
+        "epass_friction": 40,
+        "weather_disruption": 32
+      },
+      "stay_economics": {
+        "normal_adr_inr": 4200,
+        "dec_peak_adr_inr": 9900,
+        "surge_multiplier": 2.36,
+        "est_occupancy_pct": 83
+      },
+      "transit_baseline": {
+        "nearest_rail": "Srinagar (82 km)",
+        "nearest_airport": "Srinagar (92 km)",
+        "rail_waitlist_pressure": 68,
+        "omnibus_fare_multiplier": 1.99
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Gagangir Avalanche/4x4 Snow Checkpost"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 3426,
+          "normal_drive_hrs": 74.5,
+          "dec_drive_hrs": 100.9,
+          "delay_mins": 1584
+        },
+        "bengaluru": {
+          "distance_km": 3384,
+          "normal_drive_hrs": 70.5,
+          "dec_drive_hrs": 95.5,
+          "delay_mins": 1500
+        },
+        "coimbatore": {
+          "distance_km": 3685,
+          "normal_drive_hrs": 83.8,
+          "dec_drive_hrs": 113.4,
+          "delay_mins": 1782
+        },
+        "madurai": {
+          "distance_km": 3871,
+          "normal_drive_hrs": 82.4,
+          "dec_drive_hrs": 111.6,
+          "delay_mins": 1752
+        },
+        "trichy": {
+          "distance_km": 3745,
+          "normal_drive_hrs": 78.0,
+          "dec_drive_hrs": 105.7,
+          "delay_mins": 1660
+        },
+        "kochi": {
+          "distance_km": 3851,
+          "normal_drive_hrs": 91.7,
+          "dec_drive_hrs": 124.2,
+          "delay_mins": 1951
+        },
+        "mumbai": {
+          "distance_km": 2428,
+          "normal_drive_hrs": 49.6,
+          "dec_drive_hrs": 67.1,
+          "delay_mins": 1054
+        },
+        "delhi": {
+          "distance_km": 935,
+          "normal_drive_hrs": 18.7,
+          "dec_drive_hrs": 25.3,
+          "delay_mins": 398
+        },
+        "srinagar": {
+          "distance_km": 73,
+          "normal_drive_hrs": 1.9,
+          "dec_drive_hrs": 2.6,
+          "delay_mins": 41
+        },
+        "guwahati": {
+          "distance_km": 2582,
+          "normal_drive_hrs": 64.5,
+          "dec_drive_hrs": 87.4,
+          "delay_mins": 1373
+        },
+        "kolkata": {
+          "distance_km": 2588,
+          "normal_drive_hrs": 56.3,
+          "dec_drive_hrs": 76.2,
+          "delay_mins": 1197
+        },
+        "portblair": {
+          "distance_km": 4372,
+          "normal_drive_hrs": 121.4,
+          "dec_drive_hrs": 164.5,
+          "delay_mins": 2583
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "jk-doodhpathri-yusmarg",
+        "jk-daksum-sinthan-foothills"
+      ],
+      "best_for": [
+        "Gagangir Checkpost Convoy Wait",
+        "2.4x Heated Hotel Surge"
+      ],
+      "highlights": [
+        "Heavy Winter Snow Drift"
+      ],
+      "summary": "Spectacular frozen Sindh valley where Gagangir snow checkposts hold non-4x4 vehicles in long midday convoys.",
+      "insider_tip": "Swap to Doodhpathri or Yusmarg closer to Srinagar for reliable all-weather snow access."
+    },
+    {
+      "id": "jk-pahalgam-betaab-aru",
+      "state_code": "JK",
+      "state_name": "Jammu & Kashmir",
+      "name": "Pahalgam Lidder Valley, Betaab, Aru & Chandanwari",
+      "district": "Anantnag",
+      "city_town": "Pahalgam",
+      "micro_locations": [
+        "Betaab Valley",
+        "Aru Snow Village",
+        "Baisaran Pine Meadow",
+        "Lidder Riverfront"
+      ],
+      "region": "Lidder Valley",
+      "coordinates": {
+        "lat": 34.0161,
+        "lon": 75.315
+      },
+      "category": "Hill Station",
+      "elevation_m": 2200,
+      "baseline_metrics": {
+        "crowd_pressure": 78,
+        "hotel_surge": 82,
+        "highway_gridlock": 74,
+        "transit_squeeze": 70,
+        "epass_friction": 25,
+        "weather_disruption": 25
+      },
+      "stay_economics": {
+        "normal_adr_inr": 5200,
+        "dec_peak_adr_inr": 14200,
+        "surge_multiplier": 2.73,
+        "est_occupancy_pct": 88
+      },
+      "transit_baseline": {
+        "nearest_rail": "Anantnag (45 km)",
+        "nearest_airport": "Srinagar (91 km)",
+        "rail_waitlist_pressure": 70,
+        "omnibus_fare_multiplier": 2.01
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Mandatory Local Union Cab Rule for Aru/Betaab"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 3381,
+          "normal_drive_hrs": 73.5,
+          "dec_drive_hrs": 98.2,
+          "delay_mins": 1483
+        },
+        "bengaluru": {
+          "distance_km": 3339,
+          "normal_drive_hrs": 69.6,
+          "dec_drive_hrs": 93.0,
+          "delay_mins": 1404
+        },
+        "coimbatore": {
+          "distance_km": 3639,
+          "normal_drive_hrs": 82.7,
+          "dec_drive_hrs": 110.5,
+          "delay_mins": 1669
+        },
+        "madurai": {
+          "distance_km": 3825,
+          "normal_drive_hrs": 81.4,
+          "dec_drive_hrs": 108.8,
+          "delay_mins": 1642
+        },
+        "trichy": {
+          "distance_km": 3700,
+          "normal_drive_hrs": 77.1,
+          "dec_drive_hrs": 103.0,
+          "delay_mins": 1556
+        },
+        "kochi": {
+          "distance_km": 3805,
+          "normal_drive_hrs": 90.6,
+          "dec_drive_hrs": 121.1,
+          "delay_mins": 1828
+        },
+        "mumbai": {
+          "distance_km": 2384,
+          "normal_drive_hrs": 48.7,
+          "dec_drive_hrs": 65.0,
+          "delay_mins": 982
+        },
+        "delhi": {
+          "distance_km": 890,
+          "normal_drive_hrs": 17.8,
+          "dec_drive_hrs": 23.8,
+          "delay_mins": 359
+        },
+        "srinagar": {
+          "distance_km": 69,
+          "normal_drive_hrs": 2.4,
+          "dec_drive_hrs": 3.2,
+          "delay_mins": 49
+        },
+        "guwahati": {
+          "distance_km": 2560,
+          "normal_drive_hrs": 64.0,
+          "dec_drive_hrs": 85.5,
+          "delay_mins": 1292
+        },
+        "kolkata": {
+          "distance_km": 2556,
+          "normal_drive_hrs": 55.6,
+          "dec_drive_hrs": 74.3,
+          "delay_mins": 1121
+        },
+        "portblair": {
+          "distance_km": 4335,
+          "normal_drive_hrs": 120.4,
+          "dec_drive_hrs": 160.9,
+          "delay_mins": 2430
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "jk-daksum-sinthan-foothills",
+        "jk-bhaderwah-jai-valley"
+      ],
+      "best_for": [
+        "2.7x Heated Resort Surge",
+        "Mandatory Local Cab Queue"
+      ],
+      "highlights": [
+        "NYE Honeymoon & Family Peak"
+      ],
+      "summary": "Chilla-i-Kalan winter charm meets peak Christmas tourism—central heating hotels surge nearly 3x and local cab stands queue up.",
+      "insider_tip": "Swap 48 km south in the same Anantnag district to serene Daksum & Kokernag."
+    },
+    {
+      "id": "jk-katra-vaishno-devi",
+      "state_code": "JK",
+      "state_name": "Jammu & Kashmir",
+      "name": "Katra Vaishno Devi Base Camp & Bhawan Yatra Track",
+      "district": "Reasi",
+      "city_town": "Katra",
+      "micro_locations": [
+        "Banganga Checkpost",
+        "Ardhkuwari",
+        "Vaishno Devi Bhawan",
+        "Bhairon Skywalk"
+      ],
+      "region": "Trikuta Hills",
+      "coordinates": {
+        "lat": 32.9916,
+        "lon": 74.9318
+      },
+      "category": "Heritage & Temple",
+      "elevation_m": 875,
+      "baseline_metrics": {
+        "crowd_pressure": 89,
+        "hotel_surge": 84,
+        "highway_gridlock": 78,
+        "transit_squeeze": 88,
+        "epass_friction": 65,
+        "weather_disruption": 18
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2800,
+        "dec_peak_adr_inr": 7800,
+        "surge_multiplier": 2.79,
+        "est_occupancy_pct": 90
+      },
+      "transit_baseline": {
+        "nearest_rail": "SMVD Katra (1.5 km)",
+        "nearest_airport": "Jammu (50 km)",
+        "rail_waitlist_pressure": 88,
+        "omnibus_fare_multiplier": 2.28
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Mandatory RFID Yatra Access Card & Daily Cutoff Cap"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 3236,
+          "normal_drive_hrs": 70.3,
+          "dec_drive_hrs": 95.3,
+          "delay_mins": 1496
+        },
+        "bengaluru": {
+          "distance_km": 3184,
+          "normal_drive_hrs": 66.3,
+          "dec_drive_hrs": 89.9,
+          "delay_mins": 1411
+        },
+        "coimbatore": {
+          "distance_km": 3482,
+          "normal_drive_hrs": 79.1,
+          "dec_drive_hrs": 107.2,
+          "delay_mins": 1683
+        },
+        "madurai": {
+          "distance_km": 3672,
+          "normal_drive_hrs": 78.1,
+          "dec_drive_hrs": 105.8,
+          "delay_mins": 1662
+        },
+        "trichy": {
+          "distance_km": 3548,
+          "normal_drive_hrs": 73.9,
+          "dec_drive_hrs": 100.1,
+          "delay_mins": 1572
+        },
+        "kochi": {
+          "distance_km": 3646,
+          "normal_drive_hrs": 86.8,
+          "dec_drive_hrs": 117.6,
+          "delay_mins": 1847
+        },
+        "mumbai": {
+          "distance_km": 2216,
+          "normal_drive_hrs": 45.2,
+          "dec_drive_hrs": 61.3,
+          "delay_mins": 962
+        },
+        "delhi": {
+          "distance_km": 757,
+          "normal_drive_hrs": 15.1,
+          "dec_drive_hrs": 20.5,
+          "delay_mins": 322
+        },
+        "srinagar": {
+          "distance_km": 173,
+          "normal_drive_hrs": 4.6,
+          "dec_drive_hrs": 6.2,
+          "delay_mins": 97
+        },
+        "guwahati": {
+          "distance_km": 2544,
+          "normal_drive_hrs": 63.6,
+          "dec_drive_hrs": 86.1,
+          "delay_mins": 1353
+        },
+        "kolkata": {
+          "distance_km": 2491,
+          "normal_drive_hrs": 54.2,
+          "dec_drive_hrs": 73.4,
+          "delay_mins": 1152
+        },
+        "portblair": {
+          "distance_km": 4244,
+          "normal_drive_hrs": 117.9,
+          "dec_drive_hrs": 159.7,
+          "delay_mins": 2508
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "jk-mansar-surinsar",
+        "jk-basohli-ranjit-sagar"
+      ],
+      "best_for": [
+        "Year-End 45,000+ Daily Pilgrims",
+        "Vande Bharat/Trains WL150+"
+      ],
+      "highlights": [
+        "Year-End 45,000+ Daily Pilgrims",
+        "Vande Bharat/Trains WL150+",
+        "RFID Counter Queue"
+      ],
+      "summary": "Dec 25–Jan 1 is one of the busiest weeks of the year at Katra, with RFID counters and helicopter/battery-car slots completely full.",
+      "insider_tip": "Register RFID online beforehand; unwind post-darshan at calm Mansar-Surinsar lakes (48 km)."
+    },
+    {
+      "id": "jk-srinagar-dal-boulevard",
+      "state_code": "JK",
+      "state_name": "Jammu & Kashmir",
+      "name": "Srinagar Dal Lake Boulevard, Shikara Ghats & Lal Chowk",
+      "district": "Srinagar",
+      "city_town": "Srinagar City",
+      "micro_locations": [
+        "Dal Lake Ghat 1-16",
+        "Char Chinar",
+        "Nigeen Lake",
+        "Nishat & Shalimar",
+        "Hazratbal"
+      ],
+      "region": "Kashmir Valley Core",
+      "coordinates": {
+        "lat": 34.0884,
+        "lon": 74.8357
+      },
+      "category": "Backwaters & Wetland",
+      "elevation_m": 1585,
+      "baseline_metrics": {
+        "crowd_pressure": 84,
+        "hotel_surge": 86,
+        "highway_gridlock": 82,
+        "transit_squeeze": 80,
+        "epass_friction": 10,
+        "weather_disruption": 26
+      },
+      "stay_economics": {
+        "normal_adr_inr": 4400,
+        "dec_peak_adr_inr": 12400,
+        "surge_multiplier": 2.82,
+        "est_occupancy_pct": 91
+      },
+      "transit_baseline": {
+        "nearest_rail": "Srinagar (11 km)",
+        "nearest_airport": "Srinagar (14 km)",
+        "rail_waitlist_pressure": 80,
+        "omnibus_fare_multiplier": 2.16
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Boulevard NYE Traffic Diversions"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 3407,
+          "normal_drive_hrs": 74.1,
+          "dec_drive_hrs": 101.7,
+          "delay_mins": 1656
+        },
+        "bengaluru": {
+          "distance_km": 3358,
+          "normal_drive_hrs": 70.0,
+          "dec_drive_hrs": 96.0,
+          "delay_mins": 1565
+        },
+        "coimbatore": {
+          "distance_km": 3656,
+          "normal_drive_hrs": 83.1,
+          "dec_drive_hrs": 114.1,
+          "delay_mins": 1858
+        },
+        "madurai": {
+          "distance_km": 3845,
+          "normal_drive_hrs": 81.8,
+          "dec_drive_hrs": 112.3,
+          "delay_mins": 1830
+        },
+        "trichy": {
+          "distance_km": 3721,
+          "normal_drive_hrs": 77.5,
+          "dec_drive_hrs": 106.4,
+          "delay_mins": 1734
+        },
+        "kochi": {
+          "distance_km": 3820,
+          "normal_drive_hrs": 91.0,
+          "dec_drive_hrs": 124.9,
+          "delay_mins": 2034
+        },
+        "mumbai": {
+          "distance_km": 2386,
+          "normal_drive_hrs": 48.7,
+          "dec_drive_hrs": 66.8,
+          "delay_mins": 1089
+        },
+        "delhi": {
+          "distance_km": 922,
+          "normal_drive_hrs": 18.4,
+          "dec_drive_hrs": 25.3,
+          "delay_mins": 412
+        },
+        "srinagar": {
+          "distance_km": 6,
+          "normal_drive_hrs": 0.2,
+          "dec_drive_hrs": 0.2,
+          "delay_mins": 5
+        },
+        "guwahati": {
+          "distance_km": 2622,
+          "normal_drive_hrs": 65.5,
+          "dec_drive_hrs": 90.0,
+          "delay_mins": 1466
+        },
+        "kolkata": {
+          "distance_km": 2611,
+          "normal_drive_hrs": 56.8,
+          "dec_drive_hrs": 77.9,
+          "delay_mins": 1269
+        },
+        "portblair": {
+          "distance_km": 4384,
+          "normal_drive_hrs": 121.8,
+          "dec_drive_hrs": 167.2,
+          "delay_mins": 2723
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "jk-doodhpathri-yusmarg",
+        "jk-daksum-sinthan-foothills"
+      ],
+      "best_for": [
+        "2.8x Heated Houseboat Surge",
+        "Morning Freezing Fog Flight Delays"
+      ],
+      "highlights": [
+        "2.8x Heated Houseboat Surge",
+        "Morning Freezing Fog Flight Delays",
+        "Boulevard Jam"
+      ],
+      "summary": "Boulevard Road along Dal Lake congests heavily during Christmas–NYE celebrations while morning runway fog delays early flights.",
+      "insider_tip": "Stay on quieter Nigeen Lake or Foreshore Road rather than Dalgate-Boulevard, and book midday flights (12 PM–3 PM)."
+    },
+    {
+      "id": "jk-gulmarg-gondola",
+      "state_code": "JK",
+      "state_name": "Jammu & Kashmir",
+      "name": "Gulmarg Ski Bowl, Kongdoori & Apharwat Gondola",
+      "district": "Baramulla",
+      "city_town": "Gulmarg / Tangmarg",
+      "micro_locations": [
+        "Gulmarg Gondola Phase 1 & 2",
+        "Kongdoori",
+        "St. Mary's Snow Church",
+        "Drung Frozen Waterfall"
+      ],
+      "region": "Pir Panjal Ski Crest",
+      "coordinates": {
+        "lat": 34.0484,
+        "lon": 74.3805
+      },
+      "category": "Hill Station",
+      "elevation_m": 2650,
+      "baseline_metrics": {
+        "crowd_pressure": 96,
+        "hotel_surge": 97,
+        "highway_gridlock": 94,
+        "transit_squeeze": 88,
+        "epass_friction": 85,
+        "weather_disruption": 33
+      },
+      "stay_economics": {
+        "normal_adr_inr": 7500,
+        "dec_peak_adr_inr": 26500,
+        "surge_multiplier": 3.53,
+        "est_occupancy_pct": 99
+      },
+      "transit_baseline": {
+        "nearest_rail": "Mazhom / Srinagar (52 km)",
+        "nearest_airport": "Srinagar (58 km)",
+        "rail_waitlist_pressure": 88,
+        "omnibus_fare_multiplier": 2.28
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Mandatory Tangmarg Snow-Chain 4x4 Transfer + Gondola E-Ticket Sold Out Weeks Ahead"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 3417,
+          "normal_drive_hrs": 74.3,
+          "dec_drive_hrs": 106.0,
+          "delay_mins": 1904
+        },
+        "bengaluru": {
+          "distance_km": 3360,
+          "normal_drive_hrs": 70.0,
+          "dec_drive_hrs": 99.9,
+          "delay_mins": 1795
+        },
+        "coimbatore": {
+          "distance_km": 3656,
+          "normal_drive_hrs": 83.1,
+          "dec_drive_hrs": 118.6,
+          "delay_mins": 2130
+        },
+        "madurai": {
+          "distance_km": 3847,
+          "normal_drive_hrs": 81.9,
+          "dec_drive_hrs": 116.8,
+          "delay_mins": 2098
+        },
+        "trichy": {
+          "distance_km": 3725,
+          "normal_drive_hrs": 77.6,
+          "dec_drive_hrs": 110.8,
+          "delay_mins": 1989
+        },
+        "kochi": {
+          "distance_km": 3818,
+          "normal_drive_hrs": 90.9,
+          "dec_drive_hrs": 129.7,
+          "delay_mins": 2330
+        },
+        "mumbai": {
+          "distance_km": 2374,
+          "normal_drive_hrs": 48.4,
+          "dec_drive_hrs": 69.1,
+          "delay_mins": 1242
+        },
+        "delhi": {
+          "distance_km": 939,
+          "normal_drive_hrs": 18.8,
+          "dec_drive_hrs": 26.8,
+          "delay_mins": 481
+        },
+        "srinagar": {
+          "distance_km": 55,
+          "normal_drive_hrs": 1.9,
+          "dec_drive_hrs": 2.8,
+          "delay_mins": 49
+        },
+        "guwahati": {
+          "distance_km": 2674,
+          "normal_drive_hrs": 66.8,
+          "dec_drive_hrs": 95.4,
+          "delay_mins": 1714
+        },
+        "kolkata": {
+          "distance_km": 2652,
+          "normal_drive_hrs": 57.7,
+          "dec_drive_hrs": 82.3,
+          "delay_mins": 1478
+        },
+        "portblair": {
+          "distance_km": 4418,
+          "normal_drive_hrs": 122.7,
+          "dec_drive_hrs": 175.2,
+          "delay_mins": 3146
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "jk-doodhpathri-yusmarg",
+        "jk-bhaderwah-jai-valley",
+        "jk-daksum-sinthan-foothills"
+      ],
+      "best_for": [
+        "3.5x Luxury/Boutique Surge",
+        "Gondola Sold Out 30 Days Ahead"
+      ],
+      "highlights": [
+        "3.5x Luxury/Boutique Surge",
+        "Gondola Sold Out 30 Days Ahead",
+        "Tangmarg 2.5-Hr Chain Transfer Jam"
+      ],
+      "summary": "India's priciest & most bottlenecked winter hotspot Dec 24–31: Gondola tickets sell out weeks ahead and Tangmarg checkpost stalls for hours.",
+      "insider_tip": "If you don't already hold confirmed Gondola e-tickets, swap to Doodhpathri/Yusmarg (44 km from Srinagar) or Bhaderwah."
+    }
+  ]
+}

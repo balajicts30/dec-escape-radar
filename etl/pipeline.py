@@ -310,6 +310,8 @@ def run_pipeline(state_code: Optional[str] = None, allow_network: bool = True) -
             "districts_covered": s["districts_covered"],
             "clusters_count": s["clusters_count"],
             "epass_authority": s.get("epass_authority", ""),
+            "default_hub": s.get("default_hub", "chennai"),
+            "docs_live_file": s.get("docs_live_file", f"docs/data/{s['slug']}_live.json"),
             "center": s.get("center", {"lat": 20.5, "lon": 78.9, "zoom": 5}),
         }
         for s in registry_cfg["states"]
@@ -317,6 +319,7 @@ def run_pipeline(state_code: Optional[str] = None, allow_network: bool = True) -
 
     written_files: List[Path] = []
     combined_destinations: List[Dict[str, Any]] = []
+    per_state_docs: Dict[str, Dict[str, Any]] = {}
     total_live_wx = 0
 
     for state_entry in registry_cfg["states"]:
@@ -336,6 +339,7 @@ def run_pipeline(state_code: Optional[str] = None, allow_network: bool = True) -
 
         docs_rel = state_entry.get("docs_live_file", f"docs/data/{state_entry['slug']}_live.json")
         written_files.extend(_write_dual_json(state_doc, state_entry["live_file"], docs_rel))
+        per_state_docs[state_entry["code"]] = state_doc
 
         combined_destinations.extend(copy.deepcopy(state_doc["destinations"]))
 
@@ -373,9 +377,9 @@ def run_pipeline(state_code: Optional[str] = None, allow_network: bool = True) -
             "state": {
                 "code": "ALL",
                 "slug": "india_all",
-                "name": "All Active Indian States (TN • KL • KA • GA • HP)",
-                "epass_authority": "State E-Pass, Forest Quotas & Winter Carnival Traffic Advisories",
-                "center": {"lat": 16.5, "lon": 77.2, "zoom": 5},
+                "name": "All India (9 Active States/Regions • 16 States & UTs Covered)",
+                "epass_authority": "State E-Pass, ILP, Forest Quotas & Winter Snow/NYE Traffic Advisories",
+                "center": {"lat": 21.5, "lon": 80.5, "zoom": 5},
             },
             "global_banner": manual_overrides_doc.get("global_banner", ""),
             "weights_config": {
@@ -399,6 +403,17 @@ def run_pipeline(state_code: Optional[str] = None, allow_network: bool = True) -
         all_primary = registry_cfg.get("all_india_live_file", "data/output/india_all_live.json")
         all_docs = registry_cfg.get("all_india_docs_live_file", "docs/data/india_all_live.json")
         written_files.extend(_write_dual_json(india_doc, all_primary, all_docs))
+
+        # Also emit docs/data/portal_bundle.js so opening docs/index.html directly via file://
+        # (without an HTTP server) still loads every state dataset & map pins with zero CORS errors!
+        bundle_map = {"ALL": india_doc, **per_state_docs}
+        bundle_js_path = REPO_ROOT / "docs" / "data" / "portal_bundle.js"
+        bundle_js_path.write_text(
+            "window.__DECESCAPE_BUNDLE__ = " + json.dumps(bundle_map, ensure_ascii=False) + ";\n",
+            encoding="utf-8",
+        )
+        written_files.append(bundle_js_path)
+
         push_live_payload_to_apps_script(india_doc, allow_network=allow_network)
 
     return written_files

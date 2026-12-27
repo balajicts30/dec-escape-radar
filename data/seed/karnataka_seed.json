@@ -99,6 +99,30 @@
           "normal_drive_hrs": 35.5,
           "dec_drive_hrs": 38.6,
           "delay_mins": 184
+        },
+        "srinagar": {
+          "distance_km": 2527,
+          "normal_drive_hrs": 66.5,
+          "dec_drive_hrs": 72.2,
+          "delay_mins": 345
+        },
+        "guwahati": {
+          "distance_km": 2518,
+          "normal_drive_hrs": 63.0,
+          "dec_drive_hrs": 68.4,
+          "delay_mins": 326
+        },
+        "kolkata": {
+          "distance_km": 1903,
+          "normal_drive_hrs": 41.4,
+          "dec_drive_hrs": 44.9,
+          "delay_mins": 214
+        },
+        "portblair": {
+          "distance_km": 2377,
+          "normal_drive_hrs": 66.0,
+          "dec_drive_hrs": 71.7,
+          "delay_mins": 342
         }
       },
       "is_quiet_swap_for": [
@@ -210,6 +234,30 @@
           "normal_drive_hrs": 40.5,
           "dec_drive_hrs": 44.5,
           "delay_mins": 243
+        },
+        "srinagar": {
+          "distance_km": 2753,
+          "normal_drive_hrs": 72.4,
+          "dec_drive_hrs": 79.7,
+          "delay_mins": 435
+        },
+        "guwahati": {
+          "distance_km": 2789,
+          "normal_drive_hrs": 69.7,
+          "dec_drive_hrs": 76.7,
+          "delay_mins": 418
+        },
+        "kolkata": {
+          "distance_km": 2165,
+          "normal_drive_hrs": 47.1,
+          "dec_drive_hrs": 51.8,
+          "delay_mins": 282
+        },
+        "portblair": {
+          "distance_km": 2503,
+          "normal_drive_hrs": 69.5,
+          "dec_drive_hrs": 76.5,
+          "delay_mins": 417
         }
       },
       "is_quiet_swap_for": [
@@ -273,52 +321,76 @@
       },
       "origin_hubs": {
         "chennai": {
-          "distance_km": 788,
-          "normal_drive_hrs": 17.1,
-          "dec_drive_hrs": 19.2,
-          "delay_mins": 121
+          "distance_km": 799,
+          "normal_drive_hrs": 17.4,
+          "dec_drive_hrs": 19.4,
+          "delay_mins": 123
         },
         "bengaluru": {
-          "distance_km": 388,
-          "normal_drive_hrs": 8.1,
-          "dec_drive_hrs": 9.0,
-          "delay_mins": 57
+          "distance_km": 394,
+          "normal_drive_hrs": 8.2,
+          "dec_drive_hrs": 9.2,
+          "delay_mins": 58
         },
         "coimbatore": {
-          "distance_km": 480,
-          "normal_drive_hrs": 10.9,
-          "dec_drive_hrs": 12.2,
-          "delay_mins": 77
+          "distance_km": 487,
+          "normal_drive_hrs": 11.1,
+          "dec_drive_hrs": 12.4,
+          "delay_mins": 78
         },
         "madurai": {
-          "distance_km": 723,
-          "normal_drive_hrs": 15.4,
-          "dec_drive_hrs": 17.2,
-          "delay_mins": 109
+          "distance_km": 734,
+          "normal_drive_hrs": 15.6,
+          "dec_drive_hrs": 17.5,
+          "delay_mins": 111
         },
         "trichy": {
-          "distance_km": 693,
-          "normal_drive_hrs": 14.4,
-          "dec_drive_hrs": 16.1,
-          "delay_mins": 102
+          "distance_km": 703,
+          "normal_drive_hrs": 14.6,
+          "dec_drive_hrs": 16.4,
+          "delay_mins": 104
         },
         "kochi": {
-          "distance_km": 584,
-          "normal_drive_hrs": 13.9,
-          "dec_drive_hrs": 15.5,
-          "delay_mins": 99
+          "distance_km": 593,
+          "normal_drive_hrs": 14.1,
+          "dec_drive_hrs": 15.8,
+          "delay_mins": 100
         },
         "mumbai": {
-          "distance_km": 928,
-          "normal_drive_hrs": 18.9,
-          "dec_drive_hrs": 21.2,
-          "delay_mins": 134
+          "distance_km": 942,
+          "normal_drive_hrs": 19.2,
+          "dec_drive_hrs": 21.5,
+          "delay_mins": 136
         },
         "delhi": {
-          "distance_km": 2372,
-          "normal_drive_hrs": 47.4,
-          "dec_drive_hrs": 53.0,
-          "delay_mins": 336
+          "distance_km": 2406,
+          "normal_drive_hrs": 48.1,
+          "dec_drive_hrs": 53.8,
+          "delay_mins": 341
+        },
+        "srinagar": {
+          "distance_km": 3250,
+          "normal_drive_hrs": 85.5,
+          "dec_drive_hrs": 95.6,
+          "delay_mins": 606
+        },
+        "guwahati": {
+          "distance_km": 3172,
+          "normal_drive_hrs": 79.3,
+          "dec_drive_hrs": 88.7,
+          "delay_mins": 562
+        },
+        "kolkata": {
+          "distance_km": 2451,
+          "normal_drive_hrs": 53.3,
+          "dec_drive_hrs": 59.6,
+          "delay_mins": 378
+        },
+        "portblair": {
+          "distance_km": 2734,
+          "normal_drive_hrs": 75.9,
+          "dec_drive_hrs": 84.9,
+          "delay_mins": 539
         }
       },
       "is_quiet_swap_for": [
@@ -429,6 +501,30 @@
           "normal_drive_hrs": 29.8,
           "dec_drive_hrs": 31.9,
           "delay_mins": 130
+        },
+        "srinagar": {
+          "distance_km": 2273,
+          "normal_drive_hrs": 59.8,
+          "dec_drive_hrs": 64.2,
+          "delay_mins": 261
+        },
+        "guwahati": {
+          "distance_km": 2157,
+          "normal_drive_hrs": 53.9,
+          "dec_drive_hrs": 57.8,
+          "delay_mins": 235
+        },
+        "kolkata": {
+          "distance_km": 1555,
+          "normal_drive_hrs": 33.8,
+          "dec_drive_hrs": 36.3,
+          "delay_mins": 148
+        },
+        "portblair": {
+          "distance_km": 2221,
+          "normal_drive_hrs": 61.7,
+          "dec_drive_hrs": 66.2,
+          "delay_mins": 269
         }
       },
       "is_quiet_swap_for": [
@@ -537,6 +633,30 @@
           "normal_drive_hrs": 46.2,
           "dec_drive_hrs": 52.1,
           "delay_mins": 353
+        },
+        "srinagar": {
+          "distance_km": 3084,
+          "normal_drive_hrs": 81.2,
+          "dec_drive_hrs": 91.5,
+          "delay_mins": 620
+        },
+        "guwahati": {
+          "distance_km": 2741,
+          "normal_drive_hrs": 68.5,
+          "dec_drive_hrs": 77.2,
+          "delay_mins": 523
+        },
+        "kolkata": {
+          "distance_km": 2091,
+          "normal_drive_hrs": 45.5,
+          "dec_drive_hrs": 51.2,
+          "delay_mins": 347
+        },
+        "portblair": {
+          "distance_km": 2121,
+          "normal_drive_hrs": 58.9,
+          "dec_drive_hrs": 66.4,
+          "delay_mins": 450
         }
       },
       "is_quiet_swap_for": [
@@ -647,6 +767,30 @@
           "normal_drive_hrs": 43.1,
           "dec_drive_hrs": 50.7,
           "delay_mins": 458
+        },
+        "srinagar": {
+          "distance_km": 2911,
+          "normal_drive_hrs": 76.6,
+          "dec_drive_hrs": 90.2,
+          "delay_mins": 815
+        },
+        "guwahati": {
+          "distance_km": 2746,
+          "normal_drive_hrs": 68.7,
+          "dec_drive_hrs": 80.8,
+          "delay_mins": 730
+        },
+        "kolkata": {
+          "distance_km": 2106,
+          "normal_drive_hrs": 45.8,
+          "dec_drive_hrs": 53.9,
+          "delay_mins": 487
+        },
+        "portblair": {
+          "distance_km": 2298,
+          "normal_drive_hrs": 63.8,
+          "dec_drive_hrs": 75.1,
+          "delay_mins": 679
         }
       },
       "is_quiet_swap_for": [
@@ -758,6 +902,30 @@
           "normal_drive_hrs": 46.4,
           "dec_drive_hrs": 60.8,
           "delay_mins": 861
+        },
+        "srinagar": {
+          "distance_km": 3084,
+          "normal_drive_hrs": 81.2,
+          "dec_drive_hrs": 106.2,
+          "delay_mins": 1505
+        },
+        "guwahati": {
+          "distance_km": 2828,
+          "normal_drive_hrs": 70.7,
+          "dec_drive_hrs": 92.6,
+          "delay_mins": 1311
+        },
+        "kolkata": {
+          "distance_km": 2180,
+          "normal_drive_hrs": 47.4,
+          "dec_drive_hrs": 62.0,
+          "delay_mins": 879
+        },
+        "portblair": {
+          "distance_km": 2239,
+          "normal_drive_hrs": 62.2,
+          "dec_drive_hrs": 81.4,
+          "delay_mins": 1153
         }
       },
       "is_quiet_swap_for": [],
@@ -866,6 +1034,30 @@
           "normal_drive_hrs": 37.0,
           "dec_drive_hrs": 49.1,
           "delay_mins": 726
+        },
+        "srinagar": {
+          "distance_km": 2614,
+          "normal_drive_hrs": 68.8,
+          "dec_drive_hrs": 91.3,
+          "delay_mins": 1351
+        },
+        "guwahati": {
+          "distance_km": 2486,
+          "normal_drive_hrs": 62.1,
+          "dec_drive_hrs": 82.5,
+          "delay_mins": 1220
+        },
+        "kolkata": {
+          "distance_km": 1859,
+          "normal_drive_hrs": 40.4,
+          "dec_drive_hrs": 53.6,
+          "delay_mins": 794
+        },
+        "portblair": {
+          "distance_km": 2258,
+          "normal_drive_hrs": 62.7,
+          "dec_drive_hrs": 83.2,
+          "delay_mins": 1232
         }
       },
       "is_quiet_swap_for": [],
@@ -977,6 +1169,30 @@
           "normal_drive_hrs": 45.4,
           "dec_drive_hrs": 62.3,
           "delay_mins": 1014
+        },
+        "srinagar": {
+          "distance_km": 3036,
+          "normal_drive_hrs": 79.9,
+          "dec_drive_hrs": 109.7,
+          "delay_mins": 1787
+        },
+        "guwahati": {
+          "distance_km": 2755,
+          "normal_drive_hrs": 68.9,
+          "dec_drive_hrs": 94.5,
+          "delay_mins": 1540
+        },
+        "kolkata": {
+          "distance_km": 2107,
+          "normal_drive_hrs": 45.8,
+          "dec_drive_hrs": 62.9,
+          "delay_mins": 1024
+        },
+        "portblair": {
+          "distance_km": 2187,
+          "normal_drive_hrs": 60.8,
+          "dec_drive_hrs": 83.4,
+          "delay_mins": 1359
         }
       },
       "is_quiet_swap_for": [],
@@ -1087,6 +1303,30 @@
           "normal_drive_hrs": 39.8,
           "dec_drive_hrs": 54.8,
           "delay_mins": 901
+        },
+        "srinagar": {
+          "distance_km": 2716,
+          "normal_drive_hrs": 71.5,
+          "dec_drive_hrs": 98.4,
+          "delay_mins": 1618
+        },
+        "guwahati": {
+          "distance_km": 2779,
+          "normal_drive_hrs": 69.5,
+          "dec_drive_hrs": 95.7,
+          "delay_mins": 1573
+        },
+        "kolkata": {
+          "distance_km": 2159,
+          "normal_drive_hrs": 46.9,
+          "dec_drive_hrs": 64.6,
+          "delay_mins": 1062
+        },
+        "portblair": {
+          "distance_km": 2524,
+          "normal_drive_hrs": 70.1,
+          "dec_drive_hrs": 96.6,
+          "delay_mins": 1587
         }
       },
       "is_quiet_swap_for": [],
@@ -1149,52 +1389,76 @@
       },
       "origin_hubs": {
         "chennai": {
-          "distance_km": 683,
-          "normal_drive_hrs": 14.8,
-          "dec_drive_hrs": 20.9,
-          "delay_mins": 364
+          "distance_km": 693,
+          "normal_drive_hrs": 15.1,
+          "dec_drive_hrs": 21.2,
+          "delay_mins": 370
         },
         "bengaluru": {
-          "distance_km": 281,
+          "distance_km": 285,
           "normal_drive_hrs": 5.9,
-          "dec_drive_hrs": 8.2,
-          "delay_mins": 144
+          "dec_drive_hrs": 8.4,
+          "delay_mins": 146
         },
         "coimbatore": {
-          "distance_km": 401,
-          "normal_drive_hrs": 9.1,
-          "dec_drive_hrs": 12.8,
-          "delay_mins": 224
+          "distance_km": 406,
+          "normal_drive_hrs": 9.2,
+          "dec_drive_hrs": 13.0,
+          "delay_mins": 226
         },
         "madurai": {
-          "distance_km": 638,
-          "normal_drive_hrs": 13.6,
-          "dec_drive_hrs": 19.1,
-          "delay_mins": 333
+          "distance_km": 647,
+          "normal_drive_hrs": 13.8,
+          "dec_drive_hrs": 19.4,
+          "delay_mins": 338
         },
         "trichy": {
-          "distance_km": 595,
-          "normal_drive_hrs": 12.4,
-          "dec_drive_hrs": 17.5,
-          "delay_mins": 304
+          "distance_km": 603,
+          "normal_drive_hrs": 12.6,
+          "dec_drive_hrs": 17.7,
+          "delay_mins": 308
         },
         "kochi": {
-          "distance_km": 532,
-          "normal_drive_hrs": 12.7,
-          "dec_drive_hrs": 17.8,
-          "delay_mins": 311
+          "distance_km": 540,
+          "normal_drive_hrs": 12.9,
+          "dec_drive_hrs": 18.1,
+          "delay_mins": 316
         },
         "mumbai": {
-          "distance_km": 995,
-          "normal_drive_hrs": 20.3,
-          "dec_drive_hrs": 28.6,
-          "delay_mins": 498
+          "distance_km": 1010,
+          "normal_drive_hrs": 20.6,
+          "dec_drive_hrs": 29.0,
+          "delay_mins": 506
         },
         "delhi": {
-          "distance_km": 2391,
-          "normal_drive_hrs": 47.8,
-          "dec_drive_hrs": 67.4,
-          "delay_mins": 1174
+          "distance_km": 2425,
+          "normal_drive_hrs": 48.5,
+          "dec_drive_hrs": 68.3,
+          "delay_mins": 1190
+        },
+        "srinagar": {
+          "distance_km": 3282,
+          "normal_drive_hrs": 86.4,
+          "dec_drive_hrs": 121.7,
+          "delay_mins": 2120
+        },
+        "guwahati": {
+          "distance_km": 3114,
+          "normal_drive_hrs": 77.8,
+          "dec_drive_hrs": 109.7,
+          "delay_mins": 1911
+        },
+        "kolkata": {
+          "distance_km": 2388,
+          "normal_drive_hrs": 51.9,
+          "dec_drive_hrs": 73.2,
+          "delay_mins": 1274
+        },
+        "portblair": {
+          "distance_km": 2627,
+          "normal_drive_hrs": 73.0,
+          "dec_drive_hrs": 102.8,
+          "delay_mins": 1791
         }
       },
       "is_quiet_swap_for": [],
@@ -1259,52 +1523,76 @@
       },
       "origin_hubs": {
         "chennai": {
-          "distance_km": 696,
-          "normal_drive_hrs": 15.1,
-          "dec_drive_hrs": 21.2,
-          "delay_mins": 363
+          "distance_km": 706,
+          "normal_drive_hrs": 15.3,
+          "dec_drive_hrs": 21.5,
+          "delay_mins": 368
         },
         "bengaluru": {
-          "distance_km": 295,
-          "normal_drive_hrs": 6.1,
-          "dec_drive_hrs": 8.6,
-          "delay_mins": 147
+          "distance_km": 299,
+          "normal_drive_hrs": 6.2,
+          "dec_drive_hrs": 8.7,
+          "delay_mins": 149
         },
         "coimbatore": {
-          "distance_km": 287,
-          "normal_drive_hrs": 6.5,
-          "dec_drive_hrs": 9.1,
-          "delay_mins": 157
+          "distance_km": 291,
+          "normal_drive_hrs": 6.6,
+          "dec_drive_hrs": 9.3,
+          "delay_mins": 159
         },
         "madurai": {
-          "distance_km": 533,
-          "normal_drive_hrs": 11.3,
-          "dec_drive_hrs": 15.9,
-          "delay_mins": 272
+          "distance_km": 540,
+          "normal_drive_hrs": 11.5,
+          "dec_drive_hrs": 16.1,
+          "delay_mins": 276
         },
         "trichy": {
-          "distance_km": 519,
-          "normal_drive_hrs": 10.8,
-          "dec_drive_hrs": 15.1,
-          "delay_mins": 259
+          "distance_km": 526,
+          "normal_drive_hrs": 11.0,
+          "dec_drive_hrs": 15.3,
+          "delay_mins": 263
         },
         "kochi": {
-          "distance_km": 396,
-          "normal_drive_hrs": 9.4,
-          "dec_drive_hrs": 13.2,
-          "delay_mins": 226
+          "distance_km": 402,
+          "normal_drive_hrs": 9.6,
+          "dec_drive_hrs": 13.4,
+          "delay_mins": 230
         },
         "mumbai": {
-          "distance_km": 1121,
-          "normal_drive_hrs": 22.9,
-          "dec_drive_hrs": 32.0,
-          "delay_mins": 549
+          "distance_km": 1137,
+          "normal_drive_hrs": 23.2,
+          "dec_drive_hrs": 32.5,
+          "delay_mins": 557
         },
         "delhi": {
-          "distance_km": 2529,
-          "normal_drive_hrs": 50.6,
-          "dec_drive_hrs": 70.8,
-          "delay_mins": 1214
+          "distance_km": 2565,
+          "normal_drive_hrs": 51.3,
+          "dec_drive_hrs": 71.8,
+          "delay_mins": 1231
+        },
+        "srinagar": {
+          "distance_km": 3423,
+          "normal_drive_hrs": 90.1,
+          "dec_drive_hrs": 126.1,
+          "delay_mins": 2162
+        },
+        "guwahati": {
+          "distance_km": 3215,
+          "normal_drive_hrs": 80.4,
+          "dec_drive_hrs": 112.5,
+          "delay_mins": 1929
+        },
+        "kolkata": {
+          "distance_km": 2484,
+          "normal_drive_hrs": 54.0,
+          "dec_drive_hrs": 75.6,
+          "delay_mins": 1296
+        },
+        "portblair": {
+          "distance_km": 2626,
+          "normal_drive_hrs": 72.9,
+          "dec_drive_hrs": 102.1,
+          "delay_mins": 1751
         }
       },
       "is_quiet_swap_for": [],

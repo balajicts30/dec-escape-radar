@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-27T10:40:47+05:30",
+  "generated_at": "2026-12-27T15:29:09+05:30",
   "window": {
     "start_date": "2026-12-24",
     "end_date": "2026-12-31",
@@ -10,11 +10,11 @@
     "code": "GA",
     "slug": "goa",
     "name": "Goa",
-    "epass_authority": "North Goa NYE Coastal Traffic Cordon & Turtle Nesting Silent Zones",
+    "epass_authority": "North Goa NYE Coastal Traffic Cordon & Olive Ridley Silent Zone Rules",
     "center": {
       "lat": 15.32,
       "lon": 73.95,
-      "zoom": 9
+      "zoom": 10
     }
   },
   "global_banner": "Dec 24–31 Peak Holiday Alert: Nilgiris (Ooty/Coonoor) & Kodaikanal require mandatory TN e-Pass registration. GST Road (Chengalpattu–Tindivanam) and Mettupalayam–Kallar ghat hairpins face heavy morning congestion.",
@@ -136,14 +136,46 @@
         "state": "DL",
         "lat": 28.6139,
         "lon": 77.209,
-        "corridor": "NH44 Chandigarh–Shimla / Kiratpur–Manali Expressway"
+        "corridor": "NH44 North Corridor / Delhi Ring & Airport Hub"
+      },
+      "srinagar": {
+        "id": "srinagar",
+        "name": "Srinagar / Jammu",
+        "state": "JK",
+        "lat": 34.0837,
+        "lon": 74.7973,
+        "corridor": "NH44 Srinagar–Banihal / Tangmarg–Gulmarg Highway"
+      },
+      "guwahati": {
+        "id": "guwahati",
+        "name": "Guwahati",
+        "state": "AS",
+        "lat": 26.1445,
+        "lon": 91.7362,
+        "corridor": "NH27 Brahmaputra / NH6 Guwahati–Shillong Gateway"
+      },
+      "kolkata": {
+        "id": "kolkata",
+        "name": "Kolkata",
+        "state": "WB",
+        "lat": 22.5726,
+        "lon": 88.3639,
+        "corridor": "NH12 Siliguri–Sikkim & Port Blair Flight Gateway"
+      },
+      "portblair": {
+        "id": "portblair",
+        "name": "Sri Vijaya Puram (Port Blair)",
+        "state": "AN",
+        "lat": 11.6234,
+        "lon": 92.7265,
+        "corridor": "Andaman Trunk Road (NH4) & Phoenix/Haddo Ferry Jetty"
       }
     }
   },
   "connector_health": {
     "weather_openmeteo": {
-      "mode": "live_open_meteo",
-      "live_clusters": 7,
+      "mode": "calibrated_climatology_fallback",
+      "live_clusters": 0,
       "total_clusters": 7
     },
     "traffic_routes": {
@@ -176,10 +208,10 @@
       "North Goa",
       "South Goa"
     ],
-    "lowest_dci": 21.7,
-    "highest_dci": 83.6,
-    "median_dci": 57.5,
-    "mean_dci": 51.6,
+    "lowest_dci": 22.0,
+    "highest_dci": 84.0,
+    "median_dci": 57.9,
+    "mean_dci": 52.0,
     "tier_counts": {
       "serene": 3,
       "pleasant": 0,
@@ -196,7 +228,7 @@
         "district": "South Goa",
         "city_town": "Margao / Loutolim",
         "category": "Heritage & Temple",
-        "dci_score": 21.7,
+        "dci_score": 22.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4500,
@@ -213,7 +245,7 @@
         "district": "North Goa",
         "city_town": "Ribandar / Old Goa",
         "category": "Backwaters & Wetland",
-        "dci_score": 24.1,
+        "dci_score": 24.4,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4900,
@@ -230,7 +262,7 @@
         "district": "South Goa",
         "city_town": "Canacona / Netravali",
         "category": "Coastal & Beach",
-        "dci_score": 26.5,
+        "dci_score": 26.9,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4600,
@@ -249,7 +281,7 @@
         "district": "North Goa",
         "city_town": "Calangute / Baga",
         "category": "Coastal & Beach",
-        "dci_score": 83.6,
+        "dci_score": 84.0,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 16800,
@@ -266,7 +298,7 @@
         "district": "North Goa",
         "city_town": "Vagator / Assagao",
         "category": "Coastal & Beach",
-        "dci_score": 81.7,
+        "dci_score": 82.1,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 18500,
@@ -283,7 +315,7 @@
         "district": "South Goa",
         "city_town": "Canacona",
         "category": "Coastal & Beach",
-        "dci_score": 66.1,
+        "dci_score": 66.5,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 13200,
@@ -302,7 +334,7 @@
         "district": "South Goa",
         "city_town": "Margao / Loutolim",
         "category": "Heritage & Temple",
-        "dci_score": 21.7,
+        "dci_score": 22.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4500,
@@ -319,7 +351,7 @@
         "district": "North Goa",
         "city_town": "Ribandar / Old Goa",
         "category": "Backwaters & Wetland",
-        "dci_score": 24.1,
+        "dci_score": 24.4,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4900,
@@ -336,7 +368,7 @@
         "district": "South Goa",
         "city_town": "Canacona / Netravali",
         "category": "Coastal & Beach",
-        "dci_score": 26.5,
+        "dci_score": 26.9,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4600,
@@ -353,7 +385,7 @@
         "district": "South Goa",
         "city_town": "Benaulim / Cavelossim",
         "category": "Coastal & Beach",
-        "dci_score": 57.5,
+        "dci_score": 57.9,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 14500,
@@ -370,7 +402,7 @@
         "district": "South Goa",
         "city_town": "Canacona",
         "category": "Coastal & Beach",
-        "dci_score": 66.1,
+        "dci_score": 66.5,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 13200,
@@ -387,7 +419,7 @@
         "district": "North Goa",
         "city_town": "Vagator / Assagao",
         "category": "Coastal & Beach",
-        "dci_score": 81.7,
+        "dci_score": 82.1,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 18500,
@@ -404,7 +436,7 @@
         "district": "North Goa",
         "city_town": "Calangute / Baga",
         "category": "Coastal & Beach",
-        "dci_score": 83.6,
+        "dci_score": 84.0,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 16800,
@@ -423,7 +455,7 @@
         "district": "North Goa",
         "city_town": "Calangute / Baga",
         "category": "Coastal & Beach",
-        "dci_score": 83.6,
+        "dci_score": 84.0,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 16800,
@@ -440,7 +472,7 @@
         "district": "North Goa",
         "city_town": "Vagator / Assagao",
         "category": "Coastal & Beach",
-        "dci_score": 81.7,
+        "dci_score": 82.1,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 18500,
@@ -457,7 +489,7 @@
         "district": "South Goa",
         "city_town": "Canacona",
         "category": "Coastal & Beach",
-        "dci_score": 66.1,
+        "dci_score": 66.5,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 13200,
@@ -474,7 +506,7 @@
         "district": "South Goa",
         "city_town": "Benaulim / Cavelossim",
         "category": "Coastal & Beach",
-        "dci_score": 57.5,
+        "dci_score": 57.9,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 14500,
@@ -491,7 +523,7 @@
         "district": "South Goa",
         "city_town": "Canacona / Netravali",
         "category": "Coastal & Beach",
-        "dci_score": 26.5,
+        "dci_score": 26.9,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4600,
@@ -508,7 +540,7 @@
         "district": "North Goa",
         "city_town": "Ribandar / Old Goa",
         "category": "Backwaters & Wetland",
-        "dci_score": 24.1,
+        "dci_score": 24.4,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4900,
@@ -525,7 +557,7 @@
         "district": "South Goa",
         "city_town": "Margao / Loutolim",
         "category": "Heritage & Temple",
-        "dci_score": 21.7,
+        "dci_score": 22.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4500,
@@ -546,9 +578,9 @@
           "Canacona / Netravali",
           "Margao / Loutolim"
         ],
-        "avg_dci": 42.9,
-        "min_dci": 21.7,
-        "max_dci": 66.1,
+        "avg_dci": 43.3,
+        "min_dci": 22.0,
+        "max_dci": 66.5,
         "best_location_id": "ga-chandor-loutolim",
         "best_location_name": "Chandor & Loutolim Indo-Portuguese Mansion Hinterland",
         "worst_location_id": "ga-palolem-agonda",
@@ -564,9 +596,9 @@
           "Ribandar / Old Goa",
           "Vagator / Assagao"
         ],
-        "avg_dci": 63.1,
-        "min_dci": 24.1,
-        "max_dci": 83.6,
+        "avg_dci": 63.5,
+        "min_dci": 24.4,
+        "max_dci": 84.0,
         "best_location_id": "ga-divar-chorao-islands",
         "best_location_name": "Divar & Chorao River Islands + Dr. Salim Ali Mangroves",
         "worst_location_id": "ga-baga-calangute-candolim",
@@ -584,10 +616,97 @@
       "districts_covered": 38,
       "clusters_count": 55,
       "epass_authority": "TN e-Pass Portal (Nilgiris & Kodaikanal High Court Monitored Vehicle Entry)",
+      "default_hub": "chennai",
+      "docs_live_file": "docs/data/tamil_nadu_live.json",
       "center": {
         "lat": 10.9,
         "lon": 78.45,
         "zoom": 7
+      }
+    },
+    {
+      "code": "JK",
+      "slug": "jammu_kashmir",
+      "name": "Jammu & Kashmir",
+      "status": "active",
+      "districts_total": 20,
+      "districts_covered": 11,
+      "clusters_count": 12,
+      "epass_authority": "Tangmarg 4x4 Snow-Chain Gate, Gulmarg Gondola E-Ticket & Katra RFID Yatra Card",
+      "default_hub": "srinagar",
+      "docs_live_file": "docs/data/jammu_kashmir_live.json",
+      "center": {
+        "lat": 33.55,
+        "lon": 75.05,
+        "zoom": 8
+      }
+    },
+    {
+      "code": "DL",
+      "slug": "delhi",
+      "name": "Delhi NCR",
+      "status": "active",
+      "districts_total": 11,
+      "districts_covered": 5,
+      "clusters_count": 8,
+      "epass_authority": "Delhi Traffic Police NYE Connaught Place & India Gate C-Hexagon Vehicle Cordon",
+      "default_hub": "delhi",
+      "docs_live_file": "docs/data/delhi_live.json",
+      "center": {
+        "lat": 28.57,
+        "lon": 77.21,
+        "zoom": 11
+      }
+    },
+    {
+      "code": "NE",
+      "slug": "northeast",
+      "name": "North Eastern States",
+      "status": "active",
+      "districts_total": 15,
+      "districts_covered": 15,
+      "clusters_count": 16,
+      "epass_authority": "Arunachal/Nagaland/Mizoram/Manipur Online e-ILP & Sikkim Nathu-La/Lachung RAP Permits",
+      "default_hub": "guwahati",
+      "docs_live_file": "docs/data/northeast_live.json",
+      "center": {
+        "lat": 26.15,
+        "lon": 92.1,
+        "zoom": 6
+      }
+    },
+    {
+      "code": "AN",
+      "slug": "andaman",
+      "name": "Andaman & Nicobar",
+      "status": "active",
+      "districts_total": 3,
+      "districts_covered": 3,
+      "clusters_count": 9,
+      "epass_authority": "STARS DSS Inter-Island Ferry Quotas, Jirkatang ATR Convoy & Marine Park Permits",
+      "default_hub": "portblair",
+      "docs_live_file": "docs/data/andaman_live.json",
+      "center": {
+        "lat": 11.85,
+        "lon": 92.8,
+        "zoom": 7
+      }
+    },
+    {
+      "code": "GA",
+      "slug": "goa",
+      "name": "Goa",
+      "status": "active",
+      "districts_total": 2,
+      "districts_covered": 2,
+      "clusters_count": 7,
+      "epass_authority": "North Goa NYE Coastal Traffic Cordon & Olive Ridley Silent Zone Rules",
+      "default_hub": "mumbai",
+      "docs_live_file": "docs/data/goa_live.json",
+      "center": {
+        "lat": 15.32,
+        "lon": 73.95,
+        "zoom": 10
       }
     },
     {
@@ -599,6 +718,8 @@
       "districts_covered": 10,
       "clusters_count": 13,
       "epass_authority": "KFDC Eco-Quotas (Gavi/Eravikulam) & Cochin Carnival Traffic Ring",
+      "default_hub": "kochi",
+      "docs_live_file": "docs/data/kerala_live.json",
       "center": {
         "lat": 10.35,
         "lon": 76.5,
@@ -614,25 +735,12 @@
       "districts_covered": 10,
       "clusters_count": 12,
       "epass_authority": "Kaimara Mullayanagiri Vehicle Cap & Bandipur NH766 Night Ban",
+      "default_hub": "bengaluru",
+      "docs_live_file": "docs/data/karnataka_live.json",
       "center": {
         "lat": 14.52,
         "lon": 75.72,
         "zoom": 7
-      }
-    },
-    {
-      "code": "GA",
-      "slug": "goa",
-      "name": "Goa",
-      "status": "active",
-      "districts_total": 2,
-      "districts_covered": 2,
-      "clusters_count": 7,
-      "epass_authority": "North Goa NYE Coastal Traffic Cordon & Turtle Nesting Silent Zones",
-      "center": {
-        "lat": 15.32,
-        "lon": 73.95,
-        "zoom": 9
       }
     },
     {
@@ -644,10 +752,12 @@
       "districts_covered": 6,
       "clusters_count": 9,
       "epass_authority": "Atal Tunnel / Solang Snow Police Gate & Shimla Winter Carnival Ring",
+      "default_hub": "delhi",
+      "docs_live_file": "docs/data/himachal_live.json",
       "center": {
         "lat": 31.75,
         "lon": 77.05,
-        "zoom": 7
+        "zoom": 8
       }
     }
   ],
@@ -746,6 +856,30 @@
           "normal_drive_hrs": 38.0,
           "dec_drive_hrs": 42.1,
           "delay_mins": 249
+        },
+        "srinagar": {
+          "distance_km": 2617,
+          "normal_drive_hrs": 68.9,
+          "dec_drive_hrs": 76.4,
+          "delay_mins": 451
+        },
+        "guwahati": {
+          "distance_km": 2748,
+          "normal_drive_hrs": 68.7,
+          "dec_drive_hrs": 76.2,
+          "delay_mins": 450
+        },
+        "kolkata": {
+          "distance_km": 2138,
+          "normal_drive_hrs": 46.5,
+          "dec_drive_hrs": 51.5,
+          "delay_mins": 304
+        },
+        "portblair": {
+          "distance_km": 2575,
+          "normal_drive_hrs": 71.5,
+          "dec_drive_hrs": 79.3,
+          "delay_mins": 468
         }
       },
       "is_quiet_swap_for": [
@@ -781,21 +915,20 @@
         "omnibus_fare_multiplier": 1.41
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 21.0,
-        "temp_max_c": 35.2,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 2,
-        "wind_max_kmh": 17.0,
-        "weather_code": 3,
+        "precip_prob_max_pct": 21,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.4
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 10.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 21.7,
+        "dci_score": 22.0,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -807,7 +940,7 @@
           "highway_gridlock": 24.0,
           "transit_squeeze": 28.0,
           "epass_friction": 0.0,
-          "weather_disruption": 6.4
+          "weather_disruption": 10.0
         },
         "weighted_contributions": {
           "crowd_pressure": 6.0,
@@ -815,7 +948,7 @@
           "highway_gridlock": 4.8,
           "transit_squeeze": 4.2,
           "epass_friction": 0.0,
-          "weather_disruption": 0.51
+          "weather_disruption": 0.8
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -925,6 +1058,30 @@
           "normal_drive_hrs": 37.4,
           "dec_drive_hrs": 41.6,
           "delay_mins": 255
+        },
+        "srinagar": {
+          "distance_km": 2582,
+          "normal_drive_hrs": 67.9,
+          "dec_drive_hrs": 75.7,
+          "delay_mins": 463
+        },
+        "guwahati": {
+          "distance_km": 2742,
+          "normal_drive_hrs": 68.5,
+          "dec_drive_hrs": 76.3,
+          "delay_mins": 467
+        },
+        "kolkata": {
+          "distance_km": 2136,
+          "normal_drive_hrs": 46.4,
+          "dec_drive_hrs": 51.7,
+          "delay_mins": 317
+        },
+        "portblair": {
+          "distance_km": 2599,
+          "normal_drive_hrs": 72.2,
+          "dec_drive_hrs": 80.4,
+          "delay_mins": 492
         }
       },
       "is_quiet_swap_for": [
@@ -960,21 +1117,20 @@
         "omnibus_fare_multiplier": 1.44
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 21.4,
-        "temp_max_c": 34.3,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 22.5,
+        "temp_max_c": 29.5,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 5,
-        "wind_max_kmh": 18.5,
-        "weather_code": 3,
+        "precip_prob_max_pct": 23,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 7.1
+        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
+        "weather_disruption_score": 11.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 24.1,
+        "dci_score": 24.4,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -986,7 +1142,7 @@
           "highway_gridlock": 25.0,
           "transit_squeeze": 30.0,
           "epass_friction": 0.0,
-          "weather_disruption": 7.1
+          "weather_disruption": 11.0
         },
         "weighted_contributions": {
           "crowd_pressure": 7.0,
@@ -994,7 +1150,7 @@
           "highway_gridlock": 5.0,
           "transit_squeeze": 4.5,
           "epass_friction": 0.0,
-          "weather_disruption": 0.57
+          "weather_disruption": 0.88
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1105,6 +1261,30 @@
           "normal_drive_hrs": 38.8,
           "dec_drive_hrs": 43.4,
           "delay_mins": 275
+        },
+        "srinagar": {
+          "distance_km": 2660,
+          "normal_drive_hrs": 70.0,
+          "dec_drive_hrs": 78.3,
+          "delay_mins": 496
+        },
+        "guwahati": {
+          "distance_km": 2772,
+          "normal_drive_hrs": 69.3,
+          "dec_drive_hrs": 77.5,
+          "delay_mins": 491
+        },
+        "kolkata": {
+          "distance_km": 2159,
+          "normal_drive_hrs": 46.9,
+          "dec_drive_hrs": 52.5,
+          "delay_mins": 333
+        },
+        "portblair": {
+          "distance_km": 2568,
+          "normal_drive_hrs": 71.3,
+          "dec_drive_hrs": 79.8,
+          "delay_mins": 506
         }
       },
       "is_quiet_swap_for": [
@@ -1140,21 +1320,20 @@
         "omnibus_fare_multiplier": 1.46
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 23.3,
-        "temp_max_c": 32.5,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 22.5,
+        "temp_max_c": 29.5,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 4,
-        "wind_max_kmh": 17.6,
-        "weather_code": 3,
+        "precip_prob_max_pct": 23,
+        "wind_max_kmh": 19.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.9
+        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
+        "weather_disruption_score": 11.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 26.5,
+        "dci_score": 26.9,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1166,7 +1345,7 @@
           "highway_gridlock": 26.0,
           "transit_squeeze": 32.0,
           "epass_friction": 10.0,
-          "weather_disruption": 6.9
+          "weather_disruption": 11.0
         },
         "weighted_contributions": {
           "crowd_pressure": 7.5,
@@ -1174,7 +1353,7 @@
           "highway_gridlock": 5.2,
           "transit_squeeze": 4.8,
           "epass_friction": 1.0,
-          "weather_disruption": 0.55
+          "weather_disruption": 0.88
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1185,7 +1364,7 @@
           "weather_disruption": 0.08
         },
         "dominant_chaos_driver": "crowd_pressure",
-        "calmest_factor": "weather_disruption"
+        "calmest_factor": "epass_friction"
       },
       "rank": 3,
       "state_rank": 3,
@@ -1284,6 +1463,30 @@
           "normal_drive_hrs": 38.2,
           "dec_drive_hrs": 49.3,
           "delay_mins": 667
+        },
+        "srinagar": {
+          "distance_km": 2625,
+          "normal_drive_hrs": 69.1,
+          "dec_drive_hrs": 89.2,
+          "delay_mins": 1206
+        },
+        "guwahati": {
+          "distance_km": 2764,
+          "normal_drive_hrs": 69.1,
+          "dec_drive_hrs": 89.2,
+          "delay_mins": 1206
+        },
+        "kolkata": {
+          "distance_km": 2154,
+          "normal_drive_hrs": 46.8,
+          "dec_drive_hrs": 60.4,
+          "delay_mins": 817
+        },
+        "portblair": {
+          "distance_km": 2589,
+          "normal_drive_hrs": 71.9,
+          "dec_drive_hrs": 92.8,
+          "delay_mins": 1255
         }
       },
       "is_quiet_swap_for": [],
@@ -1320,21 +1523,20 @@
         "omnibus_fare_multiplier": 2.01
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 21.4,
-        "temp_max_c": 33.6,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 22.5,
+        "temp_max_c": 29.5,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 2,
-        "wind_max_kmh": 20.8,
-        "weather_code": 3,
+        "precip_prob_max_pct": 23,
+        "wind_max_kmh": 19.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.4
+        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
+        "weather_disruption_score": 11.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 57.5,
+        "dci_score": 57.9,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -1346,7 +1548,7 @@
           "highway_gridlock": 64.0,
           "transit_squeeze": 70.0,
           "epass_friction": 0.0,
-          "weather_disruption": 6.4
+          "weather_disruption": 11.0
         },
         "weighted_contributions": {
           "crowd_pressure": 17.0,
@@ -1354,7 +1556,7 @@
           "highway_gridlock": 12.8,
           "transit_squeeze": 10.5,
           "epass_friction": 0.0,
-          "weather_disruption": 0.51
+          "weather_disruption": 0.88
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1375,8 +1577,8 @@
           "name": "Chandor & Loutolim Indo-Portuguese Mansion Hinterland",
           "district": "South Goa",
           "category": "Heritage & Temple",
-          "dci_score": 21.7,
-          "dci_saved": 35.8,
+          "dci_score": 22.0,
+          "dci_saved": 35.9,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4500,
           "epass_required": false
@@ -1386,7 +1588,7 @@
           "name": "Galgibaga Turtle Beach & Netravali Bubbling Lake",
           "district": "South Goa",
           "category": "Coastal & Beach",
-          "dci_score": 26.5,
+          "dci_score": 26.9,
           "dci_saved": 31.0,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4600,
@@ -1488,6 +1690,30 @@
           "normal_drive_hrs": 38.7,
           "dec_drive_hrs": 51.9,
           "delay_mins": 792
+        },
+        "srinagar": {
+          "distance_km": 2653,
+          "normal_drive_hrs": 69.8,
+          "dec_drive_hrs": 93.6,
+          "delay_mins": 1428
+        },
+        "guwahati": {
+          "distance_km": 2771,
+          "normal_drive_hrs": 69.3,
+          "dec_drive_hrs": 92.9,
+          "delay_mins": 1417
+        },
+        "kolkata": {
+          "distance_km": 2158,
+          "normal_drive_hrs": 46.9,
+          "dec_drive_hrs": 62.9,
+          "delay_mins": 960
+        },
+        "portblair": {
+          "distance_km": 2572,
+          "normal_drive_hrs": 71.4,
+          "dec_drive_hrs": 95.8,
+          "delay_mins": 1461
         }
       },
       "is_quiet_swap_for": [],
@@ -1522,21 +1748,20 @@
         "omnibus_fare_multiplier": 2.1
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 23.2,
-        "temp_max_c": 32.5,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 22.5,
+        "temp_max_c": 29.5,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 2,
-        "wind_max_kmh": 17.6,
-        "weather_code": 3,
+        "precip_prob_max_pct": 23,
+        "wind_max_kmh": 19.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.4
+        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
+        "weather_disruption_score": 11.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 66.1,
+        "dci_score": 66.5,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -1548,7 +1773,7 @@
           "highway_gridlock": 75.0,
           "transit_squeeze": 76.0,
           "epass_friction": 0.0,
-          "weather_disruption": 6.4
+          "weather_disruption": 11.0
         },
         "weighted_contributions": {
           "crowd_pressure": 20.25,
@@ -1556,7 +1781,7 @@
           "highway_gridlock": 15.0,
           "transit_squeeze": 11.4,
           "epass_friction": 0.0,
-          "weather_disruption": 0.51
+          "weather_disruption": 0.88
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1577,8 +1802,8 @@
           "name": "Chandor & Loutolim Indo-Portuguese Mansion Hinterland",
           "district": "South Goa",
           "category": "Heritage & Temple",
-          "dci_score": 21.7,
-          "dci_saved": 44.4,
+          "dci_score": 22.0,
+          "dci_saved": 44.5,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4500,
           "epass_required": false
@@ -1588,7 +1813,7 @@
           "name": "Galgibaga Turtle Beach & Netravali Bubbling Lake",
           "district": "South Goa",
           "category": "Coastal & Beach",
-          "dci_score": 26.5,
+          "dci_score": 26.9,
           "dci_saved": 39.6,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4600,
@@ -1690,6 +1915,30 @@
           "normal_drive_hrs": 37.3,
           "dec_drive_hrs": 53.0,
           "delay_mins": 945
+        },
+        "srinagar": {
+          "distance_km": 2573,
+          "normal_drive_hrs": 67.7,
+          "dec_drive_hrs": 96.3,
+          "delay_mins": 1717
+        },
+        "guwahati": {
+          "distance_km": 2754,
+          "normal_drive_hrs": 68.8,
+          "dec_drive_hrs": 98.0,
+          "delay_mins": 1746
+        },
+        "kolkata": {
+          "distance_km": 2150,
+          "normal_drive_hrs": 46.7,
+          "dec_drive_hrs": 66.5,
+          "delay_mins": 1185
+        },
+        "portblair": {
+          "distance_km": 2622,
+          "normal_drive_hrs": 72.8,
+          "dec_drive_hrs": 103.6,
+          "delay_mins": 1847
         }
       },
       "is_quiet_swap_for": [],
@@ -1724,21 +1973,20 @@
         "omnibus_fare_multiplier": 2.28
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 20.3,
-        "temp_max_c": 34.4,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 22.5,
+        "temp_max_c": 29.5,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 2,
-        "wind_max_kmh": 18.8,
-        "weather_code": 3,
+        "precip_prob_max_pct": 23,
+        "wind_max_kmh": 19.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.4
+        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
+        "weather_disruption_score": 11.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 81.7,
+        "dci_score": 82.1,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -1750,7 +1998,7 @@
           "highway_gridlock": 93.0,
           "transit_squeeze": 88.0,
           "epass_friction": 25.0,
-          "weather_disruption": 6.4
+          "weather_disruption": 11.0
         },
         "weighted_contributions": {
           "crowd_pressure": 23.5,
@@ -1758,7 +2006,7 @@
           "highway_gridlock": 18.6,
           "transit_squeeze": 13.2,
           "epass_friction": 2.5,
-          "weather_disruption": 0.51
+          "weather_disruption": 0.88
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1779,8 +2027,8 @@
           "name": "Divar & Chorao River Islands + Dr. Salim Ali Mangroves",
           "district": "North Goa",
           "category": "Backwaters & Wetland",
-          "dci_score": 24.1,
-          "dci_saved": 57.6,
+          "dci_score": 24.4,
+          "dci_saved": 57.7,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4900,
           "epass_required": false
@@ -1790,7 +2038,7 @@
           "name": "Galgibaga Turtle Beach & Netravali Bubbling Lake",
           "district": "South Goa",
           "category": "Coastal & Beach",
-          "dci_score": 26.5,
+          "dci_score": 26.9,
           "dci_saved": 55.2,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4600,
@@ -1892,6 +2140,30 @@
           "normal_drive_hrs": 37.4,
           "dec_drive_hrs": 53.7,
           "delay_mins": 979
+        },
+        "srinagar": {
+          "distance_km": 2579,
+          "normal_drive_hrs": 67.9,
+          "dec_drive_hrs": 97.5,
+          "delay_mins": 1777
+        },
+        "guwahati": {
+          "distance_km": 2756,
+          "normal_drive_hrs": 68.9,
+          "dec_drive_hrs": 99.0,
+          "delay_mins": 1804
+        },
+        "kolkata": {
+          "distance_km": 2151,
+          "normal_drive_hrs": 46.8,
+          "dec_drive_hrs": 67.2,
+          "delay_mins": 1224
+        },
+        "portblair": {
+          "distance_km": 2620,
+          "normal_drive_hrs": 72.8,
+          "dec_drive_hrs": 104.5,
+          "delay_mins": 1905
         }
       },
       "is_quiet_swap_for": [],
@@ -1927,21 +2199,20 @@
         "omnibus_fare_multiplier": 2.3
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 21.2,
-        "temp_max_c": 33.8,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 22.5,
+        "temp_max_c": 29.5,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 2,
-        "wind_max_kmh": 21.0,
-        "weather_code": 3,
+        "precip_prob_max_pct": 23,
+        "wind_max_kmh": 19.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.4
+        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
+        "weather_disruption_score": 11.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 83.6,
+        "dci_score": 84.0,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -1953,7 +2224,7 @@
           "highway_gridlock": 96.0,
           "transit_squeeze": 90.0,
           "epass_friction": 25.0,
-          "weather_disruption": 6.4
+          "weather_disruption": 11.0
         },
         "weighted_contributions": {
           "crowd_pressure": 24.25,
@@ -1961,7 +2232,7 @@
           "highway_gridlock": 19.2,
           "transit_squeeze": 13.5,
           "epass_friction": 2.5,
-          "weather_disruption": 0.51
+          "weather_disruption": 0.88
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1982,8 +2253,8 @@
           "name": "Chandor & Loutolim Indo-Portuguese Mansion Hinterland",
           "district": "South Goa",
           "category": "Heritage & Temple",
-          "dci_score": 21.7,
-          "dci_saved": 61.9,
+          "dci_score": 22.0,
+          "dci_saved": 62.0,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4500,
           "epass_required": false
@@ -1993,8 +2264,8 @@
           "name": "Divar & Chorao River Islands + Dr. Salim Ali Mangroves",
           "district": "North Goa",
           "category": "Backwaters & Wetland",
-          "dci_score": 24.1,
-          "dci_saved": 59.5,
+          "dci_score": 24.4,
+          "dci_saved": 59.6,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4900,
           "epass_required": false
@@ -2004,7 +2275,7 @@
           "name": "Galgibaga Turtle Beach & Netravali Bubbling Lake",
           "district": "South Goa",
           "category": "Coastal & Beach",
-          "dci_score": 26.5,
+          "dci_score": 26.9,
           "dci_saved": 57.1,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4600,

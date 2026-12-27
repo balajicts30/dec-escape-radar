@@ -141,18 +141,40 @@ class TestDCIScoringEngine(unittest.TestCase):
 class TestMultiStatePipelineAndHierarchy(unittest.TestCase):
     def test_all_india_and_per_state_outputs(self):
         written = run_pipeline(allow_network=False)
-        self.assertGreaterEqual(len(written), 12)
+        self.assertGreaterEqual(len(written), 20)
+
+        expected_state_files = [
+            ("tamil_nadu_live.json", "TN", 55),
+            ("jammu_kashmir_live.json", "JK", 12),
+            ("delhi_live.json", "DL", 8),
+            ("northeast_live.json", "NE", 16),
+            ("andaman_live.json", "AN", 9),
+            ("goa_live.json", "GA", 7),
+            ("kerala_live.json", "KL", 13),
+            ("karnataka_live.json", "KA", 12),
+            ("himachal_live.json", "HP", 9),
+        ]
+        for fname, code, min_clusters in expected_state_files:
+            st_doc = json.loads((REPO_ROOT / "docs" / "data" / fname).read_text(encoding="utf-8"))
+            self.assertEqual(st_doc["state"]["code"], code)
+            self.assertGreaterEqual(st_doc["summary_kpis"]["total_clusters"], min_clusters)
+            # Every destination in a dedicated state file MUST belong strictly to that state alone
+            self.assertTrue(all(d["state_code"] == code for d in st_doc["destinations"]))
 
         tn_doc = json.loads((REPO_ROOT / "docs" / "data" / "tamil_nadu_live.json").read_text(encoding="utf-8"))
         self.assertEqual(tn_doc["summary_kpis"]["districts_covered_count"], 38)
-        self.assertGreaterEqual(tn_doc["summary_kpis"]["total_clusters"], 55)
 
         india_doc = json.loads((REPO_ROOT / "docs" / "data" / "india_all_live.json").read_text(encoding="utf-8"))
         kpis = india_doc["summary_kpis"]
-        self.assertEqual(len(india_doc["state_summaries"]), 5)
-        self.assertGreaterEqual(kpis["total_clusters"], 95)
-        self.assertGreaterEqual(kpis["state_district_pairs_count"], 65)
-        self.assertGreaterEqual(kpis["micro_locations_count"], 300)
+        self.assertEqual(len(india_doc["state_summaries"]), 9)
+        self.assertGreaterEqual(kpis["total_clusters"], 140)
+        self.assertGreaterEqual(kpis["state_district_pairs_count"], 95)
+        self.assertGreaterEqual(kpis["micro_locations_count"], 500)
+
+        # Verify portal_bundle.js exists for offline/file:// instant loading
+        bundle_js = REPO_ROOT / "docs" / "data" / "portal_bundle.js"
+        self.assertTrue(bundle_js.exists())
+        self.assertGreater(bundle_js.stat().st_size, 500_000)
 
         # Validate Top 10 Best and Worst 10 Avoid structures
         top10 = kpis["top_10_best_locations"]
@@ -164,7 +186,7 @@ class TestMultiStatePipelineAndHierarchy(unittest.TestCase):
         self.assertLess(top10[-1]["dci_score"], worst10[-1]["dci_score"])
 
         # Validate District Rollups & City/Micro-location metadata on every destination
-        self.assertGreaterEqual(len(kpis["district_rollups"]), 65)
+        self.assertGreaterEqual(len(kpis["district_rollups"]), 95)
         for d in india_doc["destinations"]:
             self.assertTrue(d.get("state_code"))
             self.assertTrue(d.get("state_name"))

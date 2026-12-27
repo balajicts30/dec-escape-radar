@@ -1,5 +1,5 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "3.0.0",
   "default_state": "ALL",
   "all_india_live_file": "data/output/india_all_live.json",
   "all_india_docs_live_file": "docs/data/india_all_live.json",
@@ -16,7 +16,83 @@
       "live_file": "data/output/tamil_nadu_live.json",
       "docs_live_file": "docs/data/tamil_nadu_live.json",
       "center": { "lat": 10.90, "lon": 78.45, "zoom": 7 },
+      "default_hub": "chennai",
       "epass_authority": "TN e-Pass Portal (Nilgiris & Kodaikanal High Court Monitored Vehicle Entry)"
+    },
+    {
+      "code": "JK",
+      "slug": "jammu_kashmir",
+      "name": "Jammu & Kashmir",
+      "status": "active",
+      "districts_total": 20,
+      "districts_covered": 11,
+      "clusters_count": 12,
+      "seed_file": "data/seed/jammu_kashmir_seed.json",
+      "live_file": "data/output/jammu_kashmir_live.json",
+      "docs_live_file": "docs/data/jammu_kashmir_live.json",
+      "center": { "lat": 33.55, "lon": 75.05, "zoom": 8 },
+      "default_hub": "srinagar",
+      "epass_authority": "Tangmarg 4x4 Snow-Chain Gate, Gulmarg Gondola E-Ticket & Katra RFID Yatra Card"
+    },
+    {
+      "code": "DL",
+      "slug": "delhi",
+      "name": "Delhi NCR",
+      "status": "active",
+      "districts_total": 11,
+      "districts_covered": 5,
+      "clusters_count": 8,
+      "seed_file": "data/seed/delhi_seed.json",
+      "live_file": "data/output/delhi_live.json",
+      "docs_live_file": "docs/data/delhi_live.json",
+      "center": { "lat": 28.57, "lon": 77.21, "zoom": 11 },
+      "default_hub": "delhi",
+      "epass_authority": "Delhi Traffic Police NYE Connaught Place & India Gate C-Hexagon Vehicle Cordon"
+    },
+    {
+      "code": "NE",
+      "slug": "northeast",
+      "name": "North Eastern States",
+      "status": "active",
+      "districts_total": 15,
+      "districts_covered": 15,
+      "clusters_count": 16,
+      "seed_file": "data/seed/northeast_seed.json",
+      "live_file": "data/output/northeast_live.json",
+      "docs_live_file": "docs/data/northeast_live.json",
+      "center": { "lat": 26.15, "lon": 92.10, "zoom": 6 },
+      "default_hub": "guwahati",
+      "epass_authority": "Arunachal/Nagaland/Mizoram/Manipur Online e-ILP & Sikkim Nathu-La/Lachung RAP Permits"
+    },
+    {
+      "code": "AN",
+      "slug": "andaman",
+      "name": "Andaman & Nicobar",
+      "status": "active",
+      "districts_total": 3,
+      "districts_covered": 3,
+      "clusters_count": 9,
+      "seed_file": "data/seed/andaman_seed.json",
+      "live_file": "data/output/andaman_live.json",
+      "docs_live_file": "docs/data/andaman_live.json",
+      "center": { "lat": 11.85, "lon": 92.80, "zoom": 7 },
+      "default_hub": "portblair",
+      "epass_authority": "STARS DSS Inter-Island Ferry Quotas, Jirkatang ATR Convoy & Marine Park Permits"
+    },
+    {
+      "code": "GA",
+      "slug": "goa",
+      "name": "Goa",
+      "status": "active",
+      "districts_total": 2,
+      "districts_covered": 2,
+      "clusters_count": 7,
+      "seed_file": "data/seed/goa_seed.json",
+      "live_file": "data/output/goa_live.json",
+      "docs_live_file": "docs/data/goa_live.json",
+      "center": { "lat": 15.32, "lon": 73.95, "zoom": 10 },
+      "default_hub": "mumbai",
+      "epass_authority": "North Goa NYE Coastal Traffic Cordon & Olive Ridley Silent Zone Rules"
     },
     {
       "code": "KL",
@@ -30,6 +106,7 @@
       "live_file": "data/output/kerala_live.json",
       "docs_live_file": "docs/data/kerala_live.json",
       "center": { "lat": 10.35, "lon": 76.50, "zoom": 7 },
+      "default_hub": "kochi",
       "epass_authority": "KFDC Eco-Quotas (Gavi/Eravikulam) & Cochin Carnival Traffic Ring"
     },
     {
@@ -44,21 +121,8 @@
       "live_file": "data/output/karnataka_live.json",
       "docs_live_file": "docs/data/karnataka_live.json",
       "center": { "lat": 14.52, "lon": 75.72, "zoom": 7 },
+      "default_hub": "bengaluru",
       "epass_authority": "Kaimara Mullayanagiri Vehicle Cap & Bandipur NH766 Night Ban"
-    },
-    {
-      "code": "GA",
-      "slug": "goa",
-      "name": "Goa",
-      "status": "active",
-      "districts_total": 2,
-      "districts_covered": 2,
-      "clusters_count": 7,
-      "seed_file": "data/seed/goa_seed.json",
-      "live_file": "data/output/goa_live.json",
-      "docs_live_file": "docs/data/goa_live.json",
-      "center": { "lat": 15.32, "lon": 73.95, "zoom": 9 },
-      "epass_authority": "North Goa NYE Coastal Traffic Cordon & Turtle Nesting Silent Zones"
     },
     {
       "code": "HP",
@@ -71,7 +135,8 @@
       "seed_file": "data/seed/himachal_seed.json",
       "live_file": "data/output/himachal_live.json",
       "docs_live_file": "docs/data/himachal_live.json",
-      "center": { "lat": 31.75, "lon": 77.05, "zoom": 7 },
+      "center": { "lat": 31.75, "lon": 77.05, "zoom": 8 },
+      "default_hub": "delhi",
       "epass_authority": "Atal Tunnel / Solang Snow Police Gate & Shimla Winter Carnival Ring"
     }
   ]

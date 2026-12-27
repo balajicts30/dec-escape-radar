@@ -1,0 +1,1212 @@
+{
+  "schema_version": "3.0.0",
+  "state_code": "AN",
+  "state_name": "Andaman & Nicobar",
+  "season_window": "Dec 24 – Dec 31",
+  "districts_count": 3,
+  "destinations_count": 9,
+  "generated_baseline": "2026-12-01",
+  "destinations": [
+    {
+      "id": "an-long-island-lalaji",
+      "state_code": "AN",
+      "state_name": "Andaman & Nicobar",
+      "name": "Long Island, Lalaji Bay & Guitar Island Lagoon",
+      "district": "North & Middle Andaman",
+      "city_town": "Rangat / Long Island",
+      "micro_locations": [
+        "Lalaji Bay Turquoise Cove",
+        "Merk Bay North Passage",
+        "Guitar Island Sandbar"
+      ],
+      "region": "Middle Andaman Archipelago",
+      "coordinates": {
+        "lat": 12.4051,
+        "lon": 92.9324
+      },
+      "category": "Coastal & Beach",
+      "elevation_m": 8,
+      "baseline_metrics": {
+        "crowd_pressure": 17,
+        "hotel_surge": 18,
+        "highway_gridlock": 14,
+        "transit_squeeze": 34,
+        "epass_friction": 10,
+        "weather_disruption": 17
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2500,
+        "dec_peak_adr_inr": 3100,
+        "surge_multiplier": 1.24,
+        "est_occupancy_pct": 43
+      },
+      "transit_baseline": {
+        "nearest_rail": "No Rail (Port Blair Air Gateway)",
+        "nearest_airport": "Sri Vijaya Puram / Port Blair (145 km)",
+        "rail_waitlist_pressure": 34,
+        "omnibus_fare_multiplier": 1.49
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Local Rangat/Yerrata Govt Boat Ticket"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 1623,
+          "normal_drive_hrs": 35.3,
+          "dec_drive_hrs": 37.5,
+          "delay_mins": 135
+        },
+        "bengaluru": {
+          "distance_km": 1964,
+          "normal_drive_hrs": 40.9,
+          "dec_drive_hrs": 43.5,
+          "delay_mins": 156
+        },
+        "coimbatore": {
+          "distance_km": 2060,
+          "normal_drive_hrs": 46.8,
+          "dec_drive_hrs": 49.8,
+          "delay_mins": 179
+        },
+        "madurai": {
+          "distance_km": 1934,
+          "normal_drive_hrs": 41.1,
+          "dec_drive_hrs": 43.8,
+          "delay_mins": 157
+        },
+        "trichy": {
+          "distance_km": 1841,
+          "normal_drive_hrs": 38.4,
+          "dec_drive_hrs": 40.8,
+          "delay_mins": 146
+        },
+        "kochi": {
+          "distance_km": 2169,
+          "normal_drive_hrs": 51.6,
+          "dec_drive_hrs": 54.9,
+          "delay_mins": 197
+        },
+        "mumbai": {
+          "distance_km": 2677,
+          "normal_drive_hrs": 54.6,
+          "dec_drive_hrs": 58.1,
+          "delay_mins": 209
+        },
+        "delhi": {
+          "distance_km": 2867,
+          "normal_drive_hrs": 57.3,
+          "dec_drive_hrs": 61.0,
+          "delay_mins": 219
+        },
+        "srinagar": {
+          "distance_km": 3574,
+          "normal_drive_hrs": 94.1,
+          "dec_drive_hrs": 100.0,
+          "delay_mins": 359
+        },
+        "guwahati": {
+          "distance_km": 1809,
+          "normal_drive_hrs": 45.2,
+          "dec_drive_hrs": 48.1,
+          "delay_mins": 173
+        },
+        "kolkata": {
+          "distance_km": 1451,
+          "normal_drive_hrs": 31.5,
+          "dec_drive_hrs": 33.6,
+          "delay_mins": 120
+        },
+        "portblair": {
+          "distance_km": 112,
+          "normal_drive_hrs": 3.1,
+          "dec_drive_hrs": 3.3,
+          "delay_mins": 12
+        }
+      },
+      "is_quiet_swap_for": [
+        "an-havelock-radhanagar",
+        "an-neil-bharatpur"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Zero Motor Cars on Long Island!",
+        "Unspoiled Coral Reefs",
+        "Robinson Crusoe Calm"
+      ],
+      "highlights": [
+        "Concrete Footpaths Only — Total Silence"
+      ],
+      "summary": "An entire tropical island with no motor roads—walk jungle trails or take a wooden dinghy to empty Lalaji Bay and Merk Bay.",
+      "insider_tip": "Drive or ride morning bus to Yerrata jetty (Rangat) and hop the 20-minute government ferry across."
+    },
+    {
+      "id": "an-diglipur-ross-smith",
+      "state_code": "AN",
+      "state_name": "Andaman & Nicobar",
+      "name": "Diglipur Twin Ross & Smith Sandbar + Saddle Peak",
+      "district": "North & Middle Andaman",
+      "city_town": "Diglipur / Aerial Bay",
+      "micro_locations": [
+        "Ross & Smith Connecting White Sandbar",
+        "Kalipur Turtle Nesting Beach",
+        "Saddle Peak 732m Trail"
+      ],
+      "region": "North Andaman",
+      "coordinates": {
+        "lat": 13.2625,
+        "lon": 93.0422
+      },
+      "category": "Coastal & Beach",
+      "elevation_m": 12,
+      "baseline_metrics": {
+        "crowd_pressure": 23,
+        "hotel_surge": 24,
+        "highway_gridlock": 20,
+        "transit_squeeze": 38,
+        "epass_friction": 20,
+        "weather_disruption": 17
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2800,
+        "dec_peak_adr_inr": 3600,
+        "surge_multiplier": 1.29,
+        "est_occupancy_pct": 47
+      },
+      "transit_baseline": {
+        "nearest_rail": "No Rail",
+        "nearest_airport": "Sri Vijaya Puram / Port Blair (295 km)",
+        "rail_waitlist_pressure": 38,
+        "omnibus_fare_multiplier": 1.55
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Aerial Bay Forest Eco-Permit (Daytime)"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 1632,
+          "normal_drive_hrs": 35.5,
+          "dec_drive_hrs": 38.7,
+          "delay_mins": 194
+        },
+        "bengaluru": {
+          "distance_km": 1974,
+          "normal_drive_hrs": 41.1,
+          "dec_drive_hrs": 44.9,
+          "delay_mins": 224
+        },
+        "coimbatore": {
+          "distance_km": 2084,
+          "normal_drive_hrs": 47.4,
+          "dec_drive_hrs": 51.7,
+          "delay_mins": 258
+        },
+        "madurai": {
+          "distance_km": 1967,
+          "normal_drive_hrs": 41.9,
+          "dec_drive_hrs": 45.7,
+          "delay_mins": 228
+        },
+        "trichy": {
+          "distance_km": 1868,
+          "normal_drive_hrs": 38.9,
+          "dec_drive_hrs": 42.5,
+          "delay_mins": 212
+        },
+        "kochi": {
+          "distance_km": 2199,
+          "normal_drive_hrs": 52.4,
+          "dec_drive_hrs": 57.1,
+          "delay_mins": 286
+        },
+        "mumbai": {
+          "distance_km": 2651,
+          "normal_drive_hrs": 54.1,
+          "dec_drive_hrs": 59.0,
+          "delay_mins": 295
+        },
+        "delhi": {
+          "distance_km": 2790,
+          "normal_drive_hrs": 55.8,
+          "dec_drive_hrs": 60.9,
+          "delay_mins": 304
+        },
+        "srinagar": {
+          "distance_km": 3490,
+          "normal_drive_hrs": 91.8,
+          "dec_drive_hrs": 100.2,
+          "delay_mins": 501
+        },
+        "guwahati": {
+          "distance_km": 1698,
+          "normal_drive_hrs": 42.5,
+          "dec_drive_hrs": 46.3,
+          "delay_mins": 232
+        },
+        "kolkata": {
+          "distance_km": 1354,
+          "normal_drive_hrs": 29.4,
+          "dec_drive_hrs": 32.1,
+          "delay_mins": 161
+        },
+        "portblair": {
+          "distance_km": 232,
+          "normal_drive_hrs": 6.4,
+          "dec_drive_hrs": 7.0,
+          "delay_mins": 35
+        }
+      },
+      "is_quiet_swap_for": [
+        "an-havelock-radhanagar"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Twin Islands Linked by Natural Sandbar",
+        "Dec Olive Ridley Nesting at Kalipur!"
+      ],
+      "highlights": [
+        "1/10th of Havelock's Crowds"
+      ],
+      "summary": "Two emerald islands joined by a curl of powdery white sandbar, plus December night turtle nesting watches at Kalipur beach.",
+      "insider_tip": "Break the scenic Andaman Trunk Road journey at Rangat/Mayabunder; reach Aerial Bay jetty by 8:00 AM."
+    },
+    {
+      "id": "an-baratang-limestone-mud",
+      "state_code": "AN",
+      "state_name": "Andaman & Nicobar",
+      "name": "Baratang Mangrove Creek, Limestone Caves & Mud Volcano",
+      "district": "North & Middle Andaman",
+      "city_town": "Baratang / Nilambur",
+      "micro_locations": [
+        "Mangrove Canopy Speedboat Tunnel",
+        "Nayadera Limestone Cave",
+        "Baratang Mud Volcano",
+        "Parrot Island Dusk"
+      ],
+      "region": "Middle Andaman",
+      "coordinates": {
+        "lat": 12.1047,
+        "lon": 92.7583
+      },
+      "category": "Backwaters & Wetland",
+      "elevation_m": 15,
+      "baseline_metrics": {
+        "crowd_pressure": 42,
+        "hotel_surge": 32,
+        "highway_gridlock": 46,
+        "transit_squeeze": 38,
+        "epass_friction": 45,
+        "weather_disruption": 18
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2600,
+        "dec_peak_adr_inr": 3400,
+        "surge_multiplier": 1.31,
+        "est_occupancy_pct": 53
+      },
+      "transit_baseline": {
+        "nearest_rail": "No Rail",
+        "nearest_airport": "Sri Vijaya Puram / Port Blair (102 km)",
+        "rail_waitlist_pressure": 38,
+        "omnibus_fare_multiplier": 1.55
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Jirkatang ATR Timed Forest Convoy (6AM / 9AM / 12PM)"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 1604,
+          "normal_drive_hrs": 34.9,
+          "dec_drive_hrs": 42.2,
+          "delay_mins": 437
+        },
+        "bengaluru": {
+          "distance_km": 1945,
+          "normal_drive_hrs": 40.5,
+          "dec_drive_hrs": 49.0,
+          "delay_mins": 508
+        },
+        "coimbatore": {
+          "distance_km": 2036,
+          "normal_drive_hrs": 46.3,
+          "dec_drive_hrs": 55.9,
+          "delay_mins": 581
+        },
+        "madurai": {
+          "distance_km": 1907,
+          "normal_drive_hrs": 40.6,
+          "dec_drive_hrs": 49.1,
+          "delay_mins": 509
+        },
+        "trichy": {
+          "distance_km": 1815,
+          "normal_drive_hrs": 37.8,
+          "dec_drive_hrs": 45.7,
+          "delay_mins": 474
+        },
+        "kochi": {
+          "distance_km": 2143,
+          "normal_drive_hrs": 51.0,
+          "dec_drive_hrs": 61.7,
+          "delay_mins": 640
+        },
+        "mumbai": {
+          "distance_km": 2671,
+          "normal_drive_hrs": 54.5,
+          "dec_drive_hrs": 65.9,
+          "delay_mins": 684
+        },
+        "delhi": {
+          "distance_km": 2883,
+          "normal_drive_hrs": 57.7,
+          "dec_drive_hrs": 69.7,
+          "delay_mins": 723
+        },
+        "srinagar": {
+          "distance_km": 3594,
+          "normal_drive_hrs": 94.6,
+          "dec_drive_hrs": 114.4,
+          "delay_mins": 1187
+        },
+        "guwahati": {
+          "distance_km": 1846,
+          "normal_drive_hrs": 46.1,
+          "dec_drive_hrs": 55.8,
+          "delay_mins": 579
+        },
+        "kolkata": {
+          "distance_km": 1479,
+          "normal_drive_hrs": 32.2,
+          "dec_drive_hrs": 38.9,
+          "delay_mins": 403
+        },
+        "portblair": {
+          "distance_km": 67,
+          "normal_drive_hrs": 1.9,
+          "dec_drive_hrs": 2.3,
+          "delay_mins": 23
+        }
+      },
+      "is_quiet_swap_for": [
+        "an-port-blair-cellular-ross"
+      ],
+      "recommended_quiet_swaps": [
+        "an-long-island-lalaji"
+      ],
+      "best_for": [
+        "Canopy Mangrove Tunnel",
+        "Parrot Island Sunset Return"
+      ],
+      "highlights": [
+        "Stay Overnight in Baratang to Skip Day-Convoy Rush"
+      ],
+      "summary": "Thrilling speedboat ride beneath interlocking mangrove arches into stalactite caves—crowded only during the 9 AM day-tripper convoy pulse.",
+      "insider_tip": "Stay 1 night at Dew Dale / Baratang eco-resort to visit Parrot Island at sunset after all Port Blair day cabs leave."
+    },
+    {
+      "id": "an-little-andaman-butler-bay",
+      "state_code": "AN",
+      "state_name": "Andaman & Nicobar",
+      "name": "Little Andaman (Hut Bay, Butler Bay Surf & White Surf Falls)",
+      "district": "South Andaman",
+      "city_town": "Hut Bay",
+      "micro_locations": [
+        "Butler Bay Surfing Arc",
+        "White Surf Rainforest Waterfall",
+        "Kalapathar Lagoon",
+        "Red Oil Palm"
+      ],
+      "region": "Southern Andaman Sea",
+      "coordinates": {
+        "lat": 10.5931,
+        "lon": 92.5369
+      },
+      "category": "Coastal & Beach",
+      "elevation_m": 9,
+      "baseline_metrics": {
+        "crowd_pressure": 19,
+        "hotel_surge": 18,
+        "highway_gridlock": 14,
+        "transit_squeeze": 42,
+        "epass_friction": 15,
+        "weather_disruption": 19
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2200,
+        "dec_peak_adr_inr": 2700,
+        "surge_multiplier": 1.23,
+        "est_occupancy_pct": 43
+      },
+      "transit_baseline": {
+        "nearest_rail": "No Rail",
+        "nearest_airport": "Sri Vijaya Puram / Port Blair (120 km by DSS Ferry)",
+        "rail_waitlist_pressure": 42,
+        "omnibus_fare_multiplier": 1.61
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "DSS Government Ship Ticket via Phoenix Bay"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 1608,
+          "normal_drive_hrs": 35.0,
+          "dec_drive_hrs": 37.2,
+          "delay_mins": 133
+        },
+        "bengaluru": {
+          "distance_km": 1944,
+          "normal_drive_hrs": 40.5,
+          "dec_drive_hrs": 43.1,
+          "delay_mins": 155
+        },
+        "coimbatore": {
+          "distance_km": 2009,
+          "normal_drive_hrs": 45.7,
+          "dec_drive_hrs": 48.6,
+          "delay_mins": 174
+        },
+        "madurai": {
+          "distance_km": 1863,
+          "normal_drive_hrs": 39.6,
+          "dec_drive_hrs": 42.2,
+          "delay_mins": 151
+        },
+        "trichy": {
+          "distance_km": 1783,
+          "normal_drive_hrs": 37.1,
+          "dec_drive_hrs": 39.5,
+          "delay_mins": 142
+        },
+        "kochi": {
+          "distance_km": 2102,
+          "normal_drive_hrs": 50.0,
+          "dec_drive_hrs": 53.2,
+          "delay_mins": 191
+        },
+        "mumbai": {
+          "distance_km": 2727,
+          "normal_drive_hrs": 55.7,
+          "dec_drive_hrs": 59.2,
+          "delay_mins": 212
+        },
+        "delhi": {
+          "distance_km": 3023,
+          "normal_drive_hrs": 60.5,
+          "dec_drive_hrs": 64.3,
+          "delay_mins": 231
+        },
+        "srinagar": {
+          "distance_km": 3746,
+          "normal_drive_hrs": 98.6,
+          "dec_drive_hrs": 104.9,
+          "delay_mins": 376
+        },
+        "guwahati": {
+          "distance_km": 2043,
+          "normal_drive_hrs": 51.1,
+          "dec_drive_hrs": 54.3,
+          "delay_mins": 195
+        },
+        "kolkata": {
+          "distance_km": 1657,
+          "normal_drive_hrs": 36.0,
+          "dec_drive_hrs": 38.3,
+          "delay_mins": 138
+        },
+        "portblair": {
+          "distance_km": 146,
+          "normal_drive_hrs": 4.1,
+          "dec_drive_hrs": 4.3,
+          "delay_mins": 15
+        }
+      },
+      "is_quiet_swap_for": [
+        "an-havelock-radhanagar",
+        "an-neil-bharatpur"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "World-Class Empty Surf Break",
+        "Rainforest Waterfalls",
+        "Zero Luxury Surge"
+      ],
+      "highlights": [
+        "Untouched 730 sq km Island"
+      ],
+      "summary": "Sweeping golden surf beaches and rainforest waterfalls 6–7 hours south by ship—completely off the packaged honeymoon radar.",
+      "insider_tip": "Book DSS government ship berth from Haddo/Phoenix Bay 4 days early on the STARS e-ticketing portal."
+    },
+    {
+      "id": "an-wandoor-jolly-buoy",
+      "state_code": "AN",
+      "state_name": "Andaman & Nicobar",
+      "name": "Wandoor Marine National Park, Jolly Buoy Coral & Chidiya Tapu",
+      "district": "South Andaman",
+      "city_town": "Wandoor / Chidiya Tapu",
+      "micro_locations": [
+        "Jolly Buoy / Red Skin Coral Sanctuary",
+        "Wandoor Beach",
+        "Chidiya Tapu Munda Pahar Sunset"
+      ],
+      "region": "South Andaman Marine Belt",
+      "coordinates": {
+        "lat": 11.5947,
+        "lon": 92.6083
+      },
+      "category": "Coastal & Beach",
+      "elevation_m": 10,
+      "baseline_metrics": {
+        "crowd_pressure": 48,
+        "hotel_surge": 46,
+        "highway_gridlock": 38,
+        "transit_squeeze": 36,
+        "epass_friction": 55,
+        "weather_disruption": 17
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3600,
+        "dec_peak_adr_inr": 5600,
+        "surge_multiplier": 1.56,
+        "est_occupancy_pct": 63
+      },
+      "transit_baseline": {
+        "nearest_rail": "No Rail",
+        "nearest_airport": "Sri Vijaya Puram / Port Blair (28 km)",
+        "rail_waitlist_pressure": 36,
+        "omnibus_fare_multiplier": 1.52
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Mandatory Prior-Day Forest Permit + Strict Zero-Plastic Check"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 1593,
+          "normal_drive_hrs": 34.6,
+          "dec_drive_hrs": 40.6,
+          "delay_mins": 359
+        },
+        "bengaluru": {
+          "distance_km": 1933,
+          "normal_drive_hrs": 40.3,
+          "dec_drive_hrs": 47.2,
+          "delay_mins": 417
+        },
+        "coimbatore": {
+          "distance_km": 2015,
+          "normal_drive_hrs": 45.8,
+          "dec_drive_hrs": 53.7,
+          "delay_mins": 475
+        },
+        "madurai": {
+          "distance_km": 1880,
+          "normal_drive_hrs": 40.0,
+          "dec_drive_hrs": 46.9,
+          "delay_mins": 415
+        },
+        "trichy": {
+          "distance_km": 1793,
+          "normal_drive_hrs": 37.4,
+          "dec_drive_hrs": 43.8,
+          "delay_mins": 387
+        },
+        "kochi": {
+          "distance_km": 2117,
+          "normal_drive_hrs": 50.4,
+          "dec_drive_hrs": 59.1,
+          "delay_mins": 522
+        },
+        "mumbai": {
+          "distance_km": 2680,
+          "normal_drive_hrs": 54.7,
+          "dec_drive_hrs": 64.1,
+          "delay_mins": 567
+        },
+        "delhi": {
+          "distance_km": 2924,
+          "normal_drive_hrs": 58.5,
+          "dec_drive_hrs": 68.6,
+          "delay_mins": 606
+        },
+        "srinagar": {
+          "distance_km": 3640,
+          "normal_drive_hrs": 95.8,
+          "dec_drive_hrs": 112.3,
+          "delay_mins": 993
+        },
+        "guwahati": {
+          "distance_km": 1912,
+          "normal_drive_hrs": 47.8,
+          "dec_drive_hrs": 56.1,
+          "delay_mins": 495
+        },
+        "kolkata": {
+          "distance_km": 1535,
+          "normal_drive_hrs": 33.4,
+          "dec_drive_hrs": 39.1,
+          "delay_mins": 346
+        },
+        "portblair": {
+          "distance_km": 17,
+          "normal_drive_hrs": 0.5,
+          "dec_drive_hrs": 0.6,
+          "delay_mins": 5
+        }
+      },
+      "is_quiet_swap_for": [
+        "an-havelock-radhanagar"
+      ],
+      "recommended_quiet_swaps": [
+        "an-diglipur-ross-smith"
+      ],
+      "best_for": [
+        "Daily Plastic-Free Quota Preserves Reefs!",
+        "40 Mins from Airport"
+      ],
+      "highlights": [
+        "Skips Makruzz Ferry Sell-Outs"
+      ],
+      "summary": "Mahatma Gandhi Marine National Park enforces strict daily boat quotas and zero single-use plastic, keeping coral visibility pristine.",
+      "insider_tip": "Secure your Jolly Buoy permit 24–48h ahead at Port Blair tourism counter and stay in peaceful Wandoor village."
+    },
+    {
+      "id": "an-campbell-bay-indira-point",
+      "state_code": "AN",
+      "state_name": "Andaman & Nicobar",
+      "name": "Great Nicobar (Campbell Bay Biosphere) — Restricted Frontier",
+      "district": "Nicobar",
+      "city_town": "Campbell Bay",
+      "micro_locations": [
+        "Campbell Bay Galathea Coast",
+        "Magar Nallah Biosphere Edge",
+        "Indira Point Southernmost View Corridor"
+      ],
+      "region": "Great Nicobar Biosphere",
+      "coordinates": {
+        "lat": 7.0056,
+        "lon": 93.9147
+      },
+      "category": "Wildlife & Forest",
+      "elevation_m": 14,
+      "baseline_metrics": {
+        "crowd_pressure": 15,
+        "hotel_surge": 20,
+        "highway_gridlock": 12,
+        "transit_squeeze": 58,
+        "epass_friction": 45,
+        "weather_disruption": 22
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2400,
+        "dec_peak_adr_inr": 2900,
+        "surge_multiplier": 1.21,
+        "est_occupancy_pct": 44
+      },
+      "transit_baseline": {
+        "nearest_rail": "No Rail",
+        "nearest_airport": "Sri Vijaya Puram / Port Blair (Inter-Island Ship / Heli)",
+        "rail_waitlist_pressure": 58,
+        "omnibus_fare_multiplier": 1.84
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Indian Citizens Allowed up to Campbell Bay; Tribal Reserve Permit Rules"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 1934,
+          "normal_drive_hrs": 42.0,
+          "dec_drive_hrs": 44.3,
+          "delay_mins": 138
+        },
+        "bengaluru": {
+          "distance_km": 2248,
+          "normal_drive_hrs": 46.8,
+          "dec_drive_hrs": 49.4,
+          "delay_mins": 153
+        },
+        "coimbatore": {
+          "distance_km": 2259,
+          "normal_drive_hrs": 51.3,
+          "dec_drive_hrs": 54.1,
+          "delay_mins": 168
+        },
+        "madurai": {
+          "distance_km": 2085,
+          "normal_drive_hrs": 44.4,
+          "dec_drive_hrs": 46.8,
+          "delay_mins": 145
+        },
+        "trichy": {
+          "distance_km": 2033,
+          "normal_drive_hrs": 42.4,
+          "dec_drive_hrs": 44.7,
+          "delay_mins": 139
+        },
+        "kochi": {
+          "distance_km": 2322,
+          "normal_drive_hrs": 55.3,
+          "dec_drive_hrs": 58.3,
+          "delay_mins": 181
+        },
+        "mumbai": {
+          "distance_km": 3115,
+          "normal_drive_hrs": 63.6,
+          "dec_drive_hrs": 67.0,
+          "delay_mins": 208
+        },
+        "delhi": {
+          "distance_km": 3510,
+          "normal_drive_hrs": 70.2,
+          "dec_drive_hrs": 74.0,
+          "delay_mins": 230
+        },
+        "srinagar": {
+          "distance_km": 4241,
+          "normal_drive_hrs": 111.6,
+          "dec_drive_hrs": 117.7,
+          "delay_mins": 365
+        },
+        "guwahati": {
+          "distance_km": 2526,
+          "normal_drive_hrs": 63.1,
+          "dec_drive_hrs": 66.6,
+          "delay_mins": 207
+        },
+        "kolkata": {
+          "distance_km": 2160,
+          "normal_drive_hrs": 47.0,
+          "dec_drive_hrs": 49.5,
+          "delay_mins": 154
+        },
+        "portblair": {
+          "distance_km": 662,
+          "normal_drive_hrs": 18.4,
+          "dec_drive_hrs": 19.4,
+          "delay_mins": 60
+        }
+      },
+      "is_quiet_swap_for": [
+        "an-havelock-radhanagar"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "India's Remotest Southern Frontier",
+        "Zero Commercial Crowds"
+      ],
+      "highlights": [
+        "For Dedicated Expedition Travellers Only"
+      ],
+      "summary": "Covers Nicobar district in the archipelago—lush equatorial biosphere accessible to domestic citizens at Campbell Bay via inter-island ship.",
+      "insider_tip": "Allow 2 buffer days for DSS inter-island ship schedules; for easier zero-crowd beaches choose Long Island or Diglipur."
+    },
+    {
+      "id": "an-neil-bharatpur",
+      "state_code": "AN",
+      "state_name": "Andaman & Nicobar",
+      "name": "Shaheed Dweep (Neil Island): Laxmanpur Natural Arch & Bharatpur",
+      "district": "South Andaman",
+      "city_town": "Shaheed Dweep (Neil)",
+      "micro_locations": [
+        "Natural Coral Rock Bridge",
+        "Bharatpur Reef Lagoon",
+        "Laxmanpur Sunset Point",
+        "Sitapur Sunrise"
+      ],
+      "region": "Ritchie's Archipelago",
+      "coordinates": {
+        "lat": 11.8312,
+        "lon": 93.0406
+      },
+      "category": "Coastal & Beach",
+      "elevation_m": 7,
+      "baseline_metrics": {
+        "crowd_pressure": 72,
+        "hotel_surge": 78,
+        "highway_gridlock": 62,
+        "transit_squeeze": 82,
+        "epass_friction": 35,
+        "weather_disruption": 17
+      },
+      "stay_economics": {
+        "normal_adr_inr": 4800,
+        "dec_peak_adr_inr": 12200,
+        "surge_multiplier": 2.54,
+        "est_occupancy_pct": 85
+      },
+      "transit_baseline": {
+        "nearest_rail": "No Rail",
+        "nearest_airport": "Sri Vijaya Puram / Port Blair (37 km Ferry)",
+        "rail_waitlist_pressure": 82,
+        "omnibus_fare_multiplier": 2.19
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Private Catamaran & DSS Ferry Sold Out Weeks Ahead"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 1644,
+          "normal_drive_hrs": 35.7,
+          "dec_drive_hrs": 45.8,
+          "delay_mins": 604
+        },
+        "bengaluru": {
+          "distance_km": 1985,
+          "normal_drive_hrs": 41.4,
+          "dec_drive_hrs": 53.0,
+          "delay_mins": 699
+        },
+        "coimbatore": {
+          "distance_km": 2071,
+          "normal_drive_hrs": 47.1,
+          "dec_drive_hrs": 60.3,
+          "delay_mins": 796
+        },
+        "madurai": {
+          "distance_km": 1938,
+          "normal_drive_hrs": 41.2,
+          "dec_drive_hrs": 52.9,
+          "delay_mins": 697
+        },
+        "trichy": {
+          "distance_km": 1849,
+          "normal_drive_hrs": 38.5,
+          "dec_drive_hrs": 49.4,
+          "delay_mins": 651
+        },
+        "kochi": {
+          "distance_km": 2175,
+          "normal_drive_hrs": 51.8,
+          "dec_drive_hrs": 66.4,
+          "delay_mins": 876
+        },
+        "mumbai": {
+          "distance_km": 2719,
+          "normal_drive_hrs": 55.5,
+          "dec_drive_hrs": 71.1,
+          "delay_mins": 938
+        },
+        "delhi": {
+          "distance_km": 2934,
+          "normal_drive_hrs": 58.7,
+          "dec_drive_hrs": 75.2,
+          "delay_mins": 992
+        },
+        "srinagar": {
+          "distance_km": 3644,
+          "normal_drive_hrs": 95.9,
+          "dec_drive_hrs": 122.9,
+          "delay_mins": 1621
+        },
+        "guwahati": {
+          "distance_km": 1885,
+          "normal_drive_hrs": 47.1,
+          "dec_drive_hrs": 60.4,
+          "delay_mins": 797
+        },
+        "kolkata": {
+          "distance_km": 1526,
+          "normal_drive_hrs": 33.2,
+          "dec_drive_hrs": 42.5,
+          "delay_mins": 561
+        },
+        "portblair": {
+          "distance_km": 52,
+          "normal_drive_hrs": 1.4,
+          "dec_drive_hrs": 1.9,
+          "delay_mins": 24
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "an-long-island-lalaji",
+        "an-diglipur-ross-smith",
+        "an-wandoor-jolly-buoy",
+        "an-little-andaman-butler-bay"
+      ],
+      "best_for": [
+        "2.5x Boutique Resort Surge",
+        "Makruzz/Nautika Seats Sold Out Dec 24-31"
+      ],
+      "highlights": [
+        "Jetty Bottleneck Between 10AM-2PM"
+      ],
+      "summary": "Tiny 13-sq-km bicycle island that feels idyllic at dawn, yet midday ferries from Havelock flood Bharatpur reef and sell out all rooms.",
+      "insider_tip": "Swap north to vehicle-free Long Island or Diglipur's Ross & Smith sandbar if private ferries are sold out."
+    },
+    {
+      "id": "an-port-blair-cellular-ross",
+      "state_code": "AN",
+      "state_name": "Andaman & Nicobar",
+      "name": "Sri Vijaya Puram (Port Blair): Cellular Jail, Netaji Subhash (Ross) & Corbyn's",
+      "district": "South Andaman",
+      "city_town": "Sri Vijaya Puram",
+      "micro_locations": [
+        "Cellular Jail National Memorial",
+        "Netaji Subhash Chandra Bose Island (Ross)",
+        "Aberdeen Jetty",
+        "Corbyn's Cove"
+      ],
+      "region": "Capital Hub",
+      "coordinates": {
+        "lat": 11.6744,
+        "lon": 92.7463
+      },
+      "category": "Heritage & Temple",
+      "elevation_m": 18,
+      "baseline_metrics": {
+        "crowd_pressure": 80,
+        "hotel_surge": 79,
+        "highway_gridlock": 74,
+        "transit_squeeze": 86,
+        "epass_friction": 40,
+        "weather_disruption": 18
+      },
+      "stay_economics": {
+        "normal_adr_inr": 4200,
+        "dec_peak_adr_inr": 10800,
+        "surge_multiplier": 2.57,
+        "est_occupancy_pct": 86
+      },
+      "transit_baseline": {
+        "nearest_rail": "No Rail",
+        "nearest_airport": "Veer Savarkar Airport IXZ (4 km)",
+        "rail_waitlist_pressure": 86,
+        "omnibus_fare_multiplier": 2.25
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Cellular Jail Light-Show & Ross Ferry E-Tickets Sell Out Days Early"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 1609,
+          "normal_drive_hrs": 35.0,
+          "dec_drive_hrs": 46.7,
+          "delay_mins": 706
+        },
+        "bengaluru": {
+          "distance_km": 1949,
+          "normal_drive_hrs": 40.6,
+          "dec_drive_hrs": 54.3,
+          "delay_mins": 819
+        },
+        "coimbatore": {
+          "distance_km": 2033,
+          "normal_drive_hrs": 46.2,
+          "dec_drive_hrs": 61.7,
+          "delay_mins": 932
+        },
+        "madurai": {
+          "distance_km": 1899,
+          "normal_drive_hrs": 40.4,
+          "dec_drive_hrs": 54.0,
+          "delay_mins": 815
+        },
+        "trichy": {
+          "distance_km": 1811,
+          "normal_drive_hrs": 37.7,
+          "dec_drive_hrs": 50.4,
+          "delay_mins": 761
+        },
+        "kochi": {
+          "distance_km": 2136,
+          "normal_drive_hrs": 50.9,
+          "dec_drive_hrs": 68.0,
+          "delay_mins": 1026
+        },
+        "mumbai": {
+          "distance_km": 2692,
+          "normal_drive_hrs": 54.9,
+          "dec_drive_hrs": 73.4,
+          "delay_mins": 1109
+        },
+        "delhi": {
+          "distance_km": 2926,
+          "normal_drive_hrs": 58.5,
+          "dec_drive_hrs": 78.2,
+          "delay_mins": 1181
+        },
+        "srinagar": {
+          "distance_km": 3641,
+          "normal_drive_hrs": 95.8,
+          "dec_drive_hrs": 128.0,
+          "delay_mins": 1934
+        },
+        "guwahati": {
+          "distance_km": 1903,
+          "normal_drive_hrs": 47.6,
+          "dec_drive_hrs": 63.6,
+          "delay_mins": 960
+        },
+        "kolkata": {
+          "distance_km": 1532,
+          "normal_drive_hrs": 33.3,
+          "dec_drive_hrs": 44.5,
+          "delay_mins": 672
+        },
+        "portblair": {
+          "distance_km": 8,
+          "normal_drive_hrs": 0.2,
+          "dec_drive_hrs": 0.3,
+          "delay_mins": 5
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "an-wandoor-jolly-buoy",
+        "an-baratang-limestone-mud"
+      ],
+      "best_for": [
+        "3x Return Airfare Surge",
+        "Aberdeen Water-Sports Jetty Queue"
+      ],
+      "highlights": [
+        "Light & Sound Show Sold Out 5 Days Ahead"
+      ],
+      "summary": "Every Andaman visitor transits here—Aberdeen jetty queues for Ross/North Bay and Cellular Jail evening slots hit maximum capacity Dec 25–31.",
+      "insider_tip": "Book Cellular Jail Light & Sound tickets online on `andamantourism.gov.in` 7 days early, then base 28 km west at quiet Wandoor."
+    },
+    {
+      "id": "an-havelock-radhanagar",
+      "state_code": "AN",
+      "state_name": "Andaman & Nicobar",
+      "name": "Swaraj Dweep (Havelock): Radhanagar Beach, Elephant Beach & Kalapathar",
+      "district": "South Andaman",
+      "city_town": "Swaraj Dweep (Havelock)",
+      "micro_locations": [
+        "Radhanagar Blue-Flag Beach #7",
+        "Elephant Beach Coral Snorkel",
+        "Kalapathar Sunrise",
+        "Govind Nagar Jetty"
+      ],
+      "region": "Ritchie's Archipelago",
+      "coordinates": {
+        "lat": 11.9845,
+        "lon": 92.9514
+      },
+      "category": "Coastal & Beach",
+      "elevation_m": 11,
+      "baseline_metrics": {
+        "crowd_pressure": 91,
+        "hotel_surge": 94,
+        "highway_gridlock": 82,
+        "transit_squeeze": 92,
+        "epass_friction": 65,
+        "weather_disruption": 17
+      },
+      "stay_economics": {
+        "normal_adr_inr": 6500,
+        "dec_peak_adr_inr": 21500,
+        "surge_multiplier": 3.31,
+        "est_occupancy_pct": 97
+      },
+      "transit_baseline": {
+        "nearest_rail": "No Rail",
+        "nearest_airport": "Sri Vijaya Puram / Port Blair (57 km Ferry)",
+        "rail_waitlist_pressure": 92,
+        "omnibus_fare_multiplier": 2.33
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Elephant Beach Boat Daily Quota + Catamaran Ferry Sold Out"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 1630,
+          "normal_drive_hrs": 35.4,
+          "dec_drive_hrs": 48.6,
+          "delay_mins": 792
+        },
+        "bengaluru": {
+          "distance_km": 1971,
+          "normal_drive_hrs": 41.1,
+          "dec_drive_hrs": 56.4,
+          "delay_mins": 918
+        },
+        "coimbatore": {
+          "distance_km": 2060,
+          "normal_drive_hrs": 46.8,
+          "dec_drive_hrs": 64.3,
+          "delay_mins": 1047
+        },
+        "madurai": {
+          "distance_km": 1929,
+          "normal_drive_hrs": 41.0,
+          "dec_drive_hrs": 56.3,
+          "delay_mins": 918
+        },
+        "trichy": {
+          "distance_km": 1839,
+          "normal_drive_hrs": 38.3,
+          "dec_drive_hrs": 52.6,
+          "delay_mins": 857
+        },
+        "kochi": {
+          "distance_km": 2166,
+          "normal_drive_hrs": 51.6,
+          "dec_drive_hrs": 70.8,
+          "delay_mins": 1153
+        },
+        "mumbai": {
+          "distance_km": 2700,
+          "normal_drive_hrs": 55.1,
+          "dec_drive_hrs": 75.6,
+          "delay_mins": 1232
+        },
+        "delhi": {
+          "distance_km": 2911,
+          "normal_drive_hrs": 58.2,
+          "dec_drive_hrs": 79.9,
+          "delay_mins": 1302
+        },
+        "srinagar": {
+          "distance_km": 3621,
+          "normal_drive_hrs": 95.3,
+          "dec_drive_hrs": 130.8,
+          "delay_mins": 2131
+        },
+        "guwahati": {
+          "distance_km": 1864,
+          "normal_drive_hrs": 46.6,
+          "dec_drive_hrs": 64.0,
+          "delay_mins": 1042
+        },
+        "kolkata": {
+          "distance_km": 1503,
+          "normal_drive_hrs": 32.7,
+          "dec_drive_hrs": 44.9,
+          "delay_mins": 731
+        },
+        "portblair": {
+          "distance_km": 59,
+          "normal_drive_hrs": 1.6,
+          "dec_drive_hrs": 2.2,
+          "delay_mins": 37
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "an-diglipur-ross-smith",
+        "an-long-island-lalaji",
+        "an-little-andaman-butler-bay",
+        "an-wandoor-jolly-buoy",
+        "an-campbell-bay-indira-point"
+      ],
+      "best_for": [
+        "3.3x Beach Resort Surge + Mandatory NYE Gala Dinners",
+        "Elephant Beach Speedboat Quota Sold Out by 7AM"
+      ],
+      "highlights": [
+        "3.3x Beach Resort Surge + Mandatory NYE Gala Dinners",
+        "Elephant Beach Speedboat Quota Sold Out by 7AM"
+      ],
+      "summary": "Andaman's peak December bottleneck: private catamarans (Makruzz/Nautika) sell out weeks ahead, resorts charge ₹20k+/night, and Govind Nagar jetty jams.",
+      "insider_tip": "Swap to Diglipur's Ross & Smith twin sandbar island or vehicle-free Long Island for turquoise water at ₹3,500/night."
+    }
+  ]
+}

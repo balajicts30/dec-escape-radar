@@ -1,0 +1,2570 @@
+{
+  "schema_version": "2.0.0",
+  "generated_at": "2026-12-27T15:29:08+05:30",
+  "window": {
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-31",
+    "label": "Peak December Holiday Window (Dec 24–31)"
+  },
+  "state": {
+    "code": "DL",
+    "slug": "delhi",
+    "name": "Delhi NCR",
+    "epass_authority": "Delhi Traffic Police NYE Connaught Place & India Gate C-Hexagon Vehicle Cordon",
+    "center": {
+      "lat": 28.57,
+      "lon": 77.21,
+      "zoom": 11
+    }
+  },
+  "global_banner": "Dec 24–31 Peak Holiday Alert: Nilgiris (Ooty/Coonoor) & Kodaikanal require mandatory TN e-Pass registration. GST Road (Chengalpattu–Tindivanam) and Mettupalayam–Kallar ghat hairpins face heavy morning congestion.",
+  "weights_config": {
+    "weights": {
+      "crowd_pressure": 0.25,
+      "hotel_surge": 0.22,
+      "highway_gridlock": 0.2,
+      "transit_squeeze": 0.15,
+      "epass_friction": 0.1,
+      "weather_disruption": 0.08
+    },
+    "tiers": [
+      {
+        "id": "serene",
+        "label": "Serene Escape",
+        "short_label": "Lowest Chaos",
+        "min": 0,
+        "max": 29.99,
+        "color": "#10b981",
+        "badge_bg": "#ecfdf5",
+        "badge_text": "#065f46",
+        "recommendation": "Best to Visit Now — Easy stays, open roads, zero gridlock."
+      },
+      {
+        "id": "pleasant",
+        "label": "Pleasant & Manageable",
+        "short_label": "Low-Moderate Chaos",
+        "min": 30,
+        "max": 49.99,
+        "color": "#0ea5e9",
+        "badge_bg": "#f0f9ff",
+        "badge_text": "#075985",
+        "recommendation": "Good December Pick — Book hotels 48h ahead; start drives early."
+      },
+      {
+        "id": "busy",
+        "label": "Busy Holiday Zone",
+        "short_label": "High Crowd Alert",
+        "min": 50,
+        "max": 72.99,
+        "color": "#f59e0b",
+        "badge_bg": "#fffbeb",
+        "badge_text": "#92400e",
+        "recommendation": "Plan Carefully — Expect 1.6x–2.1x hotel surge and peak temple/beach queues."
+      },
+      {
+        "id": "gridlock",
+        "label": "Peak Gridlock — Avoid",
+        "short_label": "Extreme Chaos",
+        "min": 73,
+        "max": 100,
+        "color": "#ef4444",
+        "badge_bg": "#fef2f2",
+        "badge_text": "#991b1b",
+        "recommendation": "Avoid Dec 24–31 — Severe ghat jams, 2.5x+ surge, E-Pass/parking saturation. Use Quiet Swap!"
+      }
+    ],
+    "origin_hubs": {
+      "chennai": {
+        "id": "chennai",
+        "name": "Chennai",
+        "state": "TN",
+        "lat": 13.0827,
+        "lon": 80.2707,
+        "corridor": "GST Road (NH32) / ECR / NH48"
+      },
+      "bengaluru": {
+        "id": "bengaluru",
+        "name": "Bengaluru",
+        "state": "KA",
+        "lat": 12.9716,
+        "lon": 77.5946,
+        "corridor": "Hosur NH44 / Mysuru NH275 / Hassan NH75"
+      },
+      "coimbatore": {
+        "id": "coimbatore",
+        "name": "Coimbatore",
+        "state": "TN",
+        "lat": 11.0168,
+        "lon": 76.9558,
+        "corridor": "Avinashi NH544 / Mettupalayam & Palakkad Gap"
+      },
+      "madurai": {
+        "id": "madurai",
+        "name": "Madurai",
+        "state": "TN",
+        "lat": 9.9252,
+        "lon": 78.1198,
+        "corridor": "NH38 / NH85 Western Ghats Foothills"
+      },
+      "trichy": {
+        "id": "trichy",
+        "name": "Tiruchirappalli",
+        "state": "TN",
+        "lat": 10.7905,
+        "lon": 78.7047,
+        "corridor": "Central TN NH38 / NH83 Junction"
+      },
+      "kochi": {
+        "id": "kochi",
+        "name": "Kochi",
+        "state": "KL",
+        "lat": 9.9312,
+        "lon": 76.2673,
+        "corridor": "NH66 Coastal / NH85 Munnar Ghat"
+      },
+      "mumbai": {
+        "id": "mumbai",
+        "name": "Mumbai",
+        "state": "MH",
+        "lat": 19.076,
+        "lon": 72.8777,
+        "corridor": "NH66 Konkan / Mumbai–Goa Highway"
+      },
+      "delhi": {
+        "id": "delhi",
+        "name": "Delhi NCR",
+        "state": "DL",
+        "lat": 28.6139,
+        "lon": 77.209,
+        "corridor": "NH44 North Corridor / Delhi Ring & Airport Hub"
+      },
+      "srinagar": {
+        "id": "srinagar",
+        "name": "Srinagar / Jammu",
+        "state": "JK",
+        "lat": 34.0837,
+        "lon": 74.7973,
+        "corridor": "NH44 Srinagar–Banihal / Tangmarg–Gulmarg Highway"
+      },
+      "guwahati": {
+        "id": "guwahati",
+        "name": "Guwahati",
+        "state": "AS",
+        "lat": 26.1445,
+        "lon": 91.7362,
+        "corridor": "NH27 Brahmaputra / NH6 Guwahati–Shillong Gateway"
+      },
+      "kolkata": {
+        "id": "kolkata",
+        "name": "Kolkata",
+        "state": "WB",
+        "lat": 22.5726,
+        "lon": 88.3639,
+        "corridor": "NH12 Siliguri–Sikkim & Port Blair Flight Gateway"
+      },
+      "portblair": {
+        "id": "portblair",
+        "name": "Sri Vijaya Puram (Port Blair)",
+        "state": "AN",
+        "lat": 11.6234,
+        "lon": 92.7265,
+        "corridor": "Andaman Trunk Road (NH4) & Phoenix/Haddo Ferry Jetty"
+      }
+    }
+  },
+  "connector_health": {
+    "weather_openmeteo": {
+      "mode": "calibrated_climatology_fallback",
+      "live_clusters": 0,
+      "total_clusters": 8
+    },
+    "traffic_routes": {
+      "mode": "calibrated_corridor_model",
+      "live_clusters": 0,
+      "total_clusters": 8
+    },
+    "hotels_serpapi": {
+      "mode": "calibrated_tariff_baseline",
+      "live_clusters": 0,
+      "total_clusters": 8
+    },
+    "transit_status": {
+      "mode": "calibrated_irctc_omnibus_model",
+      "live_clusters": 0,
+      "total_clusters": 8
+    },
+    "sheets_overrides": {
+      "active_rows": 0,
+      "manual_override_rows": 4
+    }
+  },
+  "summary_kpis": {
+    "total_clusters": 8,
+    "districts_covered_count": 5,
+    "state_district_pairs_count": 5,
+    "cities_covered_count": 8,
+    "micro_locations_count": 28,
+    "districts_covered": [
+      "Central Delhi",
+      "New Delhi",
+      "South Delhi",
+      "South East Delhi",
+      "South West Delhi"
+    ],
+    "lowest_dci": 20.3,
+    "highest_dci": 72.8,
+    "median_dci": 53.5,
+    "mean_dci": 43.7,
+    "tier_counts": {
+      "serene": 3,
+      "pleasant": 1,
+      "busy": 4,
+      "gridlock": 0
+    },
+    "top_3_serene_picks": [
+      {
+        "rank": 1,
+        "id": "dl-sultanpur-najafgarh-wetlands",
+        "name": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South West Delhi",
+        "city_town": "Najafgarh / Wazirabad",
+        "category": "Backwaters & Wetland",
+        "dci_score": 20.3,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
+        "dec_peak_adr_inr": 3900,
+        "surge_multiplier": 1.22,
+        "epass_required": false,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 2,
+        "id": "dl-asola-bhardwaj-lake",
+        "name": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South Delhi",
+        "city_town": "Tughlakabad / Surajkund Road",
+        "category": "Wildlife & Forest",
+        "dci_score": 20.7,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
+        "dec_peak_adr_inr": 4600,
+        "surge_multiplier": 1.21,
+        "epass_required": false,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 3,
+        "id": "dl-mehrauli-sanjay-van",
+        "name": "Mehrauli Archaeological Park, Jamali Kamali & Sanjay Van",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South Delhi",
+        "city_town": "Mehrauli",
+        "category": "Heritage & Temple",
+        "dci_score": 26.9,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
+        "dec_peak_adr_inr": 5400,
+        "surge_multiplier": 1.29,
+        "epass_required": false,
+        "top_quiet_swap": null
+      }
+    ],
+    "top_3_avoid_gridlock": [
+      {
+        "rank": 8,
+        "id": "dl-india-gate-cp",
+        "name": "Connaught Place (CP), Kartavya Path & India Gate Circle",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "New Delhi",
+        "city_town": "Connaught Place",
+        "category": "Heritage & Temple",
+        "dci_score": 72.8,
+        "tier_label": "Busy Holiday Zone",
+        "tier_color": "#f59e0b",
+        "dec_peak_adr_inr": 16500,
+        "surge_multiplier": 2.43,
+        "epass_required": false,
+        "top_quiet_swap": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt"
+      },
+      {
+        "rank": 7,
+        "id": "dl-old-delhi-chandni-chowk",
+        "name": "Old Delhi (Red Fort, Chandni Chowk, Jama Masjid & Dariba)",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "Central Delhi",
+        "city_town": "Shahjahanabad",
+        "category": "Heritage & Temple",
+        "dci_score": 63.7,
+        "tier_label": "Busy Holiday Zone",
+        "tier_color": "#f59e0b",
+        "dec_peak_adr_inr": 7600,
+        "surge_multiplier": 2.0,
+        "epass_required": false,
+        "top_quiet_swap": "Mehrauli Archaeological Park, Jamali Kamali & Sanjay Van"
+      },
+      {
+        "rank": 6,
+        "id": "dl-qutub-hauz-khas",
+        "name": "Qutub Minar, Hauz Khas Village Fort & Select Citywalk Belt",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South Delhi",
+        "city_town": "Hauz Khas / Saket",
+        "category": "Heritage & Temple",
+        "dci_score": 60.0,
+        "tier_label": "Busy Holiday Zone",
+        "tier_color": "#f59e0b",
+        "dec_peak_adr_inr": 10800,
+        "surge_multiplier": 2.0,
+        "epass_required": false,
+        "top_quiet_swap": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel"
+      }
+    ],
+    "top_10_best_locations": [
+      {
+        "rank": 1,
+        "id": "dl-sultanpur-najafgarh-wetlands",
+        "name": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South West Delhi",
+        "city_town": "Najafgarh / Wazirabad",
+        "category": "Backwaters & Wetland",
+        "dci_score": 20.3,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
+        "dec_peak_adr_inr": 3900,
+        "surge_multiplier": 1.22,
+        "epass_required": false,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 2,
+        "id": "dl-asola-bhardwaj-lake",
+        "name": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South Delhi",
+        "city_town": "Tughlakabad / Surajkund Road",
+        "category": "Wildlife & Forest",
+        "dci_score": 20.7,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
+        "dec_peak_adr_inr": 4600,
+        "surge_multiplier": 1.21,
+        "epass_required": false,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 3,
+        "id": "dl-mehrauli-sanjay-van",
+        "name": "Mehrauli Archaeological Park, Jamali Kamali & Sanjay Van",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South Delhi",
+        "city_town": "Mehrauli",
+        "category": "Heritage & Temple",
+        "dci_score": 26.9,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
+        "dec_peak_adr_inr": 5400,
+        "surge_multiplier": 1.29,
+        "epass_required": false,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 4,
+        "id": "dl-lodhi-art-safdarjung",
+        "name": "Lodhi Art District Murals, Safdarjung Tomb & Amrita Sher-Gil Lane",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "New Delhi",
+        "city_town": "Lodhi Colony",
+        "category": "Heritage & Temple",
+        "dci_score": 31.5,
+        "tier_label": "Pleasant & Manageable",
+        "tier_color": "#0ea5e9",
+        "dec_peak_adr_inr": 7400,
+        "surge_multiplier": 1.42,
+        "epass_required": false,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 5,
+        "id": "dl-humayun-sunder-nursery",
+        "name": "Sunder Nursery Heritage Park & Humayun's Tomb Complex",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South East Delhi",
+        "city_town": "Nizamuddin",
+        "category": "Heritage & Temple",
+        "dci_score": 53.5,
+        "tier_label": "Busy Holiday Zone",
+        "tier_color": "#f59e0b",
+        "dec_peak_adr_inr": 9600,
+        "surge_multiplier": 1.75,
+        "epass_required": false,
+        "top_quiet_swap": "Mehrauli Archaeological Park, Jamali Kamali & Sanjay Van"
+      },
+      {
+        "rank": 6,
+        "id": "dl-qutub-hauz-khas",
+        "name": "Qutub Minar, Hauz Khas Village Fort & Select Citywalk Belt",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South Delhi",
+        "city_town": "Hauz Khas / Saket",
+        "category": "Heritage & Temple",
+        "dci_score": 60.0,
+        "tier_label": "Busy Holiday Zone",
+        "tier_color": "#f59e0b",
+        "dec_peak_adr_inr": 10800,
+        "surge_multiplier": 2.0,
+        "epass_required": false,
+        "top_quiet_swap": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel"
+      },
+      {
+        "rank": 7,
+        "id": "dl-old-delhi-chandni-chowk",
+        "name": "Old Delhi (Red Fort, Chandni Chowk, Jama Masjid & Dariba)",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "Central Delhi",
+        "city_town": "Shahjahanabad",
+        "category": "Heritage & Temple",
+        "dci_score": 63.7,
+        "tier_label": "Busy Holiday Zone",
+        "tier_color": "#f59e0b",
+        "dec_peak_adr_inr": 7600,
+        "surge_multiplier": 2.0,
+        "epass_required": false,
+        "top_quiet_swap": "Mehrauli Archaeological Park, Jamali Kamali & Sanjay Van"
+      },
+      {
+        "rank": 8,
+        "id": "dl-india-gate-cp",
+        "name": "Connaught Place (CP), Kartavya Path & India Gate Circle",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "New Delhi",
+        "city_town": "Connaught Place",
+        "category": "Heritage & Temple",
+        "dci_score": 72.8,
+        "tier_label": "Busy Holiday Zone",
+        "tier_color": "#f59e0b",
+        "dec_peak_adr_inr": 16500,
+        "surge_multiplier": 2.43,
+        "epass_required": false,
+        "top_quiet_swap": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt"
+      }
+    ],
+    "worst_10_avoid_locations": [
+      {
+        "rank": 8,
+        "id": "dl-india-gate-cp",
+        "name": "Connaught Place (CP), Kartavya Path & India Gate Circle",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "New Delhi",
+        "city_town": "Connaught Place",
+        "category": "Heritage & Temple",
+        "dci_score": 72.8,
+        "tier_label": "Busy Holiday Zone",
+        "tier_color": "#f59e0b",
+        "dec_peak_adr_inr": 16500,
+        "surge_multiplier": 2.43,
+        "epass_required": false,
+        "top_quiet_swap": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt"
+      },
+      {
+        "rank": 7,
+        "id": "dl-old-delhi-chandni-chowk",
+        "name": "Old Delhi (Red Fort, Chandni Chowk, Jama Masjid & Dariba)",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "Central Delhi",
+        "city_town": "Shahjahanabad",
+        "category": "Heritage & Temple",
+        "dci_score": 63.7,
+        "tier_label": "Busy Holiday Zone",
+        "tier_color": "#f59e0b",
+        "dec_peak_adr_inr": 7600,
+        "surge_multiplier": 2.0,
+        "epass_required": false,
+        "top_quiet_swap": "Mehrauli Archaeological Park, Jamali Kamali & Sanjay Van"
+      },
+      {
+        "rank": 6,
+        "id": "dl-qutub-hauz-khas",
+        "name": "Qutub Minar, Hauz Khas Village Fort & Select Citywalk Belt",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South Delhi",
+        "city_town": "Hauz Khas / Saket",
+        "category": "Heritage & Temple",
+        "dci_score": 60.0,
+        "tier_label": "Busy Holiday Zone",
+        "tier_color": "#f59e0b",
+        "dec_peak_adr_inr": 10800,
+        "surge_multiplier": 2.0,
+        "epass_required": false,
+        "top_quiet_swap": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel"
+      },
+      {
+        "rank": 5,
+        "id": "dl-humayun-sunder-nursery",
+        "name": "Sunder Nursery Heritage Park & Humayun's Tomb Complex",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South East Delhi",
+        "city_town": "Nizamuddin",
+        "category": "Heritage & Temple",
+        "dci_score": 53.5,
+        "tier_label": "Busy Holiday Zone",
+        "tier_color": "#f59e0b",
+        "dec_peak_adr_inr": 9600,
+        "surge_multiplier": 1.75,
+        "epass_required": false,
+        "top_quiet_swap": "Mehrauli Archaeological Park, Jamali Kamali & Sanjay Van"
+      },
+      {
+        "rank": 4,
+        "id": "dl-lodhi-art-safdarjung",
+        "name": "Lodhi Art District Murals, Safdarjung Tomb & Amrita Sher-Gil Lane",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "New Delhi",
+        "city_town": "Lodhi Colony",
+        "category": "Heritage & Temple",
+        "dci_score": 31.5,
+        "tier_label": "Pleasant & Manageable",
+        "tier_color": "#0ea5e9",
+        "dec_peak_adr_inr": 7400,
+        "surge_multiplier": 1.42,
+        "epass_required": false,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 3,
+        "id": "dl-mehrauli-sanjay-van",
+        "name": "Mehrauli Archaeological Park, Jamali Kamali & Sanjay Van",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South Delhi",
+        "city_town": "Mehrauli",
+        "category": "Heritage & Temple",
+        "dci_score": 26.9,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
+        "dec_peak_adr_inr": 5400,
+        "surge_multiplier": 1.29,
+        "epass_required": false,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 2,
+        "id": "dl-asola-bhardwaj-lake",
+        "name": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South Delhi",
+        "city_town": "Tughlakabad / Surajkund Road",
+        "category": "Wildlife & Forest",
+        "dci_score": 20.7,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
+        "dec_peak_adr_inr": 4600,
+        "surge_multiplier": 1.21,
+        "epass_required": false,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 1,
+        "id": "dl-sultanpur-najafgarh-wetlands",
+        "name": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South West Delhi",
+        "city_town": "Najafgarh / Wazirabad",
+        "category": "Backwaters & Wetland",
+        "dci_score": 20.3,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
+        "dec_peak_adr_inr": 3900,
+        "surge_multiplier": 1.22,
+        "epass_required": false,
+        "top_quiet_swap": null
+      }
+    ],
+    "district_rollups": [
+      {
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South West Delhi",
+        "clusters_count": 1,
+        "cities": [
+          "Najafgarh / Wazirabad"
+        ],
+        "avg_dci": 20.3,
+        "min_dci": 20.3,
+        "max_dci": 20.3,
+        "best_location_id": "dl-sultanpur-najafgarh-wetlands",
+        "best_location_name": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt",
+        "worst_location_id": "dl-sultanpur-najafgarh-wetlands",
+        "worst_location_name": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt"
+      },
+      {
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South Delhi",
+        "clusters_count": 3,
+        "cities": [
+          "Hauz Khas / Saket",
+          "Mehrauli",
+          "Tughlakabad / Surajkund Road"
+        ],
+        "avg_dci": 35.9,
+        "min_dci": 20.7,
+        "max_dci": 60.0,
+        "best_location_id": "dl-asola-bhardwaj-lake",
+        "best_location_name": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel",
+        "worst_location_id": "dl-qutub-hauz-khas",
+        "worst_location_name": "Qutub Minar, Hauz Khas Village Fort & Select Citywalk Belt"
+      },
+      {
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "New Delhi",
+        "clusters_count": 2,
+        "cities": [
+          "Connaught Place",
+          "Lodhi Colony"
+        ],
+        "avg_dci": 52.1,
+        "min_dci": 31.5,
+        "max_dci": 72.8,
+        "best_location_id": "dl-lodhi-art-safdarjung",
+        "best_location_name": "Lodhi Art District Murals, Safdarjung Tomb & Amrita Sher-Gil Lane",
+        "worst_location_id": "dl-india-gate-cp",
+        "worst_location_name": "Connaught Place (CP), Kartavya Path & India Gate Circle"
+      },
+      {
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South East Delhi",
+        "clusters_count": 1,
+        "cities": [
+          "Nizamuddin"
+        ],
+        "avg_dci": 53.5,
+        "min_dci": 53.5,
+        "max_dci": 53.5,
+        "best_location_id": "dl-humayun-sunder-nursery",
+        "best_location_name": "Sunder Nursery Heritage Park & Humayun's Tomb Complex",
+        "worst_location_id": "dl-humayun-sunder-nursery",
+        "worst_location_name": "Sunder Nursery Heritage Park & Humayun's Tomb Complex"
+      },
+      {
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "Central Delhi",
+        "clusters_count": 1,
+        "cities": [
+          "Shahjahanabad"
+        ],
+        "avg_dci": 63.7,
+        "min_dci": 63.7,
+        "max_dci": 63.7,
+        "best_location_id": "dl-old-delhi-chandni-chowk",
+        "best_location_name": "Old Delhi (Red Fort, Chandni Chowk, Jama Masjid & Dariba)",
+        "worst_location_id": "dl-old-delhi-chandni-chowk",
+        "worst_location_name": "Old Delhi (Red Fort, Chandni Chowk, Jama Masjid & Dariba)"
+      }
+    ]
+  },
+  "states_registry_preview": [
+    {
+      "code": "TN",
+      "slug": "tamil_nadu",
+      "name": "Tamil Nadu",
+      "status": "active",
+      "districts_total": 38,
+      "districts_covered": 38,
+      "clusters_count": 55,
+      "epass_authority": "TN e-Pass Portal (Nilgiris & Kodaikanal High Court Monitored Vehicle Entry)",
+      "default_hub": "chennai",
+      "docs_live_file": "docs/data/tamil_nadu_live.json",
+      "center": {
+        "lat": 10.9,
+        "lon": 78.45,
+        "zoom": 7
+      }
+    },
+    {
+      "code": "JK",
+      "slug": "jammu_kashmir",
+      "name": "Jammu & Kashmir",
+      "status": "active",
+      "districts_total": 20,
+      "districts_covered": 11,
+      "clusters_count": 12,
+      "epass_authority": "Tangmarg 4x4 Snow-Chain Gate, Gulmarg Gondola E-Ticket & Katra RFID Yatra Card",
+      "default_hub": "srinagar",
+      "docs_live_file": "docs/data/jammu_kashmir_live.json",
+      "center": {
+        "lat": 33.55,
+        "lon": 75.05,
+        "zoom": 8
+      }
+    },
+    {
+      "code": "DL",
+      "slug": "delhi",
+      "name": "Delhi NCR",
+      "status": "active",
+      "districts_total": 11,
+      "districts_covered": 5,
+      "clusters_count": 8,
+      "epass_authority": "Delhi Traffic Police NYE Connaught Place & India Gate C-Hexagon Vehicle Cordon",
+      "default_hub": "delhi",
+      "docs_live_file": "docs/data/delhi_live.json",
+      "center": {
+        "lat": 28.57,
+        "lon": 77.21,
+        "zoom": 11
+      }
+    },
+    {
+      "code": "NE",
+      "slug": "northeast",
+      "name": "North Eastern States",
+      "status": "active",
+      "districts_total": 15,
+      "districts_covered": 15,
+      "clusters_count": 16,
+      "epass_authority": "Arunachal/Nagaland/Mizoram/Manipur Online e-ILP & Sikkim Nathu-La/Lachung RAP Permits",
+      "default_hub": "guwahati",
+      "docs_live_file": "docs/data/northeast_live.json",
+      "center": {
+        "lat": 26.15,
+        "lon": 92.1,
+        "zoom": 6
+      }
+    },
+    {
+      "code": "AN",
+      "slug": "andaman",
+      "name": "Andaman & Nicobar",
+      "status": "active",
+      "districts_total": 3,
+      "districts_covered": 3,
+      "clusters_count": 9,
+      "epass_authority": "STARS DSS Inter-Island Ferry Quotas, Jirkatang ATR Convoy & Marine Park Permits",
+      "default_hub": "portblair",
+      "docs_live_file": "docs/data/andaman_live.json",
+      "center": {
+        "lat": 11.85,
+        "lon": 92.8,
+        "zoom": 7
+      }
+    },
+    {
+      "code": "GA",
+      "slug": "goa",
+      "name": "Goa",
+      "status": "active",
+      "districts_total": 2,
+      "districts_covered": 2,
+      "clusters_count": 7,
+      "epass_authority": "North Goa NYE Coastal Traffic Cordon & Olive Ridley Silent Zone Rules",
+      "default_hub": "mumbai",
+      "docs_live_file": "docs/data/goa_live.json",
+      "center": {
+        "lat": 15.32,
+        "lon": 73.95,
+        "zoom": 10
+      }
+    },
+    {
+      "code": "KL",
+      "slug": "kerala",
+      "name": "Kerala",
+      "status": "active",
+      "districts_total": 14,
+      "districts_covered": 10,
+      "clusters_count": 13,
+      "epass_authority": "KFDC Eco-Quotas (Gavi/Eravikulam) & Cochin Carnival Traffic Ring",
+      "default_hub": "kochi",
+      "docs_live_file": "docs/data/kerala_live.json",
+      "center": {
+        "lat": 10.35,
+        "lon": 76.5,
+        "zoom": 7
+      }
+    },
+    {
+      "code": "KA",
+      "slug": "karnataka",
+      "name": "Karnataka",
+      "status": "active",
+      "districts_total": 31,
+      "districts_covered": 10,
+      "clusters_count": 12,
+      "epass_authority": "Kaimara Mullayanagiri Vehicle Cap & Bandipur NH766 Night Ban",
+      "default_hub": "bengaluru",
+      "docs_live_file": "docs/data/karnataka_live.json",
+      "center": {
+        "lat": 14.52,
+        "lon": 75.72,
+        "zoom": 7
+      }
+    },
+    {
+      "code": "HP",
+      "slug": "himachal_pradesh",
+      "name": "Himachal Pradesh",
+      "status": "active",
+      "districts_total": 12,
+      "districts_covered": 6,
+      "clusters_count": 9,
+      "epass_authority": "Atal Tunnel / Solang Snow Police Gate & Shimla Winter Carnival Ring",
+      "default_hub": "delhi",
+      "docs_live_file": "docs/data/himachal_live.json",
+      "center": {
+        "lat": 31.75,
+        "lon": 77.05,
+        "zoom": 8
+      }
+    }
+  ],
+  "destinations": [
+    {
+      "id": "dl-sultanpur-najafgarh-wetlands",
+      "state_code": "DL",
+      "state_name": "Delhi NCR",
+      "name": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt",
+      "district": "South West Delhi",
+      "city_town": "Najafgarh / Wazirabad",
+      "micro_locations": [
+        "Najafgarh Sahibi Wetland",
+        "Yamuna Biodiversity Park",
+        "Okhla Bird Sanctuary"
+      ],
+      "region": "Delhi Wetland Ring",
+      "coordinates": {
+        "lat": 28.5112,
+        "lon": 76.9355
+      },
+      "category": "Backwaters & Wetland",
+      "elevation_m": 214,
+      "baseline_metrics": {
+        "crowd_pressure": 19,
+        "hotel_surge": 22,
+        "highway_gridlock": 24,
+        "transit_squeeze": 20,
+        "epass_friction": 10,
+        "weather_disruption": 24
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3200,
+        "dec_peak_adr_inr": 3900,
+        "surge_multiplier": 1.22,
+        "est_occupancy_pct": 46,
+        "availability_status": "Good Room Availability",
+        "source": "calibrated_december_tariff_baseline"
+      },
+      "transit_baseline": {
+        "nearest_rail": "Dwarka Sector 21 Metro (16 km)",
+        "nearest_airport": "Delhi IGI (21 km)",
+        "rail_waitlist_pressure": 20,
+        "omnibus_fare_multiplier": 1.29
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Sanctuary Morning Entry"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 2187,
+          "normal_drive_hrs": 47.5,
+          "dec_drive_hrs": 52.7,
+          "delay_mins": 311
+        },
+        "bengaluru": {
+          "distance_km": 2162,
+          "normal_drive_hrs": 45.0,
+          "dec_drive_hrs": 50.0,
+          "delay_mins": 295
+        },
+        "coimbatore": {
+          "distance_km": 2432,
+          "normal_drive_hrs": 55.3,
+          "dec_drive_hrs": 61.3,
+          "delay_mins": 362
+        },
+        "madurai": {
+          "distance_km": 2588,
+          "normal_drive_hrs": 55.1,
+          "dec_drive_hrs": 61.1,
+          "delay_mins": 360
+        },
+        "trichy": {
+          "distance_km": 2474,
+          "normal_drive_hrs": 51.5,
+          "dec_drive_hrs": 57.2,
+          "delay_mins": 337
+        },
+        "kochi": {
+          "distance_km": 2584,
+          "normal_drive_hrs": 61.5,
+          "dec_drive_hrs": 68.2,
+          "delay_mins": 403
+        },
+        "mumbai": {
+          "distance_km": 1409,
+          "normal_drive_hrs": 28.8,
+          "dec_drive_hrs": 31.9,
+          "delay_mins": 188
+        },
+        "delhi": {
+          "distance_km": 36,
+          "normal_drive_hrs": 0.7,
+          "dec_drive_hrs": 0.8,
+          "delay_mins": 5
+        },
+        "srinagar": {
+          "distance_km": 815,
+          "normal_drive_hrs": 21.4,
+          "dec_drive_hrs": 23.8,
+          "delay_mins": 140
+        },
+        "guwahati": {
+          "distance_km": 1856,
+          "normal_drive_hrs": 46.4,
+          "dec_drive_hrs": 51.5,
+          "delay_mins": 304
+        },
+        "kolkata": {
+          "distance_km": 1653,
+          "normal_drive_hrs": 35.9,
+          "dec_drive_hrs": 39.9,
+          "delay_mins": 235
+        },
+        "portblair": {
+          "distance_km": 3117,
+          "normal_drive_hrs": 86.6,
+          "dec_drive_hrs": 96.0,
+          "delay_mins": 567
+        }
+      },
+      "is_quiet_swap_for": [
+        "dl-india-gate-cp"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Bar-Headed Geese & Flamingos",
+        "Photographers",
+        "Peaceful Walks"
+      ],
+      "highlights": [
+        "Peak Dec Migratory Arrival"
+      ],
+      "summary": "Thousands of Central Asian migratory geese, pochards, and flamingos winter across Delhi's western wetlands in late December.",
+      "insider_tip": "Carry binoculars for 8:00 AM–11:00 AM sun; avoid pre-7 AM dense winter fog drives.",
+      "traffic_live": {
+        "source": "calibrated_december_corridor_model",
+        "live": false,
+        "highway_gridlock_score": 24.0,
+        "primary_origin_hub": "Delhi NCR",
+        "peak_delay_mins": 5,
+        "bottleneck_summary": "Free-flowing approach (5 min variance via NH44 North Corridor / Delhi Ring & Airport Hub)"
+      },
+      "transit_live": {
+        "source": "calibrated_irctc_omnibus_model",
+        "live": false,
+        "transit_squeeze_score": 20.0,
+        "nearest_rail": "Dwarka Sector 21 Metro (16 km)",
+        "nearest_airport": "Delhi IGI (21 km)",
+        "rail_status_summary": "Good Seat Availability / Easy SETC & Local Rail",
+        "omnibus_fare_multiplier": 1.29
+      },
+      "weather_live": {
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 22.5,
+        "temp_max_c": 29.5,
+        "rain_mm_3d_avg": 4.2,
+        "precip_prob_max_pct": 50,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Low",
+        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
+        "weather_disruption_score": 24.0
+      },
+      "live_advisory": "",
+      "dci": {
+        "dci_score": 20.3,
+        "tier_id": "serene",
+        "tier_label": "Serene Escape",
+        "tier_short_label": "Lowest Chaos",
+        "tier_color": "#10b981",
+        "recommendation": "Best to Visit Now — Easy stays, open roads, zero gridlock.",
+        "components": {
+          "crowd_pressure": 19.0,
+          "hotel_surge": 22.0,
+          "highway_gridlock": 24.0,
+          "transit_squeeze": 20.0,
+          "epass_friction": 10.0,
+          "weather_disruption": 24.0
+        },
+        "weighted_contributions": {
+          "crowd_pressure": 4.75,
+          "hotel_surge": 4.84,
+          "highway_gridlock": 4.8,
+          "transit_squeeze": 3.0,
+          "epass_friction": 1.0,
+          "weather_disruption": 1.92
+        },
+        "normalized_weights": {
+          "crowd_pressure": 0.25,
+          "hotel_surge": 0.22,
+          "highway_gridlock": 0.2,
+          "transit_squeeze": 0.15,
+          "epass_friction": 0.1,
+          "weather_disruption": 0.08
+        },
+        "dominant_chaos_driver": "hotel_surge",
+        "calmest_factor": "epass_friction"
+      },
+      "rank": 1,
+      "state_rank": 1,
+      "quiet_swaps_resolved": []
+    },
+    {
+      "id": "dl-asola-bhardwaj-lake",
+      "state_code": "DL",
+      "state_name": "Delhi NCR",
+      "name": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel",
+      "district": "South Delhi",
+      "city_town": "Tughlakabad / Surajkund Road",
+      "micro_locations": [
+        "Neeli Jheel Hidden Quarry Lake",
+        "Bhardwaj Lake Trail",
+        "Bombay Natural History Eco-Centre"
+      ],
+      "region": "Southern Aravalli Ridge",
+      "coordinates": {
+        "lat": 28.4875,
+        "lon": 77.2747
+      },
+      "category": "Wildlife & Forest",
+      "elevation_m": 255,
+      "baseline_metrics": {
+        "crowd_pressure": 20,
+        "hotel_surge": 24,
+        "highway_gridlock": 25,
+        "transit_squeeze": 18,
+        "epass_friction": 10,
+        "weather_disruption": 22
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3800,
+        "dec_peak_adr_inr": 4600,
+        "surge_multiplier": 1.21,
+        "est_occupancy_pct": 47,
+        "availability_status": "Good Room Availability",
+        "source": "calibrated_december_tariff_baseline"
+      },
+      "transit_baseline": {
+        "nearest_rail": "Tughlakabad Metro (4.5 km)",
+        "nearest_airport": "Delhi IGI (24 km)",
+        "rail_waitlist_pressure": 18,
+        "omnibus_fare_multiplier": 1.26
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Forest Gate Entry Ticket"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 2176,
+          "normal_drive_hrs": 47.3,
+          "dec_drive_hrs": 52.7,
+          "delay_mins": 323
+        },
+        "bengaluru": {
+          "distance_km": 2157,
+          "normal_drive_hrs": 44.9,
+          "dec_drive_hrs": 50.0,
+          "delay_mins": 306
+        },
+        "coimbatore": {
+          "distance_km": 2429,
+          "normal_drive_hrs": 55.2,
+          "dec_drive_hrs": 61.5,
+          "delay_mins": 376
+        },
+        "madurai": {
+          "distance_km": 2582,
+          "normal_drive_hrs": 54.9,
+          "dec_drive_hrs": 61.2,
+          "delay_mins": 375
+        },
+        "trichy": {
+          "distance_km": 2467,
+          "normal_drive_hrs": 51.4,
+          "dec_drive_hrs": 57.2,
+          "delay_mins": 350
+        },
+        "kochi": {
+          "distance_km": 2583,
+          "normal_drive_hrs": 61.5,
+          "dec_drive_hrs": 68.5,
+          "delay_mins": 419
+        },
+        "mumbai": {
+          "distance_km": 1422,
+          "normal_drive_hrs": 29.0,
+          "dec_drive_hrs": 32.3,
+          "delay_mins": 198
+        },
+        "delhi": {
+          "distance_km": 19,
+          "normal_drive_hrs": 0.4,
+          "dec_drive_hrs": 0.4,
+          "delay_mins": 5
+        },
+        "srinagar": {
+          "distance_km": 832,
+          "normal_drive_hrs": 21.9,
+          "dec_drive_hrs": 24.4,
+          "delay_mins": 149
+        },
+        "guwahati": {
+          "distance_km": 1814,
+          "normal_drive_hrs": 45.4,
+          "dec_drive_hrs": 50.5,
+          "delay_mins": 309
+        },
+        "kolkata": {
+          "distance_km": 1614,
+          "normal_drive_hrs": 35.1,
+          "dec_drive_hrs": 39.1,
+          "delay_mins": 239
+        },
+        "portblair": {
+          "distance_km": 3085,
+          "normal_drive_hrs": 85.7,
+          "dec_drive_hrs": 95.4,
+          "delay_mins": 584
+        }
+      },
+      "is_quiet_swap_for": [
+        "dl-india-gate-cp",
+        "dl-qutub-hauz-khas"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Hidden Blue Lake in Delhi",
+        "Winter Raptor Birding",
+        "Zero Crowd"
+      ],
+      "highlights": [
+        "Crisp Winter Forest Hike"
+      ],
+      "summary": "Turquoise spring-fed lakes hidden inside 32 sq km of thorny Aravalli scrub forest—almost unbelievable silence inside Delhi.",
+      "insider_tip": "Enter from Tughlakabad Shooting Range gate at 7:30 AM once early morning winter haze lifts.",
+      "traffic_live": {
+        "source": "calibrated_december_corridor_model",
+        "live": false,
+        "highway_gridlock_score": 25.0,
+        "primary_origin_hub": "Delhi NCR",
+        "peak_delay_mins": 5,
+        "bottleneck_summary": "Free-flowing approach (5 min variance via NH44 North Corridor / Delhi Ring & Airport Hub)"
+      },
+      "transit_live": {
+        "source": "calibrated_irctc_omnibus_model",
+        "live": false,
+        "transit_squeeze_score": 18.0,
+        "nearest_rail": "Tughlakabad Metro (4.5 km)",
+        "nearest_airport": "Delhi IGI (24 km)",
+        "rail_status_summary": "Good Seat Availability / Easy SETC & Local Rail",
+        "omnibus_fare_multiplier": 1.26
+      },
+      "weather_live": {
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 3.5,
+        "precip_prob_max_pct": 46,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Low",
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 22.0
+      },
+      "live_advisory": "",
+      "dci": {
+        "dci_score": 20.7,
+        "tier_id": "serene",
+        "tier_label": "Serene Escape",
+        "tier_short_label": "Lowest Chaos",
+        "tier_color": "#10b981",
+        "recommendation": "Best to Visit Now — Easy stays, open roads, zero gridlock.",
+        "components": {
+          "crowd_pressure": 20.0,
+          "hotel_surge": 24.0,
+          "highway_gridlock": 25.0,
+          "transit_squeeze": 18.0,
+          "epass_friction": 10.0,
+          "weather_disruption": 22.0
+        },
+        "weighted_contributions": {
+          "crowd_pressure": 5.0,
+          "hotel_surge": 5.28,
+          "highway_gridlock": 5.0,
+          "transit_squeeze": 2.7,
+          "epass_friction": 1.0,
+          "weather_disruption": 1.76
+        },
+        "normalized_weights": {
+          "crowd_pressure": 0.25,
+          "hotel_surge": 0.22,
+          "highway_gridlock": 0.2,
+          "transit_squeeze": 0.15,
+          "epass_friction": 0.1,
+          "weather_disruption": 0.08
+        },
+        "dominant_chaos_driver": "hotel_surge",
+        "calmest_factor": "epass_friction"
+      },
+      "rank": 2,
+      "state_rank": 2,
+      "quiet_swaps_resolved": []
+    },
+    {
+      "id": "dl-mehrauli-sanjay-van",
+      "state_code": "DL",
+      "state_name": "Delhi NCR",
+      "name": "Mehrauli Archaeological Park, Jamali Kamali & Sanjay Van",
+      "district": "South Delhi",
+      "city_town": "Mehrauli",
+      "micro_locations": [
+        "Rajon Ki Baoli Stepwell",
+        "Jamali Kamali Tomb",
+        "Balban's Tomb",
+        "Sanjay Van Watchtower"
+      ],
+      "region": "Qutub Heritage Forest",
+      "coordinates": {
+        "lat": 28.5204,
+        "lon": 77.1875
+      },
+      "category": "Heritage & Temple",
+      "elevation_m": 245,
+      "baseline_metrics": {
+        "crowd_pressure": 31,
+        "hotel_surge": 34,
+        "highway_gridlock": 35,
+        "transit_squeeze": 20,
+        "epass_friction": 0,
+        "weather_disruption": 21
+      },
+      "stay_economics": {
+        "normal_adr_inr": 4200,
+        "dec_peak_adr_inr": 5400,
+        "surge_multiplier": 1.29,
+        "est_occupancy_pct": 54,
+        "availability_status": "Good Room Availability",
+        "source": "calibrated_december_tariff_baseline"
+      },
+      "transit_baseline": {
+        "nearest_rail": "Qutab Minar Metro (1.2 km)",
+        "nearest_airport": "Delhi IGI (14 km)",
+        "rail_waitlist_pressure": 20,
+        "omnibus_fare_multiplier": 1.29
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass (Direct Yellow Line Metro)"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 2182,
+          "normal_drive_hrs": 47.4,
+          "dec_drive_hrs": 55.0,
+          "delay_mins": 453
+        },
+        "bengaluru": {
+          "distance_km": 2162,
+          "normal_drive_hrs": 45.0,
+          "dec_drive_hrs": 52.2,
+          "delay_mins": 430
+        },
+        "coimbatore": {
+          "distance_km": 2433,
+          "normal_drive_hrs": 55.3,
+          "dec_drive_hrs": 64.1,
+          "delay_mins": 528
+        },
+        "madurai": {
+          "distance_km": 2587,
+          "normal_drive_hrs": 55.0,
+          "dec_drive_hrs": 63.8,
+          "delay_mins": 525
+        },
+        "trichy": {
+          "distance_km": 2472,
+          "normal_drive_hrs": 51.5,
+          "dec_drive_hrs": 59.7,
+          "delay_mins": 492
+        },
+        "kochi": {
+          "distance_km": 2587,
+          "normal_drive_hrs": 61.6,
+          "dec_drive_hrs": 71.4,
+          "delay_mins": 588
+        },
+        "mumbai": {
+          "distance_km": 1422,
+          "normal_drive_hrs": 29.0,
+          "dec_drive_hrs": 33.6,
+          "delay_mins": 277
+        },
+        "delhi": {
+          "distance_km": 13,
+          "normal_drive_hrs": 0.3,
+          "dec_drive_hrs": 0.3,
+          "delay_mins": 5
+        },
+        "srinagar": {
+          "distance_km": 824,
+          "normal_drive_hrs": 21.7,
+          "dec_drive_hrs": 25.1,
+          "delay_mins": 207
+        },
+        "guwahati": {
+          "distance_km": 1825,
+          "normal_drive_hrs": 45.6,
+          "dec_drive_hrs": 52.9,
+          "delay_mins": 436
+        },
+        "kolkata": {
+          "distance_km": 1626,
+          "normal_drive_hrs": 35.3,
+          "dec_drive_hrs": 41.0,
+          "delay_mins": 337
+        },
+        "portblair": {
+          "distance_km": 3096,
+          "normal_drive_hrs": 86.0,
+          "dec_drive_hrs": 99.7,
+          "delay_mins": 821
+        }
+      },
+      "is_quiet_swap_for": [
+        "dl-qutub-hauz-khas",
+        "dl-humayun-sunder-nursery"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "70+ Monument Forest Park",
+        "Zero Ticket Queue",
+        "Stepwells"
+      ],
+      "highlights": [
+        "Right Next to Crowded Qutub Minar Yet Empty!"
+      ],
+      "summary": "Sprawling 200-acre forested heritage park sharing a wall with Qutub Minar—while 40,000 queue at Qutub, Rajon Ki Baoli stays serene.",
+      "insider_tip": "Ride Yellow Line Metro to Qutab Minar and walk straight into Mehrauli Archaeological Park's restored stepwells.",
+      "traffic_live": {
+        "source": "calibrated_december_corridor_model",
+        "live": false,
+        "highway_gridlock_score": 35.0,
+        "primary_origin_hub": "Delhi NCR",
+        "peak_delay_mins": 5,
+        "bottleneck_summary": "Free-flowing approach (5 min variance via NH44 North Corridor / Delhi Ring & Airport Hub)"
+      },
+      "transit_live": {
+        "source": "calibrated_irctc_omnibus_model",
+        "live": false,
+        "transit_squeeze_score": 20.0,
+        "nearest_rail": "Qutab Minar Metro (1.2 km)",
+        "nearest_airport": "Delhi IGI (14 km)",
+        "rail_status_summary": "Good Seat Availability / Easy SETC & Local Rail",
+        "omnibus_fare_multiplier": 1.29
+      },
+      "weather_live": {
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 3.1,
+        "precip_prob_max_pct": 44,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Low",
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 21.0
+      },
+      "live_advisory": "",
+      "dci": {
+        "dci_score": 26.9,
+        "tier_id": "serene",
+        "tier_label": "Serene Escape",
+        "tier_short_label": "Lowest Chaos",
+        "tier_color": "#10b981",
+        "recommendation": "Best to Visit Now — Easy stays, open roads, zero gridlock.",
+        "components": {
+          "crowd_pressure": 31.0,
+          "hotel_surge": 34.0,
+          "highway_gridlock": 35.0,
+          "transit_squeeze": 20.0,
+          "epass_friction": 0.0,
+          "weather_disruption": 21.0
+        },
+        "weighted_contributions": {
+          "crowd_pressure": 7.75,
+          "hotel_surge": 7.48,
+          "highway_gridlock": 7.0,
+          "transit_squeeze": 3.0,
+          "epass_friction": 0.0,
+          "weather_disruption": 1.68
+        },
+        "normalized_weights": {
+          "crowd_pressure": 0.25,
+          "hotel_surge": 0.22,
+          "highway_gridlock": 0.2,
+          "transit_squeeze": 0.15,
+          "epass_friction": 0.1,
+          "weather_disruption": 0.08
+        },
+        "dominant_chaos_driver": "crowd_pressure",
+        "calmest_factor": "epass_friction"
+      },
+      "rank": 3,
+      "state_rank": 3,
+      "quiet_swaps_resolved": []
+    },
+    {
+      "id": "dl-lodhi-art-safdarjung",
+      "state_code": "DL",
+      "state_name": "Delhi NCR",
+      "name": "Lodhi Art District Murals, Safdarjung Tomb & Amrita Sher-Gil Lane",
+      "district": "New Delhi",
+      "city_town": "Lodhi Colony",
+      "micro_locations": [
+        "Lodhi Open-Air Street Art District",
+        "Safdarjung Marble Mausoleum",
+        "Bara Gumbad Lodhi Garden"
+      ],
+      "region": "Lutyens Garden Belt",
+      "coordinates": {
+        "lat": 28.5893,
+        "lon": 77.2219
+      },
+      "category": "Heritage & Temple",
+      "elevation_m": 218,
+      "baseline_metrics": {
+        "crowd_pressure": 38,
+        "hotel_surge": 42,
+        "highway_gridlock": 39,
+        "transit_squeeze": 22,
+        "epass_friction": 0,
+        "weather_disruption": 21
+      },
+      "stay_economics": {
+        "normal_adr_inr": 5200,
+        "dec_peak_adr_inr": 7400,
+        "surge_multiplier": 1.42,
+        "est_occupancy_pct": 60,
+        "availability_status": "Good Room Availability",
+        "source": "calibrated_december_tariff_baseline"
+      },
+      "transit_baseline": {
+        "nearest_rail": "Jor Bagh Metro (0.7 km)",
+        "nearest_airport": "Delhi IGI (15 km)",
+        "rail_waitlist_pressure": 22,
+        "omnibus_fare_multiplier": 1.32
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass (Jor Bagh / JLN Metro)"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 2191,
+          "normal_drive_hrs": 47.6,
+          "dec_drive_hrs": 56.1,
+          "delay_mins": 507
+        },
+        "bengaluru": {
+          "distance_km": 2171,
+          "normal_drive_hrs": 45.2,
+          "dec_drive_hrs": 53.2,
+          "delay_mins": 481
+        },
+        "coimbatore": {
+          "distance_km": 2443,
+          "normal_drive_hrs": 55.5,
+          "dec_drive_hrs": 65.4,
+          "delay_mins": 591
+        },
+        "madurai": {
+          "distance_km": 2597,
+          "normal_drive_hrs": 55.3,
+          "dec_drive_hrs": 65.1,
+          "delay_mins": 588
+        },
+        "trichy": {
+          "distance_km": 2481,
+          "normal_drive_hrs": 51.7,
+          "dec_drive_hrs": 60.9,
+          "delay_mins": 550
+        },
+        "kochi": {
+          "distance_km": 2596,
+          "normal_drive_hrs": 61.8,
+          "dec_drive_hrs": 72.8,
+          "delay_mins": 657
+        },
+        "mumbai": {
+          "distance_km": 1433,
+          "normal_drive_hrs": 29.2,
+          "dec_drive_hrs": 34.4,
+          "delay_mins": 311
+        },
+        "delhi": {
+          "distance_km": 6,
+          "normal_drive_hrs": 0.1,
+          "dec_drive_hrs": 0.1,
+          "delay_mins": 5
+        },
+        "srinagar": {
+          "distance_km": 816,
+          "normal_drive_hrs": 21.5,
+          "dec_drive_hrs": 25.3,
+          "delay_mins": 228
+        },
+        "guwahati": {
+          "distance_km": 1822,
+          "normal_drive_hrs": 45.5,
+          "dec_drive_hrs": 53.6,
+          "delay_mins": 484
+        },
+        "kolkata": {
+          "distance_km": 1627,
+          "normal_drive_hrs": 35.4,
+          "dec_drive_hrs": 41.6,
+          "delay_mins": 376
+        },
+        "portblair": {
+          "distance_km": 3100,
+          "normal_drive_hrs": 86.1,
+          "dec_drive_hrs": 101.4,
+          "delay_mins": 916
+        }
+      },
+      "is_quiet_swap_for": [
+        "dl-india-gate-cp",
+        "dl-humayun-sunder-nursery"
+      ],
+      "recommended_quiet_swaps": [
+        "dl-mehrauli-sanjay-van"
+      ],
+      "best_for": [
+        "Open-Air Mural Walk",
+        "Winter Picnic Lawns",
+        "Metro Friendly"
+      ],
+      "highlights": [
+        "Wide Tree-Lined Avenues"
+      ],
+      "summary": "50+ giant building-facade murals across India's first open-air public art district paired with Safdarjung Tomb's peaceful charbagh.",
+      "insider_tip": "Walk Khanna Market to Lodhi Colony blocks 13–17 on foot; skip bringing a car near Khan Market.",
+      "traffic_live": {
+        "source": "calibrated_december_corridor_model",
+        "live": false,
+        "highway_gridlock_score": 39.0,
+        "primary_origin_hub": "Delhi NCR",
+        "peak_delay_mins": 5,
+        "bottleneck_summary": "Free-flowing approach (5 min variance via NH44 North Corridor / Delhi Ring & Airport Hub)"
+      },
+      "transit_live": {
+        "source": "calibrated_irctc_omnibus_model",
+        "live": false,
+        "transit_squeeze_score": 22.0,
+        "nearest_rail": "Jor Bagh Metro (0.7 km)",
+        "nearest_airport": "Delhi IGI (15 km)",
+        "rail_status_summary": "Good Seat Availability / Easy SETC & Local Rail",
+        "omnibus_fare_multiplier": 1.32
+      },
+      "weather_live": {
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 3.1,
+        "precip_prob_max_pct": 44,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Low",
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 21.0
+      },
+      "live_advisory": "",
+      "dci": {
+        "dci_score": 31.5,
+        "tier_id": "pleasant",
+        "tier_label": "Pleasant & Manageable",
+        "tier_short_label": "Low-Moderate Chaos",
+        "tier_color": "#0ea5e9",
+        "recommendation": "Good December Pick — Book hotels 48h ahead; start drives early.",
+        "components": {
+          "crowd_pressure": 38.0,
+          "hotel_surge": 42.0,
+          "highway_gridlock": 39.0,
+          "transit_squeeze": 22.0,
+          "epass_friction": 0.0,
+          "weather_disruption": 21.0
+        },
+        "weighted_contributions": {
+          "crowd_pressure": 9.5,
+          "hotel_surge": 9.24,
+          "highway_gridlock": 7.8,
+          "transit_squeeze": 3.3,
+          "epass_friction": 0.0,
+          "weather_disruption": 1.68
+        },
+        "normalized_weights": {
+          "crowd_pressure": 0.25,
+          "hotel_surge": 0.22,
+          "highway_gridlock": 0.2,
+          "transit_squeeze": 0.15,
+          "epass_friction": 0.1,
+          "weather_disruption": 0.08
+        },
+        "dominant_chaos_driver": "crowd_pressure",
+        "calmest_factor": "epass_friction"
+      },
+      "rank": 4,
+      "state_rank": 4,
+      "quiet_swaps_resolved": []
+    },
+    {
+      "id": "dl-humayun-sunder-nursery",
+      "state_code": "DL",
+      "state_name": "Delhi NCR",
+      "name": "Sunder Nursery Heritage Park & Humayun's Tomb Complex",
+      "district": "South East Delhi",
+      "city_town": "Nizamuddin",
+      "micro_locations": [
+        "Sunder Nursery Amphitheatre",
+        "Humayun's Tomb & Museum",
+        "Isa Khan Tomb",
+        "Nizamuddin Baoli"
+      ],
+      "region": "Yamuna Heritage Core",
+      "coordinates": {
+        "lat": 28.5933,
+        "lon": 77.2507
+      },
+      "category": "Heritage & Temple",
+      "elevation_m": 212,
+      "baseline_metrics": {
+        "crowd_pressure": 74,
+        "hotel_surge": 58,
+        "highway_gridlock": 76,
+        "transit_squeeze": 35,
+        "epass_friction": 0,
+        "weather_disruption": 22
+      },
+      "stay_economics": {
+        "normal_adr_inr": 5500,
+        "dec_peak_adr_inr": 9600,
+        "surge_multiplier": 1.75,
+        "est_occupancy_pct": 71,
+        "availability_status": "Good Room Availability",
+        "source": "calibrated_december_tariff_baseline"
+      },
+      "transit_baseline": {
+        "nearest_rail": "JLN Stadium / Hazrat Nizamuddin (1.5 km)",
+        "nearest_airport": "Delhi IGI (19 km)",
+        "rail_waitlist_pressure": 35,
+        "omnibus_fare_multiplier": 1.51
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Mathura Road Police U-Turn Diversions"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 2191,
+          "normal_drive_hrs": 47.6,
+          "dec_drive_hrs": 64.1,
+          "delay_mins": 987
+        },
+        "bengaluru": {
+          "distance_km": 2172,
+          "normal_drive_hrs": 45.2,
+          "dec_drive_hrs": 60.9,
+          "delay_mins": 938
+        },
+        "coimbatore": {
+          "distance_km": 2443,
+          "normal_drive_hrs": 55.5,
+          "dec_drive_hrs": 74.7,
+          "delay_mins": 1151
+        },
+        "madurai": {
+          "distance_km": 2597,
+          "normal_drive_hrs": 55.3,
+          "dec_drive_hrs": 74.3,
+          "delay_mins": 1145
+        },
+        "trichy": {
+          "distance_km": 2482,
+          "normal_drive_hrs": 51.7,
+          "dec_drive_hrs": 69.6,
+          "delay_mins": 1072
+        },
+        "kochi": {
+          "distance_km": 2597,
+          "normal_drive_hrs": 61.8,
+          "dec_drive_hrs": 83.2,
+          "delay_mins": 1282
+        },
+        "mumbai": {
+          "distance_km": 1435,
+          "normal_drive_hrs": 29.3,
+          "dec_drive_hrs": 39.4,
+          "delay_mins": 607
+        },
+        "delhi": {
+          "distance_km": 6,
+          "normal_drive_hrs": 0.1,
+          "dec_drive_hrs": 0.2,
+          "delay_mins": 5
+        },
+        "srinagar": {
+          "distance_km": 817,
+          "normal_drive_hrs": 21.5,
+          "dec_drive_hrs": 28.9,
+          "delay_mins": 446
+        },
+        "guwahati": {
+          "distance_km": 1819,
+          "normal_drive_hrs": 45.5,
+          "dec_drive_hrs": 61.2,
+          "delay_mins": 943
+        },
+        "kolkata": {
+          "distance_km": 1624,
+          "normal_drive_hrs": 35.3,
+          "dec_drive_hrs": 47.5,
+          "delay_mins": 732
+        },
+        "portblair": {
+          "distance_km": 3098,
+          "normal_drive_hrs": 86.1,
+          "dec_drive_hrs": 115.8,
+          "delay_mins": 1784
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "dl-lodhi-art-safdarjung",
+        "dl-mehrauli-sanjay-van"
+      ],
+      "best_for": [
+        "Delhi's #1 Winter Picnic Magnet",
+        "Mathura Road 60-Min Parking Queue"
+      ],
+      "highlights": [
+        "Weekend Artisan Market Rush"
+      ],
+      "summary": "Sunder Nursery's winter sunshine lawns and the new Humayun's Tomb subterranean museum attract massive holiday picnic traffic along Mathura Road.",
+      "insider_tip": "Never drive here Dec 25–31—take Violet Line Metro to JLN Stadium or swap to Lodhi Art District / Mehrauli Park.",
+      "traffic_live": {
+        "source": "calibrated_december_corridor_model",
+        "live": false,
+        "highway_gridlock_score": 76.0,
+        "primary_origin_hub": "Delhi NCR",
+        "peak_delay_mins": 5,
+        "bottleneck_summary": "Moderate holiday buildup (5 min extra via NH44 North Corridor / Delhi Ring & Airport Hub)"
+      },
+      "transit_live": {
+        "source": "calibrated_irctc_omnibus_model",
+        "live": false,
+        "transit_squeeze_score": 35.0,
+        "nearest_rail": "JLN Stadium / Hazrat Nizamuddin (1.5 km)",
+        "nearest_airport": "Delhi IGI (19 km)",
+        "rail_status_summary": "Moderate RAC / Few Sleeper & 3AC Seats",
+        "omnibus_fare_multiplier": 1.51
+      },
+      "weather_live": {
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 3.5,
+        "precip_prob_max_pct": 46,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Low",
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 22.0
+      },
+      "live_advisory": "",
+      "dci": {
+        "dci_score": 53.5,
+        "tier_id": "busy",
+        "tier_label": "Busy Holiday Zone",
+        "tier_short_label": "High Crowd Alert",
+        "tier_color": "#f59e0b",
+        "recommendation": "Plan Carefully — Expect 1.6x–2.1x hotel surge and peak temple/beach queues.",
+        "components": {
+          "crowd_pressure": 74.0,
+          "hotel_surge": 58.0,
+          "highway_gridlock": 76.0,
+          "transit_squeeze": 35.0,
+          "epass_friction": 0.0,
+          "weather_disruption": 22.0
+        },
+        "weighted_contributions": {
+          "crowd_pressure": 18.5,
+          "hotel_surge": 12.76,
+          "highway_gridlock": 15.2,
+          "transit_squeeze": 5.25,
+          "epass_friction": 0.0,
+          "weather_disruption": 1.76
+        },
+        "normalized_weights": {
+          "crowd_pressure": 0.25,
+          "hotel_surge": 0.22,
+          "highway_gridlock": 0.2,
+          "transit_squeeze": 0.15,
+          "epass_friction": 0.1,
+          "weather_disruption": 0.08
+        },
+        "dominant_chaos_driver": "crowd_pressure",
+        "calmest_factor": "epass_friction"
+      },
+      "rank": 5,
+      "state_rank": 5,
+      "quiet_swaps_resolved": [
+        {
+          "id": "dl-mehrauli-sanjay-van",
+          "name": "Mehrauli Archaeological Park, Jamali Kamali & Sanjay Van",
+          "district": "South Delhi",
+          "category": "Heritage & Temple",
+          "dci_score": 26.9,
+          "dci_saved": 26.6,
+          "tier_label": "Serene Escape",
+          "dec_peak_adr_inr": 5400,
+          "epass_required": false
+        },
+        {
+          "id": "dl-lodhi-art-safdarjung",
+          "name": "Lodhi Art District Murals, Safdarjung Tomb & Amrita Sher-Gil Lane",
+          "district": "New Delhi",
+          "category": "Heritage & Temple",
+          "dci_score": 31.5,
+          "dci_saved": 22.0,
+          "tier_label": "Pleasant & Manageable",
+          "dec_peak_adr_inr": 7400,
+          "epass_required": false
+        }
+      ]
+    },
+    {
+      "id": "dl-qutub-hauz-khas",
+      "state_code": "DL",
+      "state_name": "Delhi NCR",
+      "name": "Qutub Minar, Hauz Khas Village Fort & Select Citywalk Belt",
+      "district": "South Delhi",
+      "city_town": "Hauz Khas / Saket",
+      "micro_locations": [
+        "Qutub Minar Complex",
+        "Hauz Khas Deer Park & Reservoir",
+        "Saket Christmas Mall Strip"
+      ],
+      "region": "South Delhi Hub",
+      "coordinates": {
+        "lat": 28.5245,
+        "lon": 77.1855
+      },
+      "category": "Heritage & Temple",
+      "elevation_m": 240,
+      "baseline_metrics": {
+        "crowd_pressure": 81,
+        "hotel_surge": 68,
+        "highway_gridlock": 84,
+        "transit_squeeze": 42,
+        "epass_friction": 0,
+        "weather_disruption": 21
+      },
+      "stay_economics": {
+        "normal_adr_inr": 5400,
+        "dec_peak_adr_inr": 10800,
+        "surge_multiplier": 2.0,
+        "est_occupancy_pct": 78,
+        "availability_status": "Tight Availability",
+        "source": "calibrated_december_tariff_baseline"
+      },
+      "transit_baseline": {
+        "nearest_rail": "Qutab Minar / Hauz Khas Metro (1.5 km)",
+        "nearest_airport": "Delhi IGI (14 km)",
+        "rail_waitlist_pressure": 42,
+        "omnibus_fare_multiplier": 1.61
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Press Enclave & HKV NYE Barricades"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 2183,
+          "normal_drive_hrs": 47.5,
+          "dec_drive_hrs": 65.6,
+          "delay_mins": 1087
+        },
+        "bengaluru": {
+          "distance_km": 2162,
+          "normal_drive_hrs": 45.0,
+          "dec_drive_hrs": 62.2,
+          "delay_mins": 1032
+        },
+        "coimbatore": {
+          "distance_km": 2434,
+          "normal_drive_hrs": 55.3,
+          "dec_drive_hrs": 76.4,
+          "delay_mins": 1267
+        },
+        "madurai": {
+          "distance_km": 2588,
+          "normal_drive_hrs": 55.1,
+          "dec_drive_hrs": 76.1,
+          "delay_mins": 1261
+        },
+        "trichy": {
+          "distance_km": 2473,
+          "normal_drive_hrs": 51.5,
+          "dec_drive_hrs": 71.2,
+          "delay_mins": 1180
+        },
+        "kochi": {
+          "distance_km": 2587,
+          "normal_drive_hrs": 61.6,
+          "dec_drive_hrs": 85.1,
+          "delay_mins": 1411
+        },
+        "mumbai": {
+          "distance_km": 1423,
+          "normal_drive_hrs": 29.0,
+          "dec_drive_hrs": 40.1,
+          "delay_mins": 665
+        },
+        "delhi": {
+          "distance_km": 13,
+          "normal_drive_hrs": 0.3,
+          "dec_drive_hrs": 0.4,
+          "delay_mins": 6
+        },
+        "srinagar": {
+          "distance_km": 823,
+          "normal_drive_hrs": 21.7,
+          "dec_drive_hrs": 29.9,
+          "delay_mins": 496
+        },
+        "guwahati": {
+          "distance_km": 1826,
+          "normal_drive_hrs": 45.6,
+          "dec_drive_hrs": 63.1,
+          "delay_mins": 1046
+        },
+        "kolkata": {
+          "distance_km": 1626,
+          "normal_drive_hrs": 35.3,
+          "dec_drive_hrs": 48.8,
+          "delay_mins": 810
+        },
+        "portblair": {
+          "distance_km": 3097,
+          "normal_drive_hrs": 86.0,
+          "dec_drive_hrs": 118.9,
+          "delay_mins": 1971
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "dl-mehrauli-sanjay-van",
+        "dl-asola-bhardwaj-lake"
+      ],
+      "best_for": [
+        "45,000+ Daily Holiday Visitors",
+        "Press Enclave Road Gridlock"
+      ],
+      "highlights": [
+        "NYE Nightlife Cordon"
+      ],
+      "summary": "School vacations and Christmas mall/cafe crowds lock Aurobindo Marg and Press Enclave Road into crawling traffic from noon till 10 PM.",
+      "insider_tip": "Walk 300 meters east of Qutub ticket queues into tranquil Mehrauli Archaeological Park.",
+      "traffic_live": {
+        "source": "calibrated_december_corridor_model",
+        "live": false,
+        "highway_gridlock_score": 84.0,
+        "primary_origin_hub": "Delhi NCR",
+        "peak_delay_mins": 6,
+        "bottleneck_summary": "Severe ghat/toll tailbacks (6+ min peak delay via NH44 North Corridor / Delhi Ring & Airport Hub)"
+      },
+      "transit_live": {
+        "source": "calibrated_irctc_omnibus_model",
+        "live": false,
+        "transit_squeeze_score": 42.0,
+        "nearest_rail": "Qutab Minar / Hauz Khas Metro (1.5 km)",
+        "nearest_airport": "Delhi IGI (14 km)",
+        "rail_status_summary": "Moderate RAC / Few Sleeper & 3AC Seats",
+        "omnibus_fare_multiplier": 1.61
+      },
+      "weather_live": {
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 3.1,
+        "precip_prob_max_pct": 44,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Low",
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 21.0
+      },
+      "live_advisory": "",
+      "dci": {
+        "dci_score": 60.0,
+        "tier_id": "busy",
+        "tier_label": "Busy Holiday Zone",
+        "tier_short_label": "High Crowd Alert",
+        "tier_color": "#f59e0b",
+        "recommendation": "Plan Carefully — Expect 1.6x–2.1x hotel surge and peak temple/beach queues.",
+        "components": {
+          "crowd_pressure": 81.0,
+          "hotel_surge": 68.0,
+          "highway_gridlock": 84.0,
+          "transit_squeeze": 42.0,
+          "epass_friction": 0.0,
+          "weather_disruption": 21.0
+        },
+        "weighted_contributions": {
+          "crowd_pressure": 20.25,
+          "hotel_surge": 14.96,
+          "highway_gridlock": 16.8,
+          "transit_squeeze": 6.3,
+          "epass_friction": 0.0,
+          "weather_disruption": 1.68
+        },
+        "normalized_weights": {
+          "crowd_pressure": 0.25,
+          "hotel_surge": 0.22,
+          "highway_gridlock": 0.2,
+          "transit_squeeze": 0.15,
+          "epass_friction": 0.1,
+          "weather_disruption": 0.08
+        },
+        "dominant_chaos_driver": "crowd_pressure",
+        "calmest_factor": "epass_friction"
+      },
+      "rank": 6,
+      "state_rank": 6,
+      "quiet_swaps_resolved": [
+        {
+          "id": "dl-asola-bhardwaj-lake",
+          "name": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel",
+          "district": "South Delhi",
+          "category": "Wildlife & Forest",
+          "dci_score": 20.7,
+          "dci_saved": 39.3,
+          "tier_label": "Serene Escape",
+          "dec_peak_adr_inr": 4600,
+          "epass_required": false
+        },
+        {
+          "id": "dl-mehrauli-sanjay-van",
+          "name": "Mehrauli Archaeological Park, Jamali Kamali & Sanjay Van",
+          "district": "South Delhi",
+          "category": "Heritage & Temple",
+          "dci_score": 26.9,
+          "dci_saved": 33.1,
+          "tier_label": "Serene Escape",
+          "dec_peak_adr_inr": 5400,
+          "epass_required": false
+        }
+      ]
+    },
+    {
+      "id": "dl-old-delhi-chandni-chowk",
+      "state_code": "DL",
+      "state_name": "Delhi NCR",
+      "name": "Old Delhi (Red Fort, Chandni Chowk, Jama Masjid & Dariba)",
+      "district": "Central Delhi",
+      "city_town": "Shahjahanabad",
+      "micro_locations": [
+        "Red Fort (Lal Qila)",
+        "Chandni Chowk Pedestrian Boulevard",
+        "Jama Masjid",
+        "Khari Baoli Spice Market"
+      ],
+      "region": "Walled City",
+      "coordinates": {
+        "lat": 28.6562,
+        "lon": 77.241
+      },
+      "category": "Heritage & Temple",
+      "elevation_m": 219,
+      "baseline_metrics": {
+        "crowd_pressure": 87,
+        "hotel_surge": 64,
+        "highway_gridlock": 89,
+        "transit_squeeze": 55,
+        "epass_friction": 0,
+        "weather_disruption": 23
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3800,
+        "dec_peak_adr_inr": 7600,
+        "surge_multiplier": 2.0,
+        "est_occupancy_pct": 75,
+        "availability_status": "Tight Availability",
+        "source": "calibrated_december_tariff_baseline"
+      },
+      "transit_baseline": {
+        "nearest_rail": "Lal Quila / Chandni Chowk Metro (0.2 km)",
+        "nearest_airport": "Delhi IGI (22 km)",
+        "rail_waitlist_pressure": 55,
+        "omnibus_fare_multiplier": 1.8
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Chandni Chowk Non-Motorized Daytime Restriction"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 2200,
+          "normal_drive_hrs": 47.8,
+          "dec_drive_hrs": 67.2,
+          "delay_mins": 1161
+        },
+        "bengaluru": {
+          "distance_km": 2181,
+          "normal_drive_hrs": 45.4,
+          "dec_drive_hrs": 63.8,
+          "delay_mins": 1103
+        },
+        "coimbatore": {
+          "distance_km": 2452,
+          "normal_drive_hrs": 55.7,
+          "dec_drive_hrs": 78.3,
+          "delay_mins": 1353
+        },
+        "madurai": {
+          "distance_km": 2606,
+          "normal_drive_hrs": 55.4,
+          "dec_drive_hrs": 77.9,
+          "delay_mins": 1346
+        },
+        "trichy": {
+          "distance_km": 2491,
+          "normal_drive_hrs": 51.9,
+          "dec_drive_hrs": 72.9,
+          "delay_mins": 1260
+        },
+        "kochi": {
+          "distance_km": 2606,
+          "normal_drive_hrs": 62.0,
+          "dec_drive_hrs": 87.1,
+          "delay_mins": 1506
+        },
+        "mumbai": {
+          "distance_km": 1442,
+          "normal_drive_hrs": 29.4,
+          "dec_drive_hrs": 41.3,
+          "delay_mins": 714
+        },
+        "delhi": {
+          "distance_km": 7,
+          "normal_drive_hrs": 0.1,
+          "dec_drive_hrs": 0.2,
+          "delay_mins": 5
+        },
+        "srinagar": {
+          "distance_km": 808,
+          "normal_drive_hrs": 21.3,
+          "dec_drive_hrs": 29.9,
+          "delay_mins": 516
+        },
+        "guwahati": {
+          "distance_km": 1821,
+          "normal_drive_hrs": 45.5,
+          "dec_drive_hrs": 63.9,
+          "delay_mins": 1105
+        },
+        "kolkata": {
+          "distance_km": 1629,
+          "normal_drive_hrs": 35.4,
+          "dec_drive_hrs": 49.7,
+          "delay_mins": 860
+        },
+        "portblair": {
+          "distance_km": 3105,
+          "normal_drive_hrs": 86.2,
+          "dec_drive_hrs": 121.1,
+          "delay_mins": 2094
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "dl-lodhi-art-safdarjung",
+        "dl-mehrauli-sanjay-van"
+      ],
+      "best_for": [
+        "Shoulder-to-Shoulder Winter Food & Wedding Shopping",
+        "Netaji Subhash Marg Jam"
+      ],
+      "highlights": [
+        "Metro Essential"
+      ],
+      "summary": "Winter wedding shopping + tourist food walks create dense wall-to-wall pedestrian and rickshaw congestion across Shahjahanabad.",
+      "insider_tip": "Visit strictly 7:30 AM–9:30 AM via Violet/Yellow Metro before market shutters open fully.",
+      "traffic_live": {
+        "source": "calibrated_december_corridor_model",
+        "live": false,
+        "highway_gridlock_score": 89.0,
+        "primary_origin_hub": "Delhi NCR",
+        "peak_delay_mins": 5,
+        "bottleneck_summary": "Severe ghat/toll tailbacks (5+ min peak delay via NH44 North Corridor / Delhi Ring & Airport Hub)"
+      },
+      "transit_live": {
+        "source": "calibrated_irctc_omnibus_model",
+        "live": false,
+        "transit_squeeze_score": 55.0,
+        "nearest_rail": "Lal Quila / Chandni Chowk Metro (0.2 km)",
+        "nearest_airport": "Delhi IGI (22 km)",
+        "rail_status_summary": "Moderate RAC / Few Sleeper & 3AC Seats",
+        "omnibus_fare_multiplier": 1.8
+      },
+      "weather_live": {
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 3.8,
+        "precip_prob_max_pct": 48,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Low",
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 23.0
+      },
+      "live_advisory": "",
+      "dci": {
+        "dci_score": 63.7,
+        "tier_id": "busy",
+        "tier_label": "Busy Holiday Zone",
+        "tier_short_label": "High Crowd Alert",
+        "tier_color": "#f59e0b",
+        "recommendation": "Plan Carefully — Expect 1.6x–2.1x hotel surge and peak temple/beach queues.",
+        "components": {
+          "crowd_pressure": 87.0,
+          "hotel_surge": 64.0,
+          "highway_gridlock": 89.0,
+          "transit_squeeze": 55.0,
+          "epass_friction": 0.0,
+          "weather_disruption": 23.0
+        },
+        "weighted_contributions": {
+          "crowd_pressure": 21.75,
+          "hotel_surge": 14.08,
+          "highway_gridlock": 17.8,
+          "transit_squeeze": 8.25,
+          "epass_friction": 0.0,
+          "weather_disruption": 1.84
+        },
+        "normalized_weights": {
+          "crowd_pressure": 0.25,
+          "hotel_surge": 0.22,
+          "highway_gridlock": 0.2,
+          "transit_squeeze": 0.15,
+          "epass_friction": 0.1,
+          "weather_disruption": 0.08
+        },
+        "dominant_chaos_driver": "crowd_pressure",
+        "calmest_factor": "epass_friction"
+      },
+      "rank": 7,
+      "state_rank": 7,
+      "quiet_swaps_resolved": [
+        {
+          "id": "dl-mehrauli-sanjay-van",
+          "name": "Mehrauli Archaeological Park, Jamali Kamali & Sanjay Van",
+          "district": "South Delhi",
+          "category": "Heritage & Temple",
+          "dci_score": 26.9,
+          "dci_saved": 36.8,
+          "tier_label": "Serene Escape",
+          "dec_peak_adr_inr": 5400,
+          "epass_required": false
+        },
+        {
+          "id": "dl-lodhi-art-safdarjung",
+          "name": "Lodhi Art District Murals, Safdarjung Tomb & Amrita Sher-Gil Lane",
+          "district": "New Delhi",
+          "category": "Heritage & Temple",
+          "dci_score": 31.5,
+          "dci_saved": 32.2,
+          "tier_label": "Pleasant & Manageable",
+          "dec_peak_adr_inr": 7400,
+          "epass_required": false
+        }
+      ]
+    },
+    {
+      "id": "dl-india-gate-cp",
+      "state_code": "DL",
+      "state_name": "Delhi NCR",
+      "name": "Connaught Place (CP), Kartavya Path & India Gate Circle",
+      "district": "New Delhi",
+      "city_town": "Connaught Place",
+      "micro_locations": [
+        "India Gate C-Hexagon",
+        "Connaught Place Inner Circle",
+        "Agrasen Ki Baoli",
+        "Janpath"
+      ],
+      "region": "Central Vista Core",
+      "coordinates": {
+        "lat": 28.6129,
+        "lon": 77.2295
+      },
+      "category": "Heritage & Temple",
+      "elevation_m": 216,
+      "baseline_metrics": {
+        "crowd_pressure": 93,
+        "hotel_surge": 80,
+        "highway_gridlock": 94,
+        "transit_squeeze": 52,
+        "epass_friction": 35,
+        "weather_disruption": 23
+      },
+      "stay_economics": {
+        "normal_adr_inr": 6800,
+        "dec_peak_adr_inr": 16500,
+        "surge_multiplier": 2.43,
+        "est_occupancy_pct": 87,
+        "availability_status": "Tight Availability",
+        "source": "calibrated_december_tariff_baseline"
+      },
+      "transit_baseline": {
+        "nearest_rail": "Rajiv Chowk / Central Secretariat Metro (0.4 km)",
+        "nearest_airport": "Delhi IGI (16 km)",
+        "rail_waitlist_pressure": 52,
+        "omnibus_fare_multiplier": 1.75
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Dec 31 8PM Connaught Place Inner/Outer Circle Vehicle Ban & Metro Exit Closures"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 2194,
+          "normal_drive_hrs": 47.7,
+          "dec_drive_hrs": 68.1,
+          "delay_mins": 1223
+        },
+        "bengaluru": {
+          "distance_km": 2175,
+          "normal_drive_hrs": 45.3,
+          "dec_drive_hrs": 64.7,
+          "delay_mins": 1162
+        },
+        "coimbatore": {
+          "distance_km": 2446,
+          "normal_drive_hrs": 55.6,
+          "dec_drive_hrs": 79.3,
+          "delay_mins": 1425
+        },
+        "madurai": {
+          "distance_km": 2600,
+          "normal_drive_hrs": 55.3,
+          "dec_drive_hrs": 79.0,
+          "delay_mins": 1418
+        },
+        "trichy": {
+          "distance_km": 2485,
+          "normal_drive_hrs": 51.8,
+          "dec_drive_hrs": 73.9,
+          "delay_mins": 1327
+        },
+        "kochi": {
+          "distance_km": 2600,
+          "normal_drive_hrs": 61.9,
+          "dec_drive_hrs": 88.4,
+          "delay_mins": 1587
+        },
+        "mumbai": {
+          "distance_km": 1436,
+          "normal_drive_hrs": 29.3,
+          "dec_drive_hrs": 41.8,
+          "delay_mins": 751
+        },
+        "delhi": {
+          "distance_km": 6,
+          "normal_drive_hrs": 0.1,
+          "dec_drive_hrs": 0.2,
+          "delay_mins": 5
+        },
+        "srinagar": {
+          "distance_km": 813,
+          "normal_drive_hrs": 21.4,
+          "dec_drive_hrs": 30.5,
+          "delay_mins": 548
+        },
+        "guwahati": {
+          "distance_km": 1822,
+          "normal_drive_hrs": 45.5,
+          "dec_drive_hrs": 65.0,
+          "delay_mins": 1168
+        },
+        "kolkata": {
+          "distance_km": 1628,
+          "normal_drive_hrs": 35.4,
+          "dec_drive_hrs": 50.5,
+          "delay_mins": 907
+        },
+        "portblair": {
+          "distance_km": 3102,
+          "normal_drive_hrs": 86.2,
+          "dec_drive_hrs": 123.0,
+          "delay_mins": 2209
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "dl-lodhi-art-safdarjung",
+        "dl-asola-bhardwaj-lake",
+        "dl-sultanpur-najafgarh-wetlands"
+      ],
+      "best_for": [
+        "100,000+ Daily Kartavya Path Crowd",
+        "Strict Dec 31 CP Vehicle Seal"
+      ],
+      "highlights": [
+        "2.4x Central Hotel Surge"
+      ],
+      "summary": "C-Hexagon and Connaught Place experience extreme evening gridlock Dec 25–31, culminating in Delhi Traffic Police sealing CP to private cars on Dec 31 evening.",
+      "insider_tip": "Swap to peaceful Lodhi Art District & Safdarjung Tomb or morning Aravalli trails at Asola.",
+      "traffic_live": {
+        "source": "calibrated_december_corridor_model",
+        "live": false,
+        "highway_gridlock_score": 94.0,
+        "primary_origin_hub": "Delhi NCR",
+        "peak_delay_mins": 5,
+        "bottleneck_summary": "Severe ghat/toll tailbacks (5+ min peak delay via NH44 North Corridor / Delhi Ring & Airport Hub)"
+      },
+      "transit_live": {
+        "source": "calibrated_irctc_omnibus_model",
+        "live": false,
+        "transit_squeeze_score": 52.0,
+        "nearest_rail": "Rajiv Chowk / Central Secretariat Metro (0.4 km)",
+        "nearest_airport": "Delhi IGI (16 km)",
+        "rail_status_summary": "Moderate RAC / Few Sleeper & 3AC Seats",
+        "omnibus_fare_multiplier": 1.75
+      },
+      "weather_live": {
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 3.8,
+        "precip_prob_max_pct": 48,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Low",
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 23.0
+      },
+      "live_advisory": "",
+      "dci": {
+        "dci_score": 72.8,
+        "tier_id": "busy",
+        "tier_label": "Busy Holiday Zone",
+        "tier_short_label": "High Crowd Alert",
+        "tier_color": "#f59e0b",
+        "recommendation": "Plan Carefully — Expect 1.6x–2.1x hotel surge and peak temple/beach queues.",
+        "components": {
+          "crowd_pressure": 93.0,
+          "hotel_surge": 80.0,
+          "highway_gridlock": 94.0,
+          "transit_squeeze": 52.0,
+          "epass_friction": 35.0,
+          "weather_disruption": 23.0
+        },
+        "weighted_contributions": {
+          "crowd_pressure": 23.25,
+          "hotel_surge": 17.6,
+          "highway_gridlock": 18.8,
+          "transit_squeeze": 7.8,
+          "epass_friction": 3.5,
+          "weather_disruption": 1.84
+        },
+        "normalized_weights": {
+          "crowd_pressure": 0.25,
+          "hotel_surge": 0.22,
+          "highway_gridlock": 0.2,
+          "transit_squeeze": 0.15,
+          "epass_friction": 0.1,
+          "weather_disruption": 0.08
+        },
+        "dominant_chaos_driver": "crowd_pressure",
+        "calmest_factor": "weather_disruption"
+      },
+      "rank": 8,
+      "state_rank": 8,
+      "quiet_swaps_resolved": [
+        {
+          "id": "dl-sultanpur-najafgarh-wetlands",
+          "name": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt",
+          "district": "South West Delhi",
+          "category": "Backwaters & Wetland",
+          "dci_score": 20.3,
+          "dci_saved": 52.5,
+          "tier_label": "Serene Escape",
+          "dec_peak_adr_inr": 3900,
+          "epass_required": false
+        },
+        {
+          "id": "dl-asola-bhardwaj-lake",
+          "name": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel",
+          "district": "South Delhi",
+          "category": "Wildlife & Forest",
+          "dci_score": 20.7,
+          "dci_saved": 52.1,
+          "tier_label": "Serene Escape",
+          "dec_peak_adr_inr": 4600,
+          "epass_required": false
+        },
+        {
+          "id": "dl-lodhi-art-safdarjung",
+          "name": "Lodhi Art District Murals, Safdarjung Tomb & Amrita Sher-Gil Lane",
+          "district": "New Delhi",
+          "category": "Heritage & Temple",
+          "dci_score": 31.5,
+          "dci_saved": 41.3,
+          "tier_label": "Pleasant & Manageable",
+          "dec_peak_adr_inr": 7400,
+          "epass_required": false
+        }
+      ]
+    }
+  ]
+}

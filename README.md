@@ -6,15 +6,19 @@ During Christmas–New Year week, marquee destinations like **Manali, Ooty, Munn
 
 ---
 
-## Active Coverage (5 States • 66 Districts • 96 Clusters • 367 Sightseeing Spots)
+## Active Coverage (9 Regions / 16 States & UTs • 100 Districts • 141 Clusters • 529 Sightseeing Spots)
 
-| State | Code | Districts Covered | Destination Clusters | Sample Top Serene Escape | Sample Peak Gridlock Trap |
+| State / Region | URL Page Link | Districts Covered | Clusters | Sample Serene Escape (Low DCI) | Sample Peak Gridlock Trap (Avoid) |
 | :--- | :---: | :---: | :---: | :--- | :--- |
-| **Tamil Nadu** | `TN` | **38 / 38 (100%)** | **55** | Sittanavasal, Kalrayan Hills, Point Calimere | Ooty (~92), Kodaikanal (~89), ECR Mamallapuram |
-| **Kerala** | `KL` | **10** | **13** | Munroe Island, Nelliyampathy, Thenmala | Munnar (~87), Fort Kochi Carnival, Wayanad |
-| **Karnataka** | `KA` | **10** | **12** | Bidar Fort, Badami–Pattadakal, Honnavar | Chikkamagaluru (~85), Coorg, Gokarna |
-| **Goa** | `GA` | **2 / 2 (100%)** | **7** | Chandor–Loutolim, Divar & Chorao Islands, Galgibaga | Baga–Calangute (~90), Anjuna–Vagator |
-| **Himachal Pradesh** | `HP` | **6** | **9** | Renukaji–Nahan, Barot Trout Valley, Chamba | Manali–Atal Tunnel (~93), Shimla, Kasol |
+| **Tamil Nadu** | `?state=TN` | **38 / 38 (100%)** | **55** | Sittanavasal, Kalrayan Hills, Point Calimere | Ooty (~92), Kodaikanal (~91), ECR Mamallapuram |
+| **Jammu & Kashmir** | `?state=JK` | **11** | **12** | Basohli–Ranjit Sagar, Mansar Lake, Bhaderwah, Daksum | Gulmarg Gondola (~95), Katra, Srinagar Boulevard |
+| **Delhi NCR** | `?state=DL` | **5** | **8** | Asola Neeli Jheel, Najafgarh Wetlands, Mehrauli Park | Connaught Place & India Gate (~83), Chandni Chowk |
+| **North Eastern States (All 8 Sisters)** | `?state=NE` | **15 (AS, AR, ML, SK, NL, MN, MZ, TR)** | **16** | Unakoti (Tripura), Majuli (Assam), Ziro (Arunachal), Reiek (Mizoram) | Shillong Police Bazar (~87), Gangtok–Tsomgo, Dawki |
+| **Andaman & Nicobar** | `?state=AN` | **3 / 3 (100%)** | **9** | Long Island (Lalaji Bay), Little Andaman, Diglipur Ross & Smith | Havelock Radhanagar (~87), Port Blair Jetty, Neil |
+| **Goa** | `?state=GA` | **2 / 2 (100%)** | **7** | Chandor–Loutolim, Divar & Chorao Islands, Galgibaga | Baga–Calangute (~90), Anjuna–Vagator, Palolem |
+| **Kerala** | `?state=KL` | **10** | **13** | Munroe Island, Nelliyampathy, Thenmala | Munnar (~87), Fort Kochi Carnival, Wayanad |
+| **Karnataka** | `?state=KA` | **10** | **12** | Bidar Fort, Badami–Pattadakal, Honnavar | Chikkamagaluru (~85), Coorg, Gokarna |
+| **Himachal Pradesh** | `?state=HP` | **6** | **9** | Renukaji–Nahan, Barot Trout Valley, Chamba | Manali–Atal Tunnel (~93), Shimla, Kasol |
 
 ---
 

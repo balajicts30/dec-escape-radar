@@ -1,73 +1,320 @@
-/* DecEscape Radar v2.0 — Multi-State GitHub Pages & Google Sites Portal Stylesheet */
+/* Radar-வழி (Radar-Vazhi) v4.0 — Cohesive Emerald & Turmeric-Gold Theme + Zero-Gap Desktop Shell */
 :root {
+  --rv-forest-950: #022c22;
+  --rv-forest-900: #064e3b;
+  --rv-teal-800: #115e59;
+  --rv-emerald-600: #059669;
+  --rv-emerald-500: #10b981;
+  --rv-gold-500: #f59e0b;
+  --rv-gold-400: #fbbf24;
+  --rv-canvas: #f7f8f6;
   --tier-serene: #10b981;
   --tier-pleasant: #0ea5e9;
   --tier-busy: #f59e0b;
   --tier-gridlock: #ef4444;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
 }
 
 html, body {
   margin: 0;
   padding: 0;
+  width: 100%;
   max-width: 100%;
   overflow-x: hidden;
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  background-color: #f8fafc;
+  font-family: 'Plus Jakarta Sans', 'Inter', 'Noto Sans Tamil', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--rv-canvas);
   color: #0f172a;
   scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
 }
 
-::-webkit-scrollbar {
-  width: 7px;
-  height: 7px;
-}
-::-webkit-scrollbar-track {
-  background: #f1f5f9;
-}
-::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
-  border-radius: 9999px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
+.tamil-script {
+  font-family: 'Noto Sans Tamil', 'Plus Jakarta Sans', sans-serif;
+  letter-spacing: 0;
 }
 
-#radarMap {
-  height: 430px;
+body.drawer-open {
+  overflow: hidden;
+}
+
+/* ==========================================================================
+   ZERO-GAP DESKTOP & MOBILE APP SHELL LAYOUT
+   Fixes the left-side gap completely:
+   - Mobile/Tablet (< 1024px): Sidebar is fixed off-canvas (`translateX(-100%)` when closed).
+   - Desktop (>= 1024px): Flex row container where Sidebar is sticky in-flow (`272px`)
+     and Main Workspace (`flex: 1; min-width: 0;`) sits flush right next to it with ZERO gap!
+     When desktop sidebar is collapsed (`body.desktop-sidebar-collapsed`), sidebar width becomes 0
+     and workspace expands smoothly across 100% of the screen.
+   ========================================================================== */
+.app-shell {
+  display: flex;
   width: 100%;
+  min-height: 100vh;
+  align-items: stretch;
+}
+
+@media (max-width: 1023px) {
+  .left-sidebar-drawer {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 18rem;
+    z-index: 55;
+    transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .left-sidebar-drawer.closed {
+    transform: translateX(-102%);
+  }
+  .left-sidebar-drawer.open {
+    transform: translateX(0);
+  }
+  .app-main-column {
+    width: 100%;
+    min-width: 0;
+    flex: 1 1 100%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .left-sidebar-drawer {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    width: 17rem;
+    flex: 0 0 17rem;
+    transform: none !important;
+    z-index: 35;
+    transition: width 0.2s ease, flex-basis 0.2s ease;
+  }
+  body.desktop-sidebar-collapsed .left-sidebar-drawer {
+    width: 0 !important;
+    flex: 0 0 0 !important;
+    overflow: hidden !important;
+    border-right-width: 0 !important;
+  }
+  .app-main-column {
+    flex: 1 1 auto;
+    min-width: 0;
+    width: calc(100% - 17rem);
+  }
+  body.desktop-sidebar-collapsed .app-main-column {
+    width: 100%;
+  }
+}
+
+/* Prevent iOS Safari auto-zoom on form focus */
+@media (max-width: 767px) {
+  input[type="search"],
+  input[type="text"],
+  input[type="number"],
+  input[type="date"],
+  select {
+    font-size: 16px !important;
+  }
+}
+
+/* Custom styled select dropdowns */
+.custom-select {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%23065f46' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.9' d='M6 8l4 4 4-4'/%3E%3C/svg%3E");
+  background-position: right 0.65rem center;
+  background-repeat: no-repeat;
+  background-size: 1.1rem 1.1rem;
+  padding-right: 2.15rem !important;
+}
+
+.custom-select-dark {
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%2334d399' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.9' d='M6 8l4 4 4-4'/%3E%3C/svg%3E");
+  background-position: right 0.65rem center;
+  background-repeat: no-repeat;
+  background-size: 1.1rem 1.1rem;
+  padding-right: 2.15rem !important;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f1f5f4;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #94a3b8;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #0f766e;
+  }
+}
+
+section[id], div[id^="section"] {
+  scroll-margin-top: 7.5rem;
+}
+
+/* ==========================================================================
+   LEAFLET MAPS (MAIN RADAR MAP & FUTURE WEATHER RADAR MAP)
+   ========================================================================== */
+#radarMapWrapper,
+#futureWeatherMapWrapper {
+  position: relative;
+  width: 100%;
+  min-height: 450px;
+  height: 450px;
   border-radius: 0.875rem;
+  overflow: hidden;
+  background: #dbeafe;
+  border: 1px solid #cbd5e1;
+}
+
+#radarMap,
+#futureWeatherMap {
+  width: 100%;
+  height: 100% !important;
+  min-height: 450px !important;
   z-index: 10;
 }
 
 @media (max-width: 640px) {
-  #radarMap {
-    height: 320px;
+  #radarMapWrapper,
+  #radarMap,
+  #futureWeatherMapWrapper,
+  #futureWeatherMap {
+    min-height: 325px !important;
+    height: 325px !important;
   }
 }
 
-.leaflet-popup-content-wrapper {
-  border-radius: 0.75rem !important;
-  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.18) !important;
+.leaflet-container {
+  width: 100% !important;
+  height: 100% !important;
+  background: #dbeafe !important;
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif !important;
 }
 
+.leaflet-container img,
+.leaflet-container img.leaflet-tile,
+.leaflet-container .leaflet-marker-icon,
+.leaflet-container .leaflet-marker-shadow {
+  max-width: none !important;
+  max-height: none !important;
+  width: auto;
+  padding: 0;
+}
+
+.leaflet-tile {
+  visibility: visible !important;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 0.85rem !important;
+  box-shadow: 0 12px 28px -6px rgba(2, 44, 34, 0.25) !important;
+}
+
+/* Numbered DCI Pin & Weather Radar Temperature Pin */
+.radar-pin-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 10px;
+  border: 2px solid #022c22;
+  box-shadow: 0 2px 6px rgba(2, 44, 34, 0.35);
+  transition: transform 0.12s ease;
+}
+.radar-pin-icon:hover {
+  transform: scale(1.18);
+  z-index: 999 !important;
+}
+
+.wx-radar-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 2px 6px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 10px;
+  color: #ffffff;
+  border: 1.5px solid #022c22;
+  box-shadow: 0 2px 8px rgba(2, 44, 34, 0.35);
+  white-space: nowrap;
+}
+
+/* Brand Gradient Surfaces */
+.rv-sidebar-surface {
+  background: linear-gradient(180deg, #022c22 0%, #05372c 55%, #022019 100%);
+}
+
+.rv-hero-surface {
+  background: linear-gradient(125deg, #022c22 0%, #065f46 52%, #115e59 100%);
+}
+
+.rv-weather-hero {
+  background: linear-gradient(130deg, #0c192c 0%, #0f3d4c 52%, #064e3b 100%);
+}
+
+/* Interactive Calendar Day Cells */
+.cal-day-btn {
+  transition: all 0.12s ease;
+}
+.cal-day-btn:hover:not(:disabled) {
+  background-color: #d1fae5;
+  color: #064e3b;
+  font-weight: 700;
+}
+.cal-day-btn.in-range {
+  background-color: #a7f3d0;
+  color: #022c22;
+  font-weight: 700;
+}
+.cal-day-btn.range-edge {
+  background-color: #059669 !important;
+  color: #ffffff !important;
+  font-weight: 800;
+  box-shadow: 0 2px 6px rgba(5, 150, 105, 0.35);
+}
+
+/* DCI Score Ring */
 .dci-gauge {
   position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 3.6rem;
-  height: 3.6rem;
+  width: 3.5rem;
+  height: 3.5rem;
   border-radius: 9999px;
   font-weight: 800;
-  font-size: 1.05rem;
+  font-size: 1.02rem;
   box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.65);
 }
 
+/* Range Slider */
 input[type="range"].weight-slider {
   -webkit-appearance: none;
   appearance: none;
   width: 100%;
-  height: 6px;
+  height: 7px;
   background: #e2e8f0;
   border-radius: 999px;
   outline: none;
@@ -75,48 +322,90 @@ input[type="range"].weight-slider {
 input[type="range"].weight-slider::-webkit-slider-thumb {
   -webkit-appearance: none;
   appearance: none;
-  width: 16px;
-  height: 16px;
+  width: 20px;
+  height: 20px;
   border-radius: 50%;
-  background: #0f172a;
+  background: #065f46;
   cursor: pointer;
-  border: 2px solid #ffffff;
-  box-shadow: 0 1px 4px rgba(0,0,0,0.25);
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.28);
 }
 
 .dest-card {
   transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
 }
-.dest-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.12);
+@media (hover: hover) {
+  .dest-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 26px -8px rgba(2, 44, 34, 0.13);
+  }
 }
 
-/* Navigation pill tabs */
+/* Navigation Tabs */
 .nav-tab {
   transition: all 0.15s ease;
 }
 .nav-tab.active {
-  background-color: #0f172a;
+  background-color: #064e3b;
   color: #ffffff;
-  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.18);
+  box-shadow: 0 2px 8px rgba(6, 78, 59, 0.25);
 }
 
-/* Autocomplete dropdown */
+.mobile-bottom-nav {
+  padding-bottom: calc(0.35rem + var(--safe-bottom));
+  box-shadow: 0 -4px 20px rgba(2, 44, 34, 0.09);
+}
+.bottom-nav-btn.active {
+  color: #059669;
+  font-weight: 800;
+}
+.bottom-nav-btn.active .bottom-nav-dot {
+  opacity: 1;
+  transform: scale(1);
+}
+.bottom-nav-dot {
+  opacity: 0;
+  transform: scale(0.4);
+  transition: all 0.15s ease;
+}
+
+.drawer-backdrop {
+  background-color: rgba(2, 44, 34, 0.58);
+  backdrop-filter: blur(2px);
+}
+
+.bottom-sheet-drawer {
+  transition: transform 0.26s cubic-bezier(0.16, 1, 0.3, 1);
+  padding-bottom: calc(1rem + var(--safe-bottom));
+}
+@media (max-width: 767px) {
+  .bottom-sheet-drawer.closed {
+    transform: translateY(105%);
+  }
+  .bottom-sheet-drawer.open {
+    transform: translateY(0);
+  }
+}
+
 .search-suggestions {
-  z-index: 45;
-  max-height: 320px;
+  z-index: 55;
+  max-height: 300px;
   overflow-y: auto;
-  box-shadow: 0 16px 36px -8px rgba(15, 23, 42, 0.22);
+  box-shadow: 0 16px 36px -8px rgba(2, 44, 34, 0.22);
 }
 
 .compare-tray {
-  z-index: 50;
-  box-shadow: 0 -8px 30px rgba(15, 23, 42, 0.16);
+  z-index: 48;
+  box-shadow: 0 -8px 30px rgba(2, 44, 34, 0.22);
+}
+@media (max-width: 1023px) {
+  .compare-tray {
+    bottom: calc(3.85rem + var(--safe-bottom)) !important;
+  }
 }
 
 .modal-overlay {
-  z-index: 60;
-  background-color: rgba(15, 23, 42, 0.6);
+  z-index: 70;
+  background-color: rgba(2, 44, 34, 0.65);
   backdrop-filter: blur(3px);
 }
