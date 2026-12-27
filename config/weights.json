@@ -1,0 +1,128 @@
+{
+  "version": "2.0.0",
+  "window": {
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-31",
+    "label": "Peak December Holiday Window (Dec 24–31)"
+  },
+  "weights": {
+    "crowd_pressure": 0.25,
+    "hotel_surge": 0.22,
+    "highway_gridlock": 0.20,
+    "transit_squeeze": 0.15,
+    "epass_friction": 0.10,
+    "weather_disruption": 0.08
+  },
+  "tiers": [
+    {
+      "id": "serene",
+      "label": "Serene Escape",
+      "short_label": "Lowest Chaos",
+      "min": 0,
+      "max": 29.99,
+      "color": "#10b981",
+      "badge_bg": "#ecfdf5",
+      "badge_text": "#065f46",
+      "recommendation": "Best to Visit Now — Easy stays, open roads, zero gridlock."
+    },
+    {
+      "id": "pleasant",
+      "label": "Pleasant & Manageable",
+      "short_label": "Low-Moderate Chaos",
+      "min": 30,
+      "max": 49.99,
+      "color": "#0ea5e9",
+      "badge_bg": "#f0f9ff",
+      "badge_text": "#075985",
+      "recommendation": "Good December Pick — Book hotels 48h ahead; start drives early."
+    },
+    {
+      "id": "busy",
+      "label": "Busy Holiday Zone",
+      "short_label": "High Crowd Alert",
+      "min": 50,
+      "max": 72.99,
+      "color": "#f59e0b",
+      "badge_bg": "#fffbeb",
+      "badge_text": "#92400e",
+      "recommendation": "Plan Carefully — Expect 1.6x–2.1x hotel surge and peak temple/beach queues."
+    },
+    {
+      "id": "gridlock",
+      "label": "Peak Gridlock — Avoid",
+      "short_label": "Extreme Chaos",
+      "min": 73,
+      "max": 100,
+      "color": "#ef4444",
+      "badge_bg": "#fef2f2",
+      "badge_text": "#991b1b",
+      "recommendation": "Avoid Dec 24–31 — Severe ghat jams, 2.5x+ surge, E-Pass/parking saturation. Use Quiet Swap!"
+    }
+  ],
+  "origin_hubs": {
+    "chennai": {
+      "id": "chennai",
+      "name": "Chennai",
+      "state": "TN",
+      "lat": 13.0827,
+      "lon": 80.2707,
+      "corridor": "GST Road (NH32) / ECR / NH48"
+    },
+    "bengaluru": {
+      "id": "bengaluru",
+      "name": "Bengaluru",
+      "state": "KA",
+      "lat": 12.9716,
+      "lon": 77.5946,
+      "corridor": "Hosur NH44 / Mysuru NH275 / Hassan NH75"
+    },
+    "coimbatore": {
+      "id": "coimbatore",
+      "name": "Coimbatore",
+      "state": "TN",
+      "lat": 11.0168,
+      "lon": 76.9558,
+      "corridor": "Avinashi NH544 / Mettupalayam & Palakkad Gap"
+    },
+    "madurai": {
+      "id": "madurai",
+      "name": "Madurai",
+      "state": "TN",
+      "lat": 9.9252,
+      "lon": 78.1198,
+      "corridor": "NH38 / NH85 Western Ghats Foothills"
+    },
+    "trichy": {
+      "id": "trichy",
+      "name": "Tiruchirappalli",
+      "state": "TN",
+      "lat": 10.7905,
+      "lon": 78.7047,
+      "corridor": "Central TN NH38 / NH83 Junction"
+    },
+    "kochi": {
+      "id": "kochi",
+      "name": "Kochi",
+      "state": "KL",
+      "lat": 9.9312,
+      "lon": 76.2673,
+      "corridor": "NH66 Coastal / NH85 Munnar Ghat"
+    },
+    "mumbai": {
+      "id": "mumbai",
+      "name": "Mumbai",
+      "state": "MH",
+      "lat": 19.0760,
+      "lon": 72.8777,
+      "corridor": "NH66 Konkan / Mumbai–Goa Highway"
+    },
+    "delhi": {
+      "id": "delhi",
+      "name": "Delhi NCR",
+      "state": "DL",
+      "lat": 28.6139,
+      "lon": 77.2090,
+      "corridor": "NH44 Chandigarh–Shimla / Kiratpur–Manali Expressway"
+    }
+  }
+}

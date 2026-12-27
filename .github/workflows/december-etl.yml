@@ -1,0 +1,74 @@
+name: DecEscape Radar — Automated December ETL & GitHub Pages Refresh
+
+on:
+  schedule:
+    # Runs every 6 hours throughout December (UTC 00:15, 06:15, 12:15, 18:15)
+    - cron: "15 */6 * 12 *"
+  workflow_dispatch:
+    inputs:
+      state_code:
+        description: "Optional 2-letter state code to refresh (leave blank for all active states)"
+        required: false
+        default: ""
+  push:
+    branches:
+      - main
+    paths:
+      - "config/**"
+      - "data/seed/**"
+      - "data/manual_overrides.json"
+      - "etl/**"
+      - "tests/**"
+
+permissions:
+  contents: write
+
+jobs:
+  run-december-etl:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "etl/requirements.txt"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r etl/requirements.txt
+
+      - name: Run DCI unit & integration tests
+        run: pytest tests/ -v
+
+      - name: Execute Live December Chaos Index ETL Pipeline
+        env:
+          GOOGLE_MAPS_API_KEY: ${{ secrets.GOOGLE_MAPS_API_KEY }}
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+          TRANSIT_API_KEY: ${{ secrets.TRANSIT_API_KEY }}
+          TRANSIT_API_URL: ${{ secrets.TRANSIT_API_URL }}
+          GOOGLE_SHEETS_CSV_URL: ${{ secrets.GOOGLE_SHEETS_CSV_URL }}
+          APPS_SCRIPT_WEBHOOK_URL: ${{ secrets.APPS_SCRIPT_WEBHOOK_URL }}
+          APPS_SCRIPT_WEBHOOK_TOKEN: ${{ secrets.APPS_SCRIPT_WEBHOOK_TOKEN }}
+        run: |
+          if [ -n "${{ github.event.inputs.state_code }}" ]; then
+            python etl/pipeline.py --state "${{ github.event.inputs.state_code }}"
+          else
+            python etl/pipeline.py
+          fi
+
+      - name: Commit & push updated live JSON for GitHub Pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/output/ docs/data/
+          if git diff --staged --quiet; then
+            echo "No telemetry changes detected."
+          else
+            git commit -m "chore(etl): refresh December Chaos Index telemetry [skip ci]"
+            git push
+          fi

@@ -1,0 +1,778 @@
+{
+  "schema_version": "2.0.0",
+  "state_code": "GA",
+  "state_name": "Goa",
+  "season_window": "Dec 24 – Dec 31",
+  "districts_count": 2,
+  "destinations_count": 7,
+  "generated_baseline": "2026-12-01",
+  "destinations": [
+    {
+      "id": "ga-galgibaga-netravali",
+      "state_code": "GA",
+      "state_name": "Goa",
+      "name": "Galgibaga Turtle Beach & Netravali Bubbling Lake",
+      "district": "South Goa",
+      "city_town": "Canacona / Netravali",
+      "micro_locations": [
+        "Galgibaga Protected Turtle Beach",
+        "Talpona River Estuary",
+        "Netravali Wildlife Sanctuary",
+        "Savari Falls"
+      ],
+      "region": "Deep South Goa",
+      "category": "Coastal & Beach",
+      "coordinates": {
+        "lat": 14.9608,
+        "lon": 74.0492
+      },
+      "elevation_m": 14,
+      "baseline_metrics": {
+        "crowd_pressure": 30,
+        "hotel_surge": 34,
+        "highway_gridlock": 26,
+        "transit_squeeze": 32,
+        "epass_friction": 10,
+        "weather_disruption": 11
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3200,
+        "dec_peak_adr_inr": 4600,
+        "surge_multiplier": 1.44,
+        "est_occupancy_pct": 54
+      },
+      "transit_baseline": {
+        "nearest_rail": "Canacona (14 km)",
+        "nearest_airport": "Goa Dabolim (78 km)",
+        "rail_waitlist_pressure": 32,
+        "omnibus_fare_multiplier": 1.46
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Olive Ridley Nesting Silent Zone Rules"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 879,
+          "normal_drive_hrs": 19.1,
+          "dec_drive_hrs": 21.4,
+          "delay_mins": 135
+        },
+        "bengaluru": {
+          "distance_km": 552,
+          "normal_drive_hrs": 11.5,
+          "dec_drive_hrs": 12.9,
+          "delay_mins": 82
+        },
+        "coimbatore": {
+          "distance_km": 675,
+          "normal_drive_hrs": 15.3,
+          "dec_drive_hrs": 17.2,
+          "delay_mins": 109
+        },
+        "madurai": {
+          "distance_km": 892,
+          "normal_drive_hrs": 19.0,
+          "dec_drive_hrs": 21.2,
+          "delay_mins": 135
+        },
+        "trichy": {
+          "distance_km": 857,
+          "normal_drive_hrs": 17.9,
+          "dec_drive_hrs": 20.0,
+          "delay_mins": 127
+        },
+        "kochi": {
+          "distance_km": 761,
+          "normal_drive_hrs": 18.1,
+          "dec_drive_hrs": 20.3,
+          "delay_mins": 128
+        },
+        "mumbai": {
+          "distance_km": 593,
+          "normal_drive_hrs": 12.1,
+          "dec_drive_hrs": 13.5,
+          "delay_mins": 86
+        },
+        "delhi": {
+          "distance_km": 1941,
+          "normal_drive_hrs": 38.8,
+          "dec_drive_hrs": 43.4,
+          "delay_mins": 275
+        }
+      },
+      "is_quiet_swap_for": [
+        "ga-palolem-agonda",
+        "ga-baga-calangute-candolim"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Protected Silent Sands",
+        "Waterfall Sanctuary",
+        "Zero Neon Clubs"
+      ],
+      "highlights": [
+        "No Loudspeakers Allowed on Galgibaga"
+      ],
+      "summary": "Protected Olive Ridley nesting coast and lush Netravali forest—Goa's calmest corner even on December 29.",
+      "insider_tip": "Base near Talpona estuary and drive 28 km inland to Netravali wildlife trails at dawn."
+    },
+    {
+      "id": "ga-divar-chorao-islands",
+      "state_code": "GA",
+      "state_name": "Goa",
+      "name": "Divar & Chorao River Islands + Dr. Salim Ali Mangroves",
+      "district": "North Goa",
+      "city_town": "Ribandar / Old Goa",
+      "micro_locations": [
+        "Piedade Baroque Church Hill",
+        "Salim Ali Bird Sanctuary",
+        "Indo-Portuguese Island Villages"
+      ],
+      "region": "Mandovi Estuary",
+      "category": "Backwaters & Wetland",
+      "coordinates": {
+        "lat": 15.5256,
+        "lon": 73.9036
+      },
+      "elevation_m": 9,
+      "baseline_metrics": {
+        "crowd_pressure": 28,
+        "hotel_surge": 32,
+        "highway_gridlock": 25,
+        "transit_squeeze": 30,
+        "epass_friction": 0,
+        "weather_disruption": 11
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3500,
+        "dec_peak_adr_inr": 4900,
+        "surge_multiplier": 1.4,
+        "est_occupancy_pct": 53
+      },
+      "transit_baseline": {
+        "nearest_rail": "Karmali (6 km)",
+        "nearest_airport": "Goa Mopa (38 km) / Dabolim (28 km)",
+        "rail_waitlist_pressure": 30,
+        "omnibus_fare_multiplier": 1.44
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Free River Ro-Ro Ferry Crossing"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 922,
+          "normal_drive_hrs": 20.0,
+          "dec_drive_hrs": 22.3,
+          "delay_mins": 137
+        },
+        "bengaluru": {
+          "distance_km": 611,
+          "normal_drive_hrs": 12.7,
+          "dec_drive_hrs": 14.2,
+          "delay_mins": 87
+        },
+        "coimbatore": {
+          "distance_km": 750,
+          "normal_drive_hrs": 17.0,
+          "dec_drive_hrs": 19.0,
+          "delay_mins": 116
+        },
+        "madurai": {
+          "distance_km": 966,
+          "normal_drive_hrs": 20.6,
+          "dec_drive_hrs": 22.9,
+          "delay_mins": 140
+        },
+        "trichy": {
+          "distance_km": 925,
+          "normal_drive_hrs": 19.3,
+          "dec_drive_hrs": 21.5,
+          "delay_mins": 131
+        },
+        "kochi": {
+          "distance_km": 841,
+          "normal_drive_hrs": 20.0,
+          "dec_drive_hrs": 22.3,
+          "delay_mins": 137
+        },
+        "mumbai": {
+          "distance_km": 512,
+          "normal_drive_hrs": 10.4,
+          "dec_drive_hrs": 11.6,
+          "delay_mins": 71
+        },
+        "delhi": {
+          "distance_km": 1868,
+          "normal_drive_hrs": 37.4,
+          "dec_drive_hrs": 41.6,
+          "delay_mins": 255
+        }
+      },
+      "is_quiet_swap_for": [
+        "ga-baga-calangute-candolim",
+        "ga-anjuna-vagator"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Mandovi Ferry Life",
+        "Cycling Heritage Lanes",
+        "Winter Kingfishers"
+      ],
+      "highlights": [
+        "15 Mins from Panjim Yet Zero Party Traffic"
+      ],
+      "summary": "Step off the free Ribandar river ferry into sleepy Portuguese island villages and mangrove bird trails completely insulated from NH66.",
+      "insider_tip": "Leave rental cars on the mainland or cycle Divar's paddy embankments at 7:00 AM."
+    },
+    {
+      "id": "ga-chandor-loutolim",
+      "state_code": "GA",
+      "state_name": "Goa",
+      "name": "Chandor & Loutolim Indo-Portuguese Mansion Hinterland",
+      "district": "South Goa",
+      "city_town": "Margao / Loutolim",
+      "micro_locations": [
+        "Menezes Braganza Mansion",
+        "Figueiredo House Loutolim",
+        "Rachol Seminary",
+        "Zuari River Ferry"
+      ],
+      "region": "Salcete Hinterland",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 15.2647,
+        "lon": 74.0398
+      },
+      "elevation_m": 28,
+      "baseline_metrics": {
+        "crowd_pressure": 24,
+        "hotel_surge": 28,
+        "highway_gridlock": 24,
+        "transit_squeeze": 28,
+        "epass_friction": 0,
+        "weather_disruption": 10
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3400,
+        "dec_peak_adr_inr": 4500,
+        "surge_multiplier": 1.32,
+        "est_occupancy_pct": 50
+      },
+      "transit_baseline": {
+        "nearest_rail": "Madgaon Jn (11 km)",
+        "nearest_airport": "Goa Dabolim (25 km)",
+        "rail_waitlist_pressure": 28,
+        "omnibus_fare_multiplier": 1.41
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 893,
+          "normal_drive_hrs": 19.4,
+          "dec_drive_hrs": 21.5,
+          "delay_mins": 127
+        },
+        "bengaluru": {
+          "distance_km": 575,
+          "normal_drive_hrs": 12.0,
+          "dec_drive_hrs": 13.3,
+          "delay_mins": 78
+        },
+        "coimbatore": {
+          "distance_km": 710,
+          "normal_drive_hrs": 16.1,
+          "dec_drive_hrs": 17.9,
+          "delay_mins": 106
+        },
+        "madurai": {
+          "distance_km": 926,
+          "normal_drive_hrs": 19.7,
+          "dec_drive_hrs": 21.9,
+          "delay_mins": 129
+        },
+        "trichy": {
+          "distance_km": 886,
+          "normal_drive_hrs": 18.5,
+          "dec_drive_hrs": 20.5,
+          "delay_mins": 121
+        },
+        "kochi": {
+          "distance_km": 800,
+          "normal_drive_hrs": 19.0,
+          "dec_drive_hrs": 21.1,
+          "delay_mins": 125
+        },
+        "mumbai": {
+          "distance_km": 552,
+          "normal_drive_hrs": 11.3,
+          "dec_drive_hrs": 12.5,
+          "delay_mins": 74
+        },
+        "delhi": {
+          "distance_km": 1900,
+          "normal_drive_hrs": 38.0,
+          "dec_drive_hrs": 42.1,
+          "delay_mins": 249
+        }
+      },
+      "is_quiet_swap_for": [
+        "ga-palolem-agonda",
+        "ga-colva-benaulim"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "400-Yr Aristocratic Estates",
+        "Goan Bakery Villages",
+        "Pastoral Valleys"
+      ],
+      "highlights": [
+        "Zero Beach Gridlock"
+      ],
+      "summary": "Emerald paddy valleys dotted with 400-year-old chandeliered mansions and artisanal bakeries, 20 minutes inland from crowded beaches.",
+      "insider_tip": "Pre-book guided heritage tours with Mansion owners in Chandor and lunch in Loutolim."
+    },
+    {
+      "id": "ga-colva-benaulim",
+      "state_code": "GA",
+      "state_name": "Goa",
+      "name": "Benaulim, Varca & Cavelossim White-Sand Belt",
+      "district": "South Goa",
+      "city_town": "Benaulim / Cavelossim",
+      "micro_locations": [
+        "Varca White Sands",
+        "Cavelossim Sal River Mouth",
+        "Benaulim Beach"
+      ],
+      "region": "Salcete Coast",
+      "category": "Coastal & Beach",
+      "coordinates": {
+        "lat": 15.2131,
+        "lon": 73.9314
+      },
+      "elevation_m": 6,
+      "baseline_metrics": {
+        "crowd_pressure": 68,
+        "hotel_surge": 76,
+        "highway_gridlock": 64,
+        "transit_squeeze": 70,
+        "epass_friction": 0,
+        "weather_disruption": 11
+      },
+      "stay_economics": {
+        "normal_adr_inr": 5800,
+        "dec_peak_adr_inr": 14500,
+        "surge_multiplier": 2.5,
+        "est_occupancy_pct": 84
+      },
+      "transit_baseline": {
+        "nearest_rail": "Madgaon Jn (9 km)",
+        "nearest_airport": "Goa Dabolim (26 km)",
+        "rail_waitlist_pressure": 70,
+        "omnibus_fare_multiplier": 2.01
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Beach Parking Police Marshals"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 904,
+          "normal_drive_hrs": 19.7,
+          "dec_drive_hrs": 25.4,
+          "delay_mins": 343
+        },
+        "bengaluru": {
+          "distance_km": 584,
+          "normal_drive_hrs": 12.2,
+          "dec_drive_hrs": 15.7,
+          "delay_mins": 212
+        },
+        "coimbatore": {
+          "distance_km": 713,
+          "normal_drive_hrs": 16.2,
+          "dec_drive_hrs": 20.9,
+          "delay_mins": 283
+        },
+        "madurai": {
+          "distance_km": 929,
+          "normal_drive_hrs": 19.8,
+          "dec_drive_hrs": 25.5,
+          "delay_mins": 345
+        },
+        "trichy": {
+          "distance_km": 892,
+          "normal_drive_hrs": 18.6,
+          "dec_drive_hrs": 24.0,
+          "delay_mins": 324
+        },
+        "kochi": {
+          "distance_km": 800,
+          "normal_drive_hrs": 19.0,
+          "dec_drive_hrs": 24.6,
+          "delay_mins": 332
+        },
+        "mumbai": {
+          "distance_km": 555,
+          "normal_drive_hrs": 11.3,
+          "dec_drive_hrs": 14.6,
+          "delay_mins": 198
+        },
+        "delhi": {
+          "distance_km": 1910,
+          "normal_drive_hrs": 38.2,
+          "dec_drive_hrs": 49.3,
+          "delay_mins": 667
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "ga-galgibaga-netravali",
+        "ga-chandor-loutolim"
+      ],
+      "best_for": [
+        "2.5x Resort Surge",
+        "Broad Clean Beaches"
+      ],
+      "highlights": [
+        "2.5x Resort Surge",
+        "Broad Clean Beaches",
+        "Calmer Than North Goa"
+      ],
+      "summary": "Wide white-sand South Goa stretch—significantly cleaner and calmer than Baga, though resort room tariffs still surge 2.5x.",
+      "insider_tip": "Walk south from Varca toward Cavelossim estuary away from main beach-access parking points."
+    },
+    {
+      "id": "ga-palolem-agonda",
+      "state_code": "GA",
+      "state_name": "Goa",
+      "name": "Palolem Crescent Bay, Agonda & Cabo de Rama Cliff",
+      "district": "South Goa",
+      "city_town": "Canacona",
+      "micro_locations": [
+        "Palolem Crescent Beach",
+        "Butterfly Island Boat",
+        "Agonda",
+        "Cabo de Rama"
+      ],
+      "region": "Canacona Coast",
+      "category": "Coastal & Beach",
+      "coordinates": {
+        "lat": 15.01,
+        "lon": 74.0232
+      },
+      "elevation_m": 7,
+      "baseline_metrics": {
+        "crowd_pressure": 81,
+        "hotel_surge": 86,
+        "highway_gridlock": 75,
+        "transit_squeeze": 76,
+        "epass_friction": 0,
+        "weather_disruption": 11
+      },
+      "stay_economics": {
+        "normal_adr_inr": 4500,
+        "dec_peak_adr_inr": 13200,
+        "surge_multiplier": 2.93,
+        "est_occupancy_pct": 91
+      },
+      "transit_baseline": {
+        "nearest_rail": "Canacona (3 km)",
+        "nearest_airport": "Goa Dabolim (64 km)",
+        "rail_waitlist_pressure": 76,
+        "omnibus_fare_multiplier": 2.1
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Palolem Inner Lane One-Way Control"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 884,
+          "normal_drive_hrs": 19.2,
+          "dec_drive_hrs": 25.8,
+          "delay_mins": 393
+        },
+        "bengaluru": {
+          "distance_km": 559,
+          "normal_drive_hrs": 11.6,
+          "dec_drive_hrs": 15.6,
+          "delay_mins": 238
+        },
+        "coimbatore": {
+          "distance_km": 682,
+          "normal_drive_hrs": 15.5,
+          "dec_drive_hrs": 20.8,
+          "delay_mins": 317
+        },
+        "madurai": {
+          "distance_km": 899,
+          "normal_drive_hrs": 19.1,
+          "dec_drive_hrs": 25.6,
+          "delay_mins": 391
+        },
+        "trichy": {
+          "distance_km": 864,
+          "normal_drive_hrs": 18.0,
+          "dec_drive_hrs": 24.1,
+          "delay_mins": 368
+        },
+        "kochi": {
+          "distance_km": 769,
+          "normal_drive_hrs": 18.3,
+          "dec_drive_hrs": 24.6,
+          "delay_mins": 375
+        },
+        "mumbai": {
+          "distance_km": 585,
+          "normal_drive_hrs": 11.9,
+          "dec_drive_hrs": 16.0,
+          "delay_mins": 244
+        },
+        "delhi": {
+          "distance_km": 1935,
+          "normal_drive_hrs": 38.7,
+          "dec_drive_hrs": 51.9,
+          "delay_mins": 792
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "ga-galgibaga-netravali",
+        "ga-chandor-loutolim"
+      ],
+      "best_for": [
+        "2.9x Sea-Hut Surge",
+        "98% NYE Occupancy"
+      ],
+      "highlights": [
+        "Narrow Palolem Lane Bottleneck"
+      ],
+      "summary": "Once offbeat, Palolem and Agonda now hit 98% occupancy between Dec 24 and Jan 1 with beach huts quoting ₹12,000+/night.",
+      "insider_tip": "Swap 14 km south to protected Galgibaga & Talpona or inland to Loutolim heritage estates."
+    },
+    {
+      "id": "ga-anjuna-vagator",
+      "state_code": "GA",
+      "state_name": "Goa",
+      "name": "Anjuna, Vagator Cliffs, Chapora Fort & Festival Belt",
+      "district": "North Goa",
+      "city_town": "Vagator / Assagao",
+      "micro_locations": [
+        "Chapora Fort",
+        "Ozran Little Vagator",
+        "Anjuna Flea Coast",
+        "Assagao Cafe Lane"
+      ],
+      "region": "Bardez North Coast",
+      "category": "Coastal & Beach",
+      "coordinates": {
+        "lat": 15.5977,
+        "lon": 73.7413
+      },
+      "elevation_m": 18,
+      "baseline_metrics": {
+        "crowd_pressure": 94,
+        "hotel_surge": 95,
+        "highway_gridlock": 93,
+        "transit_squeeze": 88,
+        "epass_friction": 25,
+        "weather_disruption": 11
+      },
+      "stay_economics": {
+        "normal_adr_inr": 5500,
+        "dec_peak_adr_inr": 18500,
+        "surge_multiplier": 3.36,
+        "est_occupancy_pct": 97
+      },
+      "transit_baseline": {
+        "nearest_rail": "Thivim (18 km)",
+        "nearest_airport": "Goa Mopa (27 km)",
+        "rail_waitlist_pressure": 88,
+        "omnibus_fare_multiplier": 2.28
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "NYE EDM & Police Barricade Diversions"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 946,
+          "normal_drive_hrs": 20.6,
+          "dec_drive_hrs": 29.3,
+          "delay_mins": 522
+        },
+        "bengaluru": {
+          "distance_km": 634,
+          "normal_drive_hrs": 13.2,
+          "dec_drive_hrs": 18.8,
+          "delay_mins": 335
+        },
+        "coimbatore": {
+          "distance_km": 771,
+          "normal_drive_hrs": 17.5,
+          "dec_drive_hrs": 24.9,
+          "delay_mins": 444
+        },
+        "madurai": {
+          "distance_km": 987,
+          "normal_drive_hrs": 21.0,
+          "dec_drive_hrs": 29.9,
+          "delay_mins": 533
+        },
+        "trichy": {
+          "distance_km": 947,
+          "normal_drive_hrs": 19.7,
+          "dec_drive_hrs": 28.1,
+          "delay_mins": 500
+        },
+        "kochi": {
+          "distance_km": 859,
+          "normal_drive_hrs": 20.5,
+          "dec_drive_hrs": 29.1,
+          "delay_mins": 519
+        },
+        "mumbai": {
+          "distance_km": 497,
+          "normal_drive_hrs": 10.1,
+          "dec_drive_hrs": 14.4,
+          "delay_mins": 257
+        },
+        "delhi": {
+          "distance_km": 1863,
+          "normal_drive_hrs": 37.3,
+          "dec_drive_hrs": 53.0,
+          "delay_mins": 945
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "ga-divar-chorao-islands",
+        "ga-galgibaga-netravali"
+      ],
+      "best_for": [
+        "3.4x Villa/Hotel Surge",
+        "Siolim-Vagator 2-Hr Night Jam"
+      ],
+      "highlights": [
+        "Peak NYE Party Epicenter"
+      ],
+      "summary": "Epicenter of year-end music festivals and villa parties—narrow Assagao–Vagator roads lock solid from afternoon past midnight.",
+      "insider_tip": "Unless attending NYE beach clubs, swap to Divar/Chorao river islands or South Goa's Galgibaga."
+    },
+    {
+      "id": "ga-baga-calangute-candolim",
+      "state_code": "GA",
+      "state_name": "Goa",
+      "name": "Baga, Calangute, Tito's Lane & Aguada Coastal Strip",
+      "district": "North Goa",
+      "city_town": "Calangute / Baga",
+      "micro_locations": [
+        "Baga Creek Bridge",
+        "Calangute Beach",
+        "Candolim",
+        "Fort Aguada"
+      ],
+      "region": "Bardez Central Strip",
+      "category": "Coastal & Beach",
+      "coordinates": {
+        "lat": 15.5553,
+        "lon": 73.7517
+      },
+      "elevation_m": 6,
+      "baseline_metrics": {
+        "crowd_pressure": 97,
+        "hotel_surge": 96,
+        "highway_gridlock": 96,
+        "transit_squeeze": 90,
+        "epass_friction": 25,
+        "weather_disruption": 11
+      },
+      "stay_economics": {
+        "normal_adr_inr": 4800,
+        "dec_peak_adr_inr": 16800,
+        "surge_multiplier": 3.5,
+        "est_occupancy_pct": 98
+      },
+      "transit_baseline": {
+        "nearest_rail": "Thivim (19 km)",
+        "nearest_airport": "Goa Mopa (30 km) / Dabolim (39 km)",
+        "rail_waitlist_pressure": 90,
+        "omnibus_fare_multiplier": 2.3
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Mandatory NYE Pedestrian Cordon & Parking Bans"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 943,
+          "normal_drive_hrs": 20.5,
+          "dec_drive_hrs": 29.4,
+          "delay_mins": 537
+        },
+        "bengaluru": {
+          "distance_km": 630,
+          "normal_drive_hrs": 13.1,
+          "dec_drive_hrs": 18.9,
+          "delay_mins": 344
+        },
+        "coimbatore": {
+          "distance_km": 765,
+          "normal_drive_hrs": 17.4,
+          "dec_drive_hrs": 25.0,
+          "delay_mins": 455
+        },
+        "madurai": {
+          "distance_km": 981,
+          "normal_drive_hrs": 20.9,
+          "dec_drive_hrs": 30.0,
+          "delay_mins": 546
+        },
+        "trichy": {
+          "distance_km": 942,
+          "normal_drive_hrs": 19.6,
+          "dec_drive_hrs": 28.2,
+          "delay_mins": 514
+        },
+        "kochi": {
+          "distance_km": 853,
+          "normal_drive_hrs": 20.3,
+          "dec_drive_hrs": 29.2,
+          "delay_mins": 532
+        },
+        "mumbai": {
+          "distance_km": 503,
+          "normal_drive_hrs": 10.3,
+          "dec_drive_hrs": 14.7,
+          "delay_mins": 269
+        },
+        "delhi": {
+          "distance_km": 1869,
+          "normal_drive_hrs": 37.4,
+          "dec_drive_hrs": 53.7,
+          "delay_mins": 979
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "ga-divar-chorao-islands",
+        "ga-galgibaga-netravali",
+        "ga-chandor-loutolim"
+      ],
+      "best_for": [
+        "Peak India Dec Chaos (3.5x Surge)",
+        "Calangute-Baga 2.5-Hr Crawl"
+      ],
+      "highlights": [
+        "Extreme Beach Crowding"
+      ],
+      "summary": "One of India's single most congested square miles during Dec 25–31: 3.5x tariffs, cab surges, and gridlocked coastal arteries.",
+      "insider_tip": "Swap across the Mandovi to tranquil Divar & Chorao islands or down to Galgibaga-Netravali."
+    }
+  ]
+}

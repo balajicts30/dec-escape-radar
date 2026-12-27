@@ -1,0 +1,122 @@
+/* DecEscape Radar v2.0 — Multi-State GitHub Pages & Google Sites Portal Stylesheet */
+:root {
+  --tier-serene: #10b981;
+  --tier-pleasant: #0ea5e9;
+  --tier-busy: #f59e0b;
+  --tier-gridlock: #ef4444;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+#radarMap {
+  height: 430px;
+  width: 100%;
+  border-radius: 0.875rem;
+  z-index: 10;
+}
+
+@media (max-width: 640px) {
+  #radarMap {
+    height: 320px;
+  }
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 0.75rem !important;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.18) !important;
+}
+
+.dci-gauge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.6rem;
+  height: 3.6rem;
+  border-radius: 9999px;
+  font-weight: 800;
+  font-size: 1.05rem;
+  box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.65);
+}
+
+input[type="range"].weight-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  background: #e2e8f0;
+  border-radius: 999px;
+  outline: none;
+}
+input[type="range"].weight-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #0f172a;
+  cursor: pointer;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.25);
+}
+
+.dest-card {
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+.dest-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.12);
+}
+
+/* Navigation pill tabs */
+.nav-tab {
+  transition: all 0.15s ease;
+}
+.nav-tab.active {
+  background-color: #0f172a;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.18);
+}
+
+/* Autocomplete dropdown */
+.search-suggestions {
+  z-index: 45;
+  max-height: 320px;
+  overflow-y: auto;
+  box-shadow: 0 16px 36px -8px rgba(15, 23, 42, 0.22);
+}
+
+.compare-tray {
+  z-index: 50;
+  box-shadow: 0 -8px 30px rgba(15, 23, 42, 0.16);
+}
+
+.modal-overlay {
+  z-index: 60;
+  background-color: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(3px);
+}

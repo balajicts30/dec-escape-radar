@@ -1,0 +1,1445 @@
+{
+  "schema_version": "2.0.0",
+  "state_code": "KL",
+  "state_name": "Kerala",
+  "season_window": "Dec 24 – Dec 31",
+  "districts_count": 10,
+  "destinations_count": 13,
+  "generated_baseline": "2026-12-01",
+  "destinations": [
+    {
+      "id": "kl-munroe-island",
+      "state_code": "KL",
+      "state_name": "Kerala",
+      "name": "Munroe Island (Mundrothuruthu) Canal Lattice",
+      "district": "Kollam",
+      "city_town": "Munroe Island / Kundara",
+      "micro_locations": [
+        "Kallada River Confluence",
+        "Ashtamudi Canoe Canals",
+        "Mangrove Arch"
+      ],
+      "region": "South Kerala Backwaters",
+      "category": "Backwaters & Wetland",
+      "coordinates": {
+        "lat": 8.9936,
+        "lon": 76.6114
+      },
+      "elevation_m": 4,
+      "baseline_metrics": {
+        "crowd_pressure": 22,
+        "hotel_surge": 20,
+        "highway_gridlock": 18,
+        "transit_squeeze": 24,
+        "epass_friction": 0,
+        "weather_disruption": 16
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2400,
+        "dec_peak_adr_inr": 3000,
+        "surge_multiplier": 1.25,
+        "est_occupancy_pct": 44
+      },
+      "transit_baseline": {
+        "nearest_rail": "Munroturuttu (2 km)",
+        "nearest_airport": "Trivandrum (84 km)",
+        "rail_waitlist_pressure": 24,
+        "omnibus_fare_multiplier": 1.35
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 756,
+          "normal_drive_hrs": 16.4,
+          "dec_drive_hrs": 17.8,
+          "delay_mins": 81
+        },
+        "bengaluru": {
+          "distance_km": 569,
+          "normal_drive_hrs": 11.9,
+          "dec_drive_hrs": 12.8,
+          "delay_mins": 58
+        },
+        "coimbatore": {
+          "distance_km": 285,
+          "normal_drive_hrs": 6.5,
+          "dec_drive_hrs": 7.0,
+          "delay_mins": 32
+        },
+        "madurai": {
+          "distance_km": 244,
+          "normal_drive_hrs": 5.2,
+          "dec_drive_hrs": 5.6,
+          "delay_mins": 25
+        },
+        "trichy": {
+          "distance_km": 380,
+          "normal_drive_hrs": 7.9,
+          "dec_drive_hrs": 8.6,
+          "delay_mins": 39
+        },
+        "kochi": {
+          "distance_km": 139,
+          "normal_drive_hrs": 3.3,
+          "dec_drive_hrs": 3.6,
+          "delay_mins": 16
+        },
+        "mumbai": {
+          "distance_km": 1489,
+          "normal_drive_hrs": 30.4,
+          "dec_drive_hrs": 32.9,
+          "delay_mins": 149
+        },
+        "delhi": {
+          "distance_km": 2728,
+          "normal_drive_hrs": 54.6,
+          "dec_drive_hrs": 59.0,
+          "delay_mins": 268
+        }
+      },
+      "is_quiet_swap_for": [
+        "kl-alleppey-houseboats",
+        "kl-kumarakom-backwaters"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Canoe Sunrise",
+        "Slow Village Stay",
+        "Birding"
+      ],
+      "highlights": [
+        "Zero Houseboat Diesel Jam",
+        "Hand-Paddled Canoes",
+        "Homestay Warmth"
+      ],
+      "summary": "Eight serene islets woven by narrow coconut-shaded canals where large commercial houseboats cannot enter.",
+      "insider_tip": "Take the 6:30 AM village country-boat cruise from Ashtamudi confluence instead of crowded Alleppey jetties."
+    },
+    {
+      "id": "kl-nelliyampathy-hills",
+      "state_code": "KL",
+      "state_name": "Kerala",
+      "name": "Nelliyampathy Orange & Tea Ridge",
+      "district": "Palakkad",
+      "city_town": "Nemmara / Palakkad",
+      "micro_locations": [
+        "Seetharkundu Viewpoint",
+        "Kesavanpara",
+        "Pothundi Earth Dam",
+        "Poabs Organic Tea"
+      ],
+      "region": "Palakkad Gap Western Ghats",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 10.5354,
+        "lon": 76.6936
+      },
+      "elevation_m": 1150,
+      "baseline_metrics": {
+        "crowd_pressure": 27,
+        "hotel_surge": 25,
+        "highway_gridlock": 24,
+        "transit_squeeze": 26,
+        "epass_friction": 20,
+        "weather_disruption": 15
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2700,
+        "dec_peak_adr_inr": 3500,
+        "surge_multiplier": 1.3,
+        "est_occupancy_pct": 48
+      },
+      "transit_baseline": {
+        "nearest_rail": "Palakkad Jn (58 km)",
+        "nearest_airport": "Coimbatore (98 km)",
+        "rail_waitlist_pressure": 26,
+        "omnibus_fare_multiplier": 1.38
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Pothundi Forest Checkpost Timing"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 674,
+          "normal_drive_hrs": 14.7,
+          "dec_drive_hrs": 16.3,
+          "delay_mins": 96
+        },
+        "bengaluru": {
+          "distance_km": 403,
+          "normal_drive_hrs": 8.4,
+          "dec_drive_hrs": 9.3,
+          "delay_mins": 55
+        },
+        "coimbatore": {
+          "distance_km": 85,
+          "normal_drive_hrs": 2.5,
+          "dec_drive_hrs": 2.8,
+          "delay_mins": 17
+        },
+        "madurai": {
+          "distance_km": 238,
+          "normal_drive_hrs": 6.7,
+          "dec_drive_hrs": 7.4,
+          "delay_mins": 44
+        },
+        "trichy": {
+          "distance_km": 310,
+          "normal_drive_hrs": 6.5,
+          "dec_drive_hrs": 7.2,
+          "delay_mins": 42
+        },
+        "kochi": {
+          "distance_km": 115,
+          "normal_drive_hrs": 3.6,
+          "dec_drive_hrs": 4.0,
+          "delay_mins": 24
+        },
+        "mumbai": {
+          "distance_km": 1448,
+          "normal_drive_hrs": 29.6,
+          "dec_drive_hrs": 32.8,
+          "delay_mins": 193
+        },
+        "delhi": {
+          "distance_km": 2815,
+          "normal_drive_hrs": 56.3,
+          "dec_drive_hrs": 62.4,
+          "delay_mins": 369
+        }
+      },
+      "is_quiet_swap_for": [
+        "kl-munnar-tea-hills",
+        "kl-wayanad-vythiri"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Quiet Ghat Drive",
+        "Cliff Viewpoints",
+        "Coffee & Pepper"
+      ],
+      "highlights": [
+        "10 Hairpins Only",
+        "95km from Coimbatore",
+        "Low Tariff Surge"
+      ],
+      "summary": "Misty Palakkad-gap tea & orange estates with sweeping cliff views and 1/4th the holiday congestion of Munnar.",
+      "insider_tip": "Cross Pothundi checkpost before 8:00 AM and stop at Kesavanpara rock balcony."
+    },
+    {
+      "id": "kl-thenmala-shendurney",
+      "state_code": "KL",
+      "state_name": "Kerala",
+      "name": "Thenmala Eco-Forest & Palaruvi Cascade",
+      "district": "Kollam",
+      "city_town": "Thenmala / Punalur",
+      "micro_locations": [
+        "Shendurney Wildlife Sanctuary",
+        "Palaruvi 300-ft Falls",
+        "13-Arch Heritage Viaduct"
+      ],
+      "region": "Southern Western Ghats",
+      "category": "Wildlife & Forest",
+      "coordinates": {
+        "lat": 8.9597,
+        "lon": 77.065
+      },
+      "elevation_m": 290,
+      "baseline_metrics": {
+        "crowd_pressure": 25,
+        "hotel_surge": 21,
+        "highway_gridlock": 23,
+        "transit_squeeze": 25,
+        "epass_friction": 15,
+        "weather_disruption": 16
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2300,
+        "dec_peak_adr_inr": 2900,
+        "surge_multiplier": 1.26,
+        "est_occupancy_pct": 45
+      },
+      "transit_baseline": {
+        "nearest_rail": "Punalur (21 km)",
+        "nearest_airport": "Trivandrum (72 km)",
+        "rail_waitlist_pressure": 25,
+        "omnibus_fare_multiplier": 1.36
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Eco-Tourism Slot Ticket"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 721,
+          "normal_drive_hrs": 15.7,
+          "dec_drive_hrs": 17.3,
+          "delay_mins": 98
+        },
+        "bengaluru": {
+          "distance_km": 562,
+          "normal_drive_hrs": 11.7,
+          "dec_drive_hrs": 12.9,
+          "delay_mins": 73
+        },
+        "coimbatore": {
+          "distance_km": 286,
+          "normal_drive_hrs": 6.5,
+          "dec_drive_hrs": 7.2,
+          "delay_mins": 41
+        },
+        "madurai": {
+          "distance_km": 197,
+          "normal_drive_hrs": 4.2,
+          "dec_drive_hrs": 4.6,
+          "delay_mins": 26
+        },
+        "trichy": {
+          "distance_km": 339,
+          "normal_drive_hrs": 7.1,
+          "dec_drive_hrs": 7.8,
+          "delay_mins": 44
+        },
+        "kochi": {
+          "distance_km": 174,
+          "normal_drive_hrs": 4.1,
+          "dec_drive_hrs": 4.6,
+          "delay_mins": 26
+        },
+        "mumbai": {
+          "distance_km": 1515,
+          "normal_drive_hrs": 30.9,
+          "dec_drive_hrs": 34.2,
+          "delay_mins": 194
+        },
+        "delhi": {
+          "distance_km": 2732,
+          "normal_drive_hrs": 54.6,
+          "dec_drive_hrs": 60.4,
+          "delay_mins": 343
+        }
+      },
+      "is_quiet_swap_for": [
+        "kl-thekkady-periyar"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Canopy Walkway",
+        "Waterfall Bath",
+        "Heritage Rail Bridge"
+      ],
+      "highlights": [
+        "India's 1st Planned Eco-Zone",
+        "Easy Road from Tenkasi"
+      ],
+      "summary": "Lush Shendurney rainforest canopy walks, Palaruvi falls, and the iconic colonial 13-arch stone railway viaduct.",
+      "insider_tip": "Pair with Tenkasi/KMTR across the Shencottah gap for a crowd-free cross-border circuit."
+    },
+    {
+      "id": "kl-bekal-valiyaparamba",
+      "state_code": "KL",
+      "state_name": "Kerala",
+      "name": "Bekal Sea Fort & Valiyaparamba Backwater Spit",
+      "district": "Kasaragod",
+      "city_town": "Bekal / Nileshwar",
+      "micro_locations": [
+        "Bekal Keyhole Sea Fort",
+        "Valiyaparamba Island Backwaters",
+        "Kappil Beach"
+      ],
+      "region": "Malabar Coast",
+      "category": "Coastal & Beach",
+      "coordinates": {
+        "lat": 12.3929,
+        "lon": 75.0334
+      },
+      "elevation_m": 15,
+      "baseline_metrics": {
+        "crowd_pressure": 29,
+        "hotel_surge": 31,
+        "highway_gridlock": 22,
+        "transit_squeeze": 32,
+        "epass_friction": 0,
+        "weather_disruption": 14
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3800,
+        "dec_peak_adr_inr": 5100,
+        "surge_multiplier": 1.34,
+        "est_occupancy_pct": 52
+      },
+      "transit_baseline": {
+        "nearest_rail": "Kanhangad (12 km)",
+        "nearest_airport": "Mangaluru (72 km)",
+        "rail_waitlist_pressure": 32,
+        "omnibus_fare_multiplier": 1.46
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 716,
+          "normal_drive_hrs": 15.6,
+          "dec_drive_hrs": 17.1,
+          "delay_mins": 93
+        },
+        "bengaluru": {
+          "distance_km": 356,
+          "normal_drive_hrs": 7.4,
+          "dec_drive_hrs": 8.2,
+          "delay_mins": 45
+        },
+        "coimbatore": {
+          "distance_km": 324,
+          "normal_drive_hrs": 7.4,
+          "dec_drive_hrs": 8.1,
+          "delay_mins": 44
+        },
+        "madurai": {
+          "distance_km": 543,
+          "normal_drive_hrs": 11.6,
+          "dec_drive_hrs": 12.7,
+          "delay_mins": 69
+        },
+        "trichy": {
+          "distance_km": 547,
+          "normal_drive_hrs": 11.4,
+          "dec_drive_hrs": 12.5,
+          "delay_mins": 68
+        },
+        "kochi": {
+          "distance_km": 381,
+          "normal_drive_hrs": 9.1,
+          "dec_drive_hrs": 10.0,
+          "delay_mins": 54
+        },
+        "mumbai": {
+          "distance_km": 973,
+          "normal_drive_hrs": 19.9,
+          "dec_drive_hrs": 21.8,
+          "delay_mins": 119
+        },
+        "delhi": {
+          "distance_km": 2272,
+          "normal_drive_hrs": 45.4,
+          "dec_drive_hrs": 50.0,
+          "delay_mins": 273
+        }
+      },
+      "is_quiet_swap_for": [
+        "kl-varkala-cliff",
+        "kl-fort-kochi-carnival"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Laterite Sea Bastion",
+        "Quiet Malabar Beaches",
+        "Houseboat Calm"
+      ],
+      "highlights": [
+        "Wide Empty Sands",
+        "70km South of Mangaluru"
+      ],
+      "summary": "Keyhole-shaped 17th-century sea bastion and palm-fringed Valiyaparamba sandspit, untouched by South Kerala party crowds.",
+      "insider_tip": "Stay around Nileshwar estuary and walk Bekal Fort ramparts at 4:30 PM sunset."
+    },
+    {
+      "id": "kl-gavi-vandiperiyar",
+      "state_code": "KL",
+      "state_name": "Kerala",
+      "name": "Gavi Cardamom Rainforest Reserve",
+      "district": "Pathanamthitta",
+      "city_town": "Vandiperiyar",
+      "micro_locations": [
+        "Gavi Reservoir",
+        "Pachakanam",
+        "Kochu Pamba",
+        "Sabarimala Viewpoint"
+      ],
+      "region": "Periyar Biosphere",
+      "category": "Wildlife & Forest",
+      "coordinates": {
+        "lat": 9.4388,
+        "lon": 77.1656
+      },
+      "elevation_m": 1040,
+      "baseline_metrics": {
+        "crowd_pressure": 24,
+        "hotel_surge": 26,
+        "highway_gridlock": 20,
+        "transit_squeeze": 30,
+        "epass_friction": 50,
+        "weather_disruption": 17
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3000,
+        "dec_peak_adr_inr": 3800,
+        "surge_multiplier": 1.27,
+        "est_occupancy_pct": 48
+      },
+      "transit_baseline": {
+        "nearest_rail": "Kottayam (118 km)",
+        "nearest_airport": "Madurai (158 km)",
+        "rail_waitlist_pressure": 30,
+        "omnibus_fare_multiplier": 1.44
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Mandatory KFDC Online Vehicle Cap (30 Cars/Day)"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 660,
+          "normal_drive_hrs": 14.3,
+          "dec_drive_hrs": 15.7,
+          "delay_mins": 78
+        },
+        "bengaluru": {
+          "distance_km": 495,
+          "normal_drive_hrs": 10.3,
+          "dec_drive_hrs": 11.2,
+          "delay_mins": 56
+        },
+        "coimbatore": {
+          "distance_km": 221,
+          "normal_drive_hrs": 5.0,
+          "dec_drive_hrs": 5.5,
+          "delay_mins": 27
+        },
+        "madurai": {
+          "distance_km": 147,
+          "normal_drive_hrs": 3.1,
+          "dec_drive_hrs": 3.4,
+          "delay_mins": 17
+        },
+        "trichy": {
+          "distance_km": 282,
+          "normal_drive_hrs": 5.9,
+          "dec_drive_hrs": 6.4,
+          "delay_mins": 32
+        },
+        "kochi": {
+          "distance_km": 141,
+          "normal_drive_hrs": 3.4,
+          "dec_drive_hrs": 3.7,
+          "delay_mins": 18
+        },
+        "mumbai": {
+          "distance_km": 1458,
+          "normal_drive_hrs": 29.8,
+          "dec_drive_hrs": 32.5,
+          "delay_mins": 162
+        },
+        "delhi": {
+          "distance_km": 2665,
+          "normal_drive_hrs": 53.3,
+          "dec_drive_hrs": 58.1,
+          "delay_mins": 291
+        }
+      },
+      "is_quiet_swap_for": [
+        "kl-thekkady-periyar",
+        "kl-munnar-tea-hills"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Strict Daily Quota = Zero Crowd",
+        "Lion-Tailed Macaques",
+        "Forest Camping"
+      ],
+      "highlights": [
+        "Hard Capped at ~30 Vehicles/Day"
+      ],
+      "summary": "Because KFDC strictly caps entry passes online, Gavi stays blissfully wild even during peak Christmas week.",
+      "insider_tip": "Book your entry pass on the official KFDC Gavi portal 7 days ahead—walk-in vehicles are turned back at Angamoozhy/Vallakkadavu."
+    },
+    {
+      "id": "kl-vagamon-meadows",
+      "state_code": "KL",
+      "state_name": "Kerala",
+      "name": "Vagamon Pine Valley & Ulupponi Meadows",
+      "district": "Idukki",
+      "city_town": "Vagamon",
+      "micro_locations": [
+        "Vagamon Pine Forest",
+        "Barren Hills (Motta Kunnu)",
+        "Ulupponi Jeep Trail",
+        "Kurisumala"
+      ],
+      "region": "High Range Foothills",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 9.6862,
+        "lon": 76.9052
+      },
+      "elevation_m": 1100,
+      "baseline_metrics": {
+        "crowd_pressure": 48,
+        "hotel_surge": 49,
+        "highway_gridlock": 44,
+        "transit_squeeze": 42,
+        "epass_friction": 0,
+        "weather_disruption": 16
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3400,
+        "dec_peak_adr_inr": 5600,
+        "surge_multiplier": 1.65,
+        "est_occupancy_pct": 65
+      },
+      "transit_baseline": {
+        "nearest_rail": "Kottayam (64 km)",
+        "nearest_airport": "Kochi (102 km)",
+        "rail_waitlist_pressure": 42,
+        "omnibus_fare_multiplier": 1.61
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 737,
+          "normal_drive_hrs": 16.0,
+          "dec_drive_hrs": 19.2,
+          "delay_mins": 192
+        },
+        "bengaluru": {
+          "distance_km": 522,
+          "normal_drive_hrs": 10.9,
+          "dec_drive_hrs": 13.0,
+          "delay_mins": 130
+        },
+        "coimbatore": {
+          "distance_km": 207,
+          "normal_drive_hrs": 6.2,
+          "dec_drive_hrs": 7.4,
+          "delay_mins": 74
+        },
+        "madurai": {
+          "distance_km": 190,
+          "normal_drive_hrs": 5.3,
+          "dec_drive_hrs": 6.4,
+          "delay_mins": 64
+        },
+        "trichy": {
+          "distance_km": 325,
+          "normal_drive_hrs": 6.8,
+          "dec_drive_hrs": 8.1,
+          "delay_mins": 81
+        },
+        "kochi": {
+          "distance_km": 105,
+          "normal_drive_hrs": 3.3,
+          "dec_drive_hrs": 3.9,
+          "delay_mins": 39
+        },
+        "mumbai": {
+          "distance_km": 1583,
+          "normal_drive_hrs": 32.3,
+          "dec_drive_hrs": 38.8,
+          "delay_mins": 388
+        },
+        "delhi": {
+          "distance_km": 2947,
+          "normal_drive_hrs": 58.9,
+          "dec_drive_hrs": 70.7,
+          "delay_mins": 707
+        }
+      },
+      "is_quiet_swap_for": [
+        "kl-munnar-tea-hills"
+      ],
+      "recommended_quiet_swaps": [
+        "kl-nelliyampathy-hills",
+        "kl-gavi-vandiperiyar"
+      ],
+      "best_for": [
+        "Rolling Green Knolls",
+        "Paragliding",
+        "Pine Walks"
+      ],
+      "highlights": [
+        "Lighter Than Munnar",
+        "Erattupetta Scenic Climb"
+      ],
+      "summary": "Rolling emerald meadows and tall pine valleys offering a breezy alternative to Munnar's gridlocked town center.",
+      "insider_tip": "Skip the glass-bridge afternoon queue and take an early morning jeep to Ulupponi meadows."
+    },
+    {
+      "id": "kl-kumarakom-backwaters",
+      "state_code": "KL",
+      "state_name": "Kerala",
+      "name": "Kumarakom Bird Sanctuary & Vembanad Lagoon",
+      "district": "Kottayam",
+      "city_town": "Kumarakom",
+      "micro_locations": [
+        "Kumarakom Bird Sanctuary",
+        "Pathiramanal Island",
+        "Kavanattinkara Canal"
+      ],
+      "region": "Central Backwaters",
+      "category": "Backwaters & Wetland",
+      "coordinates": {
+        "lat": 9.6175,
+        "lon": 76.4301
+      },
+      "elevation_m": 3,
+      "baseline_metrics": {
+        "crowd_pressure": 58,
+        "hotel_surge": 66,
+        "highway_gridlock": 48,
+        "transit_squeeze": 46,
+        "epass_friction": 0,
+        "weather_disruption": 15
+      },
+      "stay_economics": {
+        "normal_adr_inr": 5800,
+        "dec_peak_adr_inr": 11800,
+        "surge_multiplier": 2.03,
+        "est_occupancy_pct": 77
+      },
+      "transit_baseline": {
+        "nearest_rail": "Kottayam (16 km)",
+        "nearest_airport": "Kochi (78 km)",
+        "rail_waitlist_pressure": 46,
+        "omnibus_fare_multiplier": 1.67
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 711,
+          "normal_drive_hrs": 15.5,
+          "dec_drive_hrs": 18.8,
+          "delay_mins": 202
+        },
+        "bengaluru": {
+          "distance_km": 492,
+          "normal_drive_hrs": 10.2,
+          "dec_drive_hrs": 12.5,
+          "delay_mins": 134
+        },
+        "coimbatore": {
+          "distance_km": 207,
+          "normal_drive_hrs": 4.7,
+          "dec_drive_hrs": 5.7,
+          "delay_mins": 62
+        },
+        "madurai": {
+          "distance_km": 235,
+          "normal_drive_hrs": 5.0,
+          "dec_drive_hrs": 6.1,
+          "delay_mins": 65
+        },
+        "trichy": {
+          "distance_km": 351,
+          "normal_drive_hrs": 7.3,
+          "dec_drive_hrs": 8.9,
+          "delay_mins": 96
+        },
+        "kochi": {
+          "distance_km": 49,
+          "normal_drive_hrs": 1.2,
+          "dec_drive_hrs": 1.4,
+          "delay_mins": 15
+        },
+        "mumbai": {
+          "distance_km": 1399,
+          "normal_drive_hrs": 28.6,
+          "dec_drive_hrs": 34.8,
+          "delay_mins": 374
+        },
+        "delhi": {
+          "distance_km": 2642,
+          "normal_drive_hrs": 52.8,
+          "dec_drive_hrs": 64.4,
+          "delay_mins": 692
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "kl-munroe-island",
+        "kl-bekal-valiyaparamba"
+      ],
+      "best_for": [
+        "Luxury Lagoon Resorts",
+        "Siberian Storks",
+        "Sunset Shikara"
+      ],
+      "highlights": [
+        "2x Resort Tariffs",
+        "Calmer Canals Than Alleppey"
+      ],
+      "summary": "Upscale Vembanad lakefront sanctuary—less chaotic than Alleppey's finishing-point jetty, though luxury tariffs double.",
+      "insider_tip": "Hire a smaller 2-person shikara boat through village narrow canals or swap south to Munroe Island."
+    },
+    {
+      "id": "kl-thekkady-periyar",
+      "state_code": "KL",
+      "state_name": "Kerala",
+      "name": "Thekkady, Periyar Lake Safari & Kumily Spice Town",
+      "district": "Idukki",
+      "city_town": "Kumily / Thekkady",
+      "micro_locations": [
+        "Periyar Tiger Reserve Lake",
+        "Kumily Spice Market",
+        "Chellarkovil",
+        "Kalari Centre"
+      ],
+      "region": "Cardamom Hills",
+      "category": "Wildlife & Forest",
+      "coordinates": {
+        "lat": 9.6031,
+        "lon": 77.1615
+      },
+      "elevation_m": 915,
+      "baseline_metrics": {
+        "crowd_pressure": 74,
+        "hotel_surge": 72,
+        "highway_gridlock": 70,
+        "transit_squeeze": 66,
+        "epass_friction": 25,
+        "weather_disruption": 16
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3800,
+        "dec_peak_adr_inr": 8800,
+        "surge_multiplier": 2.32,
+        "est_occupancy_pct": 81
+      },
+      "transit_baseline": {
+        "nearest_rail": "Kottayam (108 km)",
+        "nearest_airport": "Madurai (142 km)",
+        "rail_waitlist_pressure": 66,
+        "omnibus_fare_multiplier": 1.96
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Periyar Boat Slot Online Pre-Booking"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 643,
+          "normal_drive_hrs": 14.0,
+          "dec_drive_hrs": 18.4,
+          "delay_mins": 267
+        },
+        "bengaluru": {
+          "distance_km": 472,
+          "normal_drive_hrs": 9.8,
+          "dec_drive_hrs": 13.0,
+          "delay_mins": 188
+        },
+        "coimbatore": {
+          "distance_km": 198,
+          "normal_drive_hrs": 4.5,
+          "dec_drive_hrs": 5.9,
+          "delay_mins": 86
+        },
+        "madurai": {
+          "distance_km": 139,
+          "normal_drive_hrs": 3.0,
+          "dec_drive_hrs": 3.9,
+          "delay_mins": 56
+        },
+        "trichy": {
+          "distance_km": 268,
+          "normal_drive_hrs": 5.6,
+          "dec_drive_hrs": 7.4,
+          "delay_mins": 107
+        },
+        "kochi": {
+          "distance_km": 131,
+          "normal_drive_hrs": 3.1,
+          "dec_drive_hrs": 4.1,
+          "delay_mins": 60
+        },
+        "mumbai": {
+          "distance_km": 1437,
+          "normal_drive_hrs": 29.3,
+          "dec_drive_hrs": 38.7,
+          "delay_mins": 560
+        },
+        "delhi": {
+          "distance_km": 2642,
+          "normal_drive_hrs": 52.8,
+          "dec_drive_hrs": 69.7,
+          "delay_mins": 1009
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "kl-gavi-vandiperiyar",
+        "kl-thenmala-shendurney"
+      ],
+      "best_for": [
+        "KTDC Boat Slots Sell Out Days Ahead",
+        "Sabarimala Corridor Traffic"
+      ],
+      "highlights": [
+        "2.3x Hotel Surge",
+        "Shuttle Bus Queue"
+      ],
+      "summary": "Periyar lake boating tickets sell out days ahead in late December while Kumily town experiences heavy cross-border traffic.",
+      "insider_tip": "Swap to KFDC-capped Gavi (28 km inside the same reserve) or Thenmala eco-forest."
+    },
+    {
+      "id": "kl-varkala-cliff",
+      "state_code": "KL",
+      "state_name": "Kerala",
+      "name": "Varkala North Cliff, Edava & Kappil Estuary",
+      "district": "Thiruvananthapuram",
+      "city_town": "Varkala",
+      "micro_locations": [
+        "Varkala North Cliff Cafes",
+        "Papanasam Beach",
+        "Kappil Backwater-Beach Strip"
+      ],
+      "region": "South Kerala Coast",
+      "category": "Coastal & Beach",
+      "coordinates": {
+        "lat": 8.7379,
+        "lon": 76.7163
+      },
+      "elevation_m": 28,
+      "baseline_metrics": {
+        "crowd_pressure": 79,
+        "hotel_surge": 82,
+        "highway_gridlock": 68,
+        "transit_squeeze": 74,
+        "epass_friction": 0,
+        "weather_disruption": 16
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3600,
+        "dec_peak_adr_inr": 9900,
+        "surge_multiplier": 2.75,
+        "est_occupancy_pct": 88
+      },
+      "transit_baseline": {
+        "nearest_rail": "Varkala Sivagiri (3 km)",
+        "nearest_airport": "Trivandrum (42 km)",
+        "rail_waitlist_pressure": 74,
+        "omnibus_fare_multiplier": 2.07
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Cliff Pedestrian-Only Police Cordon"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 775,
+          "normal_drive_hrs": 16.8,
+          "dec_drive_hrs": 22.1,
+          "delay_mins": 312
+        },
+        "bengaluru": {
+          "distance_km": 601,
+          "normal_drive_hrs": 12.5,
+          "dec_drive_hrs": 16.4,
+          "delay_mins": 232
+        },
+        "coimbatore": {
+          "distance_km": 318,
+          "normal_drive_hrs": 7.2,
+          "dec_drive_hrs": 9.5,
+          "delay_mins": 134
+        },
+        "madurai": {
+          "distance_km": 254,
+          "normal_drive_hrs": 5.4,
+          "dec_drive_hrs": 7.1,
+          "delay_mins": 100
+        },
+        "trichy": {
+          "distance_km": 394,
+          "normal_drive_hrs": 8.2,
+          "dec_drive_hrs": 10.7,
+          "delay_mins": 152
+        },
+        "kochi": {
+          "distance_km": 177,
+          "normal_drive_hrs": 4.2,
+          "dec_drive_hrs": 5.5,
+          "delay_mins": 78
+        },
+        "mumbai": {
+          "distance_km": 1527,
+          "normal_drive_hrs": 31.2,
+          "dec_drive_hrs": 40.8,
+          "delay_mins": 578
+        },
+        "delhi": {
+          "distance_km": 2763,
+          "normal_drive_hrs": 55.3,
+          "dec_drive_hrs": 72.3,
+          "delay_mins": 1025
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "kl-bekal-valiyaparamba",
+        "kl-munroe-island"
+      ],
+      "best_for": [
+        "NYE Backpacker & Surf Peak",
+        "2.7x Cliff Cottage Surge"
+      ],
+      "highlights": [
+        "NYE Backpacker & Surf Peak",
+        "2.7x Cliff Cottage Surge",
+        "Helipad Parking Full"
+      ],
+      "summary": "Narrow red-laterite cliff walkway and beach shacks hit 98% occupancy between Christmas and New Year's Eve.",
+      "insider_tip": "Stay 7 km north at quiet Kappil-Edava beach-estuary strip or swap to Malabar's Bekal & Nileshwar."
+    },
+    {
+      "id": "kl-alleppey-houseboats",
+      "state_code": "KL",
+      "state_name": "Kerala",
+      "name": "Alleppey (Alappuzha) Punnamada Houseboat Hub & Marari",
+      "district": "Alappuzha",
+      "city_town": "Alappuzha Town",
+      "micro_locations": [
+        "Punnamada Finishing Point",
+        "Kuttanad Paddy Polders",
+        "Mararikulam Beach"
+      ],
+      "region": "Vembanad Backwaters",
+      "category": "Backwaters & Wetland",
+      "coordinates": {
+        "lat": 9.4981,
+        "lon": 76.3388
+      },
+      "elevation_m": 3,
+      "baseline_metrics": {
+        "crowd_pressure": 84,
+        "hotel_surge": 88,
+        "highway_gridlock": 76,
+        "transit_squeeze": 74,
+        "epass_friction": 0,
+        "weather_disruption": 15
+      },
+      "stay_economics": {
+        "normal_adr_inr": 6500,
+        "dec_peak_adr_inr": 18500,
+        "surge_multiplier": 2.85,
+        "est_occupancy_pct": 92
+      },
+      "transit_baseline": {
+        "nearest_rail": "Alappuzha (4 km)",
+        "nearest_airport": "Kochi (83 km)",
+        "rail_waitlist_pressure": 74,
+        "omnibus_fare_multiplier": 2.07
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "DTPC Houseboat Jetty Slot Control"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 732,
+          "normal_drive_hrs": 15.9,
+          "dec_drive_hrs": 21.4,
+          "delay_mins": 330
+        },
+        "bengaluru": {
+          "distance_km": 512,
+          "normal_drive_hrs": 10.7,
+          "dec_drive_hrs": 14.4,
+          "delay_mins": 221
+        },
+        "coimbatore": {
+          "distance_km": 227,
+          "normal_drive_hrs": 5.2,
+          "dec_drive_hrs": 6.9,
+          "delay_mins": 107
+        },
+        "madurai": {
+          "distance_km": 251,
+          "normal_drive_hrs": 5.3,
+          "dec_drive_hrs": 7.2,
+          "delay_mins": 111
+        },
+        "trichy": {
+          "distance_km": 370,
+          "normal_drive_hrs": 7.7,
+          "dec_drive_hrs": 10.4,
+          "delay_mins": 160
+        },
+        "kochi": {
+          "distance_km": 61,
+          "normal_drive_hrs": 1.5,
+          "dec_drive_hrs": 2.0,
+          "delay_mins": 30
+        },
+        "mumbai": {
+          "distance_km": 1410,
+          "normal_drive_hrs": 28.8,
+          "dec_drive_hrs": 38.7,
+          "delay_mins": 596
+        },
+        "delhi": {
+          "distance_km": 2659,
+          "normal_drive_hrs": 53.2,
+          "dec_drive_hrs": 71.6,
+          "delay_mins": 1102
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "kl-munroe-island",
+        "kl-bekal-valiyaparamba"
+      ],
+      "best_for": [
+        "2.8x Overnight Houseboat Surge",
+        "500+ Boat Canal Traffic"
+      ],
+      "highlights": [
+        "Heavy Jetty Congestion Dec 25-31"
+      ],
+      "summary": "Overnight houseboat rates surge nearly 3x in Christmas week with bumper-to-bumper boat traffic on the Punnamada main channel.",
+      "insider_tip": "Swap 75 km south to Munroe Island's silent hand-paddled canals or north to Valiyaparamba backwaters."
+    },
+    {
+      "id": "kl-wayanad-vythiri",
+      "state_code": "KL",
+      "state_name": "Kerala",
+      "name": "Wayanad (Vythiri, Thamarassery Ghat & Edakkal)",
+      "district": "Wayanad",
+      "city_town": "Kalpetta / Vythiri",
+      "micro_locations": [
+        "Lakkidi Viewpoint",
+        "Pookode Lake",
+        "Banasura Sagar Dam",
+        "Edakkal Caves"
+      ],
+      "region": "Malabar Western Ghats",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 11.5515,
+        "lon": 76.0403
+      },
+      "elevation_m": 1050,
+      "baseline_metrics": {
+        "crowd_pressure": 86,
+        "hotel_surge": 85,
+        "highway_gridlock": 88,
+        "transit_squeeze": 76,
+        "epass_friction": 15,
+        "weather_disruption": 15
+      },
+      "stay_economics": {
+        "normal_adr_inr": 4400,
+        "dec_peak_adr_inr": 12200,
+        "surge_multiplier": 2.77,
+        "est_occupancy_pct": 90
+      },
+      "transit_baseline": {
+        "nearest_rail": "Kozhikode (64 km)",
+        "nearest_airport": "Kozhikode (78 km) / Kannur (95 km)",
+        "rail_waitlist_pressure": 76,
+        "omnibus_fare_multiplier": 2.1
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "9-Hairpin Thamarassery Churam Traffic Patrol"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 686,
+          "normal_drive_hrs": 14.9,
+          "dec_drive_hrs": 20.9,
+          "delay_mins": 358
+        },
+        "bengaluru": {
+          "distance_km": 324,
+          "normal_drive_hrs": 6.8,
+          "dec_drive_hrs": 9.4,
+          "delay_mins": 162
+        },
+        "coimbatore": {
+          "distance_km": 163,
+          "normal_drive_hrs": 4.9,
+          "dec_drive_hrs": 6.8,
+          "delay_mins": 117
+        },
+        "madurai": {
+          "distance_km": 407,
+          "normal_drive_hrs": 8.7,
+          "dec_drive_hrs": 12.1,
+          "delay_mins": 208
+        },
+        "trichy": {
+          "distance_km": 424,
+          "normal_drive_hrs": 8.8,
+          "dec_drive_hrs": 12.4,
+          "delay_mins": 212
+        },
+        "kochi": {
+          "distance_km": 255,
+          "normal_drive_hrs": 6.1,
+          "dec_drive_hrs": 8.5,
+          "delay_mins": 146
+        },
+        "mumbai": {
+          "distance_km": 1264,
+          "normal_drive_hrs": 25.8,
+          "dec_drive_hrs": 36.1,
+          "delay_mins": 619
+        },
+        "delhi": {
+          "distance_km": 2662,
+          "normal_drive_hrs": 53.2,
+          "dec_drive_hrs": 74.5,
+          "delay_mins": 1278
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "kl-nelliyampathy-hills"
+      ],
+      "best_for": [
+        "Thamarassery 9-Hairpin 2-Hr Jam",
+        "Bengaluru & Kozhikode Surge"
+      ],
+      "highlights": [
+        "2.8x Resort Pricing"
+      ],
+      "summary": "The 9-hairpin Thamarassery ghat locks into multi-hour tailbacks as Bengaluru and Malabar holidaymakers converge simultaneously.",
+      "insider_tip": "Swap to Nelliyampathy tea ridge (Palakkad) for calm viewpoints without Churam gridlock."
+    },
+    {
+      "id": "kl-fort-kochi-carnival",
+      "state_code": "KL",
+      "state_name": "Kerala",
+      "name": "Fort Kochi Cochin Carnival & Mattancherry Heritage Zone",
+      "district": "Ernakulam",
+      "city_town": "Fort Kochi",
+      "micro_locations": [
+        "Chinese Fishing Nets",
+        "Parade Ground Pappanji",
+        "Princess Street",
+        "Jew Town Mattancherry"
+      ],
+      "region": "Central Coast",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 9.9658,
+        "lon": 76.2421
+      },
+      "elevation_m": 4,
+      "baseline_metrics": {
+        "crowd_pressure": 91,
+        "hotel_surge": 89,
+        "highway_gridlock": 89,
+        "transit_squeeze": 78,
+        "epass_friction": 20,
+        "weather_disruption": 15
+      },
+      "stay_economics": {
+        "normal_adr_inr": 4800,
+        "dec_peak_adr_inr": 13900,
+        "surge_multiplier": 2.9,
+        "est_occupancy_pct": 93
+      },
+      "transit_baseline": {
+        "nearest_rail": "Ernakulam Jn (12 km)",
+        "nearest_airport": "Kochi (38 km)",
+        "rail_waitlist_pressure": 78,
+        "omnibus_fare_multiplier": 2.13
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Cochin Carnival Ferry & Bridge Police Restrictions"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 699,
+          "normal_drive_hrs": 15.2,
+          "dec_drive_hrs": 21.3,
+          "delay_mins": 369
+        },
+        "bengaluru": {
+          "distance_km": 457,
+          "normal_drive_hrs": 9.5,
+          "dec_drive_hrs": 13.4,
+          "delay_mins": 231
+        },
+        "coimbatore": {
+          "distance_km": 176,
+          "normal_drive_hrs": 4.0,
+          "dec_drive_hrs": 5.6,
+          "delay_mins": 97
+        },
+        "madurai": {
+          "distance_km": 257,
+          "normal_drive_hrs": 5.5,
+          "dec_drive_hrs": 7.7,
+          "delay_mins": 133
+        },
+        "trichy": {
+          "distance_km": 356,
+          "normal_drive_hrs": 7.4,
+          "dec_drive_hrs": 10.4,
+          "delay_mins": 180
+        },
+        "kochi": {
+          "distance_km": 12,
+          "normal_drive_hrs": 0.3,
+          "dec_drive_hrs": 0.4,
+          "delay_mins": 7
+        },
+        "mumbai": {
+          "distance_km": 1345,
+          "normal_drive_hrs": 27.4,
+          "dec_drive_hrs": 38.6,
+          "delay_mins": 666
+        },
+        "delhi": {
+          "distance_km": 2595,
+          "normal_drive_hrs": 51.9,
+          "dec_drive_hrs": 72.9,
+          "delay_mins": 1260
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "kl-bekal-valiyaparamba",
+        "kl-munroe-island"
+      ],
+      "best_for": [
+        "Dec 25-31 Cochin Carnival Peak",
+        "Ro-Ro Ferry 2-Hr Queue"
+      ],
+      "highlights": [
+        "Dec 25-31 Cochin Carnival Peak",
+        "Ro-Ro Ferry 2-Hr Queue",
+        "NYE Pappanji Crowd"
+      ],
+      "summary": "Annual Cochin Carnival week packs Fort Kochi's narrow colonial lanes and Ro-Ro ferry approaches to near standstill through Dec 31.",
+      "insider_tip": "Ride the Kochi Water Metro from High Court terminal only—never bring a car onto Fort Kochi peninsula Dec 26–31."
+    },
+    {
+      "id": "kl-munnar-tea-hills",
+      "state_code": "KL",
+      "state_name": "Kerala",
+      "name": "Munnar Town, Mattupetty, Eravikulam & Top Station",
+      "district": "Idukki",
+      "city_town": "Munnar",
+      "micro_locations": [
+        "Eravikulam National Park",
+        "Mattupetty Dam",
+        "Top Station",
+        "Kolukkumalai Base"
+      ],
+      "region": "High Ranges",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 10.0889,
+        "lon": 77.0595
+      },
+      "elevation_m": 1532,
+      "baseline_metrics": {
+        "crowd_pressure": 94,
+        "hotel_surge": 93,
+        "highway_gridlock": 92,
+        "transit_squeeze": 84,
+        "epass_friction": 30,
+        "weather_disruption": 17
+      },
+      "stay_economics": {
+        "normal_adr_inr": 4600,
+        "dec_peak_adr_inr": 14500,
+        "surge_multiplier": 3.15,
+        "est_occupancy_pct": 96
+      },
+      "transit_baseline": {
+        "nearest_rail": "Aluva (108 km)",
+        "nearest_airport": "Kochi (107 km)",
+        "rail_waitlist_pressure": 84,
+        "omnibus_fare_multiplier": 2.22
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Eravikulam Rajamalai Daily Ticket Quota"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 676,
+          "normal_drive_hrs": 14.7,
+          "dec_drive_hrs": 20.8,
+          "delay_mins": 369
+        },
+        "bengaluru": {
+          "distance_km": 456,
+          "normal_drive_hrs": 9.5,
+          "dec_drive_hrs": 13.5,
+          "delay_mins": 238
+        },
+        "coimbatore": {
+          "distance_km": 145,
+          "normal_drive_hrs": 4.3,
+          "dec_drive_hrs": 6.1,
+          "delay_mins": 109
+        },
+        "madurai": {
+          "distance_km": 165,
+          "normal_drive_hrs": 4.6,
+          "dec_drive_hrs": 6.6,
+          "delay_mins": 116
+        },
+        "trichy": {
+          "distance_km": 275,
+          "normal_drive_hrs": 5.7,
+          "dec_drive_hrs": 8.1,
+          "delay_mins": 144
+        },
+        "kochi": {
+          "distance_km": 124,
+          "normal_drive_hrs": 3.9,
+          "dec_drive_hrs": 5.5,
+          "delay_mins": 97
+        },
+        "mumbai": {
+          "distance_km": 1534,
+          "normal_drive_hrs": 31.3,
+          "dec_drive_hrs": 44.4,
+          "delay_mins": 785
+        },
+        "delhi": {
+          "distance_km": 2884,
+          "normal_drive_hrs": 57.7,
+          "dec_drive_hrs": 81.8,
+          "delay_mins": 1447
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "kl-nelliyampathy-hills",
+        "kl-vagamon-meadows",
+        "kl-gavi-vandiperiyar"
+      ],
+      "best_for": [
+        "3.1x Resort Surge",
+        "Cheeyappara-Munnar 90-Min Tailback"
+      ],
+      "highlights": [
+        "3.1x Resort Surge",
+        "Cheeyappara-Munnar 90-Min Tailback",
+        "Rajamalai Sold Out"
+      ],
+      "summary": "Kerala's #1 December gridlock hotspot—narrow bridge approaches into Munnar town and Mattupetty road stall for hours daily.",
+      "insider_tip": "Swap to Nelliyampathy orange-tea hills or KFDC-capped Gavi rainforest for peaceful winter mist."
+    }
+  ]
+}

@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DecEscape Radar — India December Holiday Chaos-Index, Top 10 &amp; District Explorer</title>
+  <meta name="description" content="GitHub Pages December 24–31 Holiday Chaos-Index Portal: Search across Indian States, 66+ Districts, Cities & 367+ Micro-Locations. Discover Top 10 Serene Escapes, Worst 10 Gridlock Traps, and Smart Quiet Swaps." />
+
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Leaflet Map CSS & JS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="min-h-screen pb-28">
+
+  <!-- Top Live Holiday Advisory Banner -->
+  <div id="advisoryBanner" class="bg-slate-900 text-amber-200 text-xs sm:text-sm px-4 py-2.5 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex h-2.5 w-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span id="bannerText" class="font-medium">Loading Multi-State Dec 24–31 Holiday Telemetry...</span>
+      </div>
+      <div class="flex items-center gap-3 text-slate-300 text-xs">
+        <span id="lastUpdatedLabel">Updated: —</span>
+        <span id="weatherSourceBadge" class="px-2 py-0.5 rounded-full bg-slate-800 text-emerald-300 border border-slate-700">Live Open-Meteo</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Portal Header with Omni-Search & Scope Switcher -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-40 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 py-3 space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <!-- Brand -->
+        <div class="flex items-center gap-3">
+          <div class="h-10 w-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center text-white font-extrabold text-lg shadow-sm">
+            DE
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h1 class="text-lg sm:text-xl font-extrabold tracking-tight text-slate-900">DecEscape Radar</h1>
+              <span class="text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200">5 States &bull; 66 Districts &bull; 367 Locations</span>
+            </div>
+            <p class="text-xs text-slate-500">December Chaos Index: <strong>0 (Lowest Chaos — Best to Visit)</strong> &rarr; <strong>100 (Peak Gridlock — Avoid)</strong></p>
+          </div>
+        </div>
+
+        <!-- Global Omni-Search Bar (States, Districts, Cities, Micro-Locations) -->
+        <div class="relative flex-1 min-w-[260px] max-w-xl">
+          <div class="relative">
+            <input
+              id="omniSearchInput"
+              type="search"
+              autocomplete="off"
+              placeholder="Search any State, District, City, or Spot (e.g., Nilgiris, Munnar, Karaikudi, Solang, Shore Temple)..."
+              class="w-full rounded-xl border-2 border-slate-200 bg-slate-50 focus:bg-white focus:border-slate-900 pl-3.5 pr-20 py-2 text-xs sm:text-sm font-medium focus:outline-none transition"
+            />
+            <button id="clearOmniSearchBtn" type="button" class="hidden absolute right-2 top-1/2 -translate-y-1/2 px-2 py-0.5 rounded bg-slate-200 hover:bg-slate-300 text-[11px] font-bold text-slate-700">
+              Clear
+            </button>
+          </div>
+          <!-- Live Autocomplete Dropdown -->
+          <div id="omniSuggestions" class="hidden absolute left-0 right-0 mt-1.5 bg-white rounded-xl border border-slate-200 search-suggestions"></div>
+        </div>
+
+        <!-- Utility Buttons -->
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button id="toggleTunerBtn" type="button" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-slate-300 bg-white hover:bg-slate-50 text-slate-700">
+            DCI Weights
+          </button>
+          <button id="toggleAdminBtn" type="button" class="px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-indigo-200 bg-indigo-50 hover:bg-indigo-100 text-indigo-800">
+            Override
+          </button>
+          <button id="exportCsvBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-900 hover:bg-slate-800 text-white">
+            Export CSV
+          </button>
+        </div>
+      </div>
+
+      <!-- Navigation Section Tabs + Active Cascading Hierarchy Pills -->
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100">
+        <nav class="flex flex-wrap items-center gap-1.5" aria-label="Portal Views">
+          <button type="button" data-view-tab="overview" class="nav-tab active px-3 py-1.5 rounded-lg text-xs font-bold text-slate-700 hover:bg-slate-100">
+            Executive Summary &amp; Map
+          </button>
+          <button type="button" data-view-tab="top-worst" class="nav-tab px-3 py-1.5 rounded-lg text-xs font-bold text-slate-700 hover:bg-slate-100">
+            Top 10 Best &amp; Worst 10 Traps
+          </button>
+          <button type="button" data-view-tab="hierarchy" class="nav-tab px-3 py-1.5 rounded-lg text-xs font-bold text-slate-700 hover:bg-slate-100">
+            States &bull; Districts &bull; Cities Directory
+          </button>
+          <button type="button" data-view-tab="all-cards" class="nav-tab px-3 py-1.5 rounded-lg text-xs font-bold text-slate-700 hover:bg-slate-100">
+            All Ranked Destinations (<span id="navTabCount">96</span>)
+          </button>
+        </nav>
+
+        <!-- Quick State Filter Chips -->
+        <div id="quickStateChips" class="flex flex-wrap items-center gap-1"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 pt-5 space-y-6">
+
+    <!-- Cascading Hierarchy Filter Bar (State -> District -> City/Town -> Category -> Origin Hub) -->
+    <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="text-xs font-extrabold uppercase tracking-wider text-slate-700">
+          Drill-Down Location Filter: State &rarr; District &rarr; City / Town &rarr; Micro-Spot
+        </div>
+        <button id="resetFiltersBtn" type="button" class="text-xs font-bold text-rose-600 hover:text-rose-800 underline">
+          Reset All Filters
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-2.5">
+        <div>
+          <label for="stateFilterSelect" class="block text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">1. State</label>
+          <select id="stateFilterSelect" class="w-full rounded-lg border border-slate-300 px-2.5 py-2 text-xs font-bold bg-white text-slate-900">
+            <option value="ALL">All Active States (5)</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="districtFilterSelect" class="block text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">2. District</label>
+          <select id="districtFilterSelect" class="w-full rounded-lg border border-slate-300 px-2.5 py-2 text-xs font-semibold bg-white text-slate-900">
+            <option value="ALL">All Districts</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="cityFilterSelect" class="block text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">3. City / Base Town</label>
+          <select id="cityFilterSelect" class="w-full rounded-lg border border-slate-300 px-2.5 py-2 text-xs font-semibold bg-white text-slate-900">
+            <option value="ALL">All Cities &amp; Towns</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="categorySelect" class="block text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">4. Landscape Type</label>
+          <select id="categorySelect" class="w-full rounded-lg border border-slate-300 px-2.5 py-2 text-xs font-semibold bg-white text-slate-900">
+            <option value="ALL">All Landscapes</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="originHubSelect" class="block text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">5. Driving From Hub</label>
+          <select id="originHubSelect" class="w-full rounded-lg border border-slate-300 px-2.5 py-2 text-xs font-semibold bg-white text-slate-900">
+            <option value="chennai">Chennai (TN)</option>
+            <option value="bengaluru">Bengaluru (KA)</option>
+            <option value="coimbatore">Coimbatore (TN)</option>
+            <option value="madurai">Madurai (TN)</option>
+            <option value="trichy">Tiruchirappalli (TN)</option>
+            <option value="kochi">Kochi (KL)</option>
+            <option value="mumbai">Mumbai (MH)</option>
+            <option value="delhi">Delhi NCR (DL)</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="tierSelect" class="block text-[10px] font-bold uppercase tracking-wider text-slate-500 mb-1">6. Chaos Tier / Drive Cap</label>
+          <select id="tierSelect" class="w-full rounded-lg border border-slate-300 px-2.5 py-2 text-xs font-semibold bg-white text-slate-900">
+            <option value="ALL">All Tiers (Low &rarr; High)</option>
+            <option value="serene">Serene Escapes (0–29)</option>
+            <option value="under50">Recommended (&lt; 50 DCI)</option>
+            <option value="no_epass">Zero E-Pass / Quota Only</option>
+            <option value="drive5">Within 5.5h Drive of Hub</option>
+            <option value="gridlock">Worst Gridlock Traps (73+)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Active Scope Summary Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-100 text-xs">
+        <div id="activeBreadcrumb" class="font-semibold text-slate-700">Scope: All India (5 Active States)</div>
+        <div id="resultsCountLabel" class="font-bold text-emerald-700">Showing 96 clusters</div>
+      </div>
+    </section>
+
+    <!-- Collapsible Live DCI Weight Tuner Drawer -->
+    <section id="weightTunerPanel" class="hidden bg-white rounded-2xl border border-slate-200 shadow-sm p-5">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <div>
+          <h2 class="text-sm sm:text-base font-bold text-slate-900">Interactive December Chaos Index (DCI) Formula Tuner</h2>
+          <p class="text-xs text-slate-500">Adjust weights live—Top 10, Worst 10, District averages, and all 96 destination cards re-rank Low &rarr; High immediately.</p>
+        </div>
+        <button id="resetWeightsBtn" type="button" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700">
+          Reset Default Weights
+        </button>
+      </div>
+      <div id="weightSlidersGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-4"></div>
+    </section>
+
+    <!-- Collapsible Admin / Local Override Drawer -->
+    <section id="adminPanel" class="hidden bg-indigo-950 text-white rounded-2xl border border-indigo-800 shadow-md p-5 space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="text-sm sm:text-base font-bold">Field Advisory &amp; Local Override Console</h2>
+          <p class="text-xs text-indigo-200">Test or publish live crowd/gridlock adjustments and export `manual_overrides.json` for GitHub commits.</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="downloadOverridesBtn" type="button" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950">
+            Download manual_overrides.json
+          </button>
+          <button id="clearLocalOverridesBtn" type="button" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-indigo-800 hover:bg-indigo-700 text-indigo-100">
+            Clear Local Edits
+          </button>
+        </div>
+      </div>
+
+      <form id="adminOverrideForm" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 items-end">
+        <div>
+          <label class="block text-[11px] uppercase font-semibold text-indigo-200 mb-1">Destination Cluster</label>
+          <select id="adminDestSelect" class="w-full rounded-lg bg-indigo-900 border border-indigo-700 text-xs px-2.5 py-2 text-white"></select>
+        </div>
+        <div>
+          <label class="block text-[11px] uppercase font-semibold text-indigo-200 mb-1">Crowd Delta (-30 to +30)</label>
+          <input id="adminCrowdDelta" type="number" min="-50" max="50" step="1" value="0" class="w-full rounded-lg bg-indigo-900 border border-indigo-700 text-xs px-2.5 py-2 text-white" />
+        </div>
+        <div>
+          <label class="block text-[11px] uppercase font-semibold text-indigo-200 mb-1">Gridlock Delta (-30 to +30)</label>
+          <input id="adminGridlockDelta" type="number" min="-50" max="50" step="1" value="0" class="w-full rounded-lg bg-indigo-900 border border-indigo-700 text-xs px-2.5 py-2 text-white" />
+        </div>
+        <div>
+          <label class="block text-[11px] uppercase font-semibold text-indigo-200 mb-1">Field Advisory Note</label>
+          <input id="adminAdvisoryInput" type="text" placeholder="e.g. Checkpost wait cleared to 15 mins" class="w-full rounded-lg bg-indigo-900 border border-indigo-700 text-xs px-2.5 py-2 text-white placeholder-indigo-400" />
+        </div>
+        <div>
+          <button type="submit" class="w-full rounded-lg bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs py-2 px-3">
+            Apply Live Override
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 1: EXECUTIVE SUMMARY KPIs, ARCHITECTURE BRIEF & RADAR MAP     -->
+    <!-- ===================================================================== -->
+    <div id="sectionOverview" class="space-y-6">
+      <!-- 6-Card KPI Strip -->
+      <section class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
+        <div class="bg-white rounded-xl p-3.5 border border-slate-200 shadow-sm">
+          <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Filtered Scope</div>
+          <div id="kpiCoverage" class="text-xl font-extrabold text-slate-900 mt-0.5">—</div>
+          <div id="kpiDistricts" class="text-xs text-emerald-700 font-medium">—</div>
+        </div>
+
+        <div class="bg-emerald-50/70 rounded-xl p-3.5 border border-emerald-200 shadow-sm">
+          <div class="text-[11px] font-semibold uppercase tracking-wider text-emerald-800">Serene (DCI 0–29)</div>
+          <div id="kpiSereneCount" class="text-xl font-extrabold text-emerald-700 mt-0.5">—</div>
+          <div class="text-xs text-emerald-800">Best to Visit Now</div>
+        </div>
+
+        <div class="bg-sky-50/70 rounded-xl p-3.5 border border-sky-200 shadow-sm">
+          <div class="text-[11px] font-semibold uppercase tracking-wider text-sky-800">Pleasant (30–49)</div>
+          <div id="kpiPleasantCount" class="text-xl font-extrabold text-sky-700 mt-0.5">—</div>
+          <div class="text-xs text-sky-800">Book 48h Ahead</div>
+        </div>
+
+        <div class="bg-amber-50/70 rounded-xl p-3.5 border border-amber-200 shadow-sm">
+          <div class="text-[11px] font-semibold uppercase tracking-wider text-amber-800">Busy (50–72)</div>
+          <div id="kpiBusyCount" class="text-xl font-extrabold text-amber-700 mt-0.5">—</div>
+          <div class="text-xs text-amber-800">1.7x–2.3x Surge</div>
+        </div>
+
+        <div class="bg-rose-50/70 rounded-xl p-3.5 border border-rose-200 shadow-sm">
+          <div class="text-[11px] font-semibold uppercase tracking-wider text-rose-800">Gridlock (73–100)</div>
+          <div id="kpiGridlockCount" class="text-xl font-extrabold text-rose-700 mt-0.5">—</div>
+          <div class="text-xs text-rose-800">Avoid / Quiet Swap</div>
+        </div>
+
+        <div class="bg-white rounded-xl p-3.5 border border-slate-200 shadow-sm">
+          <div class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">#1 Lowest Chaos Pick</div>
+          <div id="kpiTopPickName" class="text-sm font-extrabold text-slate-900 mt-0.5 truncate">—</div>
+          <div id="kpiTopPickScore" class="text-xs font-bold text-emerald-600">DCI —</div>
+        </div>
+      </section>
+
+      <!-- Detailed Executive Summary Report Card (Portal Summary of Methodology & State Rollup) -->
+      <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-4">
+        <div class="flex flex-wrap items-start justify-between gap-3 border-b border-slate-100 pb-3">
+          <div>
+            <span class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-700">Portal Executive Summary</span>
+            <h2 class="text-base sm:text-lg font-extrabold text-slate-900 mt-0.5">How DecEscape Radar Ranks India's December 24–31 Holiday Destinations</h2>
+          </div>
+          <div id="summaryMeanBadge" class="px-3 py-1 rounded-full bg-slate-100 text-slate-800 text-xs font-bold">
+            Median DCI: —
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 text-xs text-slate-600 leading-relaxed">
+          <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200/70">
+            <div class="font-extrabold text-slate-900 mb-1">1. The 6-Signal Chaos Formula (0–100)</div>
+            Every cluster is scored from <strong>0 (Serene)</strong> to <strong>100 (Extreme Gridlock)</strong> combining Crowd Pressure (<strong>25%</strong>), Hotel Tariff Surge (<strong>22%</strong>), Highway Ghat/Toll Gridlock (<strong>20%</strong>), Rail/Bus Waitlist Squeeze (<strong>15%</strong>), E-Pass/Permit Quotas (<strong>10%</strong>), and Live Open-Meteo Rain/Fog Risk (<strong>8%</strong>).
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200/70">
+            <div class="font-extrabold text-slate-900 mb-1">2. Multi-State &amp; 100% TN District Depth</div>
+            Covers <strong>all 38 districts of Tamil Nadu (55 clusters)</strong> alongside curated high-demand &amp; Quiet-Swap clusters across <strong>Kerala, Karnataka, Goa, and Himachal Pradesh</strong>—indexing <strong>66 districts, 96 base cities/towns, and 367 searchable micro-locations</strong>.
+          </div>
+          <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200/70">
+            <div class="font-extrabold text-slate-900 mb-1">3. Actionable Quiet-Swap Rescue</div>
+            Instead of merely telling travellers to avoid Ooty (DCI ~92), Manali (~93), Munnar (~87), or Baga (~90), every high-chaos spot is paired with nearby <strong>Quiet Swaps</strong> that cut <strong>40–65 DCI points</strong> and save <strong>50%–70% on hotel tariffs</strong>.
+          </div>
+        </div>
+
+        <!-- Per-State Snapshot Cards -->
+        <div>
+          <div class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-2">Active State-by-State December Snapshot (Click a State to Drill In)</div>
+          <div id="stateSummaryCards" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3"></div>
+        </div>
+      </section>
+
+      <!-- Map + Quiet Swap Rescue + Chart -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 shadow-sm p-4 flex flex-col justify-between">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div>
+              <h2 class="text-sm sm:text-base font-bold text-slate-900">Interactive December Chaos Radar Map</h2>
+              <p class="text-xs text-slate-500">Auto-zooms to your selected State or District. Click any pin for live weather, tariff surge &amp; Quiet Swaps.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 text-[11px] font-semibold">
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>0–29 Serene</span>
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-sky-500"></span>30–49 Pleasant</span>
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-amber-500"></span>50–72 Busy</span>
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span>73+ Avoid</span>
+            </div>
+          </div>
+          <div id="radarMap"></div>
+        </div>
+
+        <div class="lg:col-span-5 flex flex-col gap-5">
+          <!-- Smart Quiet-Swap Rescue Widget -->
+          <div class="bg-gradient-to-br from-slate-900 via-slate-800 to-emerald-950 text-white rounded-2xl p-4 shadow-sm border border-slate-800">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-rose-500/20 text-rose-300 border border-rose-400/30">Peak Gridlock Rescue</span>
+              <span class="text-xs text-emerald-300 font-semibold">Save 40–65 DCI Points</span>
+            </div>
+            <h3 class="text-sm sm:text-base font-bold">Crowded Spot on Your Itinerary? Swap to Calm:</h3>
+            <div class="mt-2.5">
+              <select id="crowdedSpotSelect" class="w-full rounded-lg bg-slate-800/90 border border-slate-600 text-xs sm:text-sm font-semibold px-3 py-2 text-white focus:outline-none focus:border-emerald-400"></select>
+            </div>
+            <div id="quietSwapCardsContainer" class="mt-3 space-y-2"></div>
+          </div>
+
+          <!-- Chart.js Best vs Worst Spectrum -->
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 flex-1">
+            <div class="flex items-center justify-between mb-2">
+              <h3 class="text-xs sm:text-sm font-bold text-slate-900">Top 5 Serene vs. Top 5 Gridlock Spectrum</h3>
+              <span class="text-[11px] text-slate-500">In Current Scope</span>
+            </div>
+            <div class="h-48">
+              <canvas id="dciSpectrumChart"></canvas>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 2: TOP 10 BEST LOCATIONS vs. WORST 10 LOCATIONS LEADERBOARD   -->
+    <!-- ===================================================================== -->
+    <section id="sectionTopWorst" class="space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="text-base sm:text-lg font-extrabold text-slate-900">Top 10 Best Escapes vs. Worst 10 Holiday Gridlock Locations</h2>
+          <p id="topWorstSubtitle" class="text-xs text-slate-500">Dynamically computed for your active State / District / Category filter.</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+        <!-- Top 10 Lowest Chaos (Best to Visit) -->
+        <div class="bg-white rounded-2xl border-2 border-emerald-200 shadow-sm overflow-hidden">
+          <div class="bg-emerald-600 text-white px-4 py-3 flex items-center justify-between">
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-100">Lowest December Chaos (Rank #1 &rarr; #10)</div>
+              <h3 class="text-sm sm:text-base font-extrabold">Top 10 Best Locations to Visit (Dec 24–31)</h3>
+            </div>
+            <span class="px-2.5 py-1 rounded-lg bg-emerald-800/60 text-xs font-extrabold">Visit Now</span>
+          </div>
+          <div id="top10BestList" class="divide-y divide-slate-100"></div>
+        </div>
+
+        <!-- Worst 10 Highest Chaos (Avoid / Swap) -->
+        <div class="bg-white rounded-2xl border-2 border-rose-200 shadow-sm overflow-hidden">
+          <div class="bg-rose-600 text-white px-4 py-3 flex items-center justify-between">
+            <div>
+              <div class="text-[11px] font-bold uppercase tracking-wider text-rose-100">Highest December Chaos (Extreme Congestion)</div>
+              <h3 class="text-sm sm:text-base font-extrabold">Worst 10 Gridlock Locations to Avoid</h3>
+            </div>
+            <span class="px-2.5 py-1 rounded-lg bg-rose-900/60 text-xs font-extrabold">Avoid / Swap</span>
+          </div>
+          <div id="worst10AvoidList" class="divide-y divide-slate-100"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 3: STATE, DISTRICT, CITY & MICRO-LOCATION DIRECTORY EXPLORER  -->
+    <!-- ===================================================================== -->
+    <section id="sectionHierarchy" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-3">
+        <div>
+          <span class="text-[11px] font-extrabold uppercase tracking-wider text-indigo-700">Geographic Drill-Down Explorer</span>
+          <h2 class="text-base sm:text-lg font-extrabold text-slate-900">Search &amp; Browse by State, District, City/Town &amp; Sightseeing Spots</h2>
+          <p class="text-xs text-slate-500">Every district is ranked from calmest average DCI to busiest. Click any district or micro-location chip to inspect immediately.</p>
+        </div>
+        <div class="w-full sm:w-72">
+          <input
+            id="districtTableSearch"
+            type="search"
+            placeholder="Filter districts, cities or spots..."
+            class="w-full rounded-lg border border-slate-300 px-3 py-1.5 text-xs font-medium focus:outline-none focus:border-slate-900"
+          />
+        </div>
+      </div>
+
+      <div class="overflow-x-auto max-h-[460px] overflow-y-auto rounded-xl border border-slate-200">
+        <table class="w-full text-left text-xs border-collapse">
+          <thead class="bg-slate-100 text-slate-600 sticky top-0 z-10">
+            <tr>
+              <th class="py-2.5 px-3 font-bold">State</th>
+              <th class="py-2.5 px-3 font-bold">District</th>
+              <th class="py-2.5 px-3 font-bold">Base Cities / Towns</th>
+              <th class="py-2.5 px-3 font-bold">Avg DCI</th>
+              <th class="py-2.5 px-3 font-bold">Calmest Spot in District</th>
+              <th class="py-2.5 px-3 font-bold">Key Micro-Locations &amp; Landmarks</th>
+              <th class="py-2.5 px-3 font-bold text-right">Action</th>
+            </tr>
+          </thead>
+          <tbody id="districtDirectoryBody" class="divide-y divide-slate-100"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- SECTION 4: ALL RANKED DESTINATION CARDS (LOWEST DCI -> HIGHEST DCI)   -->
+    <!-- ===================================================================== -->
+    <section id="sectionAllCards" class="space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h2 class="text-base sm:text-lg font-extrabold text-slate-900">Complete Ranked Destination Directory (Low &rarr; High DCI)</h2>
+        <span class="text-xs text-slate-500">Click <strong>Full Radar Brief</strong> on any card for multi-hub driving matrix &amp; 6-signal breakdown</span>
+      </div>
+      <div id="destinationsGrid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
+    </section>
+
+  </main>
+
+  <!-- Floating Compare Tray (up to 3 destinations across any states) -->
+  <div id="compareTray" class="hidden fixed bottom-0 inset-x-0 bg-slate-900 text-white border-t border-slate-700 px-4 py-3 compare-tray">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <div class="flex flex-wrap items-center gap-2">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Compare Tray:</span>
+        <div id="comparePills" class="flex flex-wrap items-center gap-2"></div>
+      </div>
+      <div class="flex items-center gap-2">
+        <button id="openCompareModalBtn" type="button" class="px-3.5 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs">
+          Compare Side-by-Side
+        </button>
+        <button id="clearCompareBtn" type="button" class="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs">
+          Clear
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Detail / Side-by-Side Compare Modal -->
+  <div id="detailModal" class="hidden fixed inset-0 modal-overlay flex items-center justify-center p-3 sm:p-6">
+    <div class="bg-white rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 p-5 sm:p-6 relative">
+      <button id="closeModalBtn" type="button" aria-label="Close modal" class="sticky top-0 float-right rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 px-2.5 py-1 text-xs font-bold">
+        ✕ Close
+      </button>
+      <div id="modalBodyContent"></div>
+    </div>
+  </div>
+
+  <footer class="max-w-7xl mx-auto px-4 mt-12 pt-6 border-t border-slate-200 text-xs text-slate-500 flex flex-wrap items-center justify-between gap-2">
+    <div>
+      <strong>DecEscape Radar v2.0</strong> &bull; Multi-State December Chaos-Index Portal (TN 38/38 Districts &bull; KL &bull; KA &bull; GA &bull; HP).
+    </div>
+    <div>
+      GitHub Pages &amp; Google Sites Ready &bull; Live Open-Meteo Telemetry &bull; Strict Low-to-High DCI Ranking.
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

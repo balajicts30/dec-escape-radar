@@ -1,0 +1,999 @@
+{
+  "schema_version": "2.0.0",
+  "state_code": "HP",
+  "state_name": "Himachal Pradesh",
+  "season_window": "Dec 24 – Dec 31",
+  "districts_count": 6,
+  "destinations_count": 9,
+  "generated_baseline": "2026-12-01",
+  "destinations": [
+    {
+      "id": "hp-tirthan-jibhi-ghushaini",
+      "state_code": "HP",
+      "state_name": "Himachal Pradesh",
+      "name": "Tirthan Valley (Ghushaini) & Great Himalayan NP Gate",
+      "district": "Kullu",
+      "city_town": "Gushaini / Banjar",
+      "micro_locations": [
+        "Tirthan Trout River",
+        "Chhoie Waterfall",
+        "GHNP Rolla Trail",
+        "Shangarh Meadows"
+      ],
+      "region": "Seraj Valley",
+      "category": "Waterfall & Gorge",
+      "coordinates": {
+        "lat": 31.6377,
+        "lon": 77.4367
+      },
+      "elevation_m": 1620,
+      "baseline_metrics": {
+        "crowd_pressure": 29,
+        "hotel_surge": 30,
+        "highway_gridlock": 27,
+        "transit_squeeze": 32,
+        "epass_friction": 15,
+        "weather_disruption": 22
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2800,
+        "dec_peak_adr_inr": 3800,
+        "surge_multiplier": 1.36,
+        "est_occupancy_pct": 51
+      },
+      "transit_baseline": {
+        "nearest_rail": "Chandigarh (245 km)",
+        "nearest_airport": "Bhuntar Kullu (48 km)",
+        "rail_waitlist_pressure": 32,
+        "omnibus_fare_multiplier": 1.46
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "GHNP Eco-Trail Permit"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 2604,
+          "normal_drive_hrs": 56.6,
+          "dec_drive_hrs": 63.6,
+          "delay_mins": 417
+        },
+        "bengaluru": {
+          "distance_km": 2595,
+          "normal_drive_hrs": 54.1,
+          "dec_drive_hrs": 60.7,
+          "delay_mins": 398
+        },
+        "coimbatore": {
+          "distance_km": 2867,
+          "normal_drive_hrs": 65.2,
+          "dec_drive_hrs": 73.2,
+          "delay_mins": 480
+        },
+        "madurai": {
+          "distance_km": 3019,
+          "normal_drive_hrs": 64.2,
+          "dec_drive_hrs": 72.1,
+          "delay_mins": 473
+        },
+        "trichy": {
+          "distance_km": 2902,
+          "normal_drive_hrs": 60.5,
+          "dec_drive_hrs": 67.9,
+          "delay_mins": 445
+        },
+        "kochi": {
+          "distance_km": 3021,
+          "normal_drive_hrs": 71.9,
+          "dec_drive_hrs": 80.8,
+          "delay_mins": 530
+        },
+        "mumbai": {
+          "distance_km": 1837,
+          "normal_drive_hrs": 37.5,
+          "dec_drive_hrs": 42.1,
+          "delay_mins": 276
+        },
+        "delhi": {
+          "distance_km": 421,
+          "normal_drive_hrs": 8.4,
+          "dec_drive_hrs": 9.5,
+          "delay_mins": 62
+        }
+      },
+      "is_quiet_swap_for": [
+        "hp-manali-solang-atal",
+        "hp-kasol-parvati"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Riverside Cedar Cabins",
+        "UNESCO GHNP",
+        "Bonfire Silence"
+      ],
+      "highlights": [
+        "Skips Manali Highway via Aut Tunnel Exit"
+      ],
+      "summary": "Crystal-clear Himalayan glacial river valley right before Aut tunnel—peaceful cedar homestays while Manali sits in 4-hour snow jams.",
+      "insider_tip": "Exit right immediately after Aut tunnel toward Banjar; carry woollens for -1°C crisp nights."
+    },
+    {
+      "id": "hp-barot-uhl-valley",
+      "state_code": "HP",
+      "state_name": "Himachal Pradesh",
+      "name": "Barot Trout Valley & Nargu Cedar Sanctuary",
+      "district": "Mandi",
+      "city_town": "Barot / Jogindernagar",
+      "micro_locations": [
+        "Uhl River Barrage",
+        "Lapas Village",
+        "Nargu Wildlife Sanctuary",
+        "Colonial Haulage Track"
+      ],
+      "region": "Uhl River Gorge",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 32.0381,
+        "lon": 76.8427
+      },
+      "elevation_m": 1830,
+      "baseline_metrics": {
+        "crowd_pressure": 23,
+        "hotel_surge": 21,
+        "highway_gridlock": 22,
+        "transit_squeeze": 28,
+        "epass_friction": 0,
+        "weather_disruption": 20
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2100,
+        "dec_peak_adr_inr": 2700,
+        "surge_multiplier": 1.29,
+        "est_occupancy_pct": 45
+      },
+      "transit_baseline": {
+        "nearest_rail": "Jogindernagar Narrow Gauge (38 km) / Pathankot (185 km)",
+        "nearest_airport": "Kangra Gaggal (92 km)",
+        "rail_waitlist_pressure": 28,
+        "omnibus_fare_multiplier": 1.41
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 2991,
+          "normal_drive_hrs": 65.0,
+          "dec_drive_hrs": 71.5,
+          "delay_mins": 390
+        },
+        "bengaluru": {
+          "distance_km": 2970,
+          "normal_drive_hrs": 61.9,
+          "dec_drive_hrs": 68.1,
+          "delay_mins": 371
+        },
+        "coimbatore": {
+          "distance_km": 3272,
+          "normal_drive_hrs": 74.4,
+          "dec_drive_hrs": 81.8,
+          "delay_mins": 446
+        },
+        "madurai": {
+          "distance_km": 3447,
+          "normal_drive_hrs": 73.3,
+          "dec_drive_hrs": 80.7,
+          "delay_mins": 440
+        },
+        "trichy": {
+          "distance_km": 3318,
+          "normal_drive_hrs": 69.1,
+          "dec_drive_hrs": 76.0,
+          "delay_mins": 415
+        },
+        "kochi": {
+          "distance_km": 3442,
+          "normal_drive_hrs": 82.0,
+          "dec_drive_hrs": 90.1,
+          "delay_mins": 492
+        },
+        "mumbai": {
+          "distance_km": 2093,
+          "normal_drive_hrs": 42.7,
+          "dec_drive_hrs": 47.0,
+          "delay_mins": 256
+        },
+        "delhi": {
+          "distance_km": 535,
+          "normal_drive_hrs": 10.7,
+          "dec_drive_hrs": 11.8,
+          "delay_mins": 64
+        }
+      },
+      "is_quiet_swap_for": [
+        "hp-manali-solang-atal",
+        "hp-dharamshala-mcleodganj"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Hidden Deodar Gorge",
+        "Trout Angling",
+        "Budget Homestays"
+      ],
+      "highlights": [
+        "Zero Commercial Mall-Road Chaos"
+      ],
+      "summary": "Secluded Uhl river bowl ringed by towering deodars—virtually immune to the Christmas tourist wave hitting Shimla and Manali.",
+      "insider_tip": "Drive up from Ghatasani in daylight hours as narrow mountain curves cool rapidly after 4:30 PM."
+    },
+    {
+      "id": "hp-chamba-bharmour",
+      "state_code": "HP",
+      "state_name": "Himachal Pradesh",
+      "name": "Chamba Heritage Chaugan & Chamera Lake Fjord",
+      "district": "Chamba",
+      "city_town": "Chamba Town",
+      "micro_locations": [
+        "10th-C Lakshmi Narayan Shikhara Temples",
+        "Chamera Emerald Reservoir",
+        "Bhuri Singh Museum",
+        "Chamba Rumal Guilds"
+      ],
+      "region": "Ravi Valley",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 32.5534,
+        "lon": 76.1258
+      },
+      "elevation_m": 1006,
+      "baseline_metrics": {
+        "crowd_pressure": 24,
+        "hotel_surge": 20,
+        "highway_gridlock": 23,
+        "transit_squeeze": 30,
+        "epass_friction": 0,
+        "weather_disruption": 19
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2200,
+        "dec_peak_adr_inr": 2750,
+        "surge_multiplier": 1.25,
+        "est_occupancy_pct": 44
+      },
+      "transit_baseline": {
+        "nearest_rail": "Pathankot Cantt (118 km)",
+        "nearest_airport": "Pathankot (120 km) / Amritsar (220 km)",
+        "rail_waitlist_pressure": 30,
+        "omnibus_fare_multiplier": 1.44
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass (Khajjiar Snow Watch)"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 2757,
+          "normal_drive_hrs": 59.9,
+          "dec_drive_hrs": 66.2,
+          "delay_mins": 376
+        },
+        "bengaluru": {
+          "distance_km": 2728,
+          "normal_drive_hrs": 56.8,
+          "dec_drive_hrs": 62.8,
+          "delay_mins": 356
+        },
+        "coimbatore": {
+          "distance_km": 2995,
+          "normal_drive_hrs": 68.1,
+          "dec_drive_hrs": 75.2,
+          "delay_mins": 427
+        },
+        "madurai": {
+          "distance_km": 3156,
+          "normal_drive_hrs": 67.1,
+          "dec_drive_hrs": 74.2,
+          "delay_mins": 421
+        },
+        "trichy": {
+          "distance_km": 3043,
+          "normal_drive_hrs": 63.4,
+          "dec_drive_hrs": 70.0,
+          "delay_mins": 398
+        },
+        "kochi": {
+          "distance_km": 3144,
+          "normal_drive_hrs": 74.9,
+          "dec_drive_hrs": 82.7,
+          "delay_mins": 470
+        },
+        "mumbai": {
+          "distance_km": 1917,
+          "normal_drive_hrs": 39.1,
+          "dec_drive_hrs": 43.2,
+          "delay_mins": 245
+        },
+        "delhi": {
+          "distance_km": 563,
+          "normal_drive_hrs": 11.3,
+          "dec_drive_hrs": 12.4,
+          "delay_mins": 71
+        }
+      },
+      "is_quiet_swap_for": [
+        "hp-dalhousie-khajjiar",
+        "hp-dharamshala-mcleodganj"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "1,000-Yr Stone Temples",
+        "Sunny Winter Valley",
+        "Zero Snow Blockade"
+      ],
+      "highlights": [
+        "Lower Altitude = No Black-Ice Road Closures"
+      ],
+      "summary": "1,000-year-old Pahari stone temples and emerald Chamera fjord at comfortable 1,000m altitude—sunny days without black-ice jams.",
+      "insider_tip": "Base in Chamba town or Chamera lakefront while day-trippers get stuck on the frozen Dalhousie-Lakkar Mandi stretch."
+    },
+    {
+      "id": "hp-nahan-renukaji",
+      "state_code": "HP",
+      "state_name": "Himachal Pradesh",
+      "name": "Renukaji Sacred Wetland & Nahan Shivalik Heritage",
+      "district": "Sirmaur",
+      "city_town": "Nahan / Dadahu",
+      "micro_locations": [
+        "Renukaji Natural Lake",
+        "Jaitak Fort Viewpoint",
+        "Nahan Villa Round",
+        "fossil Park Suketi"
+      ],
+      "region": "Lower Shivalik Hills",
+      "category": "Backwaters & Wetland",
+      "coordinates": {
+        "lat": 30.6085,
+        "lon": 77.4561
+      },
+      "elevation_m": 672,
+      "baseline_metrics": {
+        "crowd_pressure": 22,
+        "hotel_surge": 19,
+        "highway_gridlock": 20,
+        "transit_squeeze": 24,
+        "epass_friction": 0,
+        "weather_disruption": 14
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2300,
+        "dec_peak_adr_inr": 2850,
+        "surge_multiplier": 1.24,
+        "est_occupancy_pct": 43
+      },
+      "transit_baseline": {
+        "nearest_rail": "Ambala Cantt (92 km) / Chandigarh (118 km)",
+        "nearest_airport": "Chandigarh (115 km)",
+        "rail_waitlist_pressure": 24,
+        "omnibus_fare_multiplier": 1.35
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 2463,
+          "normal_drive_hrs": 53.5,
+          "dec_drive_hrs": 58.4,
+          "delay_mins": 292
+        },
+        "bengaluru": {
+          "distance_km": 2451,
+          "normal_drive_hrs": 51.1,
+          "dec_drive_hrs": 55.7,
+          "delay_mins": 279
+        },
+        "coimbatore": {
+          "distance_km": 2724,
+          "normal_drive_hrs": 61.9,
+          "dec_drive_hrs": 67.5,
+          "delay_mins": 338
+        },
+        "madurai": {
+          "distance_km": 2876,
+          "normal_drive_hrs": 61.2,
+          "dec_drive_hrs": 66.8,
+          "delay_mins": 334
+        },
+        "trichy": {
+          "distance_km": 2759,
+          "normal_drive_hrs": 57.5,
+          "dec_drive_hrs": 62.7,
+          "delay_mins": 314
+        },
+        "kochi": {
+          "distance_km": 2878,
+          "normal_drive_hrs": 68.5,
+          "dec_drive_hrs": 74.8,
+          "delay_mins": 374
+        },
+        "mumbai": {
+          "distance_km": 1703,
+          "normal_drive_hrs": 34.8,
+          "dec_drive_hrs": 37.9,
+          "delay_mins": 190
+        },
+        "delhi": {
+          "distance_km": 279,
+          "normal_drive_hrs": 5.6,
+          "dec_drive_hrs": 6.1,
+          "delay_mins": 30
+        }
+      },
+      "is_quiet_swap_for": [
+        "hp-shimla-kufri"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "2.5 Hrs from Chandigarh",
+        "Zero Frost/Fog Highway Risk",
+        "Lake Boating"
+      ],
+      "highlights": [
+        "Quickest Peaceful Escape from Delhi/Chandigarh"
+      ],
+      "summary": "Himachal's largest natural lake cradled in forested Shivalik hills—zero Kalka-Shimla highway gridlock and mild 20°C winter sun.",
+      "insider_tip": "Take the Kala Amb–Nahan route from Chandigarh/Ambala for an effortless 2.5-hour winter drive."
+    },
+    {
+      "id": "hp-dharamshala-mcleodganj",
+      "state_code": "HP",
+      "state_name": "Himachal Pradesh",
+      "name": "McLeodGanj, Dharamkot, Naddi & Bir-Billing Circuit",
+      "district": "Kangra",
+      "city_town": "Dharamshala / McLeodGanj",
+      "micro_locations": [
+        "Namgyal Monastery",
+        "Naddi Dhauladhar View",
+        "Bhagsu & Dharamkot",
+        "Norbulingka Institute"
+      ],
+      "region": "Dhauladhar Foothills",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 32.2426,
+        "lon": 76.3213
+      },
+      "elevation_m": 1770,
+      "baseline_metrics": {
+        "crowd_pressure": 74,
+        "hotel_surge": 72,
+        "highway_gridlock": 71,
+        "transit_squeeze": 68,
+        "epass_friction": 0,
+        "weather_disruption": 23
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3400,
+        "dec_peak_adr_inr": 7800,
+        "surge_multiplier": 2.29,
+        "est_occupancy_pct": 81
+      },
+      "transit_baseline": {
+        "nearest_rail": "Pathankot Cantt (88 km)",
+        "nearest_airport": "Kangra Gaggal (18 km)",
+        "rail_waitlist_pressure": 68,
+        "omnibus_fare_multiplier": 1.99
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "McLeodGanj One-Way Loop Police Control"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 3035,
+          "normal_drive_hrs": 66.0,
+          "dec_drive_hrs": 87.3,
+          "delay_mins": 1278
+        },
+        "bengaluru": {
+          "distance_km": 3005,
+          "normal_drive_hrs": 62.6,
+          "dec_drive_hrs": 82.8,
+          "delay_mins": 1212
+        },
+        "coimbatore": {
+          "distance_km": 3306,
+          "normal_drive_hrs": 75.1,
+          "dec_drive_hrs": 99.4,
+          "delay_mins": 1455
+        },
+        "madurai": {
+          "distance_km": 3484,
+          "normal_drive_hrs": 74.1,
+          "dec_drive_hrs": 98.1,
+          "delay_mins": 1435
+        },
+        "trichy": {
+          "distance_km": 3357,
+          "normal_drive_hrs": 69.9,
+          "dec_drive_hrs": 92.5,
+          "delay_mins": 1354
+        },
+        "kochi": {
+          "distance_km": 3473,
+          "normal_drive_hrs": 82.7,
+          "dec_drive_hrs": 109.4,
+          "delay_mins": 1601
+        },
+        "mumbai": {
+          "distance_km": 2105,
+          "normal_drive_hrs": 43.0,
+          "dec_drive_hrs": 56.8,
+          "delay_mins": 832
+        },
+        "delhi": {
+          "distance_km": 577,
+          "normal_drive_hrs": 11.5,
+          "dec_drive_hrs": 15.3,
+          "delay_mins": 223
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "hp-barot-uhl-valley",
+        "hp-chamba-bharmour"
+      ],
+      "best_for": [
+        "2.3x Hotel Surge",
+        "Mall-Bhagsu Narrow Road Bottleneck"
+      ],
+      "highlights": [
+        "Snow-View Dhauladhar Wall"
+      ],
+      "summary": "Stunning snow-clad Dhauladhar views draw heavy Delhi-Punjab holiday convoys, clogging the narrow McLeodGanj–Bhagsu spur.",
+      "insider_tip": "Park down at Dharamshala Skyway ropeway terminal and ride the cable car up, or swap to Barot / Chamba."
+    },
+    {
+      "id": "hp-dalhousie-khajjiar",
+      "state_code": "HP",
+      "state_name": "Himachal Pradesh",
+      "name": "Dalhousie Mall, Lakkar Mandi & Khajjiar Meadow",
+      "district": "Chamba",
+      "city_town": "Dalhousie",
+      "micro_locations": [
+        "Khajjiar Cedar Saucer",
+        "Dainkund Peak",
+        "Panchpula",
+        "Subhash Chowk"
+      ],
+      "region": "Dhauladhar West",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 32.5387,
+        "lon": 75.971
+      },
+      "elevation_m": 1970,
+      "baseline_metrics": {
+        "crowd_pressure": 77,
+        "hotel_surge": 76,
+        "highway_gridlock": 78,
+        "transit_squeeze": 70,
+        "epass_friction": 20,
+        "weather_disruption": 28
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3600,
+        "dec_peak_adr_inr": 8800,
+        "surge_multiplier": 2.44,
+        "est_occupancy_pct": 84
+      },
+      "transit_baseline": {
+        "nearest_rail": "Pathankot Cantt (82 km)",
+        "nearest_airport": "Pathankot (85 km)",
+        "rail_waitlist_pressure": 70,
+        "omnibus_fare_multiplier": 2.01
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Lakkar Mandi Snow/Black-Ice Police Gate"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 3090,
+          "normal_drive_hrs": 67.2,
+          "dec_drive_hrs": 91.0,
+          "delay_mins": 1429
+        },
+        "bengaluru": {
+          "distance_km": 3055,
+          "normal_drive_hrs": 63.6,
+          "dec_drive_hrs": 86.2,
+          "delay_mins": 1354
+        },
+        "coimbatore": {
+          "distance_km": 3353,
+          "normal_drive_hrs": 76.2,
+          "dec_drive_hrs": 103.2,
+          "delay_mins": 1621
+        },
+        "madurai": {
+          "distance_km": 3534,
+          "normal_drive_hrs": 75.2,
+          "dec_drive_hrs": 101.9,
+          "delay_mins": 1600
+        },
+        "trichy": {
+          "distance_km": 3408,
+          "normal_drive_hrs": 71.0,
+          "dec_drive_hrs": 96.2,
+          "delay_mins": 1510
+        },
+        "kochi": {
+          "distance_km": 3520,
+          "normal_drive_hrs": 83.8,
+          "dec_drive_hrs": 113.5,
+          "delay_mins": 1783
+        },
+        "mumbai": {
+          "distance_km": 2140,
+          "normal_drive_hrs": 43.7,
+          "dec_drive_hrs": 59.2,
+          "delay_mins": 929
+        },
+        "delhi": {
+          "distance_km": 633,
+          "normal_drive_hrs": 12.7,
+          "dec_drive_hrs": 17.1,
+          "delay_mins": 269
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "hp-chamba-bharmour"
+      ],
+      "best_for": [
+        "Black-Ice Skid Risk at Lakkar Mandi",
+        "2.4x Tariff Surge"
+      ],
+      "highlights": [
+        "Khajjiar Link Often Closed After Snow"
+      ],
+      "summary": "Fresh December frost turns the narrow Dalhousie–Khajjiar forest road slippery, creating long police-held vehicle queues.",
+      "insider_tip": "Drop 45 km down into sunny historic Chamba & Chamera Lake to avoid black-ice roadblocks."
+    },
+    {
+      "id": "hp-kasol-parvati",
+      "state_code": "HP",
+      "state_name": "Himachal Pradesh",
+      "name": "Kasol, Chalal, Manikaran & Tosh Parvati Gorge",
+      "district": "Kullu",
+      "city_town": "Kasol / Manikaran",
+      "micro_locations": [
+        "Kasol Parvati Riverbank",
+        "Chalal Pine Walk",
+        "Manikaran Hot Springs",
+        "Tosh"
+      ],
+      "region": "Parvati Valley",
+      "category": "Waterfall & Gorge",
+      "coordinates": {
+        "lat": 32.01,
+        "lon": 77.315
+      },
+      "elevation_m": 1580,
+      "baseline_metrics": {
+        "crowd_pressure": 86,
+        "hotel_surge": 84,
+        "highway_gridlock": 88,
+        "transit_squeeze": 78,
+        "epass_friction": 15,
+        "weather_disruption": 25
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3200,
+        "dec_peak_adr_inr": 9200,
+        "surge_multiplier": 2.88,
+        "est_occupancy_pct": 90
+      },
+      "transit_baseline": {
+        "nearest_rail": "Chandigarh (265 km)",
+        "nearest_airport": "Bhuntar Kullu (31 km)",
+        "rail_waitlist_pressure": 78,
+        "omnibus_fare_multiplier": 2.13
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Bhuntar-Jari Single-Gorge Police Convoy"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 2658,
+          "normal_drive_hrs": 57.8,
+          "dec_drive_hrs": 80.9,
+          "delay_mins": 1387
+        },
+        "bengaluru": {
+          "distance_km": 2646,
+          "normal_drive_hrs": 55.1,
+          "dec_drive_hrs": 77.2,
+          "delay_mins": 1323
+        },
+        "coimbatore": {
+          "distance_km": 2918,
+          "normal_drive_hrs": 66.3,
+          "dec_drive_hrs": 92.8,
+          "delay_mins": 1592
+        },
+        "madurai": {
+          "distance_km": 3071,
+          "normal_drive_hrs": 65.3,
+          "dec_drive_hrs": 91.5,
+          "delay_mins": 1568
+        },
+        "trichy": {
+          "distance_km": 2955,
+          "normal_drive_hrs": 61.6,
+          "dec_drive_hrs": 86.2,
+          "delay_mins": 1478
+        },
+        "kochi": {
+          "distance_km": 3072,
+          "normal_drive_hrs": 73.1,
+          "dec_drive_hrs": 102.4,
+          "delay_mins": 1755
+        },
+        "mumbai": {
+          "distance_km": 1881,
+          "normal_drive_hrs": 38.4,
+          "dec_drive_hrs": 53.7,
+          "delay_mins": 921
+        },
+        "delhi": {
+          "distance_km": 472,
+          "normal_drive_hrs": 9.4,
+          "dec_drive_hrs": 13.2,
+          "delay_mins": 227
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "hp-tirthan-jibhi-ghushaini",
+        "hp-barot-uhl-valley"
+      ],
+      "best_for": [
+        "Bhuntar-Kasol Narrow Cliff Road 2.5-Hr Jam",
+        "2.9x Cafe/Stay Surge"
+      ],
+      "highlights": [
+        "NYE Party Influx"
+      ],
+      "summary": "Single cliff-hugging road from Bhuntar to Manikaran locks solid for hours during Dec 26–31 NYE backpacker & party influx.",
+      "insider_tip": "Swap one valley south to Tirthan (Ghushaini & GHNP) before Aut for genuine riverside calm."
+    },
+    {
+      "id": "hp-shimla-kufri",
+      "state_code": "HP",
+      "state_name": "Himachal Pradesh",
+      "name": "Shimla Ridge, Winter Carnival Mall & Kufri-Narkanda",
+      "district": "Shimla",
+      "city_town": "Shimla City",
+      "micro_locations": [
+        "The Ridge Winter Carnival",
+        "Jakhoo Ropeway",
+        "Kufri Mahasu",
+        "Christ Church"
+      ],
+      "region": "Mahasu Ridge",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 31.1048,
+        "lon": 77.1734
+      },
+      "elevation_m": 2205,
+      "baseline_metrics": {
+        "crowd_pressure": 92,
+        "hotel_surge": 90,
+        "highway_gridlock": 93,
+        "transit_squeeze": 88,
+        "epass_friction": 25,
+        "weather_disruption": 27
+      },
+      "stay_economics": {
+        "normal_adr_inr": 4800,
+        "dec_peak_adr_inr": 14200,
+        "surge_multiplier": 2.96,
+        "est_occupancy_pct": 94
+      },
+      "transit_baseline": {
+        "nearest_rail": "Kalka / Shimla Toy Train (90 km)",
+        "nearest_airport": "Shimla Jubbarhatti (22 km) / Chandigarh (115 km)",
+        "rail_waitlist_pressure": 88,
+        "omnibus_fare_multiplier": 2.28
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Shimla Sealed/Restricted Core & Cart Road Lift Queue"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 2840,
+          "normal_drive_hrs": 61.7,
+          "dec_drive_hrs": 87.8,
+          "delay_mins": 1566
+        },
+        "bengaluru": {
+          "distance_km": 2823,
+          "normal_drive_hrs": 58.8,
+          "dec_drive_hrs": 83.7,
+          "delay_mins": 1492
+        },
+        "coimbatore": {
+          "distance_km": 3127,
+          "normal_drive_hrs": 71.1,
+          "dec_drive_hrs": 101.1,
+          "delay_mins": 1803
+        },
+        "madurai": {
+          "distance_km": 3300,
+          "normal_drive_hrs": 70.2,
+          "dec_drive_hrs": 99.9,
+          "delay_mins": 1781
+        },
+        "trichy": {
+          "distance_km": 3170,
+          "normal_drive_hrs": 66.0,
+          "dec_drive_hrs": 94.0,
+          "delay_mins": 1675
+        },
+        "kochi": {
+          "distance_km": 3299,
+          "normal_drive_hrs": 78.5,
+          "dec_drive_hrs": 111.8,
+          "delay_mins": 1992
+        },
+        "mumbai": {
+          "distance_km": 1967,
+          "normal_drive_hrs": 40.1,
+          "dec_drive_hrs": 57.1,
+          "delay_mins": 1018
+        },
+        "delhi": {
+          "distance_km": 388,
+          "normal_drive_hrs": 7.8,
+          "dec_drive_hrs": 11.0,
+          "delay_mins": 197
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "hp-nahan-renukaji",
+        "hp-tirthan-jibhi-ghushaini"
+      ],
+      "best_for": [
+        "Shimla Winter Carnival Dec 25-31",
+        "3.0x Hotel Surge"
+      ],
+      "highlights": [
+        "Shimla Winter Carnival Dec 25-31",
+        "3.0x Hotel Surge",
+        "Kufri Pony & Car Gridlock"
+      ],
+      "summary": "Shimla Winter Carnival + snow-seekers jam Circular Road, Tutikandi parking, and the Kufri stretch for hours every day.",
+      "insider_tip": "Swap to Renukaji Lake & Nahan (Sirmaur) for an easy 2.5-hour Chandigarh escape with zero traffic."
+    },
+    {
+      "id": "hp-manali-solang-atal",
+      "state_code": "HP",
+      "state_name": "Himachal Pradesh",
+      "name": "Manali Mall, Solang Snow Valley & Atal Tunnel Portal",
+      "district": "Kullu",
+      "city_town": "Manali",
+      "micro_locations": [
+        "Solang Valley",
+        "Atal Tunnel South Portal",
+        "Old Manali",
+        "Hadimba Cedar Forest",
+        "Sissu"
+      ],
+      "region": "Upper Beas Valley",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 32.2432,
+        "lon": 77.1892
+      },
+      "elevation_m": 2050,
+      "baseline_metrics": {
+        "crowd_pressure": 96,
+        "hotel_surge": 94,
+        "highway_gridlock": 97,
+        "transit_squeeze": 90,
+        "epass_friction": 55,
+        "weather_disruption": 34
+      },
+      "stay_economics": {
+        "normal_adr_inr": 5000,
+        "dec_peak_adr_inr": 16500,
+        "surge_multiplier": 3.3,
+        "est_occupancy_pct": 97
+      },
+      "transit_baseline": {
+        "nearest_rail": "Chandigarh (295 km)",
+        "nearest_airport": "Bhuntar Kullu (50 km)",
+        "rail_waitlist_pressure": 90,
+        "omnibus_fare_multiplier": 2.3
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Atal Tunnel & Solang 4x4-Only Snow Police Checkpost"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 3015,
+          "normal_drive_hrs": 65.5,
+          "dec_drive_hrs": 94.4,
+          "delay_mins": 1734
+        },
+        "bengaluru": {
+          "distance_km": 3001,
+          "normal_drive_hrs": 62.5,
+          "dec_drive_hrs": 90.1,
+          "delay_mins": 1654
+        },
+        "coimbatore": {
+          "distance_km": 3305,
+          "normal_drive_hrs": 75.1,
+          "dec_drive_hrs": 108.2,
+          "delay_mins": 1987
+        },
+        "madurai": {
+          "distance_km": 3477,
+          "normal_drive_hrs": 74.0,
+          "dec_drive_hrs": 106.6,
+          "delay_mins": 1957
+        },
+        "trichy": {
+          "distance_km": 3347,
+          "normal_drive_hrs": 69.7,
+          "dec_drive_hrs": 100.5,
+          "delay_mins": 1845
+        },
+        "kochi": {
+          "distance_km": 3476,
+          "normal_drive_hrs": 82.8,
+          "dec_drive_hrs": 119.3,
+          "delay_mins": 2189
+        },
+        "mumbai": {
+          "distance_km": 2137,
+          "normal_drive_hrs": 43.6,
+          "dec_drive_hrs": 62.8,
+          "delay_mins": 1154
+        },
+        "delhi": {
+          "distance_km": 565,
+          "normal_drive_hrs": 11.3,
+          "dec_drive_hrs": 16.3,
+          "delay_mins": 299
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "hp-tirthan-jibhi-ghushaini",
+        "hp-barot-uhl-valley"
+      ],
+      "best_for": [
+        "4-to-6 Hr Solang/Atal Tunnel Snow Gridlock",
+        "3.3x Tariff Surge"
+      ],
+      "highlights": [
+        "4-to-6 Hr Solang/Atal Tunnel Snow Gridlock",
+        "3.3x Tariff Surge",
+        "Black-Ice Advisories"
+      ],
+      "summary": "North India's highest December chaos score: tens of thousands of vehicles funnel up toward Solang and Atal Tunnel simultaneously.",
+      "insider_tip": "Turn off 75 km earlier at Aut into peaceful Tirthan Valley (Ghushaini) or Mandi's Barot trout valley."
+    }
+  ]
+}

@@ -1,0 +1,6201 @@
+{
+  "schema_version": "1.0.0",
+  "state_code": "TN",
+  "state_name": "Tamil Nadu",
+  "season_window": "Dec 24 – Dec 31",
+  "districts_count": 38,
+  "destinations_count": 55,
+  "generated_baseline": "2026-12-01",
+  "destinations": [
+    {
+      "id": "tn-kalrayan-hills",
+      "state_code": "TN",
+      "name": "Kalrayan Hills & Periyar Falls",
+      "district": "Kallakurichi",
+      "region": "North-Central TN",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 11.835,
+        "lon": 78.634
+      },
+      "elevation_m": 1090,
+      "baseline_metrics": {
+        "crowd_pressure": 16,
+        "hotel_surge": 14,
+        "highway_gridlock": 15,
+        "transit_squeeze": 22,
+        "epass_friction": 0,
+        "weather_disruption": 14
+      },
+      "stay_economics": {
+        "normal_adr_inr": 1800,
+        "dec_peak_adr_inr": 2100,
+        "surge_multiplier": 1.17,
+        "est_occupancy_pct": 40
+      },
+      "transit_baseline": {
+        "nearest_rail": "Chinnsalem (42 km)",
+        "nearest_airport": "Salem (95 km)",
+        "rail_waitlist_pressure": 22,
+        "omnibus_fare_multiplier": 1.32
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 316,
+          "normal_drive_hrs": 6.9,
+          "dec_drive_hrs": 7.3,
+          "delay_mins": 28
+        },
+        "bengaluru": {
+          "distance_km": 237,
+          "normal_drive_hrs": 6.5,
+          "dec_drive_hrs": 6.9,
+          "delay_mins": 27
+        },
+        "coimbatore": {
+          "distance_km": 286,
+          "normal_drive_hrs": 6.5,
+          "dec_drive_hrs": 6.9,
+          "delay_mins": 27
+        },
+        "madurai": {
+          "distance_km": 308,
+          "normal_drive_hrs": 6.6,
+          "dec_drive_hrs": 7.0,
+          "delay_mins": 27
+        },
+        "trichy": {
+          "distance_km": 163,
+          "normal_drive_hrs": 4.5,
+          "dec_drive_hrs": 4.8,
+          "delay_mins": 18
+        },
+        "kochi": {
+          "distance_km": 468,
+          "normal_drive_hrs": 11.1,
+          "dec_drive_hrs": 11.9,
+          "delay_mins": 46
+        },
+        "mumbai": {
+          "distance_km": 1420,
+          "normal_drive_hrs": 29.0,
+          "dec_drive_hrs": 31.0,
+          "delay_mins": 119
+        },
+        "delhi": {
+          "distance_km": 2620,
+          "normal_drive_hrs": 52.4,
+          "dec_drive_hrs": 56.0,
+          "delay_mins": 214
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-yercaud-lake",
+        "tn-ooty-town"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Quiet Hill Drive",
+        "Waterfalls",
+        "Budget Nature"
+      ],
+      "highlights": [
+        "Zero E-Pass",
+        "Tribal Orchards",
+        "Misty Valleys"
+      ],
+      "summary": "Unspoiled Eastern Ghats plateau with silver cascades, botanical garden, and almost zero commercial holiday gridlock.",
+      "insider_tip": "Fill fuel at Attur or Kallakurichi before ascending; stay at eco-cottages near Servarayan foothills.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Vellimalai / Attur",
+      "micro_locations": [
+        "Periyar Falls",
+        "Megam Falls",
+        "Pappanaickenpatti Dam",
+        "Servarayan Foothills"
+      ]
+    },
+    {
+      "id": "tn-pachaimalai-hills",
+      "state_code": "TN",
+      "name": "Pachaimalai Eco-Hills & Koraiyar Falls",
+      "district": "Tiruchirappalli",
+      "region": "Central TN",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 11.2885,
+        "lon": 78.613
+      },
+      "elevation_m": 1015,
+      "baseline_metrics": {
+        "crowd_pressure": 18,
+        "hotel_surge": 15,
+        "highway_gridlock": 16,
+        "transit_squeeze": 20,
+        "epass_friction": 0,
+        "weather_disruption": 12
+      },
+      "stay_economics": {
+        "normal_adr_inr": 1700,
+        "dec_peak_adr_inr": 2000,
+        "surge_multiplier": 1.18,
+        "est_occupancy_pct": 41
+      },
+      "transit_baseline": {
+        "nearest_rail": "Tiruchirappalli Jn (78 km)",
+        "nearest_airport": "Trichy (84 km)",
+        "rail_waitlist_pressure": 20,
+        "omnibus_fare_multiplier": 1.29
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 376,
+          "normal_drive_hrs": 8.2,
+          "dec_drive_hrs": 8.8,
+          "delay_mins": 36
+        },
+        "bengaluru": {
+          "distance_km": 304,
+          "normal_drive_hrs": 6.3,
+          "dec_drive_hrs": 6.8,
+          "delay_mins": 28
+        },
+        "coimbatore": {
+          "distance_km": 257,
+          "normal_drive_hrs": 5.8,
+          "dec_drive_hrs": 6.3,
+          "delay_mins": 25
+        },
+        "madurai": {
+          "distance_km": 225,
+          "normal_drive_hrs": 6.3,
+          "dec_drive_hrs": 6.8,
+          "delay_mins": 27
+        },
+        "trichy": {
+          "distance_km": 79,
+          "normal_drive_hrs": 2.2,
+          "dec_drive_hrs": 2.3,
+          "delay_mins": 9
+        },
+        "kochi": {
+          "distance_km": 416,
+          "normal_drive_hrs": 9.9,
+          "dec_drive_hrs": 10.6,
+          "delay_mins": 43
+        },
+        "mumbai": {
+          "distance_km": 1487,
+          "normal_drive_hrs": 30.3,
+          "dec_drive_hrs": 32.6,
+          "delay_mins": 132
+        },
+        "delhi": {
+          "distance_km": 2705,
+          "normal_drive_hrs": 54.1,
+          "dec_drive_hrs": 58.0,
+          "delay_mins": 236
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-yercaud-lake",
+        "tn-kolli-hills"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Eco Trekking",
+        "Birding",
+        "Day Drive"
+      ],
+      "highlights": [
+        "Zero E-Pass",
+        "Forest Watchtowers",
+        "Jackfruit Groves"
+      ],
+      "summary": "Lush green hills straddling Trichy-Salem border offering cool December mornings without ghat traffic jams.",
+      "insider_tip": "Book Top Sengattupatti forest eco-huts ahead and leave before dusk for clear valley views.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Thuraiyur",
+      "micro_locations": [
+        "Top Sengattupatti",
+        "Koraiyar Falls",
+        "Mangalam Aruvi",
+        "Shola Watchtower"
+      ]
+    },
+    {
+      "id": "tn-javadhu-hills",
+      "state_code": "TN",
+      "name": "Javadhu Hills, Kavalur Observatory & Beeman Falls",
+      "district": "Tirupattur",
+      "region": "Northern TN",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 12.5833,
+        "lon": 78.8333
+      },
+      "elevation_m": 1120,
+      "baseline_metrics": {
+        "crowd_pressure": 21,
+        "hotel_surge": 18,
+        "highway_gridlock": 18,
+        "transit_squeeze": 24,
+        "epass_friction": 0,
+        "weather_disruption": 13
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2000,
+        "dec_peak_adr_inr": 2400,
+        "surge_multiplier": 1.2,
+        "est_occupancy_pct": 43
+      },
+      "transit_baseline": {
+        "nearest_rail": "Jolarpettai Jn (52 km)",
+        "nearest_airport": "Chennai (230 km)",
+        "rail_waitlist_pressure": 24,
+        "omnibus_fare_multiplier": 1.35
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 232,
+          "normal_drive_hrs": 6.6,
+          "dec_drive_hrs": 7.2,
+          "delay_mins": 33
+        },
+        "bengaluru": {
+          "distance_km": 198,
+          "normal_drive_hrs": 5.4,
+          "dec_drive_hrs": 5.9,
+          "delay_mins": 27
+        },
+        "coimbatore": {
+          "distance_km": 376,
+          "normal_drive_hrs": 8.5,
+          "dec_drive_hrs": 9.2,
+          "delay_mins": 42
+        },
+        "madurai": {
+          "distance_km": 428,
+          "normal_drive_hrs": 9.1,
+          "dec_drive_hrs": 9.9,
+          "delay_mins": 45
+        },
+        "trichy": {
+          "distance_km": 280,
+          "normal_drive_hrs": 5.8,
+          "dec_drive_hrs": 6.3,
+          "delay_mins": 29
+        },
+        "kochi": {
+          "distance_km": 569,
+          "normal_drive_hrs": 13.5,
+          "dec_drive_hrs": 14.7,
+          "delay_mins": 67
+        },
+        "mumbai": {
+          "distance_km": 1348,
+          "normal_drive_hrs": 27.5,
+          "dec_drive_hrs": 29.8,
+          "delay_mins": 135
+        },
+        "delhi": {
+          "distance_km": 2507,
+          "normal_drive_hrs": 50.1,
+          "dec_drive_hrs": 54.2,
+          "delay_mins": 246
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-yelagiri-hills",
+        "tn-ooty-town"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Stargazing",
+        "Pine Trails",
+        "Cycling"
+      ],
+      "highlights": [
+        "Vainu Bappu Observatory",
+        "Zero E-Pass",
+        "Quiet Ghat"
+      ],
+      "summary": "Astronomer-favorite Eastern Ghats sanctuary with sandalwood forests, Beeman waterfall, and starry December skies.",
+      "insider_tip": "Check Saturday evening visitor slots at Kavalur Observatory; road via Alangayam is smooth and scenic.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Jamunamarathur",
+      "micro_locations": [
+        "Kavalur Vainu Bappu Observatory",
+        "Beemanmadavu Falls",
+        "Komutteri Lake",
+        "Melpattu"
+      ]
+    },
+    {
+      "id": "tn-sittanavasal-kudumiyanmalai",
+      "state_code": "TN",
+      "name": "Sittanavasal Cave Trail & Chettinad Frontier",
+      "district": "Pudukottai",
+      "region": "Central TN",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 10.4578,
+        "lon": 78.7239
+      },
+      "elevation_m": 125,
+      "baseline_metrics": {
+        "crowd_pressure": 15,
+        "hotel_surge": 12,
+        "highway_gridlock": 12,
+        "transit_squeeze": 18,
+        "epass_friction": 0,
+        "weather_disruption": 10
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2200,
+        "dec_peak_adr_inr": 2500,
+        "surge_multiplier": 1.14,
+        "est_occupancy_pct": 39
+      },
+      "transit_baseline": {
+        "nearest_rail": "Pudukkottai (18 km)",
+        "nearest_airport": "Trichy (58 km)",
+        "rail_waitlist_pressure": 18,
+        "omnibus_fare_multiplier": 1.26
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 421,
+          "normal_drive_hrs": 9.2,
+          "dec_drive_hrs": 9.7,
+          "delay_mins": 30
+        },
+        "bengaluru": {
+          "distance_km": 382,
+          "normal_drive_hrs": 8.0,
+          "dec_drive_hrs": 8.4,
+          "delay_mins": 26
+        },
+        "coimbatore": {
+          "distance_km": 254,
+          "normal_drive_hrs": 5.8,
+          "dec_drive_hrs": 6.1,
+          "delay_mins": 19
+        },
+        "madurai": {
+          "distance_km": 111,
+          "normal_drive_hrs": 2.4,
+          "dec_drive_hrs": 2.5,
+          "delay_mins": 8
+        },
+        "trichy": {
+          "distance_km": 46,
+          "normal_drive_hrs": 1.0,
+          "dec_drive_hrs": 1.0,
+          "delay_mins": 5
+        },
+        "kochi": {
+          "distance_km": 344,
+          "normal_drive_hrs": 8.2,
+          "dec_drive_hrs": 8.6,
+          "delay_mins": 27
+        },
+        "mumbai": {
+          "distance_km": 1432,
+          "normal_drive_hrs": 29.2,
+          "dec_drive_hrs": 30.8,
+          "delay_mins": 96
+        },
+        "delhi": {
+          "distance_km": 2531,
+          "normal_drive_hrs": 50.6,
+          "dec_drive_hrs": 53.4,
+          "delay_mins": 166
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-madurai-meenakshi",
+        "tn-thanjavur-big-temple"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Rock-Cut Art",
+        "Cycling",
+        "History Buffs"
+      ],
+      "highlights": [
+        "2nd-Century Jain Frescoes",
+        "Zero Queues",
+        "granite Forts"
+      ],
+      "summary": "2nd-century rock-cut Jain frescoes, Thirumayam fort, and musical inscriptions with serene rural roads.",
+      "insider_tip": "Pair morning cave visit with Thirumayam Fort and lunch at nearby Kanadukathan.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Pudukkottai Town",
+      "micro_locations": [
+        "Arivar Koil Rock-Cut Cave",
+        "Thirumayam Fort",
+        "Kudumiyanmalai Musical Inscription",
+        "Eladipattam"
+      ]
+    },
+    {
+      "id": "tn-tranquebar-tharangambadi",
+      "state_code": "TN",
+      "name": "Tranquebar (Tharangambadi) Danish Coast",
+      "district": "Mayiladuthurai",
+      "region": "Cauvery Delta",
+      "category": "Coastal & Beach",
+      "coordinates": {
+        "lat": 11.0287,
+        "lon": 79.8551
+      },
+      "elevation_m": 6,
+      "baseline_metrics": {
+        "crowd_pressure": 26,
+        "hotel_surge": 28,
+        "highway_gridlock": 20,
+        "transit_squeeze": 26,
+        "epass_friction": 0,
+        "weather_disruption": 22
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3800,
+        "dec_peak_adr_inr": 4800,
+        "surge_multiplier": 1.26,
+        "est_occupancy_pct": 50
+      },
+      "transit_baseline": {
+        "nearest_rail": "Mayiladuthurai Jn (32 km)",
+        "nearest_airport": "Trichy (148 km)",
+        "rail_waitlist_pressure": 26,
+        "omnibus_fare_multiplier": 1.38
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 291,
+          "normal_drive_hrs": 6.3,
+          "dec_drive_hrs": 6.9,
+          "delay_mins": 35
+        },
+        "bengaluru": {
+          "distance_km": 409,
+          "normal_drive_hrs": 8.5,
+          "dec_drive_hrs": 9.3,
+          "delay_mins": 46
+        },
+        "coimbatore": {
+          "distance_km": 396,
+          "normal_drive_hrs": 9.0,
+          "dec_drive_hrs": 9.8,
+          "delay_mins": 49
+        },
+        "madurai": {
+          "distance_km": 282,
+          "normal_drive_hrs": 6.0,
+          "dec_drive_hrs": 6.5,
+          "delay_mins": 33
+        },
+        "trichy": {
+          "distance_km": 160,
+          "normal_drive_hrs": 3.3,
+          "dec_drive_hrs": 3.6,
+          "delay_mins": 18
+        },
+        "kochi": {
+          "distance_km": 514,
+          "normal_drive_hrs": 12.2,
+          "dec_drive_hrs": 13.4,
+          "delay_mins": 67
+        },
+        "mumbai": {
+          "distance_km": 1458,
+          "normal_drive_hrs": 29.8,
+          "dec_drive_hrs": 32.5,
+          "delay_mins": 162
+        },
+        "delhi": {
+          "distance_km": 2468,
+          "normal_drive_hrs": 49.4,
+          "dec_drive_hrs": 53.8,
+          "delay_mins": 269
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-mahabalipuram-ecr"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Colonial Heritage",
+        "Ozone Beach",
+        "Slow Travel"
+      ],
+      "highlights": [
+        "Fort Dansborg",
+        "Quiet Coastline",
+        "Boutique Heritage"
+      ],
+      "summary": "17th-century Danish fort washed by crisp December waves, completely free of ECR-style party traffic.",
+      "insider_tip": "Walk King's Street at sunrise; book Bungalow on the Beach or Neemrana heritage stays 10 days early.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Tharangambadi",
+      "micro_locations": [
+        "Fort Dansborg",
+        "King's Street",
+        "New Jerusalem Church",
+        "Ozone Beach"
+      ]
+    },
+    {
+      "id": "tn-manapad-kulasekarapattinam",
+      "state_code": "TN",
+      "name": "Manapad Coastal Cliff & Lagoon",
+      "district": "Thoothukudi",
+      "region": "Southern Coast",
+      "category": "Coastal & Beach",
+      "coordinates": {
+        "lat": 8.3746,
+        "lon": 78.0608
+      },
+      "elevation_m": 12,
+      "baseline_metrics": {
+        "crowd_pressure": 19,
+        "hotel_surge": 16,
+        "highway_gridlock": 14,
+        "transit_squeeze": 25,
+        "epass_friction": 0,
+        "weather_disruption": 18
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2100,
+        "dec_peak_adr_inr": 2500,
+        "surge_multiplier": 1.19,
+        "est_occupancy_pct": 41
+      },
+      "transit_baseline": {
+        "nearest_rail": "Tiruchendur (18 km)",
+        "nearest_airport": "Tuticorin (58 km)",
+        "rail_waitlist_pressure": 25,
+        "omnibus_fare_multiplier": 1.36
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 721,
+          "normal_drive_hrs": 15.7,
+          "dec_drive_hrs": 16.7,
+          "delay_mins": 60
+        },
+        "bengaluru": {
+          "distance_km": 642,
+          "normal_drive_hrs": 13.4,
+          "dec_drive_hrs": 14.2,
+          "delay_mins": 51
+        },
+        "coimbatore": {
+          "distance_km": 397,
+          "normal_drive_hrs": 9.0,
+          "dec_drive_hrs": 9.6,
+          "delay_mins": 34
+        },
+        "madurai": {
+          "distance_km": 216,
+          "normal_drive_hrs": 4.6,
+          "dec_drive_hrs": 4.9,
+          "delay_mins": 18
+        },
+        "trichy": {
+          "distance_km": 347,
+          "normal_drive_hrs": 7.2,
+          "dec_drive_hrs": 7.7,
+          "delay_mins": 28
+        },
+        "kochi": {
+          "distance_km": 328,
+          "normal_drive_hrs": 7.8,
+          "dec_drive_hrs": 8.3,
+          "delay_mins": 30
+        },
+        "mumbai": {
+          "distance_km": 1643,
+          "normal_drive_hrs": 33.5,
+          "dec_drive_hrs": 35.7,
+          "delay_mins": 128
+        },
+        "delhi": {
+          "distance_km": 2815,
+          "normal_drive_hrs": 56.3,
+          "dec_drive_hrs": 59.9,
+          "delay_mins": 215
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-kanyakumari-vivekananda",
+        "tn-rameswaram-dhanushkodi"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Surfing",
+        "Cliff Views",
+        "Photography"
+      ],
+      "highlights": [
+        " headland Lighthouse",
+        "Turquoise Cove",
+        "Zero Surge"
+      ],
+      "summary": "Dramatic headland church, lighthouse, and dual-wave surfing cove offering tranquil coastal breezes.",
+      "insider_tip": "Stay in Tuticorin or Tiruchendur outskirts and visit Manapad peninsula at golden hour.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Tiruchendur / Manapad",
+      "micro_locations": [
+        "Holy Cross Cliff Church",
+        "Manapad Lighthouse",
+        "Surfing Lagoon",
+        "Kulasekarapattinam"
+      ]
+    },
+    {
+      "id": "tn-kalakkad-mundanthurai",
+      "state_code": "TN",
+      "name": "KMTR Foothills, Manimuthar & Papanasam",
+      "district": "Tirunelveli",
+      "region": "Southern Western Ghats",
+      "category": "Wildlife & Forest",
+      "coordinates": {
+        "lat": 8.6542,
+        "lon": 77.3821
+      },
+      "elevation_m": 310,
+      "baseline_metrics": {
+        "crowd_pressure": 24,
+        "hotel_surge": 20,
+        "highway_gridlock": 19,
+        "transit_squeeze": 26,
+        "epass_friction": 15,
+        "weather_disruption": 17
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2300,
+        "dec_peak_adr_inr": 2800,
+        "surge_multiplier": 1.22,
+        "est_occupancy_pct": 44
+      },
+      "transit_baseline": {
+        "nearest_rail": "Ambasamudram (14 km)",
+        "nearest_airport": "Tuticorin (82 km)",
+        "rail_waitlist_pressure": 26,
+        "omnibus_fare_multiplier": 1.38
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Forest Checkpost Ticket"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 731,
+          "normal_drive_hrs": 15.9,
+          "dec_drive_hrs": 17.3,
+          "delay_mins": 82
+        },
+        "bengaluru": {
+          "distance_km": 601,
+          "normal_drive_hrs": 12.5,
+          "dec_drive_hrs": 13.6,
+          "delay_mins": 65
+        },
+        "coimbatore": {
+          "distance_km": 334,
+          "normal_drive_hrs": 7.6,
+          "dec_drive_hrs": 8.2,
+          "delay_mins": 39
+        },
+        "madurai": {
+          "distance_km": 204,
+          "normal_drive_hrs": 4.3,
+          "dec_drive_hrs": 4.7,
+          "delay_mins": 22
+        },
+        "trichy": {
+          "distance_km": 348,
+          "normal_drive_hrs": 7.2,
+          "dec_drive_hrs": 7.9,
+          "delay_mins": 38
+        },
+        "kochi": {
+          "distance_km": 234,
+          "normal_drive_hrs": 5.6,
+          "dec_drive_hrs": 6.1,
+          "delay_mins": 29
+        },
+        "mumbai": {
+          "distance_km": 1571,
+          "normal_drive_hrs": 32.1,
+          "dec_drive_hrs": 34.8,
+          "delay_mins": 166
+        },
+        "delhi": {
+          "distance_km": 2774,
+          "normal_drive_hrs": 55.5,
+          "dec_drive_hrs": 60.3,
+          "delay_mins": 287
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-courtallam-five-falls",
+        "tn-kodaikanal-lake"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "River Bathing",
+        "Rainforests",
+        "Birding"
+      ],
+      "highlights": [
+        "Tamirabarani Source",
+        "Manimuthar Dam",
+        "Low Crowd"
+      ],
+      "summary": "Pristine Tamirabarani river pools, Manimuthar reservoir vistas, and Agasthyamalai biosphere foothills.",
+      "insider_tip": "Arrive at Papanasam checkpost by 7:30 AM for upper dam permits; carry cash for forest entry.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Ambasamudram",
+      "micro_locations": [
+        "Papanasam Reservoir",
+        "Manimuthar Falls",
+        "Agasthiyar Falls",
+        "Mundanthurai Plateau"
+      ]
+    },
+    {
+      "id": "tn-chettinad-kanadukathan",
+      "state_code": "TN",
+      "name": "Chettinad Mansion Trail (Kanadukathan & Karaikudi)",
+      "district": "Sivaganga",
+      "region": "Southern Interior",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 10.1744,
+        "lon": 78.7797
+      },
+      "elevation_m": 98,
+      "baseline_metrics": {
+        "crowd_pressure": 25,
+        "hotel_surge": 29,
+        "highway_gridlock": 16,
+        "transit_squeeze": 22,
+        "epass_friction": 0,
+        "weather_disruption": 11
+      },
+      "stay_economics": {
+        "normal_adr_inr": 4200,
+        "dec_peak_adr_inr": 5400,
+        "surge_multiplier": 1.29,
+        "est_occupancy_pct": 51
+      },
+      "transit_baseline": {
+        "nearest_rail": "Karaikudi Jn (14 km)",
+        "nearest_airport": "Madurai (90 km)",
+        "rail_waitlist_pressure": 22,
+        "omnibus_fare_multiplier": 1.32
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 452,
+          "normal_drive_hrs": 9.8,
+          "dec_drive_hrs": 10.5,
+          "delay_mins": 43
+        },
+        "bengaluru": {
+          "distance_km": 421,
+          "normal_drive_hrs": 8.8,
+          "dec_drive_hrs": 9.4,
+          "delay_mins": 38
+        },
+        "coimbatore": {
+          "distance_km": 275,
+          "normal_drive_hrs": 6.2,
+          "dec_drive_hrs": 6.7,
+          "delay_mins": 27
+        },
+        "madurai": {
+          "distance_km": 97,
+          "normal_drive_hrs": 2.1,
+          "dec_drive_hrs": 2.2,
+          "delay_mins": 9
+        },
+        "trichy": {
+          "distance_km": 86,
+          "normal_drive_hrs": 1.8,
+          "dec_drive_hrs": 1.9,
+          "delay_mins": 8
+        },
+        "kochi": {
+          "distance_km": 346,
+          "normal_drive_hrs": 8.2,
+          "dec_drive_hrs": 8.8,
+          "delay_mins": 36
+        },
+        "mumbai": {
+          "distance_km": 1469,
+          "normal_drive_hrs": 30.0,
+          "dec_drive_hrs": 32.2,
+          "delay_mins": 131
+        },
+        "delhi": {
+          "distance_km": 2571,
+          "normal_drive_hrs": 51.4,
+          "dec_drive_hrs": 55.2,
+          "delay_mins": 224
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-madurai-meenakshi",
+        "tn-thanjavur-big-temple"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Culinary Trail",
+        "Palatial Architecture",
+        "Craft"
+      ],
+      "highlights": [
+        "Athangudi Tiles",
+        "Heritage Mansions",
+        "Wide Lanes"
+      ],
+      "summary": "Grid-planned streets of opulent 19th-century Chettiar mansions, tile workshops, and legendary pepper cuisine.",
+      "insider_tip": "Hire a local cycle guide in Kanadukathan and visit Athangudi handmade floor-tile ateliers.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Karaikudi",
+      "micro_locations": [
+        "Kanadukathan Raja Palace",
+        "Athangudi Tile Workshops",
+        "Chettinad Museum",
+        "Pallathur"
+      ]
+    },
+    {
+      "id": "tn-pichavaram-mangroves",
+      "state_code": "TN",
+      "name": "Pichavaram Mangrove Forest & Chidambaram",
+      "district": "Cuddalore",
+      "region": "Northern Coast",
+      "category": "Backwaters & Wetland",
+      "coordinates": {
+        "lat": 11.4285,
+        "lon": 79.7753
+      },
+      "elevation_m": 4,
+      "baseline_metrics": {
+        "crowd_pressure": 34,
+        "hotel_surge": 28,
+        "highway_gridlock": 28,
+        "transit_squeeze": 30,
+        "epass_friction": 0,
+        "weather_disruption": 22
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2600,
+        "dec_peak_adr_inr": 3300,
+        "surge_multiplier": 1.27,
+        "est_occupancy_pct": 50
+      },
+      "transit_baseline": {
+        "nearest_rail": "Chidambaram (15 km)",
+        "nearest_airport": "Puducherry (72 km)",
+        "rail_waitlist_pressure": 30,
+        "omnibus_fare_multiplier": 1.44
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 240,
+          "normal_drive_hrs": 5.2,
+          "dec_drive_hrs": 5.9,
+          "delay_mins": 40
+        },
+        "bengaluru": {
+          "distance_km": 366,
+          "normal_drive_hrs": 7.6,
+          "dec_drive_hrs": 8.6,
+          "delay_mins": 58
+        },
+        "coimbatore": {
+          "distance_km": 389,
+          "normal_drive_hrs": 8.8,
+          "dec_drive_hrs": 10.0,
+          "delay_mins": 68
+        },
+        "madurai": {
+          "distance_km": 308,
+          "normal_drive_hrs": 6.6,
+          "dec_drive_hrs": 7.4,
+          "delay_mins": 50
+        },
+        "trichy": {
+          "distance_km": 171,
+          "normal_drive_hrs": 3.6,
+          "dec_drive_hrs": 4.0,
+          "delay_mins": 27
+        },
+        "kochi": {
+          "distance_km": 522,
+          "normal_drive_hrs": 12.4,
+          "dec_drive_hrs": 14.0,
+          "delay_mins": 95
+        },
+        "mumbai": {
+          "distance_km": 1408,
+          "normal_drive_hrs": 28.7,
+          "dec_drive_hrs": 32.4,
+          "delay_mins": 219
+        },
+        "delhi": {
+          "distance_km": 2412,
+          "normal_drive_hrs": 48.2,
+          "dec_drive_hrs": 54.4,
+          "delay_mins": 368
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-mahabalipuram-ecr"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Rowboat Canals",
+        "Migratory Birds",
+        "Family"
+      ],
+      "highlights": [
+        "2nd Largest Mangroves",
+        "TTDC Boating",
+        "Winter Birding"
+      ],
+      "summary": "Labyrinth of 1,100+ hectare mangrove waterways alive with December migratory herons and kingfishers.",
+      "insider_tip": "Choose manual rowboats at 7:00 AM over motorboats to enter narrow canopy tunnels before 11 AM excursion buses.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Chidambaram",
+      "micro_locations": [
+        "Pichavaram Boathouse",
+        "Mangrove Canopy Tunnels",
+        "Thillai Nataraja Temple",
+        "Killai Backwaters"
+      ]
+    },
+    {
+      "id": "tn-point-calimere-kodiyakarai",
+      "state_code": "TN",
+      "name": "Point Calimere (Kodiyakarai) Flamingo Sanctuary",
+      "district": "Nagapattinam",
+      "region": "Cauvery Delta",
+      "category": "Wildlife & Forest",
+      "coordinates": {
+        "lat": 10.295,
+        "lon": 79.8505
+      },
+      "elevation_m": 5,
+      "baseline_metrics": {
+        "crowd_pressure": 18,
+        "hotel_surge": 15,
+        "highway_gridlock": 15,
+        "transit_squeeze": 27,
+        "epass_friction": 10,
+        "weather_disruption": 21
+      },
+      "stay_economics": {
+        "normal_adr_inr": 1900,
+        "dec_peak_adr_inr": 2200,
+        "surge_multiplier": 1.16,
+        "est_occupancy_pct": 41
+      },
+      "transit_baseline": {
+        "nearest_rail": "Vedaranyam (11 km)",
+        "nearest_airport": "Trichy (172 km)",
+        "rail_waitlist_pressure": 27,
+        "omnibus_fare_multiplier": 1.39
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Sanctuary Entry Ticket"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 392,
+          "normal_drive_hrs": 8.5,
+          "dec_drive_hrs": 9.1,
+          "delay_mins": 35
+        },
+        "bengaluru": {
+          "distance_km": 482,
+          "normal_drive_hrs": 10.0,
+          "dec_drive_hrs": 10.7,
+          "delay_mins": 41
+        },
+        "coimbatore": {
+          "distance_km": 408,
+          "normal_drive_hrs": 9.3,
+          "dec_drive_hrs": 9.9,
+          "delay_mins": 38
+        },
+        "madurai": {
+          "distance_km": 242,
+          "normal_drive_hrs": 5.1,
+          "dec_drive_hrs": 5.5,
+          "delay_mins": 21
+        },
+        "trichy": {
+          "distance_km": 171,
+          "normal_drive_hrs": 3.6,
+          "dec_drive_hrs": 3.8,
+          "delay_mins": 15
+        },
+        "kochi": {
+          "distance_km": 493,
+          "normal_drive_hrs": 11.7,
+          "dec_drive_hrs": 12.5,
+          "delay_mins": 48
+        },
+        "mumbai": {
+          "distance_km": 1538,
+          "normal_drive_hrs": 31.4,
+          "dec_drive_hrs": 33.5,
+          "delay_mins": 128
+        },
+        "delhi": {
+          "distance_km": 2569,
+          "normal_drive_hrs": 51.4,
+          "dec_drive_hrs": 54.9,
+          "delay_mins": 210
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-velankanni-basilica",
+        "tn-rameswaram-dhanushkodi"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Flamingos",
+        "Blackbuck",
+        "Wilderness"
+      ],
+      "highlights": [
+        "Peak Winter Migratory Season",
+        "Zero Crowds",
+        "Tidal Mudflats"
+      ],
+      "summary": "December is peak migratory bird month here—thousands of flamingos, pelicans, and blackbuck roam coastal grasslands.",
+      "insider_tip": "Hire an approved forest naturalist at Kodiyakarai gate at 6:30 AM; bring binoculars.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Vedaranyam",
+      "micro_locations": [
+        "Kodiyakarai Wildlife Gate",
+        "Great Vedaranyam Swamp",
+        "Chola Lighthouse Ruins",
+        "Ramarpadam"
+      ]
+    },
+    {
+      "id": "tn-vaduvur-mannargudi",
+      "state_code": "TN",
+      "name": "Vaduvur Bird Sanctuary & Mannargudi Rajagopalaswamy",
+      "district": "Tiruvarur",
+      "region": "Cauvery Delta",
+      "category": "Backwaters & Wetland",
+      "coordinates": {
+        "lat": 10.7031,
+        "lon": 79.3204
+      },
+      "elevation_m": 24,
+      "baseline_metrics": {
+        "crowd_pressure": 17,
+        "hotel_surge": 14,
+        "highway_gridlock": 14,
+        "transit_squeeze": 20,
+        "epass_friction": 0,
+        "weather_disruption": 16
+      },
+      "stay_economics": {
+        "normal_adr_inr": 1800,
+        "dec_peak_adr_inr": 2100,
+        "surge_multiplier": 1.17,
+        "est_occupancy_pct": 40
+      },
+      "transit_baseline": {
+        "nearest_rail": "Mannargudi (16 km)",
+        "nearest_airport": "Trichy (82 km)",
+        "rail_waitlist_pressure": 20,
+        "omnibus_fare_multiplier": 1.29
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 355,
+          "normal_drive_hrs": 7.7,
+          "dec_drive_hrs": 8.2,
+          "delay_mins": 29
+        },
+        "bengaluru": {
+          "distance_km": 393,
+          "normal_drive_hrs": 8.2,
+          "dec_drive_hrs": 8.7,
+          "delay_mins": 31
+        },
+        "coimbatore": {
+          "distance_km": 326,
+          "normal_drive_hrs": 7.4,
+          "dec_drive_hrs": 7.9,
+          "delay_mins": 28
+        },
+        "madurai": {
+          "distance_km": 197,
+          "normal_drive_hrs": 4.2,
+          "dec_drive_hrs": 4.5,
+          "delay_mins": 16
+        },
+        "trichy": {
+          "distance_km": 85,
+          "normal_drive_hrs": 1.8,
+          "dec_drive_hrs": 1.9,
+          "delay_mins": 7
+        },
+        "kochi": {
+          "distance_km": 431,
+          "normal_drive_hrs": 10.3,
+          "dec_drive_hrs": 10.9,
+          "delay_mins": 39
+        },
+        "mumbai": {
+          "distance_km": 1450,
+          "normal_drive_hrs": 29.6,
+          "dec_drive_hrs": 31.5,
+          "delay_mins": 113
+        },
+        "delhi": {
+          "distance_km": 2505,
+          "normal_drive_hrs": 50.1,
+          "dec_drive_hrs": 53.3,
+          "delay_mins": 191
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-thanjavur-big-temple",
+        "tn-kumbakonam-navagraha"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Winter Birding",
+        "Temple Tanks",
+        "Rural Photography"
+      ],
+      "highlights": [
+        "Haridra Nadhi Tank",
+        "Painted Storks",
+        "Calm Delta Roads"
+      ],
+      "summary": "Lush delta wetlands teeming with winter waterfowl alongside one of India's largest sacred temple tanks.",
+      "insider_tip": "Visit Vaduvur bund path between 6:30 AM and 9:00 AM, then explore Mannargudi's 23-acre Haridra Nadhi tank.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Mannargudi",
+      "micro_locations": [
+        "Vaduvur Lake Bund",
+        "Rajagopalaswamy Temple",
+        "Haridra Nadhi Tank",
+        "Thiruthuraipoondi"
+      ]
+    },
+    {
+      "id": "tn-megamalai-highwavy",
+      "state_code": "TN",
+      "name": "Megamalai (High Wavy Mountains) & Cumbum Vineyard Belt",
+      "district": "Theni",
+      "region": "Southern Western Ghats",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 9.6872,
+        "lon": 77.3997
+      },
+      "elevation_m": 1500,
+      "baseline_metrics": {
+        "crowd_pressure": 28,
+        "hotel_surge": 26,
+        "highway_gridlock": 24,
+        "transit_squeeze": 32,
+        "epass_friction": 20,
+        "weather_disruption": 16
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2800,
+        "dec_peak_adr_inr": 3600,
+        "surge_multiplier": 1.29,
+        "est_occupancy_pct": 48
+      },
+      "transit_baseline": {
+        "nearest_rail": "Theni (52 km)",
+        "nearest_airport": "Madurai (128 km)",
+        "rail_waitlist_pressure": 32,
+        "omnibus_fare_multiplier": 1.46
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Forest Checkpost Timing (6AM-5PM)"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 687,
+          "normal_drive_hrs": 14.9,
+          "dec_drive_hrs": 16.6,
+          "delay_mins": 98
+        },
+        "bengaluru": {
+          "distance_km": 512,
+          "normal_drive_hrs": 10.7,
+          "dec_drive_hrs": 11.8,
+          "delay_mins": 70
+        },
+        "coimbatore": {
+          "distance_km": 218,
+          "normal_drive_hrs": 6.5,
+          "dec_drive_hrs": 7.2,
+          "delay_mins": 43
+        },
+        "madurai": {
+          "distance_km": 117,
+          "normal_drive_hrs": 3.3,
+          "dec_drive_hrs": 3.6,
+          "delay_mins": 21
+        },
+        "trichy": {
+          "distance_km": 264,
+          "normal_drive_hrs": 5.5,
+          "dec_drive_hrs": 6.1,
+          "delay_mins": 36
+        },
+        "kochi": {
+          "distance_km": 178,
+          "normal_drive_hrs": 5.6,
+          "dec_drive_hrs": 6.2,
+          "delay_mins": 37
+        },
+        "mumbai": {
+          "distance_km": 1612,
+          "normal_drive_hrs": 32.9,
+          "dec_drive_hrs": 36.5,
+          "delay_mins": 215
+        },
+        "delhi": {
+          "distance_km": 2947,
+          "normal_drive_hrs": 58.9,
+          "dec_drive_hrs": 65.4,
+          "delay_mins": 386
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-kodaikanal-lake"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Tea Estates",
+        "Mist Photography",
+        "Vineyard Tour"
+      ],
+      "highlights": [
+        "Cloud-Kissed Dams",
+        "Controlled Day Entry",
+        "Cumbum Grapes"
+      ],
+      "summary": " pristine tea-carpeted reservoirs (Highwavys, Manalar) with natural crowd caps due to forest checkpost timings.",
+      "insider_tip": "Use high-ground-clearance SUV or local jeep from Chinnamanur; combine with Cumbum grape farm tasting.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Chinnamanur / Theni",
+      "micro_locations": [
+        "Highwavys Dam",
+        "Manalar Estate",
+        "Maharaja Mettu Viewpoint",
+        "Cumbum Grape Valley"
+      ]
+    },
+    {
+      "id": "tn-valparai-pollachi",
+      "state_code": "TN",
+      "name": "Valparai Tea Plateau & Aliyar Ghat (40 Hairpins)",
+      "district": "Coimbatore",
+      "region": "Western Ghats",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 10.327,
+        "lon": 76.9554
+      },
+      "elevation_m": 1193,
+      "baseline_metrics": {
+        "crowd_pressure": 41,
+        "hotel_surge": 44,
+        "highway_gridlock": 38,
+        "transit_squeeze": 35,
+        "epass_friction": 15,
+        "weather_disruption": 17
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3800,
+        "dec_peak_adr_inr": 5600,
+        "surge_multiplier": 1.47,
+        "est_occupancy_pct": 61
+      },
+      "transit_baseline": {
+        "nearest_rail": "Pollachi Jn (64 km)",
+        "nearest_airport": "Coimbatore (108 km)",
+        "rail_waitlist_pressure": 35,
+        "omnibus_fare_multiplier": 1.51
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Anamalai Tiger Reserve Checkpost"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 663,
+          "normal_drive_hrs": 14.4,
+          "dec_drive_hrs": 16.9,
+          "delay_mins": 149
+        },
+        "bengaluru": {
+          "distance_km": 423,
+          "normal_drive_hrs": 8.8,
+          "dec_drive_hrs": 10.3,
+          "delay_mins": 91
+        },
+        "coimbatore": {
+          "distance_km": 107,
+          "normal_drive_hrs": 3.2,
+          "dec_drive_hrs": 3.8,
+          "delay_mins": 33
+        },
+        "madurai": {
+          "distance_km": 189,
+          "normal_drive_hrs": 5.3,
+          "dec_drive_hrs": 6.2,
+          "delay_mins": 55
+        },
+        "trichy": {
+          "distance_km": 277,
+          "normal_drive_hrs": 5.8,
+          "dec_drive_hrs": 6.8,
+          "delay_mins": 60
+        },
+        "kochi": {
+          "distance_km": 122,
+          "normal_drive_hrs": 3.8,
+          "dec_drive_hrs": 4.5,
+          "delay_mins": 40
+        },
+        "mumbai": {
+          "distance_km": 1494,
+          "normal_drive_hrs": 30.5,
+          "dec_drive_hrs": 35.8,
+          "delay_mins": 316
+        },
+        "delhi": {
+          "distance_km": 2847,
+          "normal_drive_hrs": 56.9,
+          "dec_drive_hrs": 66.8,
+          "delay_mins": 590
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-ooty-town"
+      ],
+      "recommended_quiet_swaps": [
+        "tn-topslip-parambikulam",
+        "tn-amaravathi-thirumoorthy"
+      ],
+      "best_for": [
+        "Lion-Tailed Macaques",
+        "Tea Bungalows",
+        "Scenic Drive"
+      ],
+      "highlights": [
+        "No Nilgiris E-Pass",
+        "Rainforest Tea",
+        "Sholayar Dam"
+      ],
+      "summary": "Breathtaking rainforest tea country with far lighter congestion than Ooty, framed by Lion-Tailed Macaque sightings.",
+      "insider_tip": "Cross Aliyar checkpost before 8:30 AM to beat day-tripper traffic at Loam's Viewpoint.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Valparai / Pollachi",
+      "micro_locations": [
+        "Aliyar Dam",
+        "Loam's Viewpoint",
+        "Nallamudi Poonjolai",
+        "Sholayar Reservoir"
+      ]
+    },
+    {
+      "id": "tn-kotagiri-kodanad",
+      "state_code": "TN",
+      "name": "Kotagiri & Kodanad Viewpoint Ridge",
+      "district": "The Nilgiris",
+      "region": "Nilgiri Biosphere",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 11.4218,
+        "lon": 76.8617
+      },
+      "elevation_m": 1847,
+      "baseline_metrics": {
+        "crowd_pressure": 36,
+        "hotel_surge": 40,
+        "highway_gridlock": 32,
+        "transit_squeeze": 36,
+        "epass_friction": 55,
+        "weather_disruption": 16
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3900,
+        "dec_peak_adr_inr": 5700,
+        "surge_multiplier": 1.46,
+        "est_occupancy_pct": 58
+      },
+      "transit_baseline": {
+        "nearest_rail": "Mettupalayam (33 km)",
+        "nearest_airport": "Coimbatore (68 km)",
+        "rail_waitlist_pressure": 36,
+        "omnibus_fare_multiplier": 1.52
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Mandatory TN Nilgiris e-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 579,
+          "normal_drive_hrs": 12.6,
+          "dec_drive_hrs": 14.4,
+          "delay_mins": 110
+        },
+        "bengaluru": {
+          "distance_km": 266,
+          "normal_drive_hrs": 5.5,
+          "dec_drive_hrs": 6.3,
+          "delay_mins": 48
+        },
+        "coimbatore": {
+          "distance_km": 65,
+          "normal_drive_hrs": 1.9,
+          "dec_drive_hrs": 2.2,
+          "delay_mins": 17
+        },
+        "madurai": {
+          "distance_km": 302,
+          "normal_drive_hrs": 6.4,
+          "dec_drive_hrs": 7.4,
+          "delay_mins": 56
+        },
+        "trichy": {
+          "distance_km": 298,
+          "normal_drive_hrs": 6.2,
+          "dec_drive_hrs": 7.1,
+          "delay_mins": 54
+        },
+        "kochi": {
+          "distance_km": 249,
+          "normal_drive_hrs": 5.9,
+          "dec_drive_hrs": 6.8,
+          "delay_mins": 52
+        },
+        "mumbai": {
+          "distance_km": 1333,
+          "normal_drive_hrs": 27.2,
+          "dec_drive_hrs": 31.2,
+          "delay_mins": 237
+        },
+        "delhi": {
+          "distance_km": 2677,
+          "normal_drive_hrs": 53.5,
+          "dec_drive_hrs": 61.3,
+          "delay_mins": 467
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-ooty-town",
+        "tn-coonoor-simspark"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Heritage Tea Walks",
+        "Quiet Nilgiris",
+        "Longwood Shola"
+      ],
+      "highlights": [
+        "Bypasses Kallar Jam via Aravenu",
+        "Oldest Nilgiri Hill Station",
+        "Catherine Falls"
+      ],
+      "summary": "The quietest corner of the Nilgiris—crisp 11°C December air, Longwood Shola forest, and half of Ooty's traffic.",
+      "insider_tip": "Generate TN Nilgiris e-Pass online in 2 minutes and take the Mettupalayam–Aravenu–Kotagiri climb instead of Coonoor road.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Kotagiri",
+      "micro_locations": [
+        "Kodanad View Point",
+        "Catherine Falls",
+        "Longwood Shola",
+        "John Sullivan Memorial"
+      ]
+    },
+    {
+      "id": "tn-kolli-hills",
+      "state_code": "TN",
+      "name": "Kolli Hills (70 Hairpins) & Agaya Gangai Falls",
+      "district": "Namakkal",
+      "region": "Central TN",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 11.2485,
+        "lon": 78.3387
+      },
+      "elevation_m": 1300,
+      "baseline_metrics": {
+        "crowd_pressure": 33,
+        "hotel_surge": 30,
+        "highway_gridlock": 34,
+        "transit_squeeze": 28,
+        "epass_friction": 0,
+        "weather_disruption": 14
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2400,
+        "dec_peak_adr_inr": 3200,
+        "surge_multiplier": 1.33,
+        "est_occupancy_pct": 51
+      },
+      "transit_baseline": {
+        "nearest_rail": "Namakkal (46 km)",
+        "nearest_airport": "Salem (88 km)",
+        "rail_waitlist_pressure": 28,
+        "omnibus_fare_multiplier": 1.41
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 410,
+          "normal_drive_hrs": 8.9,
+          "dec_drive_hrs": 10.3,
+          "delay_mins": 83
+        },
+        "bengaluru": {
+          "distance_km": 291,
+          "normal_drive_hrs": 6.1,
+          "dec_drive_hrs": 7.0,
+          "delay_mins": 56
+        },
+        "coimbatore": {
+          "distance_km": 214,
+          "normal_drive_hrs": 6.4,
+          "dec_drive_hrs": 7.4,
+          "delay_mins": 59
+        },
+        "madurai": {
+          "distance_km": 209,
+          "normal_drive_hrs": 5.9,
+          "dec_drive_hrs": 6.8,
+          "delay_mins": 54
+        },
+        "trichy": {
+          "distance_km": 91,
+          "normal_drive_hrs": 2.5,
+          "dec_drive_hrs": 2.9,
+          "delay_mins": 23
+        },
+        "kochi": {
+          "distance_km": 378,
+          "normal_drive_hrs": 9.0,
+          "dec_drive_hrs": 10.4,
+          "delay_mins": 83
+        },
+        "mumbai": {
+          "distance_km": 1469,
+          "normal_drive_hrs": 30.0,
+          "dec_drive_hrs": 34.6,
+          "delay_mins": 278
+        },
+        "delhi": {
+          "distance_km": 2708,
+          "normal_drive_hrs": 54.2,
+          "dec_drive_hrs": 62.5,
+          "delay_mins": 502
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-yercaud-lake",
+        "tn-kodaikanal-lake"
+      ],
+      "recommended_quiet_swaps": [
+        "tn-pachaimalai-hills"
+      ],
+      "best_for": [
+        "Bikers & Drivers",
+        "Medicinal Forests",
+        "Waterfall Trek"
+      ],
+      "highlights": [
+        "70 Hairpin Bends",
+        "Zero E-Pass",
+        "Pepper & Pineapple"
+      ],
+      "summary": "Dramatic 70-hairpin ascent into spice plantations and the thunderous 300-ft Agaya Gangai waterfall gorge.",
+      "insider_tip": "Start the 70-hairpin climb before 9:00 AM; sturdy footwear required for the 1,100 steps to Agaya Gangai.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Semmedu",
+      "micro_locations": [
+        "Agaya Gangai Waterfalls",
+        "Arapaleeswarar Temple",
+        "Seekuparai Viewpoint",
+        "Vasalurpatty Boat Lake"
+      ]
+    },
+    {
+      "id": "tn-gangaikonda-cholapuram",
+      "state_code": "TN",
+      "name": "Gangaikonda Cholapuram & Pichavaram Hinterland",
+      "district": "Ariyalur",
+      "region": "Central-East TN",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 11.2064,
+        "lon": 79.4485
+      },
+      "elevation_m": 42,
+      "baseline_metrics": {
+        "crowd_pressure": 20,
+        "hotel_surge": 16,
+        "highway_gridlock": 16,
+        "transit_squeeze": 22,
+        "epass_friction": 0,
+        "weather_disruption": 14
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2000,
+        "dec_peak_adr_inr": 2300,
+        "surge_multiplier": 1.15,
+        "est_occupancy_pct": 41
+      },
+      "transit_baseline": {
+        "nearest_rail": "Kumbakonam (35 km)",
+        "nearest_airport": "Trichy (118 km)",
+        "rail_waitlist_pressure": 22,
+        "omnibus_fare_multiplier": 1.32
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 284,
+          "normal_drive_hrs": 6.2,
+          "dec_drive_hrs": 6.6,
+          "delay_mins": 27
+        },
+        "bengaluru": {
+          "distance_km": 352,
+          "normal_drive_hrs": 7.3,
+          "dec_drive_hrs": 7.9,
+          "delay_mins": 32
+        },
+        "coimbatore": {
+          "distance_km": 341,
+          "normal_drive_hrs": 7.8,
+          "dec_drive_hrs": 8.3,
+          "delay_mins": 34
+        },
+        "madurai": {
+          "distance_km": 254,
+          "normal_drive_hrs": 5.4,
+          "dec_drive_hrs": 5.8,
+          "delay_mins": 24
+        },
+        "trichy": {
+          "distance_km": 117,
+          "normal_drive_hrs": 2.4,
+          "dec_drive_hrs": 2.6,
+          "delay_mins": 11
+        },
+        "kochi": {
+          "distance_km": 469,
+          "normal_drive_hrs": 11.2,
+          "dec_drive_hrs": 12.0,
+          "delay_mins": 49
+        },
+        "mumbai": {
+          "distance_km": 1404,
+          "normal_drive_hrs": 28.7,
+          "dec_drive_hrs": 30.7,
+          "delay_mins": 125
+        },
+        "delhi": {
+          "distance_km": 2437,
+          "normal_drive_hrs": 48.7,
+          "dec_drive_hrs": 52.3,
+          "delay_mins": 213
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-thanjavur-big-temple",
+        "tn-kumbakonam-navagraha"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "UNESCO Chola Architecture",
+        "Sculpture",
+        "Peaceful Lawns"
+      ],
+      "highlights": [
+        "UNESCO Great Living Chola Temple",
+        "Manicured Lawns",
+        "Zero Queue"
+      ],
+      "summary": "Rajendra Chola's 11th-century imperial capital temple—architecturally equal to Thanjavur with 1/10th the holiday crowds.",
+      "insider_tip": "Combine with Darasuram Airavatesvara temple (28 km away) for an effortless UNESCO Chola circuit.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Jayankondam",
+      "micro_locations": [
+        "Brihadisvara Chola Temple",
+        "Cholagangam Lake",
+        "Maligaimedu Palace Excavation",
+        "Karaivetti Bird Sanctuary"
+      ]
+    },
+    {
+      "id": "tn-gingee-fort",
+      "state_code": "TN",
+      "name": "Gingee Fort (Troy of the East) Granite Citadels",
+      "district": "Villupuram",
+      "region": "Northern TN",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 12.2536,
+        "lon": 79.4067
+      },
+      "elevation_m": 240,
+      "baseline_metrics": {
+        "crowd_pressure": 23,
+        "hotel_surge": 18,
+        "highway_gridlock": 22,
+        "transit_squeeze": 24,
+        "epass_friction": 0,
+        "weather_disruption": 13
+      },
+      "stay_economics": {
+        "normal_adr_inr": 1900,
+        "dec_peak_adr_inr": 2300,
+        "surge_multiplier": 1.21,
+        "est_occupancy_pct": 43
+      },
+      "transit_baseline": {
+        "nearest_rail": "Tindivanam (28 km)",
+        "nearest_airport": "Chennai (152 km)",
+        "rail_waitlist_pressure": 24,
+        "omnibus_fare_multiplier": 1.35
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 164,
+          "normal_drive_hrs": 3.6,
+          "dec_drive_hrs": 3.9,
+          "delay_mins": 21
+        },
+        "bengaluru": {
+          "distance_km": 265,
+          "normal_drive_hrs": 5.5,
+          "dec_drive_hrs": 6.1,
+          "delay_mins": 33
+        },
+        "coimbatore": {
+          "distance_km": 375,
+          "normal_drive_hrs": 8.5,
+          "dec_drive_hrs": 9.4,
+          "delay_mins": 51
+        },
+        "madurai": {
+          "distance_km": 368,
+          "normal_drive_hrs": 7.8,
+          "dec_drive_hrs": 8.6,
+          "delay_mins": 47
+        },
+        "trichy": {
+          "distance_km": 225,
+          "normal_drive_hrs": 4.7,
+          "dec_drive_hrs": 5.2,
+          "delay_mins": 28
+        },
+        "kochi": {
+          "distance_km": 536,
+          "normal_drive_hrs": 12.8,
+          "dec_drive_hrs": 14.0,
+          "delay_mins": 77
+        },
+        "mumbai": {
+          "distance_km": 1289,
+          "normal_drive_hrs": 26.3,
+          "dec_drive_hrs": 28.9,
+          "delay_mins": 158
+        },
+        "delhi": {
+          "distance_km": 2292,
+          "normal_drive_hrs": 45.8,
+          "dec_drive_hrs": 50.4,
+          "delay_mins": 275
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-mahabalipuram-ecr",
+        "tn-tiruvannamalai-girivalam"
+      ],
+      "recommended_quiet_swaps": [
+        "tn-perambalur-ranjankudi"
+      ],
+      "best_for": [
+        "Fort Trekking",
+        "Panoramic Views",
+        "History"
+      ],
+      "highlights": [
+        "3 Hill Citadels",
+        "ASI Monument",
+        "Cool Winter Climb"
+      ],
+      "summary": "Three colossal boulder-strewn hill forts linked by ramparts—December is the single best month to climb Rajagiri.",
+      "insider_tip": "Begin Rajagiri climb at 8:00 AM sharp (closes by 3:30 PM); carry 2 liters of water.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Gingee",
+      "micro_locations": [
+        "Rajagiri Citadel",
+        "Krishnagiri Hill Fort",
+        "Kalyana Mahal",
+        "Granary & Elephant Tank"
+      ]
+    },
+    {
+      "id": "tn-alamparai-marakkanam",
+      "state_code": "TN",
+      "name": "Alamparai 17th-C Sea Fort & Mudaliarkuppam Backwaters",
+      "district": "Chengalpattu",
+      "region": "East Coast",
+      "category": "Backwaters & Wetland",
+      "coordinates": {
+        "lat": 12.2654,
+        "lon": 80.0112
+      },
+      "elevation_m": 3,
+      "baseline_metrics": {
+        "crowd_pressure": 27,
+        "hotel_surge": 26,
+        "highway_gridlock": 29,
+        "transit_squeeze": 25,
+        "epass_friction": 0,
+        "weather_disruption": 20
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2800,
+        "dec_peak_adr_inr": 3600,
+        "surge_multiplier": 1.29,
+        "est_occupancy_pct": 48
+      },
+      "transit_baseline": {
+        "nearest_rail": "Melmaruvathur (36 km)",
+        "nearest_airport": "Chennai (112 km)",
+        "rail_waitlist_pressure": 25,
+        "omnibus_fare_multiplier": 1.36
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 119,
+          "normal_drive_hrs": 2.6,
+          "dec_drive_hrs": 2.9,
+          "delay_mins": 20
+        },
+        "bengaluru": {
+          "distance_km": 342,
+          "normal_drive_hrs": 7.1,
+          "dec_drive_hrs": 8.1,
+          "delay_mins": 56
+        },
+        "coimbatore": {
+          "distance_km": 451,
+          "normal_drive_hrs": 10.2,
+          "dec_drive_hrs": 11.6,
+          "delay_mins": 81
+        },
+        "madurai": {
+          "distance_km": 415,
+          "normal_drive_hrs": 8.8,
+          "dec_drive_hrs": 10.0,
+          "delay_mins": 70
+        },
+        "trichy": {
+          "distance_km": 271,
+          "normal_drive_hrs": 5.6,
+          "dec_drive_hrs": 6.4,
+          "delay_mins": 45
+        },
+        "kochi": {
+          "distance_km": 605,
+          "normal_drive_hrs": 14.4,
+          "dec_drive_hrs": 16.3,
+          "delay_mins": 114
+        },
+        "mumbai": {
+          "distance_km": 1344,
+          "normal_drive_hrs": 27.4,
+          "dec_drive_hrs": 31.0,
+          "delay_mins": 217
+        },
+        "delhi": {
+          "distance_km": 2301,
+          "normal_drive_hrs": 46.0,
+          "dec_drive_hrs": 52.1,
+          "delay_mins": 364
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-mahabalipuram-ecr"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Ruins by the Sea",
+        "Kayaking",
+        "Sunrise Photography"
+      ],
+      "highlights": [
+        "Mughal Coastal Mint Ruins",
+        "Sandbar",
+        "TTDC Raindrop Boathouse"
+      ],
+      "summary": "Crumbling brick Mughal sea-fort directly facing turquoise surf and saltpans, tucked off the main ECR chaos.",
+      "insider_tip": "Drive past Mahabalipuram before 7:30 AM to enjoy Alamparai sandspit in complete solitude.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Kadapakam / Marakkanam",
+      "micro_locations": [
+        "Alamparai Mughal Sea Fort",
+        "Mudaliarkuppam Raindrop Boathouse",
+        "Marakkanam Salt Pans"
+      ]
+    },
+    {
+      "id": "tn-pulicat-lagoon",
+      "state_code": "TN",
+      "name": "Pulicat (Pazhaverkadu) Lagoon & Dutch Cemetery",
+      "district": "Tiruvallur",
+      "region": "North Chennai Frontier",
+      "category": "Backwaters & Wetland",
+      "coordinates": {
+        "lat": 13.4184,
+        "lon": 80.3173
+      },
+      "elevation_m": 4,
+      "baseline_metrics": {
+        "crowd_pressure": 22,
+        "hotel_surge": 16,
+        "highway_gridlock": 24,
+        "transit_squeeze": 22,
+        "epass_friction": 0,
+        "weather_disruption": 19
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2100,
+        "dec_peak_adr_inr": 2400,
+        "surge_multiplier": 1.14,
+        "est_occupancy_pct": 41
+      },
+      "transit_baseline": {
+        "nearest_rail": "Ponneri (19 km)",
+        "nearest_airport": "Chennai (62 km)",
+        "rail_waitlist_pressure": 22,
+        "omnibus_fare_multiplier": 1.32
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 47,
+          "normal_drive_hrs": 1.0,
+          "dec_drive_hrs": 1.1,
+          "delay_mins": 7
+        },
+        "bengaluru": {
+          "distance_km": 374,
+          "normal_drive_hrs": 7.8,
+          "dec_drive_hrs": 8.6,
+          "delay_mins": 51
+        },
+        "coimbatore": {
+          "distance_km": 566,
+          "normal_drive_hrs": 12.9,
+          "dec_drive_hrs": 14.3,
+          "delay_mins": 84
+        },
+        "madurai": {
+          "distance_km": 570,
+          "normal_drive_hrs": 12.1,
+          "dec_drive_hrs": 13.5,
+          "delay_mins": 79
+        },
+        "trichy": {
+          "distance_km": 426,
+          "normal_drive_hrs": 8.9,
+          "dec_drive_hrs": 9.8,
+          "delay_mins": 58
+        },
+        "kochi": {
+          "distance_km": 734,
+          "normal_drive_hrs": 17.5,
+          "dec_drive_hrs": 19.4,
+          "delay_mins": 114
+        },
+        "mumbai": {
+          "distance_km": 1266,
+          "normal_drive_hrs": 25.8,
+          "dec_drive_hrs": 28.7,
+          "delay_mins": 169
+        },
+        "delhi": {
+          "distance_km": 2150,
+          "normal_drive_hrs": 43.0,
+          "dec_drive_hrs": 47.7,
+          "delay_mins": 281
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-mahabalipuram-ecr"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Day Trip",
+        "Flamingo Boating",
+        "Dutch Ruins"
+      ],
+      "highlights": [
+        "India's 2nd Largest Brackish Lagoon",
+        "60km from Chennai",
+        "Zero Hotel Surge"
+      ],
+      "summary": "Vast brackish water lagoon north of Chennai offering winter migratory bird islands, lighthouse, and Dutch tombs.",
+      "insider_tip": "Pack picnic breakfast from Chennai; negotiate fixed lagoon boat fee with local fishermen cooperative near lighthouse.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Pazhaverkadu / Ponneri",
+      "micro_locations": [
+        "Pulicat Flamingo Island",
+        "17th-C Dutch Cemetery",
+        "Pazhaverkadu Lighthouse"
+      ]
+    },
+    {
+      "id": "tn-bhavanisagar-kodiveri",
+      "state_code": "TN",
+      "name": "Bhavanisagar Dam & Kodiveri Cascade",
+      "district": "Erode",
+      "region": "Kongu Region",
+      "category": "Waterfall & Gorge",
+      "coordinates": {
+        "lat": 11.4722,
+        "lon": 77.1147
+      },
+      "elevation_m": 280,
+      "baseline_metrics": {
+        "crowd_pressure": 29,
+        "hotel_surge": 20,
+        "highway_gridlock": 23,
+        "transit_squeeze": 21,
+        "epass_friction": 0,
+        "weather_disruption": 12
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2100,
+        "dec_peak_adr_inr": 2600,
+        "surge_multiplier": 1.24,
+        "est_occupancy_pct": 44
+      },
+      "transit_baseline": {
+        "nearest_rail": "Erode Jn (68 km)",
+        "nearest_airport": "Coimbatore (74 km)",
+        "rail_waitlist_pressure": 21,
+        "omnibus_fare_multiplier": 1.3
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 484,
+          "normal_drive_hrs": 10.5,
+          "dec_drive_hrs": 11.6,
+          "delay_mins": 66
+        },
+        "bengaluru": {
+          "distance_km": 218,
+          "normal_drive_hrs": 4.5,
+          "dec_drive_hrs": 5.0,
+          "delay_mins": 28
+        },
+        "coimbatore": {
+          "distance_km": 67,
+          "normal_drive_hrs": 1.5,
+          "dec_drive_hrs": 1.7,
+          "delay_mins": 10
+        },
+        "madurai": {
+          "distance_km": 255,
+          "normal_drive_hrs": 5.4,
+          "dec_drive_hrs": 6.0,
+          "delay_mins": 34
+        },
+        "trichy": {
+          "distance_km": 237,
+          "normal_drive_hrs": 4.9,
+          "dec_drive_hrs": 5.5,
+          "delay_mins": 31
+        },
+        "kochi": {
+          "distance_km": 243,
+          "normal_drive_hrs": 5.8,
+          "dec_drive_hrs": 6.4,
+          "delay_mins": 36
+        },
+        "mumbai": {
+          "distance_km": 1200,
+          "normal_drive_hrs": 24.5,
+          "dec_drive_hrs": 27.1,
+          "delay_mins": 154
+        },
+        "delhi": {
+          "distance_km": 2383,
+          "normal_drive_hrs": 47.7,
+          "dec_drive_hrs": 52.6,
+          "delay_mins": 299
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-hogenakkal-falls",
+        "tn-ooty-town"
+      ],
+      "recommended_quiet_swaps": [
+        "tn-sathyamangalam-dhimbam"
+      ],
+      "best_for": [
+        "Family Picnic",
+        "Coracle Ride",
+        "Dam Park"
+      ],
+      "highlights": [
+        "Earthen Dam",
+        "Gentle Weir Waterfall",
+        "Fresh River Fish"
+      ],
+      "summary": "Expansive earthen dam overlooking Nilgiri slopes paired with Kodiveri's safe, broad curtain weir waterfall.",
+      "insider_tip": "Visit Bhavanisagar park on weekday afternoons; taste freshly fried Bhavani river fish stalls near Kodiveri.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Gobichettipalayam / Sathyamangalam",
+      "micro_locations": [
+        "Kodiveri Anicut Weir",
+        "Bhavanisagar Dam Park",
+        "Moyar Confluence"
+      ]
+    },
+    {
+      "id": "tn-sathyamangalam-dhimbam",
+      "state_code": "TN",
+      "name": "Sathyamangalam Tiger Reserve & Hasanur Plateau",
+      "district": "Erode",
+      "region": "Western-Eastern Ghats Link",
+      "category": "Wildlife & Forest",
+      "coordinates": {
+        "lat": 11.5542,
+        "lon": 77.2345
+      },
+      "elevation_m": 920,
+      "baseline_metrics": {
+        "crowd_pressure": 26,
+        "hotel_surge": 24,
+        "highway_gridlock": 28,
+        "transit_squeeze": 28,
+        "epass_friction": 20,
+        "weather_disruption": 13
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2700,
+        "dec_peak_adr_inr": 3400,
+        "surge_multiplier": 1.26,
+        "est_occupancy_pct": 47
+      },
+      "transit_baseline": {
+        "nearest_rail": "Erode Jn (84 km)",
+        "nearest_airport": "Coimbatore (88 km)",
+        "rail_waitlist_pressure": 28,
+        "omnibus_fare_multiplier": 1.41
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "STR Night Traffic Regulation"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 464,
+          "normal_drive_hrs": 10.1,
+          "dec_drive_hrs": 11.4,
+          "delay_mins": 77
+        },
+        "bengaluru": {
+          "distance_km": 203,
+          "normal_drive_hrs": 4.2,
+          "dec_drive_hrs": 4.8,
+          "delay_mins": 32
+        },
+        "coimbatore": {
+          "distance_km": 84,
+          "normal_drive_hrs": 1.9,
+          "dec_drive_hrs": 2.2,
+          "delay_mins": 15
+        },
+        "madurai": {
+          "distance_km": 257,
+          "normal_drive_hrs": 5.5,
+          "dec_drive_hrs": 6.2,
+          "delay_mins": 42
+        },
+        "trichy": {
+          "distance_km": 227,
+          "normal_drive_hrs": 4.7,
+          "dec_drive_hrs": 5.3,
+          "delay_mins": 36
+        },
+        "kochi": {
+          "distance_km": 261,
+          "normal_drive_hrs": 6.2,
+          "dec_drive_hrs": 7.0,
+          "delay_mins": 47
+        },
+        "mumbai": {
+          "distance_km": 1197,
+          "normal_drive_hrs": 24.4,
+          "dec_drive_hrs": 27.5,
+          "delay_mins": 187
+        },
+        "delhi": {
+          "distance_km": 2371,
+          "normal_drive_hrs": 47.4,
+          "dec_drive_hrs": 53.5,
+          "delay_mins": 362
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-mudumalai-masinagudi",
+        "tn-ooty-town"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Wildlife Safari",
+        "27-Hairpin Drive",
+        "Forest Stay"
+      ],
+      "highlights": [
+        "Elephant Corridor",
+        "Hasanur Eco-Camp",
+        "Low Commercialization"
+      ],
+      "summary": "Crucial elephant and tiger corridor along the scenic 27-hairpin Dhimbam ghat with quiet forest rest houses.",
+      "insider_tip": "Cross Bannari checkpost strictly during daytime hours (6 AM–6 PM) as commercial night transit is restricted.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Sathyamangalam",
+      "micro_locations": [
+        "27-Hairpin Dhimbam Ghat",
+        "Hasanur Eco Camp",
+        "Bannari Amman Foothills",
+        "Talamalai"
+      ]
+    },
+    {
+      "id": "tn-amaravathi-thirumoorthy",
+      "state_code": "TN",
+      "name": "Amaravathi Crocodile Park & Thirumoorthy Hills",
+      "district": "Tiruppur",
+      "region": "Kongu Foothills",
+      "category": "Wildlife & Forest",
+      "coordinates": {
+        "lat": 10.4048,
+        "lon": 77.2625
+      },
+      "elevation_m": 390,
+      "baseline_metrics": {
+        "crowd_pressure": 24,
+        "hotel_surge": 18,
+        "highway_gridlock": 19,
+        "transit_squeeze": 22,
+        "epass_friction": 0,
+        "weather_disruption": 13
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2000,
+        "dec_peak_adr_inr": 2400,
+        "surge_multiplier": 1.2,
+        "est_occupancy_pct": 43
+      },
+      "transit_baseline": {
+        "nearest_rail": "Udumalaipettai (22 km)",
+        "nearest_airport": "Coimbatore (86 km)",
+        "rail_waitlist_pressure": 22,
+        "omnibus_fare_multiplier": 1.32
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 553,
+          "normal_drive_hrs": 12.0,
+          "dec_drive_hrs": 13.1,
+          "delay_mins": 62
+        },
+        "bengaluru": {
+          "distance_km": 360,
+          "normal_drive_hrs": 7.5,
+          "dec_drive_hrs": 8.1,
+          "delay_mins": 39
+        },
+        "coimbatore": {
+          "distance_km": 95,
+          "normal_drive_hrs": 2.2,
+          "dec_drive_hrs": 2.3,
+          "delay_mins": 11
+        },
+        "madurai": {
+          "distance_km": 135,
+          "normal_drive_hrs": 2.9,
+          "dec_drive_hrs": 3.1,
+          "delay_mins": 15
+        },
+        "trichy": {
+          "distance_km": 204,
+          "normal_drive_hrs": 4.2,
+          "dec_drive_hrs": 4.6,
+          "delay_mins": 22
+        },
+        "kochi": {
+          "distance_km": 151,
+          "normal_drive_hrs": 3.6,
+          "dec_drive_hrs": 3.9,
+          "delay_mins": 19
+        },
+        "mumbai": {
+          "distance_km": 1341,
+          "normal_drive_hrs": 27.4,
+          "dec_drive_hrs": 29.7,
+          "delay_mins": 142
+        },
+        "delhi": {
+          "distance_km": 2531,
+          "normal_drive_hrs": 50.6,
+          "dec_drive_hrs": 55.0,
+          "delay_mins": 262
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-valparai-pollachi",
+        "tn-palani-murugan"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Dam Views",
+        "Foothill Falls",
+        "Road Trip"
+      ],
+      "highlights": [
+        "Anamalai Backdrop",
+        "Panchalinga Falls",
+        "Zero Surge"
+      ],
+      "summary": "Windmill-lined foothill highways leading to twin reservoirs at the base of the Anamalai mountain wall.",
+      "insider_tip": "Climb the dam steps at 4:30 PM for dramatic Anamalai sunset silhouettes.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Udumalaipettai",
+      "micro_locations": [
+        "Thirumoorthy Dam",
+        "Panchalinga Falls",
+        "Amaravathi Reservoir",
+        "Crocodile Rearing Park"
+      ]
+    },
+    {
+      "id": "tn-sirumalai-hills",
+      "state_code": "TN",
+      "name": "Sirumalai Coffee & Silver Oak Hills",
+      "district": "Dindigul",
+      "region": "Southern Interior",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 10.1932,
+        "lon": 77.9958
+      },
+      "elevation_m": 1200,
+      "baseline_metrics": {
+        "crowd_pressure": 25,
+        "hotel_surge": 22,
+        "highway_gridlock": 22,
+        "transit_squeeze": 24,
+        "epass_friction": 0,
+        "weather_disruption": 13
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2300,
+        "dec_peak_adr_inr": 2900,
+        "surge_multiplier": 1.26,
+        "est_occupancy_pct": 46
+      },
+      "transit_baseline": {
+        "nearest_rail": "Dindigul Jn (26 km)",
+        "nearest_airport": "Madurai (58 km)",
+        "rail_waitlist_pressure": 24,
+        "omnibus_fare_multiplier": 1.35
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 568,
+          "normal_drive_hrs": 12.3,
+          "dec_drive_hrs": 13.6,
+          "delay_mins": 74
+        },
+        "bengaluru": {
+          "distance_km": 437,
+          "normal_drive_hrs": 9.1,
+          "dec_drive_hrs": 10.0,
+          "delay_mins": 55
+        },
+        "coimbatore": {
+          "distance_km": 204,
+          "normal_drive_hrs": 6.1,
+          "dec_drive_hrs": 6.7,
+          "delay_mins": 37
+        },
+        "madurai": {
+          "distance_km": 46,
+          "normal_drive_hrs": 1.3,
+          "dec_drive_hrs": 1.4,
+          "delay_mins": 8
+        },
+        "trichy": {
+          "distance_km": 143,
+          "normal_drive_hrs": 3.9,
+          "dec_drive_hrs": 4.3,
+          "delay_mins": 24
+        },
+        "kochi": {
+          "distance_km": 268,
+          "normal_drive_hrs": 6.4,
+          "dec_drive_hrs": 7.0,
+          "delay_mins": 38
+        },
+        "mumbai": {
+          "distance_km": 1583,
+          "normal_drive_hrs": 32.3,
+          "dec_drive_hrs": 35.5,
+          "delay_mins": 194
+        },
+        "delhi": {
+          "distance_km": 2870,
+          "normal_drive_hrs": 57.4,
+          "dec_drive_hrs": 63.1,
+          "delay_mins": 344
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-kodaikanal-lake",
+        "tn-palani-murugan"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Coffee Estates",
+        "Quick Hill Escape",
+        "Birding"
+      ],
+      "highlights": [
+        "18 Hairpin Bends",
+        "No Kodai E-Pass",
+        "45 Mins from Madurai"
+      ],
+      "summary": "Dindigul's secret hill refuge—18 gentle hairpins into cool banana and coffee estates while Kodaikanal jams up.",
+      "insider_tip": "Ideal Quiet Swap if Kodaikanal hotels quote 3x tariffs; visit Agasthyarpuram viewpoint.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Dindigul",
+      "micro_locations": [
+        "Sirumalai Lake",
+        "Agasthyarpuram Viewpoint",
+        "Vellimalai Murugan",
+        "Silver Oak Coffee Trails"
+      ]
+    },
+    {
+      "id": "tn-poompuhar-kaveripoompattinam",
+      "state_code": "TN",
+      "name": "Poompuhar Sangam Coast & Silappathikaram Gallery",
+      "district": "Mayiladuthurai",
+      "region": "Cauvery Delta",
+      "category": "Coastal & Beach",
+      "coordinates": {
+        "lat": 11.1444,
+        "lon": 79.8559
+      },
+      "elevation_m": 4,
+      "baseline_metrics": {
+        "crowd_pressure": 24,
+        "hotel_surge": 19,
+        "highway_gridlock": 18,
+        "transit_squeeze": 25,
+        "epass_friction": 0,
+        "weather_disruption": 22
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2100,
+        "dec_peak_adr_inr": 2500,
+        "surge_multiplier": 1.19,
+        "est_occupancy_pct": 43
+      },
+      "transit_baseline": {
+        "nearest_rail": "Mayiladuthurai Jn (26 km)",
+        "nearest_airport": "Trichy (156 km)",
+        "rail_waitlist_pressure": 25,
+        "omnibus_fare_multiplier": 1.36
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 275,
+          "normal_drive_hrs": 6.0,
+          "dec_drive_hrs": 6.5,
+          "delay_mins": 29
+        },
+        "bengaluru": {
+          "distance_km": 399,
+          "normal_drive_hrs": 8.3,
+          "dec_drive_hrs": 9.0,
+          "delay_mins": 41
+        },
+        "coimbatore": {
+          "distance_km": 396,
+          "normal_drive_hrs": 9.0,
+          "dec_drive_hrs": 9.7,
+          "delay_mins": 44
+        },
+        "madurai": {
+          "distance_km": 292,
+          "normal_drive_hrs": 6.2,
+          "dec_drive_hrs": 6.7,
+          "delay_mins": 30
+        },
+        "trichy": {
+          "distance_km": 165,
+          "normal_drive_hrs": 3.4,
+          "dec_drive_hrs": 3.7,
+          "delay_mins": 17
+        },
+        "kochi": {
+          "distance_km": 519,
+          "normal_drive_hrs": 12.4,
+          "dec_drive_hrs": 13.4,
+          "delay_mins": 61
+        },
+        "mumbai": {
+          "distance_km": 1446,
+          "normal_drive_hrs": 29.5,
+          "dec_drive_hrs": 31.9,
+          "delay_mins": 145
+        },
+        "delhi": {
+          "distance_km": 2452,
+          "normal_drive_hrs": 49.0,
+          "dec_drive_hrs": 53.1,
+          "delay_mins": 241
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-velankanni-basilica"
+      ],
+      "recommended_quiet_swaps": [
+        "tn-tranquebar-tharangambadi"
+      ],
+      "best_for": [
+        "Sangam History",
+        "Estuary Walk",
+        "Quiet Beach"
+      ],
+      "highlights": [
+        "Cauvery-Sea Confluence",
+        "Zero Commercial Clutter",
+        " paired with Tranquebar"
+      ],
+      "summary": "Ancient Chola port city where the Cauvery meets the Bay of Bengal, steeped in Sangam epic lore.",
+      "insider_tip": "Pair with Tranquebar (15 km south) along the scenic coastal link road.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Sirkazhi / Poompuhar",
+      "micro_locations": [
+        "Silappathikaram Art Gallery",
+        "Cauvery Estuary",
+        "Masulamani Nathar Beach"
+      ]
+    },
+    {
+      "id": "tn-srivilliputhur-grizzled-squirrel",
+      "state_code": "TN",
+      "name": "Srivilliputhur Heritage & Shenbagathoppu Sanctuary",
+      "district": "Virudhunagar",
+      "region": "Southern Foothills",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 9.5122,
+        "lon": 77.6335
+      },
+      "elevation_m": 148,
+      "baseline_metrics": {
+        "crowd_pressure": 26,
+        "hotel_surge": 17,
+        "highway_gridlock": 18,
+        "transit_squeeze": 23,
+        "epass_friction": 10,
+        "weather_disruption": 12
+      },
+      "stay_economics": {
+        "normal_adr_inr": 1900,
+        "dec_peak_adr_inr": 2250,
+        "surge_multiplier": 1.18,
+        "est_occupancy_pct": 42
+      },
+      "transit_baseline": {
+        "nearest_rail": "Srivilliputhur (3 km)",
+        "nearest_airport": "Madurai (78 km)",
+        "rail_waitlist_pressure": 23,
+        "omnibus_fare_multiplier": 1.33
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Forest Trail Ticket"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 613,
+          "normal_drive_hrs": 13.3,
+          "dec_drive_hrs": 14.4,
+          "delay_mins": 65
+        },
+        "bengaluru": {
+          "distance_km": 481,
+          "normal_drive_hrs": 10.0,
+          "dec_drive_hrs": 10.8,
+          "delay_mins": 49
+        },
+        "coimbatore": {
+          "distance_km": 229,
+          "normal_drive_hrs": 5.2,
+          "dec_drive_hrs": 5.6,
+          "delay_mins": 26
+        },
+        "madurai": {
+          "distance_km": 88,
+          "normal_drive_hrs": 1.9,
+          "dec_drive_hrs": 2.0,
+          "delay_mins": 9
+        },
+        "trichy": {
+          "distance_km": 230,
+          "normal_drive_hrs": 4.8,
+          "dec_drive_hrs": 5.2,
+          "delay_mins": 24
+        },
+        "kochi": {
+          "distance_km": 196,
+          "normal_drive_hrs": 4.7,
+          "dec_drive_hrs": 5.0,
+          "delay_mins": 23
+        },
+        "mumbai": {
+          "distance_km": 1475,
+          "normal_drive_hrs": 30.1,
+          "dec_drive_hrs": 32.6,
+          "delay_mins": 148
+        },
+        "delhi": {
+          "distance_km": 2656,
+          "normal_drive_hrs": 53.1,
+          "dec_drive_hrs": 57.5,
+          "delay_mins": 261
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-madurai-meenakshi",
+        "tn-courtallam-five-falls"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "192-ft Gopuram",
+        "Foothill Forest",
+        "Palkova Trail"
+      ],
+      "highlights": [
+        "TN State Emblem Gopuram",
+        "Giant Squirrel Habitat",
+        "Authentic Milk Sweets"
+      ],
+      "summary": "Iconic 11-tier Andal temple tower backed directly by the Grizzled Giant Squirrel wildlife sanctuary hills.",
+      "insider_tip": "Visit temple at 7:00 AM, walk Shenbagathoppu eco-trail, and buy GI-tagged Srivilliputhur Palkova.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Srivilliputhur",
+      "micro_locations": [
+        "Andal Temple Gopuram",
+        "Shenbagathoppu Sanctuary",
+        "Sathuragiri Foothills"
+      ]
+    },
+    {
+      "id": "tn-vellore-jalakandeswarar",
+      "state_code": "TN",
+      "name": "Vellore 16th-C Moat Fort & Yelagiri Gateway",
+      "district": "Vellore",
+      "region": "Northern TN",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 12.9209,
+        "lon": 79.1297
+      },
+      "elevation_m": 216,
+      "baseline_metrics": {
+        "crowd_pressure": 35,
+        "hotel_surge": 25,
+        "highway_gridlock": 31,
+        "transit_squeeze": 26,
+        "epass_friction": 0,
+        "weather_disruption": 11
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2400,
+        "dec_peak_adr_inr": 3000,
+        "surge_multiplier": 1.25,
+        "est_occupancy_pct": 48
+      },
+      "transit_baseline": {
+        "nearest_rail": "Katpadi Jn (7 km)",
+        "nearest_airport": "Chennai (138 km)",
+        "rail_waitlist_pressure": 26,
+        "omnibus_fare_multiplier": 1.38
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 156,
+          "normal_drive_hrs": 3.4,
+          "dec_drive_hrs": 3.9,
+          "delay_mins": 29
+        },
+        "bengaluru": {
+          "distance_km": 208,
+          "normal_drive_hrs": 4.3,
+          "dec_drive_hrs": 4.9,
+          "delay_mins": 37
+        },
+        "coimbatore": {
+          "distance_km": 397,
+          "normal_drive_hrs": 9.0,
+          "dec_drive_hrs": 10.3,
+          "delay_mins": 76
+        },
+        "madurai": {
+          "distance_km": 439,
+          "normal_drive_hrs": 9.3,
+          "dec_drive_hrs": 10.7,
+          "delay_mins": 79
+        },
+        "trichy": {
+          "distance_km": 302,
+          "normal_drive_hrs": 6.3,
+          "dec_drive_hrs": 7.2,
+          "delay_mins": 53
+        },
+        "kochi": {
+          "distance_km": 570,
+          "normal_drive_hrs": 13.6,
+          "dec_drive_hrs": 15.5,
+          "delay_mins": 115
+        },
+        "mumbai": {
+          "distance_km": 1195,
+          "normal_drive_hrs": 24.4,
+          "dec_drive_hrs": 27.8,
+          "delay_mins": 206
+        },
+        "delhi": {
+          "distance_km": 2195,
+          "normal_drive_hrs": 43.9,
+          "dec_drive_hrs": 50.1,
+          "delay_mins": 371
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-tiruvannamalai-girivalam",
+        "tn-kanchipuram-silk-temples"
+      ],
+      "recommended_quiet_swaps": [
+        "tn-javadhu-hills"
+      ],
+      "best_for": [
+        "Granite Moat Fort",
+        "Vijayanagara Carvings",
+        "Stopover"
+      ],
+      "highlights": [
+        "Live Water Moat",
+        "ASI Museum",
+        "NH48 Access"
+      ],
+      "summary": "Magnificent Vijayanagara granite fort surrounded by a shimmering water moat, minutes off the Chennai–Bengaluru highway.",
+      "insider_tip": "Avoid Sripuram Golden Temple afternoon queue if short on time; focus on the historic Vellore Fort ramparts.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Vellore City",
+      "micro_locations": [
+        "Vellore Granite Moat Fort",
+        "Jalakandeswarar Temple",
+        "Amirthi Zoological Falls"
+      ]
+    },
+    {
+      "id": "tn-krishnagiri-kRP-dam",
+      "state_code": "TN",
+      "name": "Krishnagiri KRP Dam Gardens & Rayakottai Monolith",
+      "district": "Krishnagiri",
+      "region": "North-West Gateway",
+      "category": "Waterfall & Gorge",
+      "coordinates": {
+        "lat": 12.482,
+        "lon": 78.1742
+      },
+      "elevation_m": 490,
+      "baseline_metrics": {
+        "crowd_pressure": 28,
+        "hotel_surge": 21,
+        "highway_gridlock": 34,
+        "transit_squeeze": 24,
+        "epass_friction": 0,
+        "weather_disruption": 11
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2100,
+        "dec_peak_adr_inr": 2600,
+        "surge_multiplier": 1.24,
+        "est_occupancy_pct": 45
+      },
+      "transit_baseline": {
+        "nearest_rail": "Rayakottai (24 km)",
+        "nearest_airport": "Bengaluru (94 km)",
+        "rail_waitlist_pressure": 24,
+        "omnibus_fare_multiplier": 1.35
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 296,
+          "normal_drive_hrs": 6.4,
+          "dec_drive_hrs": 7.4,
+          "delay_mins": 60
+        },
+        "bengaluru": {
+          "distance_km": 104,
+          "normal_drive_hrs": 2.2,
+          "dec_drive_hrs": 2.5,
+          "delay_mins": 20
+        },
+        "coimbatore": {
+          "distance_km": 263,
+          "normal_drive_hrs": 6.0,
+          "dec_drive_hrs": 6.9,
+          "delay_mins": 55
+        },
+        "madurai": {
+          "distance_km": 355,
+          "normal_drive_hrs": 7.6,
+          "dec_drive_hrs": 8.7,
+          "delay_mins": 70
+        },
+        "trichy": {
+          "distance_km": 246,
+          "normal_drive_hrs": 5.1,
+          "dec_drive_hrs": 5.9,
+          "delay_mins": 48
+        },
+        "kochi": {
+          "distance_km": 440,
+          "normal_drive_hrs": 10.5,
+          "dec_drive_hrs": 12.1,
+          "delay_mins": 97
+        },
+        "mumbai": {
+          "distance_km": 1158,
+          "normal_drive_hrs": 23.6,
+          "dec_drive_hrs": 27.3,
+          "delay_mins": 219
+        },
+        "delhi": {
+          "distance_km": 2246,
+          "normal_drive_hrs": 44.9,
+          "dec_drive_hrs": 51.9,
+          "delay_mins": 417
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-hogenakkal-falls",
+        "tn-yelagiri-hills"
+      ],
+      "recommended_quiet_swaps": [
+        "tn-javadhu-hills"
+      ],
+      "best_for": [
+        "Monolith Trek",
+        "Bengaluru Day Drive",
+        "Reservoir"
+      ],
+      "highlights": [
+        "90 Mins from Bengaluru",
+        "Tipu-Era Hill Fort",
+        "Rose Gardens"
+      ],
+      "summary": "Dramatic granite inselbergs, Rayakottai hill fort trek, and KRP reservoir lawns right off NH44.",
+      "insider_tip": "Exit Hosur toll plaza before 6:45 AM to skip Bengaluru holiday outbound bottleneck.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Krishnagiri / Hosur",
+      "micro_locations": [
+        "KRP Dam Rose Gardens",
+        "Rayakottai Monolith Trek",
+        "Syed Basha Hill"
+      ]
+    },
+    {
+      "id": "tn-karur-mayanur-nerur",
+      "state_code": "TN",
+      "name": "Mayanur Cauvery Barrage & Nerur Heritage",
+      "district": "Karur",
+      "region": "Central Cauvery Basin",
+      "category": "Backwaters & Wetland",
+      "coordinates": {
+        "lat": 10.9532,
+        "lon": 78.2485
+      },
+      "elevation_m": 118,
+      "baseline_metrics": {
+        "crowd_pressure": 19,
+        "hotel_surge": 14,
+        "highway_gridlock": 17,
+        "transit_squeeze": 19,
+        "epass_friction": 0,
+        "weather_disruption": 11
+      },
+      "stay_economics": {
+        "normal_adr_inr": 1900,
+        "dec_peak_adr_inr": 2200,
+        "surge_multiplier": 1.16,
+        "est_occupancy_pct": 40
+      },
+      "transit_baseline": {
+        "nearest_rail": "Karur Jn (21 km)",
+        "nearest_airport": "Trichy (62 km)",
+        "rail_waitlist_pressure": 19,
+        "omnibus_fare_multiplier": 1.28
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 404,
+          "normal_drive_hrs": 8.8,
+          "dec_drive_hrs": 9.5,
+          "delay_mins": 41
+        },
+        "bengaluru": {
+          "distance_km": 294,
+          "normal_drive_hrs": 6.1,
+          "dec_drive_hrs": 6.6,
+          "delay_mins": 28
+        },
+        "coimbatore": {
+          "distance_km": 177,
+          "normal_drive_hrs": 4.0,
+          "dec_drive_hrs": 4.3,
+          "delay_mins": 19
+        },
+        "madurai": {
+          "distance_km": 144,
+          "normal_drive_hrs": 3.1,
+          "dec_drive_hrs": 3.3,
+          "delay_mins": 14
+        },
+        "trichy": {
+          "distance_km": 66,
+          "normal_drive_hrs": 1.4,
+          "dec_drive_hrs": 1.5,
+          "delay_mins": 6
+        },
+        "kochi": {
+          "distance_km": 306,
+          "normal_drive_hrs": 7.3,
+          "dec_drive_hrs": 7.8,
+          "delay_mins": 34
+        },
+        "mumbai": {
+          "distance_km": 1339,
+          "normal_drive_hrs": 27.3,
+          "dec_drive_hrs": 29.4,
+          "delay_mins": 127
+        },
+        "delhi": {
+          "distance_km": 2458,
+          "normal_drive_hrs": 49.2,
+          "dec_drive_hrs": 53.0,
+          "delay_mins": 228
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-trichy-srirangam"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Riverfront Park",
+        "Handloom Shopping",
+        "Stopover"
+      ],
+      "highlights": [
+        "Broadest Cauvery View",
+        "Home Textile Outlets",
+        "Zero Crowd"
+      ],
+      "summary": "Expansive Cauvery riverfront park at Mayanur paired with tranquil riverside agraharams and export cotton outlets.",
+      "insider_tip": "Great mid-journey breather along NH44/NH81 plus direct factory-outlet home linen shopping in Karur.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Karur",
+      "micro_locations": [
+        "Mayanur Cauvery Barrage Park",
+        "Nerur Agrahara",
+        "Pasupathieswarar Temple"
+      ]
+    },
+    {
+      "id": "tn-perambalur-ranjankudi",
+      "state_code": "TN",
+      "name": "Ranjankudi 17th-C Hilltop Fort & Fossil Park",
+      "district": "Perambalur",
+      "region": "Central TN",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 11.3514,
+        "lon": 78.9388
+      },
+      "elevation_m": 145,
+      "baseline_metrics": {
+        "crowd_pressure": 16,
+        "hotel_surge": 13,
+        "highway_gridlock": 25,
+        "transit_squeeze": 20,
+        "epass_friction": 0,
+        "weather_disruption": 12
+      },
+      "stay_economics": {
+        "normal_adr_inr": 1750,
+        "dec_peak_adr_inr": 2000,
+        "surge_multiplier": 1.14,
+        "est_occupancy_pct": 39
+      },
+      "transit_baseline": {
+        "nearest_rail": "Ariyalur (32 km)",
+        "nearest_airport": "Trichy (72 km)",
+        "rail_waitlist_pressure": 20,
+        "omnibus_fare_multiplier": 1.29
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 301,
+          "normal_drive_hrs": 6.5,
+          "dec_drive_hrs": 7.3,
+          "delay_mins": 45
+        },
+        "bengaluru": {
+          "distance_km": 290,
+          "normal_drive_hrs": 6.0,
+          "dec_drive_hrs": 6.7,
+          "delay_mins": 41
+        },
+        "coimbatore": {
+          "distance_km": 274,
+          "normal_drive_hrs": 6.2,
+          "dec_drive_hrs": 6.9,
+          "delay_mins": 42
+        },
+        "madurai": {
+          "distance_km": 228,
+          "normal_drive_hrs": 4.9,
+          "dec_drive_hrs": 5.4,
+          "delay_mins": 33
+        },
+        "trichy": {
+          "distance_km": 84,
+          "normal_drive_hrs": 1.8,
+          "dec_drive_hrs": 1.9,
+          "delay_mins": 12
+        },
+        "kochi": {
+          "distance_km": 415,
+          "normal_drive_hrs": 9.9,
+          "dec_drive_hrs": 11.0,
+          "delay_mins": 67
+        },
+        "mumbai": {
+          "distance_km": 1346,
+          "normal_drive_hrs": 27.5,
+          "dec_drive_hrs": 30.6,
+          "delay_mins": 187
+        },
+        "delhi": {
+          "distance_km": 2410,
+          "normal_drive_hrs": 48.2,
+          "dec_drive_hrs": 53.7,
+          "delay_mins": 329
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-trichy-srirangam",
+        "tn-gingee-fort"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Offbeat Fort",
+        "Cretaceous Fossils",
+        "Highway Detour"
+      ],
+      "highlights": [
+        "3-Tier Bastion",
+        "Sathanur Tree Fossil",
+        "Zero Entry Queue"
+      ],
+      "summary": "Oblong three-tiered 17th-century citadel overlooking cotton fields, close to Sathanur's 100-million-year-old petrified tree.",
+      "insider_tip": "Easy 4 km detour off NH38 Chennai–Trichy highway to stretch legs away from highway food-court crowds.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Perambalur",
+      "micro_locations": [
+        "Ranjankudi 3-Tier Citadel",
+        "Sathanur Cretaceous Fossil Tree",
+        "Visvakudi Dam"
+      ]
+    },
+    {
+      "id": "tn-tiruttani-poondi",
+      "state_code": "TN",
+      "name": "Poondi Reservoir & Tiruttani Hill Horizon",
+      "district": "Tiruvallur",
+      "region": "North-West Chennai",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 13.1748,
+        "lon": 79.6114
+      },
+      "elevation_m": 180,
+      "baseline_metrics": {
+        "crowd_pressure": 39,
+        "hotel_surge": 22,
+        "highway_gridlock": 31,
+        "transit_squeeze": 26,
+        "epass_friction": 0,
+        "weather_disruption": 14
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2000,
+        "dec_peak_adr_inr": 2500,
+        "surge_multiplier": 1.25,
+        "est_occupancy_pct": 46
+      },
+      "transit_baseline": {
+        "nearest_rail": "Tiruttani (3 km)",
+        "nearest_airport": "Chennai (86 km)",
+        "rail_waitlist_pressure": 26,
+        "omnibus_fare_multiplier": 1.38
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 90,
+          "normal_drive_hrs": 2.0,
+          "dec_drive_hrs": 2.2,
+          "delay_mins": 17
+        },
+        "bengaluru": {
+          "distance_km": 275,
+          "normal_drive_hrs": 5.7,
+          "dec_drive_hrs": 6.5,
+          "delay_mins": 48
+        },
+        "coimbatore": {
+          "distance_km": 469,
+          "normal_drive_hrs": 10.7,
+          "dec_drive_hrs": 12.2,
+          "delay_mins": 90
+        },
+        "madurai": {
+          "distance_km": 495,
+          "normal_drive_hrs": 10.5,
+          "dec_drive_hrs": 12.0,
+          "delay_mins": 89
+        },
+        "trichy": {
+          "distance_km": 354,
+          "normal_drive_hrs": 7.4,
+          "dec_drive_hrs": 8.4,
+          "delay_mins": 62
+        },
+        "kochi": {
+          "distance_km": 641,
+          "normal_drive_hrs": 15.3,
+          "dec_drive_hrs": 17.4,
+          "delay_mins": 129
+        },
+        "mumbai": {
+          "distance_km": 1217,
+          "normal_drive_hrs": 24.8,
+          "dec_drive_hrs": 28.3,
+          "delay_mins": 210
+        },
+        "delhi": {
+          "distance_km": 2168,
+          "normal_drive_hrs": 43.4,
+          "dec_drive_hrs": 49.5,
+          "delay_mins": 367
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-kanchipuram-silk-temples",
+        "tn-tiruvannamalai-girivalam"
+      ],
+      "recommended_quiet_swaps": [
+        "tn-pulicat-lagoon"
+      ],
+      "best_for": [
+        "Hilltop Shrine",
+        "Prehistoric Gudiyam Caves",
+        "Day Drive"
+      ],
+      "highlights": [
+        "365 Steps for 365 Days",
+        "Avoid Dec 31 Step Festival",
+        "Reservoir Drive"
+      ],
+      "summary": "Scenic Eastern Ghats spur and Poondi lake circuit—calm until Dec 30 before New Year's Eve Padi Utsavam surge.",
+      "insider_tip": "Visit Dec 24–28; strictly avoid Dec 31 evening when annual 365-step festival draws massive pilgrim crowds.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Tiruttani / Tiruvallur",
+      "micro_locations": [
+        "Poondi Satyamurthy Reservoir",
+        "Tiruttani Hill Shrine",
+        "Gudiyam Prehistoric Caves"
+      ]
+    },
+    {
+      "id": "tn-ranipet-arcot-kalavai",
+      "state_code": "TN",
+      "name": "Arcot Delhi Gate, Palar Riverbed & Leather Craft Hub",
+      "district": "Ranipet",
+      "region": "Northern Corridor",
+      "category": "Craft & Rural",
+      "coordinates": {
+        "lat": 12.9056,
+        "lon": 79.3191
+      },
+      "elevation_m": 170,
+      "baseline_metrics": {
+        "crowd_pressure": 20,
+        "hotel_surge": 16,
+        "highway_gridlock": 29,
+        "transit_squeeze": 22,
+        "epass_friction": 0,
+        "weather_disruption": 11
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2000,
+        "dec_peak_adr_inr": 2300,
+        "surge_multiplier": 1.15,
+        "est_occupancy_pct": 41
+      },
+      "transit_baseline": {
+        "nearest_rail": "Walajah Road Jn (10 km)",
+        "nearest_airport": "Chennai (114 km)",
+        "rail_waitlist_pressure": 22,
+        "omnibus_fare_multiplier": 1.32
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 131,
+          "normal_drive_hrs": 2.8,
+          "dec_drive_hrs": 3.2,
+          "delay_mins": 23
+        },
+        "bengaluru": {
+          "distance_km": 234,
+          "normal_drive_hrs": 4.9,
+          "dec_drive_hrs": 5.5,
+          "delay_mins": 39
+        },
+        "coimbatore": {
+          "distance_km": 415,
+          "normal_drive_hrs": 9.4,
+          "dec_drive_hrs": 10.7,
+          "delay_mins": 75
+        },
+        "madurai": {
+          "distance_km": 445,
+          "normal_drive_hrs": 9.5,
+          "dec_drive_hrs": 10.7,
+          "delay_mins": 75
+        },
+        "trichy": {
+          "distance_km": 306,
+          "normal_drive_hrs": 6.4,
+          "dec_drive_hrs": 7.2,
+          "delay_mins": 50
+        },
+        "kochi": {
+          "distance_km": 586,
+          "normal_drive_hrs": 14.0,
+          "dec_drive_hrs": 15.8,
+          "delay_mins": 110
+        },
+        "mumbai": {
+          "distance_km": 1215,
+          "normal_drive_hrs": 24.8,
+          "dec_drive_hrs": 28.1,
+          "delay_mins": 196
+        },
+        "delhi": {
+          "distance_km": 2200,
+          "normal_drive_hrs": 44.0,
+          "dec_drive_hrs": 49.8,
+          "delay_mins": 348
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-kanchipuram-silk-temples"
+      ],
+      "recommended_quiet_swaps": [
+        "tn-javadhu-hills"
+      ],
+      "best_for": [
+        "Nawabi Heritage",
+        "Makkan Peda Trail",
+        "Factory Outlets"
+      ],
+      "highlights": [
+        "18th-C Robert Clive Bastion",
+        "Arcot Biryani & Sweets",
+        "NH48 Pitstop"
+      ],
+      "summary": "Historic Carnatic Nawab capital gateway along the Palar river known for culinary heritage and zero tourist markups.",
+      "insider_tip": "Stop at Delhi Gate arch on Palar bank and pick up authentic Arcot Makkan Peda.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Arcot / Ranipet",
+      "micro_locations": [
+        "Delhi Gate Arch",
+        "Palar Riverbank",
+        "Green Mosque",
+        "Kalavai Heritage"
+      ]
+    },
+    {
+      "id": "tn-ambattur-chetpet-ecoparks",
+      "state_code": "TN",
+      "name": "Chennai Urban Wetland Circuit (Pallikaranai & Guindy NP)",
+      "district": "Chennai",
+      "region": "Metro Chennai",
+      "category": "Wildlife & Forest",
+      "coordinates": {
+        "lat": 13.0047,
+        "lon": 80.2377
+      },
+      "elevation_m": 14,
+      "baseline_metrics": {
+        "crowd_pressure": 48,
+        "hotel_surge": 46,
+        "highway_gridlock": 56,
+        "transit_squeeze": 38,
+        "epass_friction": 0,
+        "weather_disruption": 20
+      },
+      "stay_economics": {
+        "normal_adr_inr": 4800,
+        "dec_peak_adr_inr": 6800,
+        "surge_multiplier": 1.42,
+        "est_occupancy_pct": 63
+      },
+      "transit_baseline": {
+        "nearest_rail": "Guindy / Chennai Central (10 km)",
+        "nearest_airport": "Chennai (8 km)",
+        "rail_waitlist_pressure": 38,
+        "omnibus_fare_multiplier": 1.55
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 12,
+          "normal_drive_hrs": 0.3,
+          "dec_drive_hrs": 0.3,
+          "delay_mins": 5
+        },
+        "bengaluru": {
+          "distance_km": 358,
+          "normal_drive_hrs": 7.5,
+          "dec_drive_hrs": 9.4,
+          "delay_mins": 114
+        },
+        "coimbatore": {
+          "distance_km": 525,
+          "normal_drive_hrs": 11.9,
+          "dec_drive_hrs": 15.0,
+          "delay_mins": 182
+        },
+        "madurai": {
+          "distance_km": 516,
+          "normal_drive_hrs": 11.0,
+          "dec_drive_hrs": 13.8,
+          "delay_mins": 168
+        },
+        "trichy": {
+          "distance_km": 372,
+          "normal_drive_hrs": 7.8,
+          "dec_drive_hrs": 9.7,
+          "delay_mins": 118
+        },
+        "kochi": {
+          "distance_km": 689,
+          "normal_drive_hrs": 16.4,
+          "dec_drive_hrs": 20.6,
+          "delay_mins": 251
+        },
+        "mumbai": {
+          "distance_km": 1295,
+          "normal_drive_hrs": 26.4,
+          "dec_drive_hrs": 33.2,
+          "delay_mins": 404
+        },
+        "delhi": {
+          "distance_km": 2205,
+          "normal_drive_hrs": 44.1,
+          "dec_drive_hrs": 55.3,
+          "delay_mins": 674
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-mahabalipuram-ecr"
+      ],
+      "recommended_quiet_swaps": [
+        "tn-pulicat-lagoon"
+      ],
+      "best_for": [
+        "Margazhi Music Sabha",
+        "Urban Blackbuck",
+        "Staycation"
+      ],
+      "highlights": [
+        "Margazhi Carnatic Season",
+        "In-City National Park",
+        "Metro Connected"
+      ],
+      "summary": "December is Chennai's famed Margazhi music & dance festival month—skip ECR jams by riding Chennai Metro between sabhas and Guindy forest.",
+      "insider_tip": "Use Chennai Metro exclusively; avoid OMR/ECR toll gates after 9:00 AM on Dec 25 and Dec 31.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Chennai City",
+      "micro_locations": [
+        "Guindy National Park",
+        "Mylapore Margazhi Sabhas",
+        "Pallikaranai Marsh Viewpoint",
+        "Chetpet Eco-Park"
+      ]
+    },
+    {
+      "id": "tn-sriperumbudur-vedanthangal",
+      "state_code": "TN",
+      "name": "Vedanthangal Bird Sanctuary & Vallakottai Circuit",
+      "district": "Kancheepuram",
+      "region": "Northern Wetlands",
+      "category": "Wildlife & Forest",
+      "coordinates": {
+        "lat": 12.5453,
+        "lon": 79.855
+      },
+      "elevation_m": 122,
+      "baseline_metrics": {
+        "crowd_pressure": 31,
+        "hotel_surge": 24,
+        "highway_gridlock": 36,
+        "transit_squeeze": 25,
+        "epass_friction": 10,
+        "weather_disruption": 15
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2300,
+        "dec_peak_adr_inr": 2900,
+        "surge_multiplier": 1.26,
+        "est_occupancy_pct": 47
+      },
+      "transit_baseline": {
+        "nearest_rail": "Chengalpattu Jn (28 km)",
+        "nearest_airport": "Chennai (78 km)",
+        "rail_waitlist_pressure": 25,
+        "omnibus_fare_multiplier": 1.36
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Sanctuary Entry Ticket"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 94,
+          "normal_drive_hrs": 2.0,
+          "dec_drive_hrs": 2.4,
+          "delay_mins": 20
+        },
+        "bengaluru": {
+          "distance_km": 312,
+          "normal_drive_hrs": 6.5,
+          "dec_drive_hrs": 7.6,
+          "delay_mins": 64
+        },
+        "coimbatore": {
+          "distance_km": 448,
+          "normal_drive_hrs": 10.2,
+          "dec_drive_hrs": 11.8,
+          "delay_mins": 100
+        },
+        "madurai": {
+          "distance_km": 434,
+          "normal_drive_hrs": 9.2,
+          "dec_drive_hrs": 10.7,
+          "delay_mins": 91
+        },
+        "trichy": {
+          "distance_km": 290,
+          "normal_drive_hrs": 6.0,
+          "dec_drive_hrs": 7.0,
+          "delay_mins": 59
+        },
+        "kochi": {
+          "distance_km": 609,
+          "normal_drive_hrs": 14.5,
+          "dec_drive_hrs": 16.9,
+          "delay_mins": 142
+        },
+        "mumbai": {
+          "distance_km": 1301,
+          "normal_drive_hrs": 26.6,
+          "dec_drive_hrs": 30.9,
+          "delay_mins": 261
+        },
+        "delhi": {
+          "distance_km": 2260,
+          "normal_drive_hrs": 45.2,
+          "dec_drive_hrs": 52.6,
+          "delay_mins": 444
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-mahabalipuram-ecr",
+        "tn-kanchipuram-silk-temples"
+      ],
+      "recommended_quiet_swaps": [
+        "tn-alamparai-marakkanam"
+      ],
+      "best_for": [
+        "40,000+ Winter Birds",
+        "Kids & Seniors",
+        "Half-Day Trip"
+      ],
+      "highlights": [
+        "India's Oldest Bird Sanctuary",
+        "Peak Dec Nesting",
+        "Barringtonia Trees"
+      ],
+      "summary": "Over 40,000 pintails, spoonbills, and pelicans nest on submerged Barringtonia trees during late December.",
+      "insider_tip": "Exit GST Road early at Padalam before Madurantakam holiday traffic builds up; carry 8x42 binoculars.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Madurantakam / Chengalpattu",
+      "micro_locations": [
+        "Vedanthangal Lake Watchtower",
+        "Karikili Bird Sanctuary",
+        "Vallakottai"
+      ]
+    },
+    {
+      "id": "tn-ramanathapuram-kurusadai",
+      "state_code": "TN",
+      "name": "Mandapam Kurusadai Marine Biosphere & Devipattinam",
+      "district": "Ramanathapuram",
+      "region": "Gulf of Mannar",
+      "category": "Coastal & Beach",
+      "coordinates": {
+        "lat": 9.2792,
+        "lon": 79.1245
+      },
+      "elevation_m": 5,
+      "baseline_metrics": {
+        "crowd_pressure": 30,
+        "hotel_surge": 27,
+        "highway_gridlock": 28,
+        "transit_squeeze": 34,
+        "epass_friction": 15,
+        "weather_disruption": 19
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2400,
+        "dec_peak_adr_inr": 3100,
+        "surge_multiplier": 1.29,
+        "est_occupancy_pct": 49
+      },
+      "transit_baseline": {
+        "nearest_rail": "Mandapam (3 km)",
+        "nearest_airport": "Madurai (152 km)",
+        "rail_waitlist_pressure": 34,
+        "omnibus_fare_multiplier": 1.49
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Forest Eco-Boat Slot"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 551,
+          "normal_drive_hrs": 12.0,
+          "dec_drive_hrs": 13.5,
+          "delay_mins": 91
+        },
+        "bengaluru": {
+          "distance_km": 554,
+          "normal_drive_hrs": 11.5,
+          "dec_drive_hrs": 13.0,
+          "delay_mins": 88
+        },
+        "coimbatore": {
+          "distance_km": 383,
+          "normal_drive_hrs": 8.7,
+          "dec_drive_hrs": 9.8,
+          "delay_mins": 66
+        },
+        "madurai": {
+          "distance_km": 164,
+          "normal_drive_hrs": 3.5,
+          "dec_drive_hrs": 3.9,
+          "delay_mins": 27
+        },
+        "trichy": {
+          "distance_km": 218,
+          "normal_drive_hrs": 4.5,
+          "dec_drive_hrs": 5.1,
+          "delay_mins": 35
+        },
+        "kochi": {
+          "distance_km": 402,
+          "normal_drive_hrs": 9.6,
+          "dec_drive_hrs": 10.8,
+          "delay_mins": 73
+        },
+        "mumbai": {
+          "distance_km": 1600,
+          "normal_drive_hrs": 32.7,
+          "dec_drive_hrs": 36.8,
+          "delay_mins": 249
+        },
+        "delhi": {
+          "distance_km": 2699,
+          "normal_drive_hrs": 54.0,
+          "dec_drive_hrs": 60.9,
+          "delay_mins": 412
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-rameswaram-dhanushkodi"
+      ],
+      "recommended_quiet_swaps": [
+        "tn-manapad-kulasekarapattinam"
+      ],
+      "best_for": [
+        "Coral Island",
+        "Dolphin Spotting",
+        "Kayaking"
+      ],
+      "highlights": [
+        "Gulf of Mannar Biosphere",
+        "Skips Pamban Bridge Jam",
+        "Clear Reefs"
+      ],
+      "summary": "Guided eco-boating around Kurusadai coral island in the Gulf of Mannar—stops right before the Pamban island bottleneck.",
+      "insider_tip": "Book TN Forest Department eco-boat slot at Mandapam camp for 7:30 AM departure.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Mandapam / Ramanathapuram",
+      "micro_locations": [
+        "Kurusadai Coral Biosphere",
+        "Kunthukal Eco-Beach",
+        "Devipattinam Navabashanam",
+        "Ramnad Palace"
+      ]
+    },
+    {
+      "id": "tn-yelagiri-hills",
+      "state_code": "TN",
+      "name": "Yelagiri Hills (14 Hairpins), Swamimalai & Punganoor",
+      "district": "Tirupattur",
+      "region": "Northern TN",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 12.5794,
+        "lon": 78.6392
+      },
+      "elevation_m": 1110,
+      "baseline_metrics": {
+        "crowd_pressure": 62,
+        "hotel_surge": 65,
+        "highway_gridlock": 58,
+        "transit_squeeze": 52,
+        "epass_friction": 0,
+        "weather_disruption": 13
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3200,
+        "dec_peak_adr_inr": 6400,
+        "surge_multiplier": 2.0,
+        "est_occupancy_pct": 76
+      },
+      "transit_baseline": {
+        "nearest_rail": "Jolarpettai Jn (21 km)",
+        "nearest_airport": "Bengaluru (162 km)",
+        "rail_waitlist_pressure": 52,
+        "omnibus_fare_multiplier": 1.75
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 260,
+          "normal_drive_hrs": 5.7,
+          "dec_drive_hrs": 7.1,
+          "delay_mins": 89
+        },
+        "bengaluru": {
+          "distance_km": 170,
+          "normal_drive_hrs": 4.7,
+          "dec_drive_hrs": 5.9,
+          "delay_mins": 74
+        },
+        "coimbatore": {
+          "distance_km": 354,
+          "normal_drive_hrs": 8.0,
+          "dec_drive_hrs": 10.2,
+          "delay_mins": 127
+        },
+        "madurai": {
+          "distance_km": 421,
+          "normal_drive_hrs": 9.0,
+          "dec_drive_hrs": 11.3,
+          "delay_mins": 142
+        },
+        "trichy": {
+          "distance_km": 279,
+          "normal_drive_hrs": 5.8,
+          "dec_drive_hrs": 7.3,
+          "delay_mins": 92
+        },
+        "kochi": {
+          "distance_km": 549,
+          "normal_drive_hrs": 13.1,
+          "dec_drive_hrs": 16.5,
+          "delay_mins": 207
+        },
+        "mumbai": {
+          "distance_km": 1329,
+          "normal_drive_hrs": 27.1,
+          "dec_drive_hrs": 34.3,
+          "delay_mins": 429
+        },
+        "delhi": {
+          "distance_km": 2505,
+          "normal_drive_hrs": 50.1,
+          "dec_drive_hrs": 63.3,
+          "delay_mins": 792
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "tn-javadhu-hills",
+        "tn-krishnagiri-kRP-dam"
+      ],
+      "best_for": [
+        "Weekend Families",
+        "Swamimalai Trek",
+        "Paragliding"
+      ],
+      "highlights": [
+        "Mid-way Chennai & Bengaluru",
+        "2x Resort Surge",
+        "Weekend Parking Crunch"
+      ],
+      "summary": "Closest hill station for both Chennai and Bengaluru families—manageable early morning, crowded around Punganoor Lake afternoon.",
+      "insider_tip": "Want quiet pine trails nearby? Swap to Javadhu Hills (48 km away) for half the room rate.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Yelagiri / Jolarpettai",
+      "micro_locations": [
+        "Punganoor Boat Lake",
+        "Swamimalai Trek",
+        "Nilavoor Lake",
+        "Jalagamparai Falls"
+      ]
+    },
+    {
+      "id": "tn-topslip-parambikulam",
+      "state_code": "TN",
+      "name": "Topslip (Anamalai Tiger Reserve) & Kozhikamuthi Camp",
+      "district": "Coimbatore",
+      "region": "Western Ghats",
+      "category": "Wildlife & Forest",
+      "coordinates": {
+        "lat": 10.4728,
+        "lon": 76.8394
+      },
+      "elevation_m": 780,
+      "baseline_metrics": {
+        "crowd_pressure": 49,
+        "hotel_surge": 52,
+        "highway_gridlock": 42,
+        "transit_squeeze": 40,
+        "epass_friction": 45,
+        "weather_disruption": 15
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3100,
+        "dec_peak_adr_inr": 4900,
+        "surge_multiplier": 1.58,
+        "est_occupancy_pct": 67
+      },
+      "transit_baseline": {
+        "nearest_rail": "Pollachi Jn (37 km)",
+        "nearest_airport": "Coimbatore (78 km)",
+        "rail_waitlist_pressure": 40,
+        "omnibus_fare_multiplier": 1.58
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Strict Forest Checkpost Cap"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 591,
+          "normal_drive_hrs": 12.8,
+          "dec_drive_hrs": 15.3,
+          "delay_mins": 147
+        },
+        "bengaluru": {
+          "distance_km": 362,
+          "normal_drive_hrs": 7.5,
+          "dec_drive_hrs": 9.0,
+          "delay_mins": 86
+        },
+        "coimbatore": {
+          "distance_km": 77,
+          "normal_drive_hrs": 1.8,
+          "dec_drive_hrs": 2.1,
+          "delay_mins": 20
+        },
+        "madurai": {
+          "distance_km": 191,
+          "normal_drive_hrs": 4.1,
+          "dec_drive_hrs": 4.8,
+          "delay_mins": 47
+        },
+        "trichy": {
+          "distance_km": 259,
+          "normal_drive_hrs": 5.4,
+          "dec_drive_hrs": 6.4,
+          "delay_mins": 62
+        },
+        "kochi": {
+          "distance_km": 109,
+          "normal_drive_hrs": 2.6,
+          "dec_drive_hrs": 3.1,
+          "delay_mins": 30
+        },
+        "mumbai": {
+          "distance_km": 1309,
+          "normal_drive_hrs": 26.7,
+          "dec_drive_hrs": 31.8,
+          "delay_mins": 306
+        },
+        "delhi": {
+          "distance_km": 2522,
+          "normal_drive_hrs": 50.4,
+          "dec_drive_hrs": 60.1,
+          "delay_mins": 578
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-mudumalai-masinagudi"
+      ],
+      "recommended_quiet_swaps": [
+        "tn-amaravathi-thirumoorthy",
+        "tn-valparai-pollachi"
+      ],
+      "best_for": [
+        "Elephant Camp",
+        "Bamboo Rafting",
+        "Jungle Safari"
+      ],
+      "highlights": [
+        "Daily Vehicle Quota",
+        "Sethumadai Checkpost",
+        "Teak Forests"
+      ],
+      "summary": "Rich Anamalai wildlife enclave where forest vehicle quotas cap internal chaos—provided you arrive at Sethumadai by 6:30 AM.",
+      "insider_tip": "Pre-book ATR treehouse or staying permit online; day safari tickets sell out by 8:30 AM in December.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Sethumadai / Pollachi",
+      "micro_locations": [
+        "Kozhikamuthi Elephant Camp",
+        "Karian Shola Trail",
+        "Topslip Watchtower"
+      ]
+    },
+    {
+      "id": "tn-kumbakonam-navagraha",
+      "state_code": "TN",
+      "name": "Kumbakonam Temple Town, Darasuram & Degree Coffee Trail",
+      "district": "Thanjavur",
+      "region": "Cauvery Delta",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 10.9601,
+        "lon": 79.3845
+      },
+      "elevation_m": 26,
+      "baseline_metrics": {
+        "crowd_pressure": 59,
+        "hotel_surge": 56,
+        "highway_gridlock": 54,
+        "transit_squeeze": 58,
+        "epass_friction": 0,
+        "weather_disruption": 15
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2900,
+        "dec_peak_adr_inr": 5100,
+        "surge_multiplier": 1.76,
+        "est_occupancy_pct": 70
+      },
+      "transit_baseline": {
+        "nearest_rail": "Kumbakonam (2 km)",
+        "nearest_airport": "Trichy (95 km)",
+        "rail_waitlist_pressure": 58,
+        "omnibus_fare_multiplier": 1.84
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 319,
+          "normal_drive_hrs": 6.9,
+          "dec_drive_hrs": 8.6,
+          "delay_mins": 102
+        },
+        "bengaluru": {
+          "distance_km": 371,
+          "normal_drive_hrs": 7.7,
+          "dec_drive_hrs": 9.6,
+          "delay_mins": 114
+        },
+        "coimbatore": {
+          "distance_km": 331,
+          "normal_drive_hrs": 7.5,
+          "dec_drive_hrs": 9.4,
+          "delay_mins": 111
+        },
+        "madurai": {
+          "distance_km": 225,
+          "normal_drive_hrs": 4.8,
+          "dec_drive_hrs": 6.0,
+          "delay_mins": 71
+        },
+        "trichy": {
+          "distance_km": 96,
+          "normal_drive_hrs": 2.0,
+          "dec_drive_hrs": 2.5,
+          "delay_mins": 29
+        },
+        "kochi": {
+          "distance_km": 449,
+          "normal_drive_hrs": 10.7,
+          "dec_drive_hrs": 13.3,
+          "delay_mins": 157
+        },
+        "mumbai": {
+          "distance_km": 1426,
+          "normal_drive_hrs": 29.1,
+          "dec_drive_hrs": 36.2,
+          "delay_mins": 429
+        },
+        "delhi": {
+          "distance_km": 2470,
+          "normal_drive_hrs": 49.4,
+          "dec_drive_hrs": 61.5,
+          "delay_mins": 728
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "tn-gangaikonda-cholapuram",
+        "tn-vaduvur-mannargudi"
+      ],
+      "best_for": [
+        "Temple Circuit",
+        "Bronze Casting",
+        "Filter Coffee"
+      ],
+      "highlights": [
+        "UNESCO Darasuram",
+        "Swamimalai Bronzes",
+        "Narrow Town Streets"
+      ],
+      "summary": "Living museum of Chola temples and bronze ateliers—expect brisk holiday pilgrim traffic around Navagraha shrines.",
+      "insider_tip": "Stay at countryside heritage resorts in Swamimalai/Thiruvidaimarudur rather than tight Kumbakonam bazaar lanes.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Kumbakonam",
+      "micro_locations": [
+        "Darasuram Airavatesvara Temple",
+        "Swamimalai Bronze Street",
+        "Sarangapani & Adi Kumbeswarar",
+        "Mahamaham Tank"
+      ]
+    },
+    {
+      "id": "tn-thanjavur-big-temple",
+      "state_code": "TN",
+      "name": "Thanjavur Brihadeeswarar (Big Temple) & Maratha Palace",
+      "district": "Thanjavur",
+      "region": "Cauvery Delta",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 10.7828,
+        "lon": 79.1318
+      },
+      "elevation_m": 57,
+      "baseline_metrics": {
+        "crowd_pressure": 63,
+        "hotel_surge": 55,
+        "highway_gridlock": 50,
+        "transit_squeeze": 56,
+        "epass_friction": 0,
+        "weather_disruption": 14
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3000,
+        "dec_peak_adr_inr": 5200,
+        "surge_multiplier": 1.73,
+        "est_occupancy_pct": 69
+      },
+      "transit_baseline": {
+        "nearest_rail": "Thanjavur Jn (2 km)",
+        "nearest_airport": "Trichy (58 km)",
+        "rail_waitlist_pressure": 56,
+        "omnibus_fare_multiplier": 1.81
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 355,
+          "normal_drive_hrs": 7.7,
+          "dec_drive_hrs": 9.5,
+          "delay_mins": 105
+        },
+        "bengaluru": {
+          "distance_km": 369,
+          "normal_drive_hrs": 7.7,
+          "dec_drive_hrs": 9.4,
+          "delay_mins": 105
+        },
+        "coimbatore": {
+          "distance_km": 299,
+          "normal_drive_hrs": 6.8,
+          "dec_drive_hrs": 8.3,
+          "delay_mins": 93
+        },
+        "madurai": {
+          "distance_km": 183,
+          "normal_drive_hrs": 3.9,
+          "dec_drive_hrs": 4.8,
+          "delay_mins": 53
+        },
+        "trichy": {
+          "distance_km": 58,
+          "normal_drive_hrs": 1.2,
+          "dec_drive_hrs": 1.5,
+          "delay_mins": 16
+        },
+        "kochi": {
+          "distance_km": 409,
+          "normal_drive_hrs": 9.7,
+          "dec_drive_hrs": 12.0,
+          "delay_mins": 133
+        },
+        "mumbai": {
+          "distance_km": 1426,
+          "normal_drive_hrs": 29.1,
+          "dec_drive_hrs": 35.7,
+          "delay_mins": 397
+        },
+        "delhi": {
+          "distance_km": 2491,
+          "normal_drive_hrs": 49.8,
+          "dec_drive_hrs": 61.1,
+          "delay_mins": 679
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "tn-gangaikonda-cholapuram",
+        "tn-sittanavasal-kudumiyanmalai",
+        "tn-chettinad-kanadukathan",
+        "tn-vaduvur-mannargudi"
+      ],
+      "best_for": [
+        "UNESCO Architecture",
+        "Art Gallery",
+        "Veena Craft"
+      ],
+      "highlights": [
+        "1010 AD Chola Marvel",
+        "School Excursion Peak",
+        "Spacious Courtyard"
+      ],
+      "summary": "Rajaraja Chola's towering granite masterpiece handles crowds gracefully in its vast courtyard, though parking fills by 10 AM.",
+      "insider_tip": "Enter at 6:30 AM sunrise glow before tour buses arrive, or swap to equally grand Gangaikonda Cholapuram.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Thanjavur City",
+      "micro_locations": [
+        "Brihadeeswarar Big Temple",
+        "Thanjavur Maratha Palace",
+        "Saraswathi Mahal Library"
+      ]
+    },
+    {
+      "id": "tn-trichy-srirangam",
+      "state_code": "TN",
+      "name": "Srirangam Ranganathaswamy (Vaikunta Ekadasi Season) & Rockfort",
+      "district": "Tiruchirappalli",
+      "region": "Central TN",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 10.8624,
+        "lon": 78.6897
+      },
+      "elevation_m": 78,
+      "baseline_metrics": {
+        "crowd_pressure": 74,
+        "hotel_surge": 64,
+        "highway_gridlock": 66,
+        "transit_squeeze": 62,
+        "epass_friction": 10,
+        "weather_disruption": 12
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2800,
+        "dec_peak_adr_inr": 5500,
+        "surge_multiplier": 1.96,
+        "est_occupancy_pct": 75
+      },
+      "transit_baseline": {
+        "nearest_rail": "Srirangam / Trichy Jn (9 km)",
+        "nearest_airport": "Trichy (14 km)",
+        "rail_waitlist_pressure": 62,
+        "omnibus_fare_multiplier": 1.9
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Police Traffic Diversions in Srirangam"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 376,
+          "normal_drive_hrs": 8.2,
+          "dec_drive_hrs": 10.6,
+          "delay_mins": 147
+        },
+        "bengaluru": {
+          "distance_km": 329,
+          "normal_drive_hrs": 6.9,
+          "dec_drive_hrs": 8.9,
+          "delay_mins": 123
+        },
+        "coimbatore": {
+          "distance_km": 238,
+          "normal_drive_hrs": 5.4,
+          "dec_drive_hrs": 7.0,
+          "delay_mins": 97
+        },
+        "madurai": {
+          "distance_km": 152,
+          "normal_drive_hrs": 3.2,
+          "dec_drive_hrs": 4.2,
+          "delay_mins": 58
+        },
+        "trichy": {
+          "distance_km": 12,
+          "normal_drive_hrs": 0.2,
+          "dec_drive_hrs": 0.3,
+          "delay_mins": 5
+        },
+        "kochi": {
+          "distance_km": 356,
+          "normal_drive_hrs": 8.5,
+          "dec_drive_hrs": 11.0,
+          "delay_mins": 153
+        },
+        "mumbai": {
+          "distance_km": 1382,
+          "normal_drive_hrs": 28.2,
+          "dec_drive_hrs": 36.7,
+          "delay_mins": 508
+        },
+        "delhi": {
+          "distance_km": 2475,
+          "normal_drive_hrs": 49.5,
+          "dec_drive_hrs": 64.4,
+          "delay_mins": 891
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "tn-karur-mayanur-nerur",
+        "tn-sittanavasal-kudumiyanmalai",
+        "tn-perambalur-ranjankudi"
+      ],
+      "best_for": [
+        "Pilgrimage",
+        "7-Prakaram Temple City",
+        "Cauvery Island"
+      ],
+      "highlights": [
+        "Pagal Pathu / Raa Pathu Festival",
+        "Barricaded Island Roads",
+        "High Pilgrim Influx"
+      ],
+      "summary": "Late December coincides with the 21-day Vaikunta Ekadasi festival—expect intense devotion and multi-hour darshan queues.",
+      "insider_tip": "Park south of Cauvery bridge and take shuttle buses; for quiet heritage nearby visit Sittanavasal.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Tiruchirappalli City",
+      "micro_locations": [
+        "Srirangam Ranganathaswamy",
+        "Ucchi Pillayar Rockfort",
+        "Kallanai Grand Anicut"
+      ]
+    },
+    {
+      "id": "tn-kanchipuram-silk-temples",
+      "state_code": "TN",
+      "name": "Kanchipuram Pallava Temples & Handloom Silk Guilds",
+      "district": "Kancheepuram",
+      "region": "Northern TN",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 12.8342,
+        "lon": 79.7036
+      },
+      "elevation_m": 84,
+      "baseline_metrics": {
+        "crowd_pressure": 58,
+        "hotel_surge": 48,
+        "highway_gridlock": 52,
+        "transit_squeeze": 46,
+        "epass_friction": 0,
+        "weather_disruption": 14
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2700,
+        "dec_peak_adr_inr": 4400,
+        "surge_multiplier": 1.63,
+        "est_occupancy_pct": 64
+      },
+      "transit_baseline": {
+        "nearest_rail": "Kanchipuram (2 km)",
+        "nearest_airport": "Chennai (74 km)",
+        "rail_waitlist_pressure": 46,
+        "omnibus_fare_multiplier": 1.67
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 84,
+          "normal_drive_hrs": 1.8,
+          "dec_drive_hrs": 2.3,
+          "delay_mins": 26
+        },
+        "bengaluru": {
+          "distance_km": 286,
+          "normal_drive_hrs": 6.0,
+          "dec_drive_hrs": 7.4,
+          "delay_mins": 84
+        },
+        "coimbatore": {
+          "distance_km": 451,
+          "normal_drive_hrs": 10.2,
+          "dec_drive_hrs": 12.7,
+          "delay_mins": 145
+        },
+        "madurai": {
+          "distance_km": 458,
+          "normal_drive_hrs": 9.7,
+          "dec_drive_hrs": 12.0,
+          "delay_mins": 138
+        },
+        "trichy": {
+          "distance_km": 315,
+          "normal_drive_hrs": 6.6,
+          "dec_drive_hrs": 8.1,
+          "delay_mins": 93
+        },
+        "kochi": {
+          "distance_km": 618,
+          "normal_drive_hrs": 14.7,
+          "dec_drive_hrs": 18.2,
+          "delay_mins": 209
+        },
+        "mumbai": {
+          "distance_km": 1258,
+          "normal_drive_hrs": 25.7,
+          "dec_drive_hrs": 31.7,
+          "delay_mins": 364
+        },
+        "delhi": {
+          "distance_km": 2217,
+          "normal_drive_hrs": 44.3,
+          "dec_drive_hrs": 54.8,
+          "delay_mins": 629
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "tn-vellore-jalakandeswarar",
+        "tn-ranipet-arcot-kalavai",
+        "tn-tiruttani-poondi",
+        "tn-sriperumbudur-vedanthangal"
+      ],
+      "best_for": [
+        "Kailasanathar Sandstone",
+        "Silk Weaving",
+        "Day Trip"
+      ],
+      "highlights": [
+        "8th-C Pallava Carvings",
+        "Wedding Silk Rush",
+        "Narrow Bazaar Traffic"
+      ],
+      "summary": "Golden city of 1,000 temples and mulberry silk cooperatives—Kailasanathar remains serene even when Kamakshi Amman queues peak.",
+      "insider_tip": "Prioritize ASI-protected Kailasanathar & Vaikunta Perumal temples and government weaver societies.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Kanchipuram",
+      "micro_locations": [
+        "Kailasanathar Sandstone Temple",
+        "Ekambareswarar",
+        "Kamakshi Amman",
+        "Handloom Silk Cooperatives"
+      ]
+    },
+    {
+      "id": "tn-hogenakkal-falls",
+      "state_code": "TN",
+      "name": "Hogenakkal Carbonatite Gorge & Cauvery Coracles",
+      "district": "Dharmapuri",
+      "region": "North-West TN",
+      "category": "Waterfall & Gorge",
+      "coordinates": {
+        "lat": 12.1182,
+        "lon": 77.7773
+      },
+      "elevation_m": 250,
+      "baseline_metrics": {
+        "crowd_pressure": 64,
+        "hotel_surge": 48,
+        "highway_gridlock": 56,
+        "transit_squeeze": 48,
+        "epass_friction": 10,
+        "weather_disruption": 13
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2300,
+        "dec_peak_adr_inr": 3900,
+        "surge_multiplier": 1.7,
+        "est_occupancy_pct": 64
+      },
+      "transit_baseline": {
+        "nearest_rail": "Dharmapuri (46 km)",
+        "nearest_airport": "Bengaluru (132 km)",
+        "rail_waitlist_pressure": 48,
+        "omnibus_fare_multiplier": 1.7
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Water-Level Coracle Regulation"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 364,
+          "normal_drive_hrs": 7.9,
+          "dec_drive_hrs": 9.9,
+          "delay_mins": 121
+        },
+        "bengaluru": {
+          "distance_km": 121,
+          "normal_drive_hrs": 2.5,
+          "dec_drive_hrs": 3.2,
+          "delay_mins": 38
+        },
+        "coimbatore": {
+          "distance_km": 190,
+          "normal_drive_hrs": 4.3,
+          "dec_drive_hrs": 5.4,
+          "delay_mins": 66
+        },
+        "madurai": {
+          "distance_km": 308,
+          "normal_drive_hrs": 6.6,
+          "dec_drive_hrs": 8.2,
+          "delay_mins": 100
+        },
+        "trichy": {
+          "distance_km": 224,
+          "normal_drive_hrs": 4.7,
+          "dec_drive_hrs": 5.9,
+          "delay_mins": 71
+        },
+        "kochi": {
+          "distance_km": 367,
+          "normal_drive_hrs": 8.7,
+          "dec_drive_hrs": 11.0,
+          "delay_mins": 133
+        },
+        "mumbai": {
+          "distance_km": 1168,
+          "normal_drive_hrs": 23.8,
+          "dec_drive_hrs": 29.9,
+          "delay_mins": 364
+        },
+        "delhi": {
+          "distance_km": 2294,
+          "normal_drive_hrs": 45.9,
+          "dec_drive_hrs": 57.6,
+          "delay_mins": 701
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "tn-bhavanisagar-kodiveri",
+        "tn-krishnagiri-kRP-dam"
+      ],
+      "best_for": [
+        "Coracle Ride",
+        "Smoked Gorge Landscapes",
+        "Day Outing"
+      ],
+      "highlights": [
+        "Niagara of South India",
+        "Fixed-Tariff Token Counter",
+        "Weekend Crowd"
+      ],
+      "summary": "Dramatic basalt-carbonatite canyon with mist-filled December flows—heavily visited by Bengaluru day-trippers on weekends.",
+      "insider_tip": "Buy official government coracle ticket only; for a calm family riverside swap, head to Kodiveri & Bhavanisagar.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Pennagaram / Dharmapuri",
+      "micro_locations": [
+        "Main Carbonatite Gorge",
+        "Cauvery Coracle Jetty",
+        "Cinematic Hanging Bridge",
+        "Metttur Backwaters"
+      ]
+    },
+    {
+      "id": "tn-courtallam-five-falls",
+      "state_code": "TN",
+      "name": "Courtallam Cascades & Tenkasi Western Ghats Gap",
+      "district": "Tenkasi",
+      "region": "Southern Western Ghats",
+      "category": "Waterfall & Gorge",
+      "coordinates": {
+        "lat": 8.9341,
+        "lon": 77.2748
+      },
+      "elevation_m": 170,
+      "baseline_metrics": {
+        "crowd_pressure": 54,
+        "hotel_surge": 49,
+        "highway_gridlock": 48,
+        "transit_squeeze": 52,
+        "epass_friction": 0,
+        "weather_disruption": 18
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2500,
+        "dec_peak_adr_inr": 4300,
+        "surge_multiplier": 1.72,
+        "est_occupancy_pct": 65
+      },
+      "transit_baseline": {
+        "nearest_rail": "Tenkasi Jn (6 km)",
+        "nearest_airport": "Tuticorin (108 km)",
+        "rail_waitlist_pressure": 52,
+        "omnibus_fare_multiplier": 1.75
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 707,
+          "normal_drive_hrs": 15.4,
+          "dec_drive_hrs": 18.7,
+          "delay_mins": 201
+        },
+        "bengaluru": {
+          "distance_km": 563,
+          "normal_drive_hrs": 11.7,
+          "dec_drive_hrs": 14.3,
+          "delay_mins": 154
+        },
+        "coimbatore": {
+          "distance_km": 293,
+          "normal_drive_hrs": 6.7,
+          "dec_drive_hrs": 8.1,
+          "delay_mins": 87
+        },
+        "madurai": {
+          "distance_km": 180,
+          "normal_drive_hrs": 3.8,
+          "dec_drive_hrs": 4.7,
+          "delay_mins": 50
+        },
+        "trichy": {
+          "distance_km": 324,
+          "normal_drive_hrs": 6.8,
+          "dec_drive_hrs": 8.2,
+          "delay_mins": 88
+        },
+        "kochi": {
+          "distance_km": 196,
+          "normal_drive_hrs": 4.7,
+          "dec_drive_hrs": 5.7,
+          "delay_mins": 61
+        },
+        "mumbai": {
+          "distance_km": 1529,
+          "normal_drive_hrs": 31.2,
+          "dec_drive_hrs": 38.0,
+          "delay_mins": 408
+        },
+        "delhi": {
+          "distance_km": 2735,
+          "normal_drive_hrs": 54.7,
+          "dec_drive_hrs": 66.6,
+          "delay_mins": 716
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "tn-kalakkad-mundanthurai",
+        "tn-srivilliputhur-grizzled-squirrel"
+      ],
+      "best_for": [
+        "Herbal Waterfalls",
+        "Shencottah Gap",
+        "Ayyappa Circuit"
+      ],
+      "highlights": [
+        "Sabarimala Transit Traffic",
+        "Crisp December Flow",
+        "Gundaru Eco-Belt"
+      ],
+      "summary": "Pleasant post-monsoon flows across Main Falls and Old Courtallam, though Sabarimala pilgrim vehicles add highway bustle.",
+      "insider_tip": "Choose Gundaru reservoir or swap south to KMTR Papanasam-Manimuthar for crowd-free mountain streams.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Courtallam / Tenkasi",
+      "micro_locations": [
+        "Main Falls",
+        "Five Falls (Aintharuvi)",
+        "Old Courtallam",
+        "Gundaru Dam"
+      ]
+    },
+    {
+      "id": "tn-tuticorin-hare-island",
+      "state_code": "TN",
+      "name": "Thoothukudi Pearl Coast, Hare Island & Kalugumalai",
+      "district": "Thoothukudi",
+      "region": "Southern Coast",
+      "category": "Coastal & Beach",
+      "coordinates": {
+        "lat": 8.7642,
+        "lon": 78.1348
+      },
+      "elevation_m": 5,
+      "baseline_metrics": {
+        "crowd_pressure": 33,
+        "hotel_surge": 27,
+        "highway_gridlock": 26,
+        "transit_squeeze": 36,
+        "epass_friction": 0,
+        "weather_disruption": 17
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2400,
+        "dec_peak_adr_inr": 3100,
+        "surge_multiplier": 1.29,
+        "est_occupancy_pct": 49
+      },
+      "transit_baseline": {
+        "nearest_rail": "Tuticorin (3 km)",
+        "nearest_airport": "Tuticorin (16 km)",
+        "rail_waitlist_pressure": 36,
+        "omnibus_fare_multiplier": 1.52
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 667,
+          "normal_drive_hrs": 14.5,
+          "dec_drive_hrs": 16.2,
+          "delay_mins": 103
+        },
+        "bengaluru": {
+          "distance_km": 589,
+          "normal_drive_hrs": 12.3,
+          "dec_drive_hrs": 13.7,
+          "delay_mins": 87
+        },
+        "coimbatore": {
+          "distance_km": 352,
+          "normal_drive_hrs": 8.0,
+          "dec_drive_hrs": 8.9,
+          "delay_mins": 57
+        },
+        "madurai": {
+          "distance_km": 161,
+          "normal_drive_hrs": 3.4,
+          "dec_drive_hrs": 3.8,
+          "delay_mins": 24
+        },
+        "trichy": {
+          "distance_km": 292,
+          "normal_drive_hrs": 6.1,
+          "dec_drive_hrs": 6.8,
+          "delay_mins": 43
+        },
+        "kochi": {
+          "distance_km": 303,
+          "normal_drive_hrs": 7.2,
+          "dec_drive_hrs": 8.1,
+          "delay_mins": 51
+        },
+        "mumbai": {
+          "distance_km": 1599,
+          "normal_drive_hrs": 32.6,
+          "dec_drive_hrs": 36.5,
+          "delay_mins": 231
+        },
+        "delhi": {
+          "distance_km": 2762,
+          "normal_drive_hrs": 55.2,
+          "dec_drive_hrs": 61.8,
+          "delay_mins": 392
+        }
+      },
+      "is_quiet_swap_for": [
+        "tn-kanyakumari-vivekananda"
+      ],
+      "recommended_quiet_swaps": [
+        "tn-manapad-kulasekarapattinam"
+      ],
+      "best_for": [
+        "Kalugumalai Monolith",
+        "Macaroon Trail",
+        "Coastal Drive"
+      ],
+      "highlights": [
+        "8th-C Vettuvan Koil",
+        "Christmas Bakery Culture",
+        "Easy Hotels"
+      ],
+      "summary": "Festive Christmas plum-cake & cashew-macaroon hub with effortless access to Kalugumalai's rock-cut Ellora of the South.",
+      "insider_tip": "Drive 48 km inland to Kalugumalai Vettuvan Koil monolith and 55 km south to Manapad cliffs.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Thoothukudi City",
+      "micro_locations": [
+        "Hare Island Beach",
+        "Our Lady of Snows Basilica",
+        "Kalugumalai Vettuvan Koil",
+        "Roche Park"
+      ]
+    },
+    {
+      "id": "tn-palani-murugan",
+      "state_code": "TN",
+      "name": "Palani Dhandayuthapani Hill & Shanmuganadhi Foothills",
+      "district": "Dindigul",
+      "region": "Southern Interior",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 10.4391,
+        "lon": 77.5204
+      },
+      "elevation_m": 325,
+      "baseline_metrics": {
+        "crowd_pressure": 72,
+        "hotel_surge": 60,
+        "highway_gridlock": 62,
+        "transit_squeeze": 64,
+        "epass_friction": 0,
+        "weather_disruption": 12
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2400,
+        "dec_peak_adr_inr": 4800,
+        "surge_multiplier": 2.0,
+        "est_occupancy_pct": 73
+      },
+      "transit_baseline": {
+        "nearest_rail": "Palani (2 km)",
+        "nearest_airport": "Coimbatore (108 km)",
+        "rail_waitlist_pressure": 64,
+        "omnibus_fare_multiplier": 1.93
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Rope-Car & Winch Online Slot"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 524,
+          "normal_drive_hrs": 11.4,
+          "dec_drive_hrs": 14.6,
+          "delay_mins": 193
+        },
+        "bengaluru": {
+          "distance_km": 352,
+          "normal_drive_hrs": 7.3,
+          "dec_drive_hrs": 9.4,
+          "delay_mins": 124
+        },
+        "coimbatore": {
+          "distance_km": 111,
+          "normal_drive_hrs": 2.5,
+          "dec_drive_hrs": 3.2,
+          "delay_mins": 43
+        },
+        "madurai": {
+          "distance_km": 109,
+          "normal_drive_hrs": 2.3,
+          "dec_drive_hrs": 3.0,
+          "delay_mins": 39
+        },
+        "trichy": {
+          "distance_km": 169,
+          "normal_drive_hrs": 3.5,
+          "dec_drive_hrs": 4.5,
+          "delay_mins": 60
+        },
+        "kochi": {
+          "distance_km": 185,
+          "normal_drive_hrs": 4.4,
+          "dec_drive_hrs": 5.6,
+          "delay_mins": 74
+        },
+        "mumbai": {
+          "distance_km": 1353,
+          "normal_drive_hrs": 27.6,
+          "dec_drive_hrs": 35.4,
+          "delay_mins": 467
+        },
+        "delhi": {
+          "distance_km": 2527,
+          "normal_drive_hrs": 50.5,
+          "dec_drive_hrs": 64.8,
+          "delay_mins": 855
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "tn-amaravathi-thirumoorthy",
+        "tn-sirumalai-hills"
+      ],
+      "best_for": [
+        "Pilgrimage",
+        "Foothill Reservoirs",
+        "Siddha Heritage"
+      ],
+      "highlights": [
+        "Thai Poosam Padayatra Build-up",
+        "2-3 Hr Winch Queue",
+        "Kodaikanal Ghat Base"
+      ],
+      "summary": "Year-end Margazhi vows and Kodaikanal transit traffic create multi-hour queues for the hill winch and rope car.",
+      "insider_tip": "Use the early 5:30 AM elephant-path steps or unwind 25 km west at quiet Thirumoorthy/Amaravathi dams.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Palani",
+      "micro_locations": [
+        "Sivagiri Hill Temple",
+        "Shanmuganadhi River",
+        "Palar-Porandalar Dam",
+        "Thiru Avinankudi"
+      ]
+    },
+    {
+      "id": "tn-madurai-meenakshi",
+      "state_code": "TN",
+      "name": "Madurai Meenakshi Precinct & Alagar Koyil",
+      "district": "Madurai",
+      "region": "Southern Hub",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 9.9195,
+        "lon": 78.1193
+      },
+      "elevation_m": 134,
+      "baseline_metrics": {
+        "crowd_pressure": 76,
+        "hotel_surge": 68,
+        "highway_gridlock": 68,
+        "transit_squeeze": 72,
+        "epass_friction": 0,
+        "weather_disruption": 12
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3400,
+        "dec_peak_adr_inr": 6900,
+        "surge_multiplier": 2.03,
+        "est_occupancy_pct": 78
+      },
+      "transit_baseline": {
+        "nearest_rail": "Madurai Jn (1.5 km)",
+        "nearest_airport": "Madurai (12 km)",
+        "rail_waitlist_pressure": 72,
+        "omnibus_fare_multiplier": 2.04
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Inner Core Pedestrian Zone"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 528,
+          "normal_drive_hrs": 11.5,
+          "dec_drive_hrs": 15.0,
+          "delay_mins": 213
+        },
+        "bengaluru": {
+          "distance_km": 430,
+          "normal_drive_hrs": 9.0,
+          "dec_drive_hrs": 11.7,
+          "delay_mins": 166
+        },
+        "coimbatore": {
+          "distance_km": 220,
+          "normal_drive_hrs": 5.0,
+          "dec_drive_hrs": 6.5,
+          "delay_mins": 93
+        },
+        "madurai": {
+          "distance_km": 12,
+          "normal_drive_hrs": 0.3,
+          "dec_drive_hrs": 0.3,
+          "delay_mins": 5
+        },
+        "trichy": {
+          "distance_km": 145,
+          "normal_drive_hrs": 3.0,
+          "dec_drive_hrs": 4.0,
+          "delay_mins": 56
+        },
+        "kochi": {
+          "distance_km": 254,
+          "normal_drive_hrs": 6.0,
+          "dec_drive_hrs": 7.9,
+          "delay_mins": 112
+        },
+        "mumbai": {
+          "distance_km": 1455,
+          "normal_drive_hrs": 29.7,
+          "dec_drive_hrs": 38.9,
+          "delay_mins": 551
+        },
+        "delhi": {
+          "distance_km": 2601,
+          "normal_drive_hrs": 52.0,
+          "dec_drive_hrs": 68.1,
+          "delay_mins": 965
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "tn-chettinad-kanadukathan",
+        "tn-srivilliputhur-grizzled-squirrel",
+        "tn-sittanavasal-kudumiyanmalai"
+      ],
+      "best_for": [
+        "Living Heritage",
+        "Night Food Walk",
+        "Architecture"
+      ],
+      "highlights": [
+        "2-3 Hr Holiday Darshan",
+        "Waitlisted Pandian/Vaigai Trains",
+        "Iconic Gopurams"
+      ],
+      "summary": "Tamil Nadu's cultural heart sees heavy December vacation and Sabarimala-circuit crowds, pushing inner-ring hotels above 2x.",
+      "insider_tip": "Enter Meenakshi temple at 5:15 AM opening, then base yourself in spacious Chettinad (85 km) for calm evenings.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Madurai City",
+      "micro_locations": [
+        "Meenakshi Sundareswarar",
+        "Thirumalai Nayakkar Mahal",
+        "Alagar Koyil",
+        "Samanar Jain Hills"
+      ]
+    },
+    {
+      "id": "tn-tiruvannamalai-girivalam",
+      "state_code": "TN",
+      "name": "Tiruvannamalai Arunachala, Ramana Ashram & Sathanur Dam",
+      "district": "Tiruvannamalai",
+      "region": "Northern Interior",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 12.2253,
+        "lon": 79.0747
+      },
+      "elevation_m": 175,
+      "baseline_metrics": {
+        "crowd_pressure": 73,
+        "hotel_surge": 70,
+        "highway_gridlock": 65,
+        "transit_squeeze": 62,
+        "epass_friction": 0,
+        "weather_disruption": 12
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2900,
+        "dec_peak_adr_inr": 6400,
+        "surge_multiplier": 2.21,
+        "est_occupancy_pct": 80
+      },
+      "transit_baseline": {
+        "nearest_rail": "Tiruvannamalai (2 km)",
+        "nearest_airport": "Chennai (194 km)",
+        "rail_waitlist_pressure": 62,
+        "omnibus_fare_multiplier": 1.9
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Girivalam Ring Traffic Diversion"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 201,
+          "normal_drive_hrs": 4.4,
+          "dec_drive_hrs": 5.7,
+          "delay_mins": 77
+        },
+        "bengaluru": {
+          "distance_km": 226,
+          "normal_drive_hrs": 4.7,
+          "dec_drive_hrs": 6.1,
+          "delay_mins": 83
+        },
+        "coimbatore": {
+          "distance_km": 334,
+          "normal_drive_hrs": 7.6,
+          "dec_drive_hrs": 9.8,
+          "delay_mins": 135
+        },
+        "madurai": {
+          "distance_km": 345,
+          "normal_drive_hrs": 7.3,
+          "dec_drive_hrs": 9.5,
+          "delay_mins": 130
+        },
+        "trichy": {
+          "distance_km": 206,
+          "normal_drive_hrs": 4.3,
+          "dec_drive_hrs": 5.6,
+          "delay_mins": 76
+        },
+        "kochi": {
+          "distance_km": 498,
+          "normal_drive_hrs": 11.9,
+          "dec_drive_hrs": 15.4,
+          "delay_mins": 210
+        },
+        "mumbai": {
+          "distance_km": 1262,
+          "normal_drive_hrs": 25.8,
+          "dec_drive_hrs": 33.4,
+          "delay_mins": 457
+        },
+        "delhi": {
+          "distance_km": 2291,
+          "normal_drive_hrs": 45.8,
+          "dec_drive_hrs": 59.4,
+          "delay_mins": 812
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "tn-gingee-fort",
+        "tn-javadhu-hills",
+        "tn-vellore-jalakandeswarar",
+        "tn-tiruttani-poondi"
+      ],
+      "best_for": [
+        "Spiritual Retreat",
+        "14-km Girivalam",
+        "Sathanur Dam"
+      ],
+      "highlights": [
+        "Full Moon & Weekend Surge",
+        "Ashram Seekers Peak",
+        "Chengam Road Congestion"
+      ],
+      "summary": "Global winter spiritual magnet—14-km Girivalam path and ashram stays saturate rapidly during late December.",
+      "insider_tip": "Book stays 3 weeks out, or stay near Sathanur Dam / Gingee Fort (38 km) for peaceful granite landscapes.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Tiruvannamalai",
+      "micro_locations": [
+        "Arunachaleswarar Temple",
+        "14-km Girivalam Path",
+        "Sri Ramana Ashram",
+        "Sathanur Dam"
+      ]
+    },
+    {
+      "id": "tn-coonoor-simspark",
+      "state_code": "TN",
+      "name": "Coonoor, Sim's Park, Dolphin's Nose & NMR Toy Train",
+      "district": "The Nilgiris",
+      "region": "Nilgiri Biosphere",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 11.353,
+        "lon": 76.7959
+      },
+      "elevation_m": 1850,
+      "baseline_metrics": {
+        "crowd_pressure": 74,
+        "hotel_surge": 78,
+        "highway_gridlock": 75,
+        "transit_squeeze": 79,
+        "epass_friction": 75,
+        "weather_disruption": 17
+      },
+      "stay_economics": {
+        "normal_adr_inr": 4800,
+        "dec_peak_adr_inr": 11200,
+        "surge_multiplier": 2.33,
+        "est_occupancy_pct": 85
+      },
+      "transit_baseline": {
+        "nearest_rail": "Coonoor NMR / Mettupalayam (32 km)",
+        "nearest_airport": "Coimbatore (71 km)",
+        "rail_waitlist_pressure": 79,
+        "omnibus_fare_multiplier": 2.15
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Mandatory TN Nilgiris e-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 593,
+          "normal_drive_hrs": 12.9,
+          "dec_drive_hrs": 17.3,
+          "delay_mins": 264
+        },
+        "bengaluru": {
+          "distance_km": 280,
+          "normal_drive_hrs": 5.8,
+          "dec_drive_hrs": 7.8,
+          "delay_mins": 119
+        },
+        "coimbatore": {
+          "distance_km": 58,
+          "normal_drive_hrs": 1.7,
+          "dec_drive_hrs": 2.3,
+          "delay_mins": 35
+        },
+        "madurai": {
+          "distance_km": 301,
+          "normal_drive_hrs": 6.4,
+          "dec_drive_hrs": 8.6,
+          "delay_mins": 131
+        },
+        "trichy": {
+          "distance_km": 304,
+          "normal_drive_hrs": 6.3,
+          "dec_drive_hrs": 8.5,
+          "delay_mins": 130
+        },
+        "kochi": {
+          "distance_km": 236,
+          "normal_drive_hrs": 7.4,
+          "dec_drive_hrs": 9.9,
+          "delay_mins": 151
+        },
+        "mumbai": {
+          "distance_km": 1338,
+          "normal_drive_hrs": 27.3,
+          "dec_drive_hrs": 36.6,
+          "delay_mins": 559
+        },
+        "delhi": {
+          "distance_km": 2688,
+          "normal_drive_hrs": 53.8,
+          "dec_drive_hrs": 72.1,
+          "delay_mins": 1100
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "tn-kotagiri-kodanad",
+        "tn-valparai-pollachi"
+      ],
+      "best_for": [
+        "Tea Bungalows",
+        "Toy Train",
+        "Viewpoints"
+      ],
+      "highlights": [
+        "NMR Waitlist WL100+",
+        "Kallar-Burliar Hairpin Jam",
+        "2.3x Boutique Surge"
+      ],
+      "summary": "Charming tea ridge that unfortunately shares the single Kallar–Burliar ghat bottleneck with Ooty-bound holiday traffic.",
+      "insider_tip": "Swap 22 km east to Kotagiri via the quieter Aravenu route to escape Coonoor town center traffic.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Coonoor",
+      "micro_locations": [
+        "Sim's Park",
+        "Dolphin's Nose",
+        "Lamb's Rock",
+        "Nilgiri Mountain Railway Station"
+      ]
+    },
+    {
+      "id": "tn-mudumalai-masinagudi",
+      "state_code": "TN",
+      "name": "Mudumalai Tiger Reserve, Theppakadu & Masinagudi",
+      "district": "The Nilgiris",
+      "region": "Nilgiri Biosphere",
+      "category": "Wildlife & Forest",
+      "coordinates": {
+        "lat": 11.5623,
+        "lon": 76.5345
+      },
+      "elevation_m": 950,
+      "baseline_metrics": {
+        "crowd_pressure": 75,
+        "hotel_surge": 77,
+        "highway_gridlock": 72,
+        "transit_squeeze": 68,
+        "epass_friction": 80,
+        "weather_disruption": 15
+      },
+      "stay_economics": {
+        "normal_adr_inr": 4500,
+        "dec_peak_adr_inr": 10400,
+        "surge_multiplier": 2.31,
+        "est_occupancy_pct": 85
+      },
+      "transit_baseline": {
+        "nearest_rail": "Udagamandalam / Mysuru (92 km)",
+        "nearest_airport": "Coimbatore (124 km) / Mysuru (88 km)",
+        "rail_waitlist_pressure": 68,
+        "omnibus_fare_multiplier": 1.99
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Mandatory Nilgiris e-Pass + Bandipur Night Ban (9PM-6AM)"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 550,
+          "normal_drive_hrs": 12.0,
+          "dec_drive_hrs": 15.9,
+          "delay_mins": 235
+        },
+        "bengaluru": {
+          "distance_km": 243,
+          "normal_drive_hrs": 5.1,
+          "dec_drive_hrs": 6.7,
+          "delay_mins": 99
+        },
+        "coimbatore": {
+          "distance_km": 95,
+          "normal_drive_hrs": 2.2,
+          "dec_drive_hrs": 2.9,
+          "delay_mins": 42
+        },
+        "madurai": {
+          "distance_km": 314,
+          "normal_drive_hrs": 6.7,
+          "dec_drive_hrs": 8.9,
+          "delay_mins": 131
+        },
+        "trichy": {
+          "distance_km": 315,
+          "normal_drive_hrs": 6.6,
+          "dec_drive_hrs": 8.7,
+          "delay_mins": 129
+        },
+        "kochi": {
+          "distance_km": 230,
+          "normal_drive_hrs": 5.5,
+          "dec_drive_hrs": 7.3,
+          "delay_mins": 108
+        },
+        "mumbai": {
+          "distance_km": 1153,
+          "normal_drive_hrs": 23.5,
+          "dec_drive_hrs": 31.2,
+          "delay_mins": 462
+        },
+        "delhi": {
+          "distance_km": 2372,
+          "normal_drive_hrs": 47.4,
+          "dec_drive_hrs": 63.0,
+          "delay_mins": 932
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "tn-sathyamangalam-dhimbam",
+        "tn-topslip-parambikulam"
+      ],
+      "best_for": [
+        "Tiger & Elephant Safari",
+        "Moyar Canyon",
+        "Jungle Lodges"
+      ],
+      "highlights": [
+        "36-Hairpin Kalhatti Local-Only Restriction",
+        "Safari Sold Out by 7AM",
+        "Bengaluru Influx"
+      ],
+      "summary": "Bengaluru holidaymakers pour down Mysuru–Gudalur highway, selling out Theppakadu safaris at dawn and inflating eco-resorts.",
+      "insider_tip": "Note: Kalhatti 36-hairpin descent/ascent is restricted for non-local vehicles—use Gudalur route, or swap to Sathyamangalam/Topslip.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Masinagudi / Gudalur",
+      "micro_locations": [
+        "Theppakadu Elephant Camp",
+        "Moyar Gorge",
+        "Needle Rock Viewpoint",
+        "Kargudi"
+      ]
+    },
+    {
+      "id": "tn-velankanni-basilica",
+      "state_code": "TN",
+      "name": "Velankanni Basilica & Coastal Christmas Precinct",
+      "district": "Nagapattinam",
+      "region": "Cauvery Delta Coast",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 10.6819,
+        "lon": 79.8437
+      },
+      "elevation_m": 6,
+      "baseline_metrics": {
+        "crowd_pressure": 86,
+        "hotel_surge": 82,
+        "highway_gridlock": 76,
+        "transit_squeeze": 82,
+        "epass_friction": 0,
+        "weather_disruption": 22
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2600,
+        "dec_peak_adr_inr": 6800,
+        "surge_multiplier": 2.62,
+        "est_occupancy_pct": 88
+      },
+      "transit_baseline": {
+        "nearest_rail": "Velankanni (1.5 km)",
+        "nearest_airport": "Trichy (152 km)",
+        "rail_waitlist_pressure": 82,
+        "omnibus_fare_multiplier": 2.19
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Christmas Week Coastal Police Traffic Ring"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 339,
+          "normal_drive_hrs": 7.4,
+          "dec_drive_hrs": 9.9,
+          "delay_mins": 153
+        },
+        "bengaluru": {
+          "distance_km": 441,
+          "normal_drive_hrs": 9.2,
+          "dec_drive_hrs": 12.4,
+          "delay_mins": 190
+        },
+        "coimbatore": {
+          "distance_km": 397,
+          "normal_drive_hrs": 9.0,
+          "dec_drive_hrs": 12.1,
+          "delay_mins": 187
+        },
+        "madurai": {
+          "distance_km": 258,
+          "normal_drive_hrs": 5.5,
+          "dec_drive_hrs": 7.4,
+          "delay_mins": 114
+        },
+        "trichy": {
+          "distance_km": 156,
+          "normal_drive_hrs": 3.2,
+          "dec_drive_hrs": 4.4,
+          "delay_mins": 67
+        },
+        "kochi": {
+          "distance_km": 500,
+          "normal_drive_hrs": 11.9,
+          "dec_drive_hrs": 16.0,
+          "delay_mins": 247
+        },
+        "mumbai": {
+          "distance_km": 1495,
+          "normal_drive_hrs": 30.5,
+          "dec_drive_hrs": 41.1,
+          "delay_mins": 632
+        },
+        "delhi": {
+          "distance_km": 2516,
+          "normal_drive_hrs": 50.3,
+          "dec_drive_hrs": 67.7,
+          "delay_mins": 1043
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "tn-tranquebar-tharangambadi",
+        "tn-point-calimere-kodiyakarai",
+        "tn-poompuhar-kaveripoompattinam"
+      ],
+      "best_for": [
+        "Christmas Midnight Mass",
+        "Pilgrimage",
+        "Coast"
+      ],
+      "highlights": [
+        "Peak Dec 24-26 Christmas Rush",
+        "2.6x Lodge Surge",
+        "Trains Waitlisted"
+      ],
+      "summary": "One of South India's largest Christmas pilgrimage gatherings—Dec 24–31 brings near-100% hotel occupancy and bus surges.",
+      "insider_tip": "Unless attending Basilica services, swap 45 km north to Tranquebar or 38 km south to Point Calimere flamingos.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Velankanni / Nagapattinam",
+      "micro_locations": [
+        "Basilica of Our Lady of Good Health",
+        "Velankanni Beach",
+        "Nagore Dargah"
+      ]
+    },
+    {
+      "id": "tn-yercaud-lake",
+      "state_code": "TN",
+      "name": "Yercaud Emerald Lake & 20-Hairpin Shevaroy Ghat",
+      "district": "Salem",
+      "region": "North-Central TN",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 11.7753,
+        "lon": 78.2093
+      },
+      "elevation_m": 1515,
+      "baseline_metrics": {
+        "crowd_pressure": 81,
+        "hotel_surge": 83,
+        "highway_gridlock": 79,
+        "transit_squeeze": 70,
+        "epass_friction": 15,
+        "weather_disruption": 16
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3600,
+        "dec_peak_adr_inr": 9400,
+        "surge_multiplier": 2.61,
+        "est_occupancy_pct": 89
+      },
+      "transit_baseline": {
+        "nearest_rail": "Salem Jn (31 km)",
+        "nearest_airport": "Salem (38 km) / Bengaluru (215 km)",
+        "rail_waitlist_pressure": 70,
+        "omnibus_fare_multiplier": 2.01
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Ghat Checkpost Peak Screening"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 374,
+          "normal_drive_hrs": 8.1,
+          "dec_drive_hrs": 11.1,
+          "delay_mins": 175
+        },
+        "bengaluru": {
+          "distance_km": 208,
+          "normal_drive_hrs": 5.7,
+          "dec_drive_hrs": 7.7,
+          "delay_mins": 123
+        },
+        "coimbatore": {
+          "distance_km": 225,
+          "normal_drive_hrs": 6.7,
+          "dec_drive_hrs": 9.1,
+          "delay_mins": 145
+        },
+        "madurai": {
+          "distance_km": 288,
+          "normal_drive_hrs": 6.1,
+          "dec_drive_hrs": 8.3,
+          "delay_mins": 132
+        },
+        "trichy": {
+          "distance_km": 171,
+          "normal_drive_hrs": 4.7,
+          "dec_drive_hrs": 6.4,
+          "delay_mins": 101
+        },
+        "kochi": {
+          "distance_km": 413,
+          "normal_drive_hrs": 9.8,
+          "dec_drive_hrs": 13.4,
+          "delay_mins": 212
+        },
+        "mumbai": {
+          "distance_km": 1390,
+          "normal_drive_hrs": 28.4,
+          "dec_drive_hrs": 38.6,
+          "delay_mins": 611
+        },
+        "delhi": {
+          "distance_km": 2625,
+          "normal_drive_hrs": 52.5,
+          "dec_drive_hrs": 71.4,
+          "delay_mins": 1131
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "tn-kalrayan-hills",
+        "tn-kolli-hills",
+        "tn-pachaimalai-hills"
+      ],
+      "best_for": [
+        "Lake Boating",
+        "Coffee Viewpoints",
+        "Loop Road"
+      ],
+      "highlights": [
+        "2.6x Resort Tariffs",
+        "20-Hairpin Tailbacks",
+        "Lady's Seat Parking Full"
+      ],
+      "summary": "Overflow crowd from Bengaluru and Chennai turns Yercaud's compact lake basin and 20-hairpin ghat into bumper-to-bumper crawls.",
+      "insider_tip": "Top Quiet Swap: Kalrayan Hills (75 km east) or Kolli Hills (88 km south) for zero surge and open viewpoints.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Yercaud / Salem",
+      "micro_locations": [
+        "Emerald Lake",
+        "Lady's Seat",
+        "Pagoda Point",
+        "Kiliyur Falls",
+        "Shevaroy Temple"
+      ]
+    },
+    {
+      "id": "tn-mahabalipuram-ecr",
+      "state_code": "TN",
+      "name": "Mahabalipuram (Mamallapuram) Shore Temple & ECR Corridor",
+      "district": "Chengalpattu",
+      "region": "East Coast Road",
+      "category": "Coastal & Beach",
+      "coordinates": {
+        "lat": 12.6208,
+        "lon": 80.1945
+      },
+      "elevation_m": 8,
+      "baseline_metrics": {
+        "crowd_pressure": 87,
+        "hotel_surge": 88,
+        "highway_gridlock": 86,
+        "transit_squeeze": 68,
+        "epass_friction": 10,
+        "weather_disruption": 21
+      },
+      "stay_economics": {
+        "normal_adr_inr": 5500,
+        "dec_peak_adr_inr": 15400,
+        "surge_multiplier": 2.8,
+        "est_occupancy_pct": 92
+      },
+      "transit_baseline": {
+        "nearest_rail": "Chengalpattu Jn (29 km)",
+        "nearest_airport": "Chennai (56 km)",
+        "rail_waitlist_pressure": 68,
+        "omnibus_fare_multiplier": 1.99
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "NYE ECR Checkposts & Resort Entry Controls"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 65,
+          "normal_drive_hrs": 1.4,
+          "dec_drive_hrs": 2.0,
+          "delay_mins": 33
+        },
+        "bengaluru": {
+          "distance_km": 356,
+          "normal_drive_hrs": 7.4,
+          "dec_drive_hrs": 10.3,
+          "delay_mins": 174
+        },
+        "coimbatore": {
+          "distance_km": 494,
+          "normal_drive_hrs": 11.2,
+          "dec_drive_hrs": 15.6,
+          "delay_mins": 263
+        },
+        "madurai": {
+          "distance_km": 469,
+          "normal_drive_hrs": 10.0,
+          "dec_drive_hrs": 13.9,
+          "delay_mins": 234
+        },
+        "trichy": {
+          "distance_km": 325,
+          "normal_drive_hrs": 6.8,
+          "dec_drive_hrs": 9.4,
+          "delay_mins": 159
+        },
+        "kochi": {
+          "distance_km": 653,
+          "normal_drive_hrs": 15.5,
+          "dec_drive_hrs": 21.6,
+          "delay_mins": 365
+        },
+        "mumbai": {
+          "distance_km": 1327,
+          "normal_drive_hrs": 27.1,
+          "dec_drive_hrs": 37.7,
+          "delay_mins": 635
+        },
+        "delhi": {
+          "distance_km": 2256,
+          "normal_drive_hrs": 45.1,
+          "dec_drive_hrs": 62.8,
+          "delay_mins": 1058
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "tn-alamparai-marakkanam",
+        "tn-tranquebar-tharangambadi",
+        "tn-pulicat-lagoon",
+        "tn-pichavaram-mangroves",
+        "tn-gingee-fort",
+        "tn-ambattur-chetpet-ecoparks",
+        "tn-sriperumbudur-vedanthangal"
+      ],
+      "best_for": [
+        "UNESCO Rock Reliefs",
+        "Beach Resorts",
+        "Surfing"
+      ],
+      "highlights": [
+        "2.8x ECR Resort Surge",
+        "Akkarai-Kovalam Toll Gridlock",
+        "Shore Temple Ticket Queues"
+      ],
+      "summary": "ECR from Akkarai to Mamallapuram locks into 2-hour tailbacks from Dec 25 to Dec 31, with beach resorts charging mandatory NYE gala supplements.",
+      "insider_tip": "Swap 52 km further south to quiet Alamparai Sea Fort, or head north of Chennai to Pulicat Lagoon.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Mamallapuram",
+      "micro_locations": [
+        "Shore Temple",
+        "Pancha Rathas",
+        "Arjuna's Penance",
+        "Krishna's Butterball",
+        "Kovalam Surf Point"
+      ]
+    },
+    {
+      "id": "tn-kanyakumari-vivekananda",
+      "state_code": "TN",
+      "name": "Kanyakumari Triveni Sangamam & Vivekananda Rock Ferry",
+      "district": "Kanniyakumari",
+      "region": "Southern Tip",
+      "category": "Coastal & Beach",
+      "coordinates": {
+        "lat": 8.0883,
+        "lon": 77.5385
+      },
+      "elevation_m": 14,
+      "baseline_metrics": {
+        "crowd_pressure": 88,
+        "hotel_surge": 84,
+        "highway_gridlock": 80,
+        "transit_squeeze": 86,
+        "epass_friction": 10,
+        "weather_disruption": 20
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3200,
+        "dec_peak_adr_inr": 8600,
+        "surge_multiplier": 2.69,
+        "est_occupancy_pct": 90
+      },
+      "transit_baseline": {
+        "nearest_rail": "Kanniyakumari (1.5 km)",
+        "nearest_airport": "Trivandrum (89 km) / Tuticorin (130 km)",
+        "rail_waitlist_pressure": 86,
+        "omnibus_fare_multiplier": 2.25
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Ferry Queue Token Caps"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 788,
+          "normal_drive_hrs": 17.1,
+          "dec_drive_hrs": 23.4,
+          "delay_mins": 374
+        },
+        "bengaluru": {
+          "distance_km": 679,
+          "normal_drive_hrs": 14.1,
+          "dec_drive_hrs": 19.3,
+          "delay_mins": 309
+        },
+        "coimbatore": {
+          "distance_km": 415,
+          "normal_drive_hrs": 9.4,
+          "dec_drive_hrs": 12.9,
+          "delay_mins": 206
+        },
+        "madurai": {
+          "distance_km": 267,
+          "normal_drive_hrs": 5.7,
+          "dec_drive_hrs": 7.7,
+          "delay_mins": 124
+        },
+        "trichy": {
+          "distance_km": 408,
+          "normal_drive_hrs": 8.5,
+          "dec_drive_hrs": 11.6,
+          "delay_mins": 185
+        },
+        "kochi": {
+          "distance_km": 310,
+          "normal_drive_hrs": 7.4,
+          "dec_drive_hrs": 10.1,
+          "delay_mins": 161
+        },
+        "mumbai": {
+          "distance_km": 1652,
+          "normal_drive_hrs": 33.7,
+          "dec_drive_hrs": 46.0,
+          "delay_mins": 736
+        },
+        "delhi": {
+          "distance_km": 2853,
+          "normal_drive_hrs": 57.1,
+          "dec_drive_hrs": 77.8,
+          "delay_mins": 1245
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "tn-manapad-kulasekarapattinam",
+        "tn-kalakkad-mundanthurai",
+        "tn-tuticorin-hare-island"
+      ],
+      "best_for": [
+        "Sunrise Point",
+        "Vivekananda Rock & Glass Bridge",
+        "Pilgrimage"
+      ],
+      "highlights": [
+        "3-4 Hr Ferry Queue",
+        "All Kanyakumari Trains WL120+",
+        "2.7x Sea-View Tariff"
+      ],
+      "summary": "India's southern tip hits maximum capacity in Christmas week—ferry queues for Vivekananda Rock & Thiruvalluvar Glass Bridge stretch 3+ hours.",
+      "insider_tip": "For serene turquoise cliffs and lighthouses without 3-hour lines, swap to Manapad (88 km northeast).",
+      "state_name": "Tamil Nadu",
+      "city_town": "Kanniyakumari",
+      "micro_locations": [
+        "Vivekananda Rock Memorial",
+        "Thiruvalluvar Glass Bridge",
+        "Triveni Sangamam",
+        "Vattakottai Fort"
+      ]
+    },
+    {
+      "id": "tn-rameswaram-dhanushkodi",
+      "state_code": "TN",
+      "name": "Rameswaram Ramanathaswamy & Dhanushkodi Land's End",
+      "district": "Ramanathapuram",
+      "region": "Pamban Island",
+      "category": "Coastal & Beach",
+      "coordinates": {
+        "lat": 9.2876,
+        "lon": 79.3129
+      },
+      "elevation_m": 10,
+      "baseline_metrics": {
+        "crowd_pressure": 89,
+        "hotel_surge": 86,
+        "highway_gridlock": 85,
+        "transit_squeeze": 88,
+        "epass_friction": 20,
+        "weather_disruption": 21
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3300,
+        "dec_peak_adr_inr": 9200,
+        "surge_multiplier": 2.79,
+        "est_occupancy_pct": 91
+      },
+      "transit_baseline": {
+        "nearest_rail": "Rameswaram / Mandapam (18 km)",
+        "nearest_airport": "Madurai (174 km)",
+        "rail_waitlist_pressure": 88,
+        "omnibus_fare_multiplier": 2.28
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Pamban Bridge Police Slotting & 5PM Dhanushkodi Cutoff"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 543,
+          "normal_drive_hrs": 11.8,
+          "dec_drive_hrs": 16.4,
+          "delay_mins": 274
+        },
+        "bengaluru": {
+          "distance_km": 563,
+          "normal_drive_hrs": 11.7,
+          "dec_drive_hrs": 16.3,
+          "delay_mins": 272
+        },
+        "coimbatore": {
+          "distance_km": 402,
+          "normal_drive_hrs": 9.1,
+          "dec_drive_hrs": 12.7,
+          "delay_mins": 212
+        },
+        "madurai": {
+          "distance_km": 186,
+          "normal_drive_hrs": 4.0,
+          "dec_drive_hrs": 5.5,
+          "delay_mins": 92
+        },
+        "trichy": {
+          "distance_km": 225,
+          "normal_drive_hrs": 4.7,
+          "dec_drive_hrs": 6.5,
+          "delay_mins": 109
+        },
+        "kochi": {
+          "distance_km": 427,
+          "normal_drive_hrs": 10.2,
+          "dec_drive_hrs": 14.1,
+          "delay_mins": 236
+        },
+        "mumbai": {
+          "distance_km": 1613,
+          "normal_drive_hrs": 32.9,
+          "dec_drive_hrs": 45.6,
+          "delay_mins": 763
+        },
+        "delhi": {
+          "distance_km": 2700,
+          "normal_drive_hrs": 54.0,
+          "dec_drive_hrs": 74.9,
+          "delay_mins": 1252
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "tn-ramanathapuram-kurusadai",
+        "tn-manapad-kulasekarapattinam",
+        "tn-point-calimere-kodiyakarai"
+      ],
+      "best_for": [
+        "22-Theertham Pilgrimage",
+        "Arichal Munai",
+        "Ocean Causeway"
+      ],
+      "highlights": [
+        "Single Highway Bottleneck",
+        "2.8x Hotel Surge",
+        "Dhanushkodi 90-Min Tailback"
+      ],
+      "summary": "Every vehicle funnels across a single island corridor—Arichal Munai turnaround and temple 22-well bath see 3+ hour waits Dec 25–31.",
+      "insider_tip": "Stop on the mainland at Mandapam Kurusadai Coral Biosphere, or explore tranquil Manapad & Point Calimere.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Rameswaram",
+      "micro_locations": [
+        "Ramanathaswamy 22-Theertham",
+        "Dhanushkodi Arichal Munai",
+        "Pamban Sea Bridge",
+        "APJ Abdul Kalam Memorial"
+      ]
+    },
+    {
+      "id": "tn-kodaikanal-lake",
+      "state_code": "TN",
+      "name": "Kodaikanal Star Lake, Coaker's Walk & Vattakanal",
+      "district": "Dindigul",
+      "region": "Palani Hills",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 10.2381,
+        "lon": 77.4892
+      },
+      "elevation_m": 2133,
+      "baseline_metrics": {
+        "crowd_pressure": 93,
+        "hotel_surge": 92,
+        "highway_gridlock": 91,
+        "transit_squeeze": 86,
+        "epass_friction": 85,
+        "weather_disruption": 19
+      },
+      "stay_economics": {
+        "normal_adr_inr": 4600,
+        "dec_peak_adr_inr": 14200,
+        "surge_multiplier": 3.09,
+        "est_occupancy_pct": 95
+      },
+      "transit_baseline": {
+        "nearest_rail": "Kodai Road (80 km)",
+        "nearest_airport": "Madurai (120 km)",
+        "rail_waitlist_pressure": 86,
+        "omnibus_fare_multiplier": 2.25
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Mandatory High Court Monitored TN e-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 613,
+          "normal_drive_hrs": 13.3,
+          "dec_drive_hrs": 18.8,
+          "delay_mins": 331
+        },
+        "bengaluru": {
+          "distance_km": 426,
+          "normal_drive_hrs": 8.9,
+          "dec_drive_hrs": 12.5,
+          "delay_mins": 220
+        },
+        "coimbatore": {
+          "distance_km": 146,
+          "normal_drive_hrs": 4.4,
+          "dec_drive_hrs": 6.2,
+          "delay_mins": 108
+        },
+        "madurai": {
+          "distance_km": 108,
+          "normal_drive_hrs": 3.0,
+          "dec_drive_hrs": 4.3,
+          "delay_mins": 75
+        },
+        "trichy": {
+          "distance_km": 205,
+          "normal_drive_hrs": 5.6,
+          "dec_drive_hrs": 7.9,
+          "delay_mins": 139
+        },
+        "kochi": {
+          "distance_km": 193,
+          "normal_drive_hrs": 6.0,
+          "dec_drive_hrs": 8.5,
+          "delay_mins": 150
+        },
+        "mumbai": {
+          "distance_km": 1541,
+          "normal_drive_hrs": 31.4,
+          "dec_drive_hrs": 44.5,
+          "delay_mins": 781
+        },
+        "delhi": {
+          "distance_km": 2861,
+          "normal_drive_hrs": 57.2,
+          "dec_drive_hrs": 80.9,
+          "delay_mins": 1420
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "tn-megamalai-highwavy",
+        "tn-sirumalai-hills",
+        "tn-kolli-hills",
+        "tn-kalakkad-mundanthurai"
+      ],
+      "best_for": [
+        "Pine Forests",
+        "Misty Cliffs",
+        "Star Lake"
+      ],
+      "highlights": [
+        "Mandatory TN e-Pass",
+        "3.1x Hotel Surge",
+        "Silver Cascade-Lake 90m Jam"
+      ],
+      "summary": "Single two-lane ghat climb from Batlagundu + narrow Vattakanal dead-end road creates severe multi-hour gridlock and 3x hotel pricing.",
+      "insider_tip": "Best Quiet Swaps: Megamalai High Wavy tea dams (Theni) for high-altitude mist, or nearby Sirumalai coffee hills.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Kodaikanal",
+      "micro_locations": [
+        "Kodai Star Lake",
+        "Coaker's Walk",
+        "Pillar Rocks",
+        "Pine Forest",
+        "Vattakanal & Dolphin's Nose",
+        "Mannavanur"
+      ]
+    },
+    {
+      "id": "tn-ooty-town",
+      "state_code": "TN",
+      "name": "Ooty (Udagamandalam), Doddabetta & Pykara Circuit",
+      "district": "The Nilgiris",
+      "region": "Nilgiri Biosphere",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 11.4102,
+        "lon": 76.695
+      },
+      "elevation_m": 2240,
+      "baseline_metrics": {
+        "crowd_pressure": 96,
+        "hotel_surge": 95,
+        "highway_gridlock": 94,
+        "transit_squeeze": 90,
+        "epass_friction": 90,
+        "weather_disruption": 18
+      },
+      "stay_economics": {
+        "normal_adr_inr": 5000,
+        "dec_peak_adr_inr": 16000,
+        "surge_multiplier": 3.2,
+        "est_occupancy_pct": 97
+      },
+      "transit_baseline": {
+        "nearest_rail": "Udagamandalam / Mettupalayam (51 km)",
+        "nearest_airport": "Coimbatore (86 km)",
+        "rail_waitlist_pressure": 90,
+        "omnibus_fare_multiplier": 2.3
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Mandatory High Court Monitored TN e-Pass & Quota Checks"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 603,
+          "normal_drive_hrs": 13.1,
+          "dec_drive_hrs": 18.7,
+          "delay_mins": 336
+        },
+        "bengaluru": {
+          "distance_km": 279,
+          "normal_drive_hrs": 5.8,
+          "dec_drive_hrs": 8.3,
+          "delay_mins": 149
+        },
+        "coimbatore": {
+          "distance_km": 73,
+          "normal_drive_hrs": 2.2,
+          "dec_drive_hrs": 3.1,
+          "delay_mins": 56
+        },
+        "madurai": {
+          "distance_km": 318,
+          "normal_drive_hrs": 6.8,
+          "dec_drive_hrs": 9.7,
+          "delay_mins": 173
+        },
+        "trichy": {
+          "distance_km": 322,
+          "normal_drive_hrs": 6.7,
+          "dec_drive_hrs": 9.6,
+          "delay_mins": 172
+        },
+        "kochi": {
+          "distance_km": 239,
+          "normal_drive_hrs": 7.5,
+          "dec_drive_hrs": 10.7,
+          "delay_mins": 192
+        },
+        "mumbai": {
+          "distance_km": 1324,
+          "normal_drive_hrs": 27.0,
+          "dec_drive_hrs": 38.6,
+          "delay_mins": 693
+        },
+        "delhi": {
+          "distance_km": 2679,
+          "normal_drive_hrs": 53.6,
+          "dec_drive_hrs": 76.5,
+          "delay_mins": 1374
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "tn-kotagiri-kodanad",
+        "tn-valparai-pollachi",
+        "tn-kalrayan-hills",
+        "tn-javadhu-hills",
+        "tn-bhavanisagar-kodiveri",
+        "tn-sathyamangalam-dhimbam"
+      ],
+      "best_for": [
+        "Botanical Gardens",
+        "Doddabetta Peak",
+        "Colonial Heritage"
+      ],
+      "highlights": [
+        "Peak TN Chaos #1 (Dec 24-31)",
+        "3.2x Hotel Surge",
+        "Kallar & Charing Cross Gridlock"
+      ],
+      "summary": "Tamil Nadu's highest December chaos zone: Kallar checkpost queues, Doddabetta junction lockups, sold-out NMR trains, and 3.2x hotel tariffs.",
+      "insider_tip": "Stay in Kotagiri (28 km away via Aravenu) if you must visit Nilgiris, or swap completely to Valparai / Javadhu Hills.",
+      "state_name": "Tamil Nadu",
+      "city_town": "Udagamandalam (Ooty)",
+      "micro_locations": [
+        "Government Botanical Garden",
+        "Doddabetta Peak",
+        "Ooty Boat House",
+        "Pykara Falls",
+        "Avalanche & Emerald Lake"
+      ]
+    }
+  ]
+}

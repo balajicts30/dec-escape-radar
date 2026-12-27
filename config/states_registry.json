@@ -1,0 +1,78 @@
+{
+  "schema_version": "2.0.0",
+  "default_state": "ALL",
+  "all_india_live_file": "data/output/india_all_live.json",
+  "all_india_docs_live_file": "docs/data/india_all_live.json",
+  "states": [
+    {
+      "code": "TN",
+      "slug": "tamil_nadu",
+      "name": "Tamil Nadu",
+      "status": "active",
+      "districts_total": 38,
+      "districts_covered": 38,
+      "clusters_count": 55,
+      "seed_file": "data/seed/tamil_nadu_seed.json",
+      "live_file": "data/output/tamil_nadu_live.json",
+      "docs_live_file": "docs/data/tamil_nadu_live.json",
+      "center": { "lat": 10.90, "lon": 78.45, "zoom": 7 },
+      "epass_authority": "TN e-Pass Portal (Nilgiris & Kodaikanal High Court Monitored Vehicle Entry)"
+    },
+    {
+      "code": "KL",
+      "slug": "kerala",
+      "name": "Kerala",
+      "status": "active",
+      "districts_total": 14,
+      "districts_covered": 10,
+      "clusters_count": 13,
+      "seed_file": "data/seed/kerala_seed.json",
+      "live_file": "data/output/kerala_live.json",
+      "docs_live_file": "docs/data/kerala_live.json",
+      "center": { "lat": 10.35, "lon": 76.50, "zoom": 7 },
+      "epass_authority": "KFDC Eco-Quotas (Gavi/Eravikulam) & Cochin Carnival Traffic Ring"
+    },
+    {
+      "code": "KA",
+      "slug": "karnataka",
+      "name": "Karnataka",
+      "status": "active",
+      "districts_total": 31,
+      "districts_covered": 10,
+      "clusters_count": 12,
+      "seed_file": "data/seed/karnataka_seed.json",
+      "live_file": "data/output/karnataka_live.json",
+      "docs_live_file": "docs/data/karnataka_live.json",
+      "center": { "lat": 14.52, "lon": 75.72, "zoom": 7 },
+      "epass_authority": "Kaimara Mullayanagiri Vehicle Cap & Bandipur NH766 Night Ban"
+    },
+    {
+      "code": "GA",
+      "slug": "goa",
+      "name": "Goa",
+      "status": "active",
+      "districts_total": 2,
+      "districts_covered": 2,
+      "clusters_count": 7,
+      "seed_file": "data/seed/goa_seed.json",
+      "live_file": "data/output/goa_live.json",
+      "docs_live_file": "docs/data/goa_live.json",
+      "center": { "lat": 15.32, "lon": 73.95, "zoom": 9 },
+      "epass_authority": "North Goa NYE Coastal Traffic Cordon & Turtle Nesting Silent Zones"
+    },
+    {
+      "code": "HP",
+      "slug": "himachal_pradesh",
+      "name": "Himachal Pradesh",
+      "status": "active",
+      "districts_total": 12,
+      "districts_covered": 6,
+      "clusters_count": 9,
+      "seed_file": "data/seed/himachal_seed.json",
+      "live_file": "data/output/himachal_live.json",
+      "docs_live_file": "docs/data/himachal_live.json",
+      "center": { "lat": 31.75, "lon": 77.05, "zoom": 7 },
+      "epass_authority": "Atal Tunnel / Solang Snow Police Gate & Shimla Winter Carnival Ring"
+    }
+  ]
+}

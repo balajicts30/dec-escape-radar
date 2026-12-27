@@ -1,0 +1,21 @@
+{
+  "updated_at": "2026-12-27T09:30:00+05:30",
+  "global_banner": "Dec 24–31 Peak Holiday Alert: Nilgiris (Ooty/Coonoor) & Kodaikanal require mandatory TN e-Pass registration. GST Road (Chengalpattu–Tindivanam) and Mettupalayam–Kallar ghat hairpins face heavy morning congestion.",
+  "overrides": {
+    "tn-ooty-town": {
+      "crowd_pressure_delta": 3,
+      "advisory": "Mandatory TN e-Pass checked at Kallar & Kunjapanai checkposts; Botanical Garden parking saturates by 10:15 AM."
+    },
+    "tn-kodaikanal-lake": {
+      "highway_gridlock_delta": 4,
+      "advisory": "Silver Cascade to Kodai Lake stretch seeing 55–80 min tailbacks between 10 AM and 2 PM."
+    },
+    "tn-rameswaram-dhanushkodi": {
+      "crowd_pressure_delta": 2,
+      "advisory": "Year-end pilgrimage + school vacation peak; Dhanushkodi entry closes strictly at 5:00 PM."
+    },
+    "tn-kolukkumalai-bodimettu": {
+      "advisory": "Sunrise 4x4 jeeps from Suryanelli/Bodi book out 24h early, yet afternoon foothill trails remain peaceful."
+    }
+  }
+}

@@ -1,0 +1,1328 @@
+{
+  "schema_version": "2.0.0",
+  "state_code": "KA",
+  "state_name": "Karnataka",
+  "season_window": "Dec 24 – Dec 31",
+  "districts_count": 10,
+  "destinations_count": 12,
+  "generated_baseline": "2026-12-01",
+  "destinations": [
+    {
+      "id": "ka-badami-pattadakal",
+      "state_code": "KA",
+      "state_name": "Karnataka",
+      "name": "Badami Sandstone Caves, Pattadakal & Aihole Cradle",
+      "district": "Bagalkote",
+      "city_town": "Badami",
+      "micro_locations": [
+        "Agastya Lake Sandstone Caves",
+        "UNESCO Pattadakal",
+        "Aihole Durga Temple",
+        "Bhutanatha Group"
+      ],
+      "region": "North Karnataka Heritage",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 15.9189,
+        "lon": 75.6768
+      },
+      "elevation_m": 560,
+      "baseline_metrics": {
+        "crowd_pressure": 26,
+        "hotel_surge": 22,
+        "highway_gridlock": 19,
+        "transit_squeeze": 28,
+        "epass_friction": 0,
+        "weather_disruption": 10
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2300,
+        "dec_peak_adr_inr": 2900,
+        "surge_multiplier": 1.26,
+        "est_occupancy_pct": 46
+      },
+      "transit_baseline": {
+        "nearest_rail": "Badami (5 km)",
+        "nearest_airport": "Hubballi (106 km)",
+        "rail_waitlist_pressure": 28,
+        "omnibus_fare_multiplier": 1.41
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 733,
+          "normal_drive_hrs": 15.9,
+          "dec_drive_hrs": 17.3,
+          "delay_mins": 83
+        },
+        "bengaluru": {
+          "distance_km": 484,
+          "normal_drive_hrs": 10.1,
+          "dec_drive_hrs": 11.0,
+          "delay_mins": 52
+        },
+        "coimbatore": {
+          "distance_km": 703,
+          "normal_drive_hrs": 16.0,
+          "dec_drive_hrs": 17.4,
+          "delay_mins": 83
+        },
+        "madurai": {
+          "distance_km": 896,
+          "normal_drive_hrs": 19.1,
+          "dec_drive_hrs": 20.7,
+          "delay_mins": 99
+        },
+        "trichy": {
+          "distance_km": 822,
+          "normal_drive_hrs": 17.1,
+          "dec_drive_hrs": 18.6,
+          "delay_mins": 89
+        },
+        "kochi": {
+          "distance_km": 836,
+          "normal_drive_hrs": 19.9,
+          "dec_drive_hrs": 21.6,
+          "delay_mins": 103
+        },
+        "mumbai": {
+          "distance_km": 575,
+          "normal_drive_hrs": 11.7,
+          "dec_drive_hrs": 12.7,
+          "delay_mins": 61
+        },
+        "delhi": {
+          "distance_km": 1775,
+          "normal_drive_hrs": 35.5,
+          "dec_drive_hrs": 38.6,
+          "delay_mins": 184
+        }
+      },
+      "is_quiet_swap_for": [
+        "ka-hampi-vijayanagara",
+        "ka-mysuru-palace"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Red Sandstone Canyons",
+        "UNESCO Chalukya Art",
+        "Crisp 24°C Sun"
+      ],
+      "highlights": [
+        "1/5th of Hampi's Crowds",
+        "Zero Surge"
+      ],
+      "summary": "Glowing red-sandstone cliffs framing Agastya lake and UNESCO Chalukya temples with relaxed hotels while Hampi sells out.",
+      "insider_tip": "Climb Badami Cave 3 & Northern Fort at 4:15 PM when the sandstone cliffs turn fiery orange."
+    },
+    {
+      "id": "ka-honnavar-sharavathi",
+      "state_code": "KA",
+      "state_name": "Karnataka",
+      "name": "Honnavar Mangrove Boardwalk, Kasarkod Eco-Beach & Apsarakonda",
+      "district": "Uttara Kannada",
+      "city_town": "Honnavar",
+      "micro_locations": [
+        "Kasarkod Blue-Flag Beach",
+        "Kandla Mangrove Boardwalk",
+        "Sharavathi Backwaters",
+        "Apsarakonda Falls"
+      ],
+      "region": "Karavali Coast",
+      "category": "Coastal & Beach",
+      "coordinates": {
+        "lat": 14.2794,
+        "lon": 74.4439
+      },
+      "elevation_m": 8,
+      "baseline_metrics": {
+        "crowd_pressure": 25,
+        "hotel_surge": 23,
+        "highway_gridlock": 22,
+        "transit_squeeze": 29,
+        "epass_friction": 0,
+        "weather_disruption": 13
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2400,
+        "dec_peak_adr_inr": 3100,
+        "surge_multiplier": 1.29,
+        "est_occupancy_pct": 46
+      },
+      "transit_baseline": {
+        "nearest_rail": "Honnavar (4 km)",
+        "nearest_airport": "Mangaluru (184 km) / Goa Mopa (205 km)",
+        "rail_waitlist_pressure": 29,
+        "omnibus_fare_multiplier": 1.42
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 804,
+          "normal_drive_hrs": 17.5,
+          "dec_drive_hrs": 19.2,
+          "delay_mins": 105
+        },
+        "bengaluru": {
+          "distance_km": 463,
+          "normal_drive_hrs": 9.6,
+          "dec_drive_hrs": 10.6,
+          "delay_mins": 58
+        },
+        "coimbatore": {
+          "distance_km": 567,
+          "normal_drive_hrs": 12.9,
+          "dec_drive_hrs": 14.2,
+          "delay_mins": 77
+        },
+        "madurai": {
+          "distance_km": 785,
+          "normal_drive_hrs": 16.7,
+          "dec_drive_hrs": 18.4,
+          "delay_mins": 100
+        },
+        "trichy": {
+          "distance_km": 754,
+          "normal_drive_hrs": 15.7,
+          "dec_drive_hrs": 17.3,
+          "delay_mins": 94
+        },
+        "kochi": {
+          "distance_km": 653,
+          "normal_drive_hrs": 15.5,
+          "dec_drive_hrs": 17.1,
+          "delay_mins": 93
+        },
+        "mumbai": {
+          "distance_km": 699,
+          "normal_drive_hrs": 14.3,
+          "dec_drive_hrs": 15.7,
+          "delay_mins": 86
+        },
+        "delhi": {
+          "distance_km": 2024,
+          "normal_drive_hrs": 40.5,
+          "dec_drive_hrs": 44.5,
+          "delay_mins": 243
+        }
+      },
+      "is_quiet_swap_for": [
+        "ka-gokarna-om-beach"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Blue-Flag Clean Beach",
+        "River Boating",
+        "Zero Shack Chaos"
+      ],
+      "highlights": [
+        "38km South of Crowded Gokarna"
+      ],
+      "summary": "Blue-Flag certified Kasarkod sands and emerald Sharavathi backwaters just 45 minutes south of jammed Gokarna lanes.",
+      "insider_tip": "Book an early boat on the Sharavathi river estuary and walk the wooden mangrove boardwalk at 8:00 AM."
+    },
+    {
+      "id": "ka-agumbe-kundadri",
+      "state_code": "KA",
+      "state_name": "Karnataka",
+      "name": "Agumbe Rainforest Sunset Ridge & Kundadri Monolith",
+      "district": "Shivamogga",
+      "city_town": "Agumbe / Thirthahalli",
+      "micro_locations": [
+        "Kundadri Jain Hilltop",
+        "Agumbe Sunset Point",
+        "Kavaledurga Fort",
+        "Kuppalli"
+      ],
+      "region": "Malnad Western Ghats",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 13.5027,
+        "lon": 75.0903
+      },
+      "elevation_m": 825,
+      "baseline_metrics": {
+        "crowd_pressure": 28,
+        "hotel_surge": 24,
+        "highway_gridlock": 26,
+        "transit_squeeze": 30,
+        "epass_friction": 10,
+        "weather_disruption": 14
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2200,
+        "dec_peak_adr_inr": 2800,
+        "surge_multiplier": 1.27,
+        "est_occupancy_pct": 47
+      },
+      "transit_baseline": {
+        "nearest_rail": "Udupi (55 km) / Shivamogga (90 km)",
+        "nearest_airport": "Mangaluru (102 km)",
+        "rail_waitlist_pressure": 30,
+        "omnibus_fare_multiplier": 1.44
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Forest Trail Timing Check"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 788,
+          "normal_drive_hrs": 17.1,
+          "dec_drive_hrs": 19.2,
+          "delay_mins": 121
+        },
+        "bengaluru": {
+          "distance_km": 388,
+          "normal_drive_hrs": 8.1,
+          "dec_drive_hrs": 9.0,
+          "delay_mins": 57
+        },
+        "coimbatore": {
+          "distance_km": 480,
+          "normal_drive_hrs": 10.9,
+          "dec_drive_hrs": 12.2,
+          "delay_mins": 77
+        },
+        "madurai": {
+          "distance_km": 723,
+          "normal_drive_hrs": 15.4,
+          "dec_drive_hrs": 17.2,
+          "delay_mins": 109
+        },
+        "trichy": {
+          "distance_km": 693,
+          "normal_drive_hrs": 14.4,
+          "dec_drive_hrs": 16.1,
+          "delay_mins": 102
+        },
+        "kochi": {
+          "distance_km": 584,
+          "normal_drive_hrs": 13.9,
+          "dec_drive_hrs": 15.5,
+          "delay_mins": 99
+        },
+        "mumbai": {
+          "distance_km": 928,
+          "normal_drive_hrs": 18.9,
+          "dec_drive_hrs": 21.2,
+          "delay_mins": 134
+        },
+        "delhi": {
+          "distance_km": 2372,
+          "normal_drive_hrs": 47.4,
+          "dec_drive_hrs": 53.0,
+          "delay_mins": 336
+        }
+      },
+      "is_quiet_swap_for": [
+        "ka-chikkamagaluru-mullayanagiri",
+        "ka-coorg-madikeri"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Malnad Heritage Homes",
+        "Rainforest Trek",
+        "Cloud Sea"
+      ],
+      "highlights": [
+        "Zero Commercial Resort Clutter"
+      ],
+      "summary": "Misty Malnad rainforest crest and 17th-century Kavaledurga fort ruins offering pure silence away from Chikkamagaluru SUV convoys.",
+      "insider_tip": "Reach Kundadri hilltop at 6:15 AM to watch a carpet of winter clouds blanket the Western Ghats."
+    },
+    {
+      "id": "ka-bidar-mahmud-gawan",
+      "state_code": "KA",
+      "state_name": "Karnataka",
+      "name": "Bidar Bahmani Fort, Karez Aqueduct & Gurudwara Nanak Jhira",
+      "district": "Bidar",
+      "city_town": "Bidar City",
+      "micro_locations": [
+        "Bidar Rangeen Mahal",
+        "Mahmud Gawan Madrasa",
+        "Subterranean Karez Tunnel",
+        "Bidriware Craft Street"
+      ],
+      "region": "Deccan Plateau",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 17.9104,
+        "lon": 77.5199
+      },
+      "elevation_m": 660,
+      "baseline_metrics": {
+        "crowd_pressure": 21,
+        "hotel_surge": 17,
+        "highway_gridlock": 16,
+        "transit_squeeze": 25,
+        "epass_friction": 0,
+        "weather_disruption": 10
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2000,
+        "dec_peak_adr_inr": 2400,
+        "surge_multiplier": 1.2,
+        "est_occupancy_pct": 42
+      },
+      "transit_baseline": {
+        "nearest_rail": "Bidar (2 km)",
+        "nearest_airport": "Hyderabad RGIA (148 km)",
+        "rail_waitlist_pressure": 25,
+        "omnibus_fare_multiplier": 1.36
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 765,
+          "normal_drive_hrs": 16.6,
+          "dec_drive_hrs": 17.8,
+          "delay_mins": 73
+        },
+        "bengaluru": {
+          "distance_km": 687,
+          "normal_drive_hrs": 14.3,
+          "dec_drive_hrs": 15.4,
+          "delay_mins": 62
+        },
+        "coimbatore": {
+          "distance_km": 961,
+          "normal_drive_hrs": 21.8,
+          "dec_drive_hrs": 23.4,
+          "delay_mins": 95
+        },
+        "madurai": {
+          "distance_km": 1113,
+          "normal_drive_hrs": 23.7,
+          "dec_drive_hrs": 25.4,
+          "delay_mins": 103
+        },
+        "trichy": {
+          "distance_km": 1002,
+          "normal_drive_hrs": 20.9,
+          "dec_drive_hrs": 22.4,
+          "delay_mins": 91
+        },
+        "kochi": {
+          "distance_km": 1122,
+          "normal_drive_hrs": 26.7,
+          "dec_drive_hrs": 28.7,
+          "delay_mins": 117
+        },
+        "mumbai": {
+          "distance_km": 633,
+          "normal_drive_hrs": 12.9,
+          "dec_drive_hrs": 13.9,
+          "delay_mins": 56
+        },
+        "delhi": {
+          "distance_km": 1488,
+          "normal_drive_hrs": 29.8,
+          "dec_drive_hrs": 31.9,
+          "delay_mins": 130
+        }
+      },
+      "is_quiet_swap_for": [
+        "ka-hampi-vijayanagara"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Persian Tile Architecture",
+        "Bidri Silver Inlay",
+        "Cool Deccan Winter"
+      ],
+      "highlights": [
+        "Zero Tourist Markup"
+      ],
+      "summary": "Dramatic red-laterite Deccan citadel with 15th-century Persian glazed tilework and underground Karez water channels.",
+      "insider_tip": "Easy 2.5-hour smooth drive from Hyderabad; visit Bidriware craft workshops in old town."
+    },
+    {
+      "id": "ka-br-hills-biligiriranga",
+      "state_code": "KA",
+      "state_name": "Karnataka",
+      "name": "BR Hills (Biligiriranga) Temple & Tiger Corridor",
+      "district": "Chamarajanagar",
+      "city_town": "Yelandur / BR Hills",
+      "micro_locations": [
+        "K.Gudi Wilderness Camp",
+        "Biligiri Rangaswamy Cliff",
+        "Dodda Sampige Tree"
+      ],
+      "region": "Eastern-Western Ghats Bridge",
+      "category": "Wildlife & Forest",
+      "coordinates": {
+        "lat": 11.9986,
+        "lon": 77.1398
+      },
+      "elevation_m": 1250,
+      "baseline_metrics": {
+        "crowd_pressure": 31,
+        "hotel_surge": 34,
+        "highway_gridlock": 28,
+        "transit_squeeze": 30,
+        "epass_friction": 25,
+        "weather_disruption": 13
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3400,
+        "dec_peak_adr_inr": 4600,
+        "surge_multiplier": 1.35,
+        "est_occupancy_pct": 54
+      },
+      "transit_baseline": {
+        "nearest_rail": "Chamarajanagar (42 km) / Mysuru (85 km)",
+        "nearest_airport": "Mysuru (90 km)",
+        "rail_waitlist_pressure": 30,
+        "omnibus_fare_multiplier": 1.44
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Forest Checkpost Day Entry (6AM-6PM)"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 451,
+          "normal_drive_hrs": 9.8,
+          "dec_drive_hrs": 11.1,
+          "delay_mins": 75
+        },
+        "bengaluru": {
+          "distance_km": 149,
+          "normal_drive_hrs": 3.1,
+          "dec_drive_hrs": 3.5,
+          "delay_mins": 24
+        },
+        "coimbatore": {
+          "distance_km": 139,
+          "normal_drive_hrs": 3.2,
+          "dec_drive_hrs": 3.6,
+          "delay_mins": 24
+        },
+        "madurai": {
+          "distance_km": 318,
+          "normal_drive_hrs": 6.8,
+          "dec_drive_hrs": 7.6,
+          "delay_mins": 52
+        },
+        "trichy": {
+          "distance_km": 271,
+          "normal_drive_hrs": 5.6,
+          "dec_drive_hrs": 6.4,
+          "delay_mins": 43
+        },
+        "kochi": {
+          "distance_km": 311,
+          "normal_drive_hrs": 7.4,
+          "dec_drive_hrs": 8.3,
+          "delay_mins": 57
+        },
+        "mumbai": {
+          "distance_km": 1137,
+          "normal_drive_hrs": 23.2,
+          "dec_drive_hrs": 26.2,
+          "delay_mins": 177
+        },
+        "delhi": {
+          "distance_km": 2309,
+          "normal_drive_hrs": 46.2,
+          "dec_drive_hrs": 52.1,
+          "delay_mins": 353
+        }
+      },
+      "is_quiet_swap_for": [
+        "ka-kabini-bandipur",
+        "ka-coorg-madikeri"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Jungle Lodges Safari",
+        "Birding (250+ Species)",
+        "Cool 14°C Forest"
+      ],
+      "highlights": [
+        "Far Quieter Than Bandipur/Kabini"
+      ],
+      "summary": "Unique ecological bridge linking the Western and Eastern Ghats—cool coffee-and-shola hills just 3.5 hours from Bengaluru.",
+      "insider_tip": "Enter Gumballi forest checkpost before 3:30 PM for the evening K.Gudi jeep safari."
+    },
+    {
+      "id": "ka-halebeedu-belur",
+      "state_code": "KA",
+      "state_name": "Karnataka",
+      "name": "Belur & Halebeedu UNESCO Hoysala Soapstone Circuit",
+      "district": "Hassan",
+      "city_town": "Belur / Hassan",
+      "micro_locations": [
+        "Chennakesava Temple Belur",
+        "Hoysaleswara Halebeedu",
+        "Belavadi Veeranarayana",
+        "Shettihalli Submerged Church"
+      ],
+      "region": "Southern Malnad Gateway",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 13.1623,
+        "lon": 75.8656
+      },
+      "elevation_m": 960,
+      "baseline_metrics": {
+        "crowd_pressure": 44,
+        "hotel_surge": 38,
+        "highway_gridlock": 39,
+        "transit_squeeze": 36,
+        "epass_friction": 0,
+        "weather_disruption": 11
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2600,
+        "dec_peak_adr_inr": 3800,
+        "surge_multiplier": 1.46,
+        "est_occupancy_pct": 57
+      },
+      "transit_baseline": {
+        "nearest_rail": "Hassan Jn (38 km)",
+        "nearest_airport": "Bengaluru (220 km)",
+        "rail_waitlist_pressure": 36,
+        "omnibus_fare_multiplier": 1.52
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 596,
+          "normal_drive_hrs": 13.0,
+          "dec_drive_hrs": 15.3,
+          "delay_mins": 138
+        },
+        "bengaluru": {
+          "distance_km": 236,
+          "normal_drive_hrs": 4.9,
+          "dec_drive_hrs": 5.8,
+          "delay_mins": 52
+        },
+        "coimbatore": {
+          "distance_km": 333,
+          "normal_drive_hrs": 7.6,
+          "dec_drive_hrs": 8.9,
+          "delay_mins": 80
+        },
+        "madurai": {
+          "distance_km": 545,
+          "normal_drive_hrs": 11.6,
+          "dec_drive_hrs": 13.7,
+          "delay_mins": 123
+        },
+        "trichy": {
+          "distance_km": 508,
+          "normal_drive_hrs": 10.6,
+          "dec_drive_hrs": 12.5,
+          "delay_mins": 113
+        },
+        "kochi": {
+          "distance_km": 452,
+          "normal_drive_hrs": 10.8,
+          "dec_drive_hrs": 12.7,
+          "delay_mins": 114
+        },
+        "mumbai": {
+          "distance_km": 914,
+          "normal_drive_hrs": 18.7,
+          "dec_drive_hrs": 22.0,
+          "delay_mins": 198
+        },
+        "delhi": {
+          "distance_km": 2155,
+          "normal_drive_hrs": 43.1,
+          "dec_drive_hrs": 50.7,
+          "delay_mins": 458
+        }
+      },
+      "is_quiet_swap_for": [
+        "ka-mysuru-palace",
+        "ka-chikkamagaluru-mullayanagiri"
+      ],
+      "recommended_quiet_swaps": [
+        "ka-agumbe-kundadri"
+      ],
+      "best_for": [
+        "UNESCO World Heritage",
+        "Intricate Soapstone Carvings"
+      ],
+      "highlights": [
+        "Skip Chikkamagaluru Climb & Stay in Belavadi"
+      ],
+      "summary": "Newly inscribed UNESCO Hoysala masterpieces featuring lathe-turned soapstone pillars—spacious compounds keep crowds comfortable.",
+      "insider_tip": "Add quiet Belavadi temple (12 km north of Halebeedu) where you can admire 100+ pillars almost alone."
+    },
+    {
+      "id": "ka-kabini-bandipur",
+      "state_code": "KA",
+      "state_name": "Karnataka",
+      "name": "Kabini Backwaters & Bandipur Tiger Reserve Corridor",
+      "district": "Mysuru",
+      "city_town": "HD Kote / Gundlupet",
+      "micro_locations": [
+        "Kabini Boat Safari",
+        "Nagarahole Dam",
+        "Bandipur Safari Zone",
+        "Gopalaswamy Betta"
+      ],
+      "region": "Nilgiri Biosphere",
+      "category": "Wildlife & Forest",
+      "coordinates": {
+        "lat": 11.9339,
+        "lon": 76.2708
+      },
+      "elevation_m": 710,
+      "baseline_metrics": {
+        "crowd_pressure": 72,
+        "hotel_surge": 82,
+        "highway_gridlock": 68,
+        "transit_squeeze": 60,
+        "epass_friction": 45,
+        "weather_disruption": 12
+      },
+      "stay_economics": {
+        "normal_adr_inr": 8500,
+        "dec_peak_adr_inr": 21500,
+        "surge_multiplier": 2.53,
+        "est_occupancy_pct": 88
+      },
+      "transit_baseline": {
+        "nearest_rail": "Mysuru Jn (65 km)",
+        "nearest_airport": "Mysuru (68 km)",
+        "rail_waitlist_pressure": 60,
+        "omnibus_fare_multiplier": 1.87
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Safari Quota + NH766 Night Traffic Ban"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 566,
+          "normal_drive_hrs": 12.3,
+          "dec_drive_hrs": 16.1,
+          "delay_mins": 228
+        },
+        "bengaluru": {
+          "distance_km": 230,
+          "normal_drive_hrs": 4.8,
+          "dec_drive_hrs": 6.3,
+          "delay_mins": 89
+        },
+        "coimbatore": {
+          "distance_km": 158,
+          "normal_drive_hrs": 3.6,
+          "dec_drive_hrs": 4.7,
+          "delay_mins": 67
+        },
+        "madurai": {
+          "distance_km": 376,
+          "normal_drive_hrs": 8.0,
+          "dec_drive_hrs": 10.5,
+          "delay_mins": 148
+        },
+        "trichy": {
+          "distance_km": 368,
+          "normal_drive_hrs": 7.7,
+          "dec_drive_hrs": 10.0,
+          "delay_mins": 142
+        },
+        "kochi": {
+          "distance_km": 278,
+          "normal_drive_hrs": 6.6,
+          "dec_drive_hrs": 8.7,
+          "delay_mins": 123
+        },
+        "mumbai": {
+          "distance_km": 1092,
+          "normal_drive_hrs": 22.3,
+          "dec_drive_hrs": 29.2,
+          "delay_mins": 413
+        },
+        "delhi": {
+          "distance_km": 2322,
+          "normal_drive_hrs": 46.4,
+          "dec_drive_hrs": 60.8,
+          "delay_mins": 861
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "ka-br-hills-biligiriranga"
+      ],
+      "best_for": [
+        "2.5x Luxury Lodge Surge",
+        "Safari Seats Sold Out Weeks Ahead"
+      ],
+      "highlights": [
+        "Bengaluru Holiday Magnet"
+      ],
+      "summary": "Premier tiger & black-panther habitat where safari permits and riverfront lodges book out weeks before Christmas.",
+      "insider_tip": "Swap 85 km east to BR Hills (K.Gudi) for open forest safaris at less than half the tariff."
+    },
+    {
+      "id": "ka-hampi-vijayanagara",
+      "state_code": "KA",
+      "state_name": "Karnataka",
+      "name": "Hampi UNESCO Boulder Ruins & Sanapur Coracle Basin",
+      "district": "Vijayanagara",
+      "city_town": "Hospet / Hampi",
+      "micro_locations": [
+        "Virupaksha Temple",
+        "Vittala Stone Chariot",
+        "Matanga Sunrise Hill",
+        "Anegundi"
+      ],
+      "region": "Tungabhadra Basin",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 15.335,
+        "lon": 76.46
+      },
+      "elevation_m": 467,
+      "baseline_metrics": {
+        "crowd_pressure": 79,
+        "hotel_surge": 80,
+        "highway_gridlock": 72,
+        "transit_squeeze": 78,
+        "epass_friction": 10,
+        "weather_disruption": 10
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3600,
+        "dec_peak_adr_inr": 9800,
+        "surge_multiplier": 2.72,
+        "est_occupancy_pct": 87
+      },
+      "transit_baseline": {
+        "nearest_rail": "Hosapete Jn (13 km)",
+        "nearest_airport": "Vidyanagar JSW (36 km)",
+        "rail_waitlist_pressure": 78,
+        "omnibus_fare_multiplier": 2.13
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Monument Core EV-Buggy Zone"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 601,
+          "normal_drive_hrs": 13.1,
+          "dec_drive_hrs": 17.3,
+          "delay_mins": 257
+        },
+        "bengaluru": {
+          "distance_km": 362,
+          "normal_drive_hrs": 7.5,
+          "dec_drive_hrs": 10.0,
+          "delay_mins": 148
+        },
+        "coimbatore": {
+          "distance_km": 604,
+          "normal_drive_hrs": 13.7,
+          "dec_drive_hrs": 18.2,
+          "delay_mins": 270
+        },
+        "madurai": {
+          "distance_km": 785,
+          "normal_drive_hrs": 16.7,
+          "dec_drive_hrs": 22.2,
+          "delay_mins": 328
+        },
+        "trichy": {
+          "distance_km": 701,
+          "normal_drive_hrs": 14.6,
+          "dec_drive_hrs": 19.4,
+          "delay_mins": 287
+        },
+        "kochi": {
+          "distance_km": 752,
+          "normal_drive_hrs": 17.9,
+          "dec_drive_hrs": 23.8,
+          "delay_mins": 352
+        },
+        "mumbai": {
+          "distance_km": 705,
+          "normal_drive_hrs": 14.4,
+          "dec_drive_hrs": 19.1,
+          "delay_mins": 283
+        },
+        "delhi": {
+          "distance_km": 1848,
+          "normal_drive_hrs": 37.0,
+          "dec_drive_hrs": 49.1,
+          "delay_mins": 726
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "ka-badami-pattadakal",
+        "ka-bidar-mahmud-gawan"
+      ],
+      "best_for": [
+        "2.7x Homestay Surge",
+        "Vittala Buggy 75-Min Queue"
+      ],
+      "highlights": [
+        "2.7x Homestay Surge",
+        "Vittala Buggy 75-Min Queue",
+        "Hampi Express WL100+"
+      ],
+      "summary": "December is Hampi's peak global & domestic rush—Vittala Stone Chariot shuttles and Hospet hotels run near 100% capacity.",
+      "insider_tip": "Swap 140 km northwest to Badami, Pattadakal & Aihole for equally breathtaking UNESCO sandstone temples with zero queues."
+    },
+    {
+      "id": "ka-mysuru-palace",
+      "state_code": "KA",
+      "state_name": "Karnataka",
+      "name": "Mysuru Amba Vilas Palace (Flower Show Week) & Chamundi Hill",
+      "district": "Mysuru",
+      "city_town": "Mysuru City",
+      "micro_locations": [
+        "Mysore Palace Winter Flower Show",
+        "Chamundi Hill",
+        "St. Philomena's",
+        "Brindavan Gardens"
+      ],
+      "region": "Old Mysuru",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 12.3052,
+        "lon": 76.6552
+      },
+      "elevation_m": 763,
+      "baseline_metrics": {
+        "crowd_pressure": 83,
+        "hotel_surge": 76,
+        "highway_gridlock": 82,
+        "transit_squeeze": 75,
+        "epass_friction": 15,
+        "weather_disruption": 11
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3500,
+        "dec_peak_adr_inr": 8900,
+        "surge_multiplier": 2.54,
+        "est_occupancy_pct": 84
+      },
+      "transit_baseline": {
+        "nearest_rail": "Mysuru Jn (2 km)",
+        "nearest_airport": "Mysuru (12 km) / Bengaluru (165 km)",
+        "rail_waitlist_pressure": 75,
+        "omnibus_fare_multiplier": 2.09
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Chamundi Hill Private Vehicle Peak Restriction"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 502,
+          "normal_drive_hrs": 10.9,
+          "dec_drive_hrs": 15.0,
+          "delay_mins": 244
+        },
+        "bengaluru": {
+          "distance_km": 158,
+          "normal_drive_hrs": 3.3,
+          "dec_drive_hrs": 4.5,
+          "delay_mins": 74
+        },
+        "coimbatore": {
+          "distance_km": 184,
+          "normal_drive_hrs": 4.2,
+          "dec_drive_hrs": 5.7,
+          "delay_mins": 94
+        },
+        "madurai": {
+          "distance_km": 386,
+          "normal_drive_hrs": 8.2,
+          "dec_drive_hrs": 11.3,
+          "delay_mins": 184
+        },
+        "trichy": {
+          "distance_km": 350,
+          "normal_drive_hrs": 7.3,
+          "dec_drive_hrs": 10.0,
+          "delay_mins": 163
+        },
+        "kochi": {
+          "distance_km": 334,
+          "normal_drive_hrs": 8.0,
+          "dec_drive_hrs": 10.9,
+          "delay_mins": 178
+        },
+        "mumbai": {
+          "distance_km": 1068,
+          "normal_drive_hrs": 21.8,
+          "dec_drive_hrs": 29.9,
+          "delay_mins": 487
+        },
+        "delhi": {
+          "distance_km": 2268,
+          "normal_drive_hrs": 45.4,
+          "dec_drive_hrs": 62.3,
+          "delay_mins": 1014
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "ka-halebeedu-belur",
+        "ka-br-hills-biligiriranga",
+        "ka-badami-pattadakal"
+      ],
+      "best_for": [
+        "Annual Dec 24-31 Palace Flower Show",
+        "Expressway Exit Tailbacks"
+      ],
+      "highlights": [
+        "2.5x City Tariffs"
+      ],
+      "summary": "Mysuru's Christmas–New Year Palace Flower Show & illumination draws massive family crowds off the Bengaluru–Mysuru Expressway.",
+      "insider_tip": "Swap to the UNESCO Hoysala circuit (Belur–Halebeedu–Belavadi) or BR Hills forest."
+    },
+    {
+      "id": "ka-gokarna-om-beach",
+      "state_code": "KA",
+      "state_name": "Karnataka",
+      "name": "Gokarna (Kudle, Om Beach, Mahabaleshwar & Cliff Trail)",
+      "district": "Uttara Kannada",
+      "city_town": "Gokarna",
+      "micro_locations": [
+        "Om Beach",
+        "Kudle Cliff",
+        "Half Moon & Paradise Trail",
+        "Mahabaleshwar Temple"
+      ],
+      "region": "Karavali Coast",
+      "category": "Coastal & Beach",
+      "coordinates": {
+        "lat": 14.5479,
+        "lon": 74.3188
+      },
+      "elevation_m": 12,
+      "baseline_metrics": {
+        "crowd_pressure": 86,
+        "hotel_surge": 88,
+        "highway_gridlock": 83,
+        "transit_squeeze": 80,
+        "epass_friction": 0,
+        "weather_disruption": 13
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3200,
+        "dec_peak_adr_inr": 9600,
+        "surge_multiplier": 3.0,
+        "est_occupancy_pct": 92
+      },
+      "transit_baseline": {
+        "nearest_rail": "Gokarna Road (10 km)",
+        "nearest_airport": "Goa Dabolim (145 km)",
+        "rail_waitlist_pressure": 80,
+        "omnibus_fare_multiplier": 2.16
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Narrow Temple Town Car Entry Barricades"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 829,
+          "normal_drive_hrs": 18.0,
+          "dec_drive_hrs": 24.8,
+          "delay_mins": 408
+        },
+        "bengaluru": {
+          "distance_km": 494,
+          "normal_drive_hrs": 10.3,
+          "dec_drive_hrs": 14.2,
+          "delay_mins": 233
+        },
+        "coimbatore": {
+          "distance_km": 607,
+          "normal_drive_hrs": 13.8,
+          "dec_drive_hrs": 19.0,
+          "delay_mins": 312
+        },
+        "madurai": {
+          "distance_km": 824,
+          "normal_drive_hrs": 17.5,
+          "dec_drive_hrs": 24.1,
+          "delay_mins": 397
+        },
+        "trichy": {
+          "distance_km": 791,
+          "normal_drive_hrs": 16.5,
+          "dec_drive_hrs": 22.7,
+          "delay_mins": 373
+        },
+        "kochi": {
+          "distance_km": 694,
+          "normal_drive_hrs": 16.5,
+          "dec_drive_hrs": 22.8,
+          "delay_mins": 374
+        },
+        "mumbai": {
+          "distance_km": 658,
+          "normal_drive_hrs": 13.4,
+          "dec_drive_hrs": 18.5,
+          "delay_mins": 304
+        },
+        "delhi": {
+          "distance_km": 1990,
+          "normal_drive_hrs": 39.8,
+          "dec_drive_hrs": 54.8,
+          "delay_mins": 901
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "ka-honnavar-sharavathi"
+      ],
+      "best_for": [
+        "3.0x Beach Shack Surge",
+        "Kudle Access Road Gridlock"
+      ],
+      "highlights": [
+        "Goa Overflow Crowd"
+      ],
+      "summary": "Goa NYE overflow packs Gokarna's single-lane coastal approach roads and inflates basic beach shacks to ₹9,000+/night.",
+      "insider_tip": "Drive 38 km south to Honnavar (Kasarkod Blue-Flag Beach & Sharavathi backwaters) for clean sands and ₹3,000 stays."
+    },
+    {
+      "id": "ka-chikkamagaluru-mullayanagiri",
+      "state_code": "KA",
+      "state_name": "Karnataka",
+      "name": "Chikkamagaluru, Mullayanagiri Peak & Baba Budangiri",
+      "district": "Chikkamagaluru",
+      "city_town": "Chikkamagaluru",
+      "micro_locations": [
+        "Mullayanagiri 1930m Peak",
+        "Baba Budangiri",
+        "Hebbe Falls",
+        "Hirekolale Lake"
+      ],
+      "region": "Malnad Coffee Hills",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 13.3161,
+        "lon": 75.772
+      },
+      "elevation_m": 1090,
+      "baseline_metrics": {
+        "crowd_pressure": 89,
+        "hotel_surge": 88,
+        "highway_gridlock": 90,
+        "transit_squeeze": 74,
+        "epass_friction": 65,
+        "weather_disruption": 13
+      },
+      "stay_economics": {
+        "normal_adr_inr": 4200,
+        "dec_peak_adr_inr": 12400,
+        "surge_multiplier": 2.95,
+        "est_occupancy_pct": 92
+      },
+      "transit_baseline": {
+        "nearest_rail": "Chikkamagaluru / Kadur (40 km)",
+        "nearest_airport": "Mangaluru (155 km) / Bengaluru (245 km)",
+        "rail_waitlist_pressure": 74,
+        "omnibus_fare_multiplier": 2.07
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Kaimara Checkpost Time-Slot Vehicle Cap"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 683,
+          "normal_drive_hrs": 14.8,
+          "dec_drive_hrs": 20.9,
+          "delay_mins": 364
+        },
+        "bengaluru": {
+          "distance_km": 281,
+          "normal_drive_hrs": 5.9,
+          "dec_drive_hrs": 8.2,
+          "delay_mins": 144
+        },
+        "coimbatore": {
+          "distance_km": 401,
+          "normal_drive_hrs": 9.1,
+          "dec_drive_hrs": 12.8,
+          "delay_mins": 224
+        },
+        "madurai": {
+          "distance_km": 638,
+          "normal_drive_hrs": 13.6,
+          "dec_drive_hrs": 19.1,
+          "delay_mins": 333
+        },
+        "trichy": {
+          "distance_km": 595,
+          "normal_drive_hrs": 12.4,
+          "dec_drive_hrs": 17.5,
+          "delay_mins": 304
+        },
+        "kochi": {
+          "distance_km": 532,
+          "normal_drive_hrs": 12.7,
+          "dec_drive_hrs": 17.8,
+          "delay_mins": 311
+        },
+        "mumbai": {
+          "distance_km": 995,
+          "normal_drive_hrs": 20.3,
+          "dec_drive_hrs": 28.6,
+          "delay_mins": 498
+        },
+        "delhi": {
+          "distance_km": 2391,
+          "normal_drive_hrs": 47.8,
+          "dec_drive_hrs": 67.4,
+          "delay_mins": 1174
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "ka-agumbe-kundadri",
+        "ka-halebeedu-belur"
+      ],
+      "best_for": [
+        "Kaimara Checkpost 90-Min Queue",
+        "3x Coffee Estate Stays"
+      ],
+      "highlights": [
+        "Strict Mullayanagiri Vehicle Slot"
+      ],
+      "summary": "Karnataka's highest peak sees severe holiday SUV bottlenecks at Kaimara checkpost with strict police vehicle caps.",
+      "insider_tip": "Swap 85 km west to Agumbe & Kundadri rainforest ridge for zero checkpost jams."
+    },
+    {
+      "id": "ka-coorg-madikeri",
+      "state_code": "KA",
+      "state_name": "Karnataka",
+      "name": "Coorg (Madikeri, Raja's Seat, Abbey Falls & Dubare)",
+      "district": "Kodagu",
+      "city_town": "Madikeri / Kushalnagar",
+      "micro_locations": [
+        "Raja's Seat",
+        "Abbey Falls",
+        "Dubare Elephant Camp",
+        "Mandalapatti",
+        "Talacauvery"
+      ],
+      "region": "Western Ghats Coffee Belt",
+      "category": "Hill Station",
+      "coordinates": {
+        "lat": 12.4244,
+        "lon": 75.7382
+      },
+      "elevation_m": 1150,
+      "baseline_metrics": {
+        "crowd_pressure": 91,
+        "hotel_surge": 90,
+        "highway_gridlock": 88,
+        "transit_squeeze": 78,
+        "epass_friction": 15,
+        "weather_disruption": 13
+      },
+      "stay_economics": {
+        "normal_adr_inr": 4800,
+        "dec_peak_adr_inr": 14400,
+        "surge_multiplier": 3.0,
+        "est_occupancy_pct": 94
+      },
+      "transit_baseline": {
+        "nearest_rail": "Mysuru Jn (118 km)",
+        "nearest_airport": "Kannur (92 km) / Mysuru (125 km)",
+        "rail_waitlist_pressure": 78,
+        "omnibus_fare_multiplier": 2.13
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Dubare & Mandalapatti Jeep Queue Caps"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 696,
+          "normal_drive_hrs": 15.1,
+          "dec_drive_hrs": 21.2,
+          "delay_mins": 363
+        },
+        "bengaluru": {
+          "distance_km": 295,
+          "normal_drive_hrs": 6.1,
+          "dec_drive_hrs": 8.6,
+          "delay_mins": 147
+        },
+        "coimbatore": {
+          "distance_km": 287,
+          "normal_drive_hrs": 6.5,
+          "dec_drive_hrs": 9.1,
+          "delay_mins": 157
+        },
+        "madurai": {
+          "distance_km": 533,
+          "normal_drive_hrs": 11.3,
+          "dec_drive_hrs": 15.9,
+          "delay_mins": 272
+        },
+        "trichy": {
+          "distance_km": 519,
+          "normal_drive_hrs": 10.8,
+          "dec_drive_hrs": 15.1,
+          "delay_mins": 259
+        },
+        "kochi": {
+          "distance_km": 396,
+          "normal_drive_hrs": 9.4,
+          "dec_drive_hrs": 13.2,
+          "delay_mins": 226
+        },
+        "mumbai": {
+          "distance_km": 1121,
+          "normal_drive_hrs": 22.9,
+          "dec_drive_hrs": 32.0,
+          "delay_mins": 549
+        },
+        "delhi": {
+          "distance_km": 2529,
+          "normal_drive_hrs": 50.6,
+          "dec_drive_hrs": 70.8,
+          "delay_mins": 1214
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "ka-agumbe-kundadri",
+        "ka-br-hills-biligiriranga"
+      ],
+      "best_for": [
+        "3.0x Homestay Surge",
+        "Kushalnagar-Madikeri Highway Crawl"
+      ],
+      "highlights": [
+        "3.0x Homestay Surge",
+        "Kushalnagar-Madikeri Highway Crawl",
+        "2-Hr Dubare Boat Queue"
+      ],
+      "summary": "Bengaluru's #1 December getaway—Kushalnagar to Madikeri crawls while Dubare and Abbey Falls parking lots overflow by 9:30 AM.",
+      "insider_tip": "Swap to Agumbe Malnad ridge or BR Hills forest sanctuary for peaceful December coffee/forest weather."
+    }
+  ]
+}

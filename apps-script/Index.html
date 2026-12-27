@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DecEscape Radar — Google Sites Apps Script Edition</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <style>
+    body { font-family: 'Inter', sans-serif; background: #f8fafc; color: #0f172a; overflow-x: hidden; }
+    #appsScriptMap { height: 340px; width: 100%; border-radius: 0.75rem; }
+  </style>
+</head>
+<body class="p-3 sm:p-5">
+  <div class="max-w-6xl mx-auto space-y-4">
+    <!-- Banner -->
+    <div id="banner" class="bg-slate-900 text-amber-200 rounded-xl px-4 py-2.5 text-xs sm:text-sm font-medium"></div>
+
+    <!-- Header & Filters -->
+    <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
+      <div>
+        <h1 class="text-lg sm:text-xl font-extrabold text-slate-900">DecEscape Radar (Google Sheets Live Edition)</h1>
+        <p class="text-xs text-slate-500">Ranked strictly <strong>0 (Lowest Chaos — Best to Visit)</strong> &rarr; <strong>100 (Peak Gridlock — Avoid)</strong></p>
+      </div>
+      <div class="flex flex-wrap items-center gap-2">
+        <input id="qInput" type="search" placeholder="Search district or spot..." class="rounded-lg border border-slate-300 px-3 py-1.5 text-xs" />
+        <select id="hubSelect" class="rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs font-semibold">
+          <option value="chennai">From Chennai</option>
+          <option value="bengaluru">From Bengaluru</option>
+          <option value="coimbatore">From Coimbatore</option>
+          <option value="madurai">From Madurai</option>
+          <option value="trichy">From Trichy</option>
+        </select>
+        <select id="tierFilter" class="rounded-lg border border-slate-300 px-2.5 py-1.5 text-xs font-semibold">
+          <option value="ALL">All Tiers (Low &rarr; High)</option>
+          <option value="serene">Serene Only (0–29)</option>
+          <option value="under50">Recommended (&lt; 50)</option>
+          <option value="gridlock">Peak Gridlock (73+)</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Leaflet Map -->
+    <div class="bg-white rounded-2xl border border-slate-200 p-3 shadow-sm">
+      <div id="appsScriptMap"></div>
+    </div>
+
+    <!-- Cards -->
+    <div id="cardsContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5"></div>
+  </div>
+
+  <script>
+    // Injected directly by Apps Script HtmlTemplate (`Code.gs`), with local fallback for standalone preview
+    window.__DECESCAPE_INLINE_DATA__ = <?!= typeof initialPayloadJson !== 'undefined' ? initialPayloadJson : 'null' ?>;
+
+    (async function initAppsScriptPortal() {
+      let data = window.__DECESCAPE_INLINE_DATA__;
+      if (!data || !Array.isArray(data.destinations) || !data.destinations.length) {
+        try {
+          const resp = await fetch("../docs/data/tamil_nadu_live.json");
+          if (resp.ok) data = await resp.json();
+        } catch (e) {}
+      }
+
+      const bannerEl = document.getElementById("banner");
+      bannerEl.textContent = (data && data.global_banner) || "DecEscape Radar — Google Sheets + Apps Script Web App";
+
+      const dests = (data && data.destinations) ? data.destinations : [];
+      const map = L.map("appsScriptMap", { scrollWheelZoom: false }).setView([10.9, 78.45], 7);
+      L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
+        attribution: "&copy; OSM &copy; CARTO"
+      }).addTo(map);
+      const layer = L.layerGroup().addTo(map);
+
+      function render() {
+        const q = document.getElementById("qInput").value.trim().toLowerCase();
+        const hub = document.getElementById("hubSelect").value;
+        const tier = document.getElementById("tierFilter").value;
+
+        const filtered = dests.filter((d) => {
+          const s = d.dci.dci_score;
+          if (tier === "serene" && s >= 30) return false;
+          if (tier === "under50" && s >= 50) return false;
+          if (tier === "gridlock" && s < 73) return false;
+          if (q && !(d.name + " " + d.district + " " + d.category).toLowerCase().includes(q)) return false;
+          return true;
+        });
+
+        layer.clearLayers();
+        filtered.forEach((d) => {
+          L.circleMarker([d.coordinates.lat, d.coordinates.lon], {
+            radius: 7,
+            fillColor: d.dci.tier_color,
+            color: "#0f172a",
+            weight: 1.2,
+            fillOpacity: 0.9
+          })
+            .bindPopup(`<strong>#${d.rank} ${d.name}</strong><br/>DCI ${d.dci.dci_score} (${d.dci.tier_label})`)
+            .addTo(layer);
+        });
+
+        const container = document.getElementById("cardsContainer");
+        if (!filtered.length) {
+          container.innerHTML = `<div class="col-span-full bg-white rounded-xl p-6 text-center text-xs text-slate-500">No destinations found or Sheet cache not initialized yet.</div>`;
+          return;
+        }
+
+        container.innerHTML = filtered.map((d) => {
+          const drive = d.origin_hubs && d.origin_hubs[hub];
+          const swap = (d.quiet_swaps_resolved && d.quiet_swaps_resolved[0])
+            ? `<div class="mt-2 rounded-lg bg-emerald-50 border border-emerald-200 px-2.5 py-1.5 text-[11px] text-emerald-900"><strong>Quiet Swap:</strong> ${d.quiet_swaps_resolved[0].name} (DCI ${d.quiet_swaps_resolved[0].dci_score})</div>`
+            : "";
+          return `
+            <div class="bg-white rounded-xl border border-slate-200 p-3.5 shadow-sm flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="px-2 py-0.5 rounded bg-slate-900 text-white font-bold text-[11px]">Rank #${d.rank}</span>
+                  <span class="px-2.5 py-0.5 rounded-full text-white font-extrabold text-xs" style="background:${d.dci.tier_color}">DCI ${d.dci.dci_score}</span>
+                </div>
+                <h3 class="font-extrabold text-sm text-slate-900 mt-1.5">${d.name}</h3>
+                <p class="text-[11px] text-slate-500">${d.district} • ${d.category} • ${d.epass_info.status_label}</p>
+                <p class="text-xs text-slate-600 mt-1.5">${d.summary}</p>
+              </div>
+              <div class="mt-2 pt-2 border-t border-slate-100 text-[11px] text-slate-700 space-y-1">
+                <div>Dec Drive: <strong>${drive ? drive.dec_drive_hrs + " hrs" : "—"}</strong> • Stay: <strong>₹${d.stay_economics.dec_peak_adr_inr}</strong> (${d.stay_economics.surge_multiplier}x)</div>
+                <div>Weather: ${d.weather_live.condition_label} (${d.weather_live.temp_min_c}°–${d.weather_live.temp_max_c}°C)</div>
+                ${swap}
+              </div>
+            </div>
+          `;
+        }).join("");
+      }
+
+      document.getElementById("qInput").addEventListener("input", render);
+      document.getElementById("hubSelect").addEventListener("change", render);
+      document.getElementById("tierFilter").addEventListener("change", render);
+      render();
+    })();
+  </script>
+</body>
+</html>
