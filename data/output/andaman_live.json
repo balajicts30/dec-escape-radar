@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-27T15:33:00+05:30",
+  "generated_at": "2026-12-27T18:58:08+05:30",
   "window": {
     "start_date": "2026-12-24",
     "end_date": "2026-12-31",
@@ -209,10 +209,10 @@
       "North & Middle Andaman",
       "South Andaman"
     ],
-    "lowest_dci": 19.2,
-    "highest_dci": 84.5,
+    "lowest_dci": 19.0,
+    "highest_dci": 84.0,
     "median_dci": 38.8,
-    "mean_dci": 44.7,
+    "mean_dci": 44.6,
     "tier_counts": {
       "serene": 3,
       "pleasant": 3,
@@ -229,7 +229,7 @@
         "district": "North & Middle Andaman",
         "city_town": "Rangat / Long Island",
         "category": "Coastal & Beach",
-        "dci_score": 19.2,
+        "dci_score": 19.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3100,
@@ -246,7 +246,7 @@
         "district": "South Andaman",
         "city_town": "Hut Bay",
         "category": "Coastal & Beach",
-        "dci_score": 23.7,
+        "dci_score": 23.9,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2700,
@@ -263,7 +263,7 @@
         "district": "North & Middle Andaman",
         "city_town": "Diglipur / Aerial Bay",
         "category": "Coastal & Beach",
-        "dci_score": 24.3,
+        "dci_score": 24.6,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3600,
@@ -282,7 +282,7 @@
         "district": "South Andaman",
         "city_town": "Swaraj Dweep (Havelock)",
         "category": "Coastal & Beach",
-        "dci_score": 84.5,
+        "dci_score": 84.0,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 21500,
@@ -299,7 +299,7 @@
         "district": "South Andaman",
         "city_town": "Sri Vijaya Puram",
         "category": "Heritage & Temple",
-        "dci_score": 72.3,
+        "dci_score": 72.2,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 10800,
@@ -316,7 +316,7 @@
         "district": "South Andaman",
         "city_town": "Shaheed Dweep (Neil)",
         "category": "Coastal & Beach",
-        "dci_score": 65.4,
+        "dci_score": 64.9,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 12200,
@@ -335,7 +335,7 @@
         "district": "North & Middle Andaman",
         "city_town": "Rangat / Long Island",
         "category": "Coastal & Beach",
-        "dci_score": 19.2,
+        "dci_score": 19.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3100,
@@ -352,7 +352,7 @@
         "district": "South Andaman",
         "city_town": "Hut Bay",
         "category": "Coastal & Beach",
-        "dci_score": 23.7,
+        "dci_score": 23.9,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2700,
@@ -369,7 +369,7 @@
         "district": "North & Middle Andaman",
         "city_town": "Diglipur / Aerial Bay",
         "category": "Coastal & Beach",
-        "dci_score": 24.3,
+        "dci_score": 24.6,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3600,
@@ -420,7 +420,7 @@
         "district": "South Andaman",
         "city_town": "Wandoor / Chidiya Tapu",
         "category": "Coastal & Beach",
-        "dci_score": 42.9,
+        "dci_score": 42.8,
         "tier_label": "Pleasant & Manageable",
         "tier_color": "#0ea5e9",
         "dec_peak_adr_inr": 5600,
@@ -437,7 +437,7 @@
         "district": "South Andaman",
         "city_town": "Shaheed Dweep (Neil)",
         "category": "Coastal & Beach",
-        "dci_score": 65.4,
+        "dci_score": 64.9,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 12200,
@@ -454,7 +454,7 @@
         "district": "South Andaman",
         "city_town": "Sri Vijaya Puram",
         "category": "Heritage & Temple",
-        "dci_score": 72.3,
+        "dci_score": 72.2,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 10800,
@@ -471,7 +471,7 @@
         "district": "South Andaman",
         "city_town": "Swaraj Dweep (Havelock)",
         "category": "Coastal & Beach",
-        "dci_score": 84.5,
+        "dci_score": 84.0,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 21500,
@@ -490,7 +490,7 @@
         "district": "South Andaman",
         "city_town": "Swaraj Dweep (Havelock)",
         "category": "Coastal & Beach",
-        "dci_score": 84.5,
+        "dci_score": 84.0,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 21500,
@@ -507,7 +507,7 @@
         "district": "South Andaman",
         "city_town": "Sri Vijaya Puram",
         "category": "Heritage & Temple",
-        "dci_score": 72.3,
+        "dci_score": 72.2,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 10800,
@@ -524,7 +524,7 @@
         "district": "South Andaman",
         "city_town": "Shaheed Dweep (Neil)",
         "category": "Coastal & Beach",
-        "dci_score": 65.4,
+        "dci_score": 64.9,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 12200,
@@ -541,7 +541,7 @@
         "district": "South Andaman",
         "city_town": "Wandoor / Chidiya Tapu",
         "category": "Coastal & Beach",
-        "dci_score": 42.9,
+        "dci_score": 42.8,
         "tier_label": "Pleasant & Manageable",
         "tier_color": "#0ea5e9",
         "dec_peak_adr_inr": 5600,
@@ -592,7 +592,7 @@
         "district": "North & Middle Andaman",
         "city_town": "Diglipur / Aerial Bay",
         "category": "Coastal & Beach",
-        "dci_score": 24.3,
+        "dci_score": 24.6,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3600,
@@ -609,7 +609,7 @@
         "district": "South Andaman",
         "city_town": "Hut Bay",
         "category": "Coastal & Beach",
-        "dci_score": 23.7,
+        "dci_score": 23.9,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2700,
@@ -626,7 +626,7 @@
         "district": "North & Middle Andaman",
         "city_town": "Rangat / Long Island",
         "category": "Coastal & Beach",
-        "dci_score": 19.2,
+        "dci_score": 19.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3100,
@@ -646,8 +646,8 @@
           "Diglipur / Aerial Bay",
           "Rangat / Long Island"
         ],
-        "avg_dci": 27.4,
-        "min_dci": 19.2,
+        "avg_dci": 27.5,
+        "min_dci": 19.0,
         "max_dci": 38.8,
         "best_location_id": "an-long-island-lalaji",
         "best_location_name": "Long Island, Lalaji Bay & Guitar Island Lagoon",
@@ -682,9 +682,9 @@
           "Swaraj Dweep (Havelock)",
           "Wandoor / Chidiya Tapu"
         ],
-        "avg_dci": 57.8,
-        "min_dci": 23.7,
-        "max_dci": 84.5,
+        "avg_dci": 57.6,
+        "min_dci": 23.9,
+        "max_dci": 84.0,
         "best_location_id": "an-little-andaman-butler-bay",
         "best_location_name": "Little Andaman (Hut Bay, Butler Bay Surf & White Surf Falls)",
         "worst_location_id": "an-havelock-radhanagar",
@@ -1002,19 +1002,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 24.7,
-        "temp_max_c": 29.7,
-        "rain_mm_3d_avg": 0.7,
-        "precip_prob_max_pct": 84,
+        "temp_min_c": 25.0,
+        "temp_max_c": 30.5,
+        "rain_mm_3d_avg": 0.6,
+        "precip_prob_max_pct": 73,
         "wind_max_kmh": 23.0,
-        "weather_code": 53,
+        "weather_code": 51,
         "fog_risk": "Low",
-        "condition_label": "Moderate drizzle",
-        "weather_disruption_score": 26.7
+        "condition_label": "Light drizzle",
+        "weather_disruption_score": 24.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 19.2,
+        "dci_score": 19.0,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1026,7 +1026,7 @@
           "highway_gridlock": 14.0,
           "transit_squeeze": 34.0,
           "epass_friction": 10.0,
-          "weather_disruption": 26.7
+          "weather_disruption": 24.0
         },
         "weighted_contributions": {
           "crowd_pressure": 4.25,
@@ -1034,7 +1034,7 @@
           "highway_gridlock": 2.8,
           "transit_squeeze": 5.1,
           "epass_friction": 1.0,
-          "weather_disruption": 2.14
+          "weather_disruption": 1.92
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1207,18 +1207,18 @@
         "source": "open_meteo_live",
         "live": true,
         "temp_min_c": 25.1,
-        "temp_max_c": 30.2,
-        "rain_mm_3d_avg": 2.9,
+        "temp_max_c": 30.7,
+        "rain_mm_3d_avg": 3.8,
         "precip_prob_max_pct": 98,
-        "wind_max_kmh": 25.8,
+        "wind_max_kmh": 26.4,
         "weather_code": 95,
         "fog_risk": "Low",
         "condition_label": "Thunderstorm",
-        "weather_disruption_score": 54.8
+        "weather_disruption_score": 57.7
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 23.7,
+        "dci_score": 23.9,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1230,7 +1230,7 @@
           "highway_gridlock": 14.0,
           "transit_squeeze": 42.0,
           "epass_friction": 15.0,
-          "weather_disruption": 54.8
+          "weather_disruption": 57.7
         },
         "weighted_contributions": {
           "crowd_pressure": 4.75,
@@ -1238,7 +1238,7 @@
           "highway_gridlock": 2.8,
           "transit_squeeze": 6.3,
           "epass_friction": 1.5,
-          "weather_disruption": 4.38
+          "weather_disruption": 4.62
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1407,19 +1407,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 24.2,
-        "temp_max_c": 30.0,
+        "temp_min_c": 24.8,
+        "temp_max_c": 30.6,
         "rain_mm_3d_avg": 0.4,
-        "precip_prob_max_pct": 57,
+        "precip_prob_max_pct": 71,
         "wind_max_kmh": 20.6,
         "weather_code": 51,
         "fog_risk": "Low",
         "condition_label": "Light drizzle",
-        "weather_disruption_score": 19.8
+        "weather_disruption_score": 22.9
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 24.3,
+        "dci_score": 24.6,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1431,7 +1431,7 @@
           "highway_gridlock": 20.0,
           "transit_squeeze": 38.0,
           "epass_friction": 20.0,
-          "weather_disruption": 19.8
+          "weather_disruption": 22.9
         },
         "weighted_contributions": {
           "crowd_pressure": 5.75,
@@ -1439,7 +1439,7 @@
           "highway_gridlock": 4.0,
           "transit_squeeze": 5.7,
           "epass_friction": 2.0,
-          "weather_disruption": 1.58
+          "weather_disruption": 1.83
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1450,7 +1450,7 @@
           "weather_disruption": 0.08
         },
         "dominant_chaos_driver": "crowd_pressure",
-        "calmest_factor": "weather_disruption"
+        "calmest_factor": "highway_gridlock"
       },
       "rank": 3,
       "state_rank": 3,
@@ -1609,10 +1609,10 @@
         "source": "open_meteo_live",
         "live": true,
         "temp_min_c": 24.3,
-        "temp_max_c": 28.5,
-        "rain_mm_3d_avg": 26.2,
+        "temp_max_c": 28.7,
+        "rain_mm_3d_avg": 22.9,
         "precip_prob_max_pct": 100,
-        "wind_max_kmh": 24.4,
+        "wind_max_kmh": 24.9,
         "weather_code": 95,
         "fog_risk": "Low",
         "condition_label": "Thunderstorm",
@@ -1813,14 +1813,14 @@
         "source": "open_meteo_live",
         "live": true,
         "temp_min_c": 24.3,
-        "temp_max_c": 30.7,
-        "rain_mm_3d_avg": 0.3,
-        "precip_prob_max_pct": 73,
-        "wind_max_kmh": 20.1,
+        "temp_max_c": 31.2,
+        "rain_mm_3d_avg": 0.6,
+        "precip_prob_max_pct": 67,
+        "wind_max_kmh": 19.8,
         "weather_code": 51,
         "fog_risk": "Low",
         "condition_label": "Light drizzle",
-        "weather_disruption_score": 23.0
+        "weather_disruption_score": 22.7
       },
       "live_advisory": "",
       "dci": {
@@ -1836,7 +1836,7 @@
           "highway_gridlock": 46.0,
           "transit_squeeze": 38.0,
           "epass_friction": 45.0,
-          "weather_disruption": 23.0
+          "weather_disruption": 22.7
         },
         "weighted_contributions": {
           "crowd_pressure": 10.5,
@@ -1844,7 +1844,7 @@
           "highway_gridlock": 9.2,
           "transit_squeeze": 5.7,
           "epass_friction": 4.5,
-          "weather_disruption": 1.84
+          "weather_disruption": 1.82
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1865,8 +1865,8 @@
           "name": "Long Island, Lalaji Bay & Guitar Island Lagoon",
           "district": "North & Middle Andaman",
           "category": "Coastal & Beach",
-          "dci_score": 19.2,
-          "dci_saved": 19.6,
+          "dci_score": 19.0,
+          "dci_saved": 19.8,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3100,
           "epass_required": false
@@ -2028,18 +2028,18 @@
         "source": "open_meteo_live",
         "live": true,
         "temp_min_c": 24.7,
-        "temp_max_c": 31.3,
-        "rain_mm_3d_avg": 0.7,
-        "precip_prob_max_pct": 90,
+        "temp_max_c": 31.5,
+        "rain_mm_3d_avg": 0.8,
+        "precip_prob_max_pct": 84,
         "wind_max_kmh": 21.2,
         "weather_code": 51,
         "fog_risk": "Low",
         "condition_label": "Light drizzle",
-        "weather_disruption_score": 28.0
+        "weather_disruption_score": 27.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 42.9,
+        "dci_score": 42.8,
         "tier_id": "pleasant",
         "tier_label": "Pleasant & Manageable",
         "tier_short_label": "Low-Moderate Chaos",
@@ -2051,7 +2051,7 @@
           "highway_gridlock": 38.0,
           "transit_squeeze": 36.0,
           "epass_friction": 55.0,
-          "weather_disruption": 28.0
+          "weather_disruption": 27.0
         },
         "weighted_contributions": {
           "crowd_pressure": 12.0,
@@ -2059,7 +2059,7 @@
           "highway_gridlock": 7.6,
           "transit_squeeze": 5.4,
           "epass_friction": 5.5,
-          "weather_disruption": 2.24
+          "weather_disruption": 2.16
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2080,8 +2080,8 @@
           "name": "Diglipur Twin Ross & Smith Sandbar + Saddle Peak",
           "district": "North & Middle Andaman",
           "category": "Coastal & Beach",
-          "dci_score": 24.3,
-          "dci_saved": 18.6,
+          "dci_score": 24.6,
+          "dci_saved": 18.2,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3600,
           "epass_required": false
@@ -2244,19 +2244,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 27.3,
+        "temp_min_c": 27.4,
         "temp_max_c": 29.6,
         "rain_mm_3d_avg": 0.4,
-        "precip_prob_max_pct": 69,
+        "precip_prob_max_pct": 41,
         "wind_max_kmh": 32.4,
         "weather_code": 51,
         "fog_risk": "Low",
         "condition_label": "Light drizzle",
-        "weather_disruption_score": 25.1
+        "weather_disruption_score": 18.9
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 65.4,
+        "dci_score": 64.9,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -2268,7 +2268,7 @@
           "highway_gridlock": 62.0,
           "transit_squeeze": 82.0,
           "epass_friction": 35.0,
-          "weather_disruption": 25.1
+          "weather_disruption": 18.9
         },
         "weighted_contributions": {
           "crowd_pressure": 18.0,
@@ -2276,7 +2276,7 @@
           "highway_gridlock": 12.4,
           "transit_squeeze": 12.3,
           "epass_friction": 3.5,
-          "weather_disruption": 2.01
+          "weather_disruption": 1.51
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2297,8 +2297,8 @@
           "name": "Long Island, Lalaji Bay & Guitar Island Lagoon",
           "district": "North & Middle Andaman",
           "category": "Coastal & Beach",
-          "dci_score": 19.2,
-          "dci_saved": 46.2,
+          "dci_score": 19.0,
+          "dci_saved": 45.9,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3100,
           "epass_required": false
@@ -2308,8 +2308,8 @@
           "name": "Little Andaman (Hut Bay, Butler Bay Surf & White Surf Falls)",
           "district": "South Andaman",
           "category": "Coastal & Beach",
-          "dci_score": 23.7,
-          "dci_saved": 41.7,
+          "dci_score": 23.9,
+          "dci_saved": 41.0,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2700,
           "epass_required": false
@@ -2319,8 +2319,8 @@
           "name": "Diglipur Twin Ross & Smith Sandbar + Saddle Peak",
           "district": "North & Middle Andaman",
           "category": "Coastal & Beach",
-          "dci_score": 24.3,
-          "dci_saved": 41.1,
+          "dci_score": 24.6,
+          "dci_saved": 40.3,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3600,
           "epass_required": false
@@ -2482,18 +2482,18 @@
         "source": "open_meteo_live",
         "live": true,
         "temp_min_c": 24.4,
-        "temp_max_c": 30.6,
+        "temp_max_c": 31.0,
         "rain_mm_3d_avg": 2.0,
-        "precip_prob_max_pct": 90,
+        "precip_prob_max_pct": 84,
         "wind_max_kmh": 23.8,
         "weather_code": 81,
         "fog_risk": "Low",
         "condition_label": "Moderate showers",
-        "weather_disruption_score": 40.2
+        "weather_disruption_score": 38.9
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 72.3,
+        "dci_score": 72.2,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -2505,7 +2505,7 @@
           "highway_gridlock": 74.0,
           "transit_squeeze": 86.0,
           "epass_friction": 40.0,
-          "weather_disruption": 40.2
+          "weather_disruption": 38.9
         },
         "weighted_contributions": {
           "crowd_pressure": 20.0,
@@ -2513,7 +2513,7 @@
           "highway_gridlock": 14.8,
           "transit_squeeze": 12.9,
           "epass_friction": 4.0,
-          "weather_disruption": 3.22
+          "weather_disruption": 3.11
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2524,7 +2524,7 @@
           "weather_disruption": 0.08
         },
         "dominant_chaos_driver": "crowd_pressure",
-        "calmest_factor": "epass_friction"
+        "calmest_factor": "weather_disruption"
       },
       "rank": 8,
       "state_rank": 8,
@@ -2535,7 +2535,7 @@
           "district": "North & Middle Andaman",
           "category": "Backwaters & Wetland",
           "dci_score": 38.8,
-          "dci_saved": 33.5,
+          "dci_saved": 33.4,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 3400,
           "epass_required": true
@@ -2545,7 +2545,7 @@
           "name": "Wandoor Marine National Park, Jolly Buoy Coral & Chidiya Tapu",
           "district": "South Andaman",
           "category": "Coastal & Beach",
-          "dci_score": 42.9,
+          "dci_score": 42.8,
           "dci_saved": 29.4,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 5600,
@@ -2711,19 +2711,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 25.4,
-        "temp_max_c": 31.0,
+        "temp_min_c": 25.3,
+        "temp_max_c": 31.4,
         "rain_mm_3d_avg": 0.6,
-        "precip_prob_max_pct": 69,
+        "precip_prob_max_pct": 41,
         "wind_max_kmh": 23.3,
         "weather_code": 51,
         "fog_risk": "Low",
         "condition_label": "Light drizzle",
-        "weather_disruption_score": 23.1
+        "weather_disruption_score": 16.9
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 84.5,
+        "dci_score": 84.0,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -2735,7 +2735,7 @@
           "highway_gridlock": 82.0,
           "transit_squeeze": 92.0,
           "epass_friction": 65.0,
-          "weather_disruption": 23.1
+          "weather_disruption": 16.9
         },
         "weighted_contributions": {
           "crowd_pressure": 22.75,
@@ -2743,7 +2743,7 @@
           "highway_gridlock": 16.4,
           "transit_squeeze": 13.8,
           "epass_friction": 6.5,
-          "weather_disruption": 1.85
+          "weather_disruption": 1.35
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2764,8 +2764,8 @@
           "name": "Long Island, Lalaji Bay & Guitar Island Lagoon",
           "district": "North & Middle Andaman",
           "category": "Coastal & Beach",
-          "dci_score": 19.2,
-          "dci_saved": 65.3,
+          "dci_score": 19.0,
+          "dci_saved": 65.0,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3100,
           "epass_required": false
@@ -2775,8 +2775,8 @@
           "name": "Little Andaman (Hut Bay, Butler Bay Surf & White Surf Falls)",
           "district": "South Andaman",
           "category": "Coastal & Beach",
-          "dci_score": 23.7,
-          "dci_saved": 60.8,
+          "dci_score": 23.9,
+          "dci_saved": 60.1,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2700,
           "epass_required": false
@@ -2786,8 +2786,8 @@
           "name": "Diglipur Twin Ross & Smith Sandbar + Saddle Peak",
           "district": "North & Middle Andaman",
           "category": "Coastal & Beach",
-          "dci_score": 24.3,
-          "dci_saved": 60.2,
+          "dci_score": 24.6,
+          "dci_saved": 59.4,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3600,
           "epass_required": false

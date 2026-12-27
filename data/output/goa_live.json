@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-27T15:33:00+05:30",
+  "generated_at": "2026-12-27T18:58:08+05:30",
   "window": {
     "start_date": "2026-12-24",
     "end_date": "2026-12-31",
@@ -208,7 +208,7 @@
       "North Goa",
       "South Goa"
     ],
-    "lowest_dci": 21.7,
+    "lowest_dci": 21.6,
     "highest_dci": 83.6,
     "median_dci": 57.5,
     "mean_dci": 51.6,
@@ -228,7 +228,7 @@
         "district": "South Goa",
         "city_town": "Margao / Loutolim",
         "category": "Heritage & Temple",
-        "dci_score": 21.7,
+        "dci_score": 21.6,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4500,
@@ -298,7 +298,7 @@
         "district": "North Goa",
         "city_town": "Vagator / Assagao",
         "category": "Coastal & Beach",
-        "dci_score": 81.7,
+        "dci_score": 81.8,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 18500,
@@ -334,7 +334,7 @@
         "district": "South Goa",
         "city_town": "Margao / Loutolim",
         "category": "Heritage & Temple",
-        "dci_score": 21.7,
+        "dci_score": 21.6,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4500,
@@ -419,7 +419,7 @@
         "district": "North Goa",
         "city_town": "Vagator / Assagao",
         "category": "Coastal & Beach",
-        "dci_score": 81.7,
+        "dci_score": 81.8,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 18500,
@@ -472,7 +472,7 @@
         "district": "North Goa",
         "city_town": "Vagator / Assagao",
         "category": "Coastal & Beach",
-        "dci_score": 81.7,
+        "dci_score": 81.8,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 18500,
@@ -557,7 +557,7 @@
         "district": "South Goa",
         "city_town": "Margao / Loutolim",
         "category": "Heritage & Temple",
-        "dci_score": 21.7,
+        "dci_score": 21.6,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4500,
@@ -579,7 +579,7 @@
           "Margao / Loutolim"
         ],
         "avg_dci": 42.9,
-        "min_dci": 21.7,
+        "min_dci": 21.6,
         "max_dci": 66.1,
         "best_location_id": "ga-chandor-loutolim",
         "best_location_name": "Chandor & Loutolim Indo-Portuguese Mansion Hinterland",
@@ -596,7 +596,7 @@
           "Ribandar / Old Goa",
           "Vagator / Assagao"
         ],
-        "avg_dci": 63.1,
+        "avg_dci": 63.2,
         "min_dci": 24.1,
         "max_dci": 83.6,
         "best_location_id": "ga-divar-chorao-islands",
@@ -917,19 +917,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 20.8,
-        "temp_max_c": 35.5,
+        "temp_min_c": 21.1,
+        "temp_max_c": 34.8,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 2,
-        "wind_max_kmh": 16.0,
+        "precip_prob_max_pct": 0,
+        "wind_max_kmh": 14.4,
         "weather_code": 3,
         "fog_risk": "Low",
         "condition_label": "Overcast",
-        "weather_disruption_score": 6.4
+        "weather_disruption_score": 6.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 21.7,
+        "dci_score": 21.6,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -941,7 +941,7 @@
           "highway_gridlock": 24.0,
           "transit_squeeze": 28.0,
           "epass_friction": 0.0,
-          "weather_disruption": 6.4
+          "weather_disruption": 6.0
         },
         "weighted_contributions": {
           "crowd_pressure": 6.0,
@@ -949,7 +949,7 @@
           "highway_gridlock": 4.8,
           "transit_squeeze": 4.2,
           "epass_friction": 0.0,
-          "weather_disruption": 0.51
+          "weather_disruption": 0.48
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1120,11 +1120,11 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 21.3,
-        "temp_max_c": 34.4,
+        "temp_min_c": 22.0,
+        "temp_max_c": 33.9,
         "rain_mm_3d_avg": 0.0,
         "precip_prob_max_pct": 5,
-        "wind_max_kmh": 18.6,
+        "wind_max_kmh": 16.5,
         "weather_code": 3,
         "fog_risk": "Low",
         "condition_label": "Overcast",
@@ -1324,15 +1324,15 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 23.4,
-        "temp_max_c": 33.0,
+        "temp_min_c": 23.2,
+        "temp_max_c": 32.7,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 4,
-        "wind_max_kmh": 18.7,
+        "precip_prob_max_pct": 2,
+        "wind_max_kmh": 19.3,
         "weather_code": 3,
         "fog_risk": "Low",
         "condition_label": "Overcast",
-        "weather_disruption_score": 6.9
+        "weather_disruption_score": 6.4
       },
       "live_advisory": "",
       "dci": {
@@ -1348,7 +1348,7 @@
           "highway_gridlock": 26.0,
           "transit_squeeze": 32.0,
           "epass_friction": 10.0,
-          "weather_disruption": 6.9
+          "weather_disruption": 6.4
         },
         "weighted_contributions": {
           "crowd_pressure": 7.5,
@@ -1356,7 +1356,7 @@
           "highway_gridlock": 5.2,
           "transit_squeeze": 4.8,
           "epass_friction": 1.0,
-          "weather_disruption": 0.55
+          "weather_disruption": 0.51
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1528,15 +1528,15 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 21.5,
+        "temp_min_c": 21.4,
         "temp_max_c": 33.5,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 2,
-        "wind_max_kmh": 19.2,
+        "precip_prob_max_pct": 0,
+        "wind_max_kmh": 18.1,
         "weather_code": 3,
         "fog_risk": "Low",
         "condition_label": "Overcast",
-        "weather_disruption_score": 6.4
+        "weather_disruption_score": 6.0
       },
       "live_advisory": "",
       "dci": {
@@ -1552,7 +1552,7 @@
           "highway_gridlock": 64.0,
           "transit_squeeze": 70.0,
           "epass_friction": 0.0,
-          "weather_disruption": 6.4
+          "weather_disruption": 6.0
         },
         "weighted_contributions": {
           "crowd_pressure": 17.0,
@@ -1560,7 +1560,7 @@
           "highway_gridlock": 12.8,
           "transit_squeeze": 10.5,
           "epass_friction": 0.0,
-          "weather_disruption": 0.51
+          "weather_disruption": 0.48
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1581,8 +1581,8 @@
           "name": "Chandor & Loutolim Indo-Portuguese Mansion Hinterland",
           "district": "South Goa",
           "category": "Heritage & Temple",
-          "dci_score": 21.7,
-          "dci_saved": 35.8,
+          "dci_score": 21.6,
+          "dci_saved": 35.9,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4500,
           "epass_required": false
@@ -1754,15 +1754,15 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 23.3,
-        "temp_max_c": 33.0,
+        "temp_min_c": 23.2,
+        "temp_max_c": 32.7,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 2,
-        "wind_max_kmh": 18.7,
+        "precip_prob_max_pct": 0,
+        "wind_max_kmh": 19.3,
         "weather_code": 3,
         "fog_risk": "Low",
         "condition_label": "Overcast",
-        "weather_disruption_score": 6.4
+        "weather_disruption_score": 6.0
       },
       "live_advisory": "",
       "dci": {
@@ -1778,7 +1778,7 @@
           "highway_gridlock": 75.0,
           "transit_squeeze": 76.0,
           "epass_friction": 0.0,
-          "weather_disruption": 6.4
+          "weather_disruption": 6.0
         },
         "weighted_contributions": {
           "crowd_pressure": 20.25,
@@ -1786,7 +1786,7 @@
           "highway_gridlock": 15.0,
           "transit_squeeze": 11.4,
           "epass_friction": 0.0,
-          "weather_disruption": 0.51
+          "weather_disruption": 0.48
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1807,8 +1807,8 @@
           "name": "Chandor & Loutolim Indo-Portuguese Mansion Hinterland",
           "district": "South Goa",
           "category": "Heritage & Temple",
-          "dci_score": 21.7,
-          "dci_saved": 44.4,
+          "dci_score": 21.6,
+          "dci_saved": 44.5,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4500,
           "epass_required": false
@@ -1980,19 +1980,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 20.0,
-        "temp_max_c": 34.6,
-        "rain_mm_3d_avg": 0.1,
-        "precip_prob_max_pct": 2,
-        "wind_max_kmh": 17.7,
+        "temp_min_c": 20.4,
+        "temp_max_c": 34.4,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 4,
+        "wind_max_kmh": 18.8,
         "weather_code": 3,
         "fog_risk": "Low",
         "condition_label": "Overcast",
-        "weather_disruption_score": 6.8
+        "weather_disruption_score": 6.9
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 81.7,
+        "dci_score": 81.8,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -2004,7 +2004,7 @@
           "highway_gridlock": 93.0,
           "transit_squeeze": 88.0,
           "epass_friction": 25.0,
-          "weather_disruption": 6.8
+          "weather_disruption": 6.9
         },
         "weighted_contributions": {
           "crowd_pressure": 23.5,
@@ -2012,7 +2012,7 @@
           "highway_gridlock": 18.6,
           "transit_squeeze": 13.2,
           "epass_friction": 2.5,
-          "weather_disruption": 0.54
+          "weather_disruption": 0.55
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2034,7 +2034,7 @@
           "district": "North Goa",
           "category": "Backwaters & Wetland",
           "dci_score": 24.1,
-          "dci_saved": 57.6,
+          "dci_saved": 57.7,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4900,
           "epass_required": false
@@ -2045,7 +2045,7 @@
           "district": "South Goa",
           "category": "Coastal & Beach",
           "dci_score": 26.5,
-          "dci_saved": 55.2,
+          "dci_saved": 55.3,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4600,
           "epass_required": false
@@ -2207,15 +2207,15 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 21.1,
-        "temp_max_c": 33.6,
+        "temp_min_c": 21.5,
+        "temp_max_c": 33.7,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 2,
-        "wind_max_kmh": 19.3,
+        "precip_prob_max_pct": 4,
+        "wind_max_kmh": 20.4,
         "weather_code": 3,
         "fog_risk": "Low",
         "condition_label": "Overcast",
-        "weather_disruption_score": 6.4
+        "weather_disruption_score": 6.9
       },
       "live_advisory": "",
       "dci": {
@@ -2231,7 +2231,7 @@
           "highway_gridlock": 96.0,
           "transit_squeeze": 90.0,
           "epass_friction": 25.0,
-          "weather_disruption": 6.4
+          "weather_disruption": 6.9
         },
         "weighted_contributions": {
           "crowd_pressure": 24.25,
@@ -2239,7 +2239,7 @@
           "highway_gridlock": 19.2,
           "transit_squeeze": 13.5,
           "epass_friction": 2.5,
-          "weather_disruption": 0.51
+          "weather_disruption": 0.55
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2260,8 +2260,8 @@
           "name": "Chandor & Loutolim Indo-Portuguese Mansion Hinterland",
           "district": "South Goa",
           "category": "Heritage & Temple",
-          "dci_score": 21.7,
-          "dci_saved": 61.9,
+          "dci_score": 21.6,
+          "dci_saved": 62.0,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4500,
           "epass_required": false

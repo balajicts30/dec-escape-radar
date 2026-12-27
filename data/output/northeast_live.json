@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-27T15:33:00+05:30",
+  "generated_at": "2026-12-27T18:58:08+05:30",
   "window": {
     "start_date": "2026-12-24",
     "end_date": "2026-12-31",
@@ -222,8 +222,8 @@
       "West Garo Hills (Meghalaya)"
     ],
     "lowest_dci": 15.6,
-    "highest_dci": 84.0,
-    "median_dci": 30.7,
+    "highest_dci": 83.9,
+    "median_dci": 30.6,
     "mean_dci": 43.5,
     "tier_counts": {
       "serene": 8,
@@ -294,7 +294,7 @@
         "district": "Gangtok (Sikkim)",
         "city_town": "Gangtok City",
         "category": "Hill Station",
-        "dci_score": 84.0,
+        "dci_score": 83.9,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 12800,
@@ -415,7 +415,7 @@
         "district": "Lower Subansiri (Arunachal)",
         "city_town": "Ziro / Hapoli",
         "category": "Hill Station",
-        "dci_score": 23.9,
+        "dci_score": 24.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3100,
@@ -449,7 +449,7 @@
         "district": "Aizawl (Mizoram)",
         "city_town": "Aizawl / Reiek",
         "category": "Hill Station",
-        "dci_score": 26.4,
+        "dci_score": 26.5,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3000,
@@ -483,7 +483,7 @@
         "district": "Namchi / Gyalshing (Sikkim)",
         "city_town": "Ravangla / Rinchenpong",
         "category": "Hill Station",
-        "dci_score": 30.7,
+        "dci_score": 30.6,
         "tier_label": "Pleasant & Manageable",
         "tier_color": "#0ea5e9",
         "dec_peak_adr_inr": 4400,
@@ -519,7 +519,7 @@
         "district": "Gangtok (Sikkim)",
         "city_town": "Gangtok City",
         "category": "Hill Station",
-        "dci_score": 84.0,
+        "dci_score": 83.9,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 12800,
@@ -570,7 +570,7 @@
         "district": "Tawang (Arunachal)",
         "city_town": "Tawang / Dirang",
         "category": "Hill Station",
-        "dci_score": 76.8,
+        "dci_score": 76.7,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 10500,
@@ -587,7 +587,7 @@
         "district": "Mangan (Sikkim)",
         "city_town": "Lachung",
         "category": "Hill Station",
-        "dci_score": 75.5,
+        "dci_score": 75.2,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 10200,
@@ -604,7 +604,7 @@
         "district": "Golaghat (Assam)",
         "city_town": "Kohora",
         "category": "Wildlife & Forest",
-        "dci_score": 65.7,
+        "dci_score": 65.6,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 11200,
@@ -638,7 +638,7 @@
         "district": "Namchi / Gyalshing (Sikkim)",
         "city_town": "Ravangla / Rinchenpong",
         "category": "Hill Station",
-        "dci_score": 30.7,
+        "dci_score": 30.6,
         "tier_label": "Pleasant & Manageable",
         "tier_color": "#0ea5e9",
         "dec_peak_adr_inr": 4400,
@@ -672,7 +672,7 @@
         "district": "Aizawl (Mizoram)",
         "city_town": "Aizawl / Reiek",
         "category": "Hill Station",
-        "dci_score": 26.4,
+        "dci_score": 26.5,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3000,
@@ -754,9 +754,9 @@
         "cities": [
           "Ziro / Hapoli"
         ],
-        "avg_dci": 23.9,
-        "min_dci": 23.9,
-        "max_dci": 23.9,
+        "avg_dci": 24.0,
+        "min_dci": 24.0,
+        "max_dci": 24.0,
         "best_location_id": "ne-ziro-apatani-valley",
         "best_location_name": "Ziro Pine Plateau & Hong Apatani Heritage Villages (Arunachal)",
         "worst_location_id": "ne-ziro-apatani-valley",
@@ -786,9 +786,9 @@
         "cities": [
           "Aizawl / Reiek"
         ],
-        "avg_dci": 26.4,
-        "min_dci": 26.4,
-        "max_dci": 26.4,
+        "avg_dci": 26.5,
+        "min_dci": 26.5,
+        "max_dci": 26.5,
         "best_location_id": "ne-aizawl-reiek-hwaifang",
         "best_location_name": "Reiek Heritage Peak & Hmuifang Cloud Forest (Mizoram)",
         "worst_location_id": "ne-aizawl-reiek-hwaifang",
@@ -818,9 +818,9 @@
         "cities": [
           "Ravangla / Rinchenpong"
         ],
-        "avg_dci": 30.7,
-        "min_dci": 30.7,
-        "max_dci": 30.7,
+        "avg_dci": 30.6,
+        "min_dci": 30.6,
+        "max_dci": 30.6,
         "best_location_id": "ne-ravangla-rinchenpong",
         "best_location_name": "Ravangla Buddha Park & Rinchenpong Kanchenjunga Ridge (Sikkim)",
         "worst_location_id": "ne-ravangla-rinchenpong",
@@ -850,9 +850,9 @@
         "cities": [
           "Kohora"
         ],
-        "avg_dci": 65.7,
-        "min_dci": 65.7,
-        "max_dci": 65.7,
+        "avg_dci": 65.6,
+        "min_dci": 65.6,
+        "max_dci": 65.6,
         "best_location_id": "ne-kaziranga-kohora",
         "best_location_name": "Kaziranga National Park (Kohora, Bagori & Agoratoli) (Assam)",
         "worst_location_id": "ne-kaziranga-kohora",
@@ -866,9 +866,9 @@
         "cities": [
           "Lachung"
         ],
-        "avg_dci": 75.5,
-        "min_dci": 75.5,
-        "max_dci": 75.5,
+        "avg_dci": 75.2,
+        "min_dci": 75.2,
+        "max_dci": 75.2,
         "best_location_id": "ne-lachung-yumthang",
         "best_location_name": "Lachung, Yumthang Snow Valley & Zero Point (North Sikkim)",
         "worst_location_id": "ne-lachung-yumthang",
@@ -882,9 +882,9 @@
         "cities": [
           "Tawang / Dirang"
         ],
-        "avg_dci": 76.8,
-        "min_dci": 76.8,
-        "max_dci": 76.8,
+        "avg_dci": 76.7,
+        "min_dci": 76.7,
+        "max_dci": 76.7,
         "best_location_id": "ne-tawang-sela-bumla",
         "best_location_name": "Tawang Monastery, Sela Pass & Madhuri Lake (Arunachal)",
         "worst_location_id": "ne-tawang-sela-bumla",
@@ -915,9 +915,9 @@
         "cities": [
           "Gangtok City"
         ],
-        "avg_dci": 84.0,
-        "min_dci": 84.0,
-        "max_dci": 84.0,
+        "avg_dci": 83.9,
+        "min_dci": 83.9,
+        "max_dci": 83.9,
         "best_location_id": "ne-gangtok-mg-tsomgo",
         "best_location_name": "Gangtok MG Marg, Tsomgo Frozen Lake & Nathu-La Pass (Sikkim)",
         "worst_location_id": "ne-gangtok-mg-tsomgo",
@@ -1237,12 +1237,12 @@
         "temp_min_c": 14.0,
         "temp_max_c": 26.1,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 2,
-        "wind_max_kmh": 6.5,
+        "precip_prob_max_pct": 0,
+        "wind_max_kmh": 6.1,
         "weather_code": 3,
         "fog_risk": "Low",
         "condition_label": "Overcast",
-        "weather_disruption_score": 6.4
+        "weather_disruption_score": 6.0
       },
       "live_advisory": "",
       "dci": {
@@ -1258,7 +1258,7 @@
           "highway_gridlock": 16.0,
           "transit_squeeze": 26.0,
           "epass_friction": 0.0,
-          "weather_disruption": 6.4
+          "weather_disruption": 6.0
         },
         "weighted_contributions": {
           "crowd_pressure": 4.5,
@@ -1266,7 +1266,7 @@
           "highway_gridlock": 3.2,
           "transit_squeeze": 3.9,
           "epass_friction": 0.0,
-          "weather_disruption": 0.51
+          "weather_disruption": 0.48
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1439,10 +1439,10 @@
         "source": "open_meteo_live",
         "live": true,
         "temp_min_c": 13.9,
-        "temp_max_c": 25.5,
+        "temp_max_c": 25.3,
         "rain_mm_3d_avg": 0.0,
         "precip_prob_max_pct": 0,
-        "wind_max_kmh": 5.8,
+        "wind_max_kmh": 6.2,
         "weather_code": 3,
         "fog_risk": "Low",
         "condition_label": "Overcast",
@@ -1642,10 +1642,10 @@
         "source": "open_meteo_live",
         "live": true,
         "temp_min_c": 9.5,
-        "temp_max_c": 19.2,
+        "temp_max_c": 18.7,
         "rain_mm_3d_avg": 0.1,
         "precip_prob_max_pct": 4,
-        "wind_max_kmh": 4.8,
+        "wind_max_kmh": 5.6,
         "weather_code": 51,
         "fog_risk": "Early mist likely",
         "condition_label": "Light drizzle",
@@ -1843,15 +1843,15 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 7.7,
-        "temp_max_c": 21.2,
+        "temp_min_c": 8.4,
+        "temp_max_c": 21.6,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 4,
-        "wind_max_kmh": 15.5,
+        "precip_prob_max_pct": 2,
+        "wind_max_kmh": 15.1,
         "weather_code": 45,
         "fog_risk": "High ghat fog risk",
         "condition_label": "Morning mist / fog",
-        "weather_disruption_score": 26.9
+        "weather_disruption_score": 26.4
       },
       "live_advisory": "",
       "dci": {
@@ -1867,7 +1867,7 @@
           "highway_gridlock": 22.0,
           "transit_squeeze": 29.0,
           "epass_friction": 0.0,
-          "weather_disruption": 26.9
+          "weather_disruption": 26.4
         },
         "weighted_contributions": {
           "crowd_pressure": 6.25,
@@ -1875,7 +1875,7 @@
           "highway_gridlock": 4.4,
           "transit_squeeze": 4.35,
           "epass_friction": 0.0,
-          "weather_disruption": 2.15
+          "weather_disruption": 2.11
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2048,18 +2048,18 @@
         "source": "open_meteo_live",
         "live": true,
         "temp_min_c": 4.6,
-        "temp_max_c": 18.7,
+        "temp_max_c": 19.0,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 0,
+        "precip_prob_max_pct": 4,
         "wind_max_kmh": 8.3,
         "weather_code": 3,
         "fog_risk": "Early mist likely",
         "condition_label": "Overcast",
-        "weather_disruption_score": 6.0
+        "weather_disruption_score": 6.9
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 23.9,
+        "dci_score": 24.0,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -2071,7 +2071,7 @@
           "highway_gridlock": 21.0,
           "transit_squeeze": 32.0,
           "epass_friction": 45.0,
-          "weather_disruption": 6.0
+          "weather_disruption": 6.9
         },
         "weighted_contributions": {
           "crowd_pressure": 5.5,
@@ -2079,7 +2079,7 @@
           "highway_gridlock": 4.2,
           "transit_squeeze": 4.8,
           "epass_friction": 4.5,
-          "weather_disruption": 0.48
+          "weather_disruption": 0.55
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2249,14 +2249,14 @@
         "source": "open_meteo_live",
         "live": true,
         "temp_min_c": 11.1,
-        "temp_max_c": 23.9,
+        "temp_max_c": 23.5,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 0,
-        "wind_max_kmh": 5.5,
+        "precip_prob_max_pct": 2,
+        "wind_max_kmh": 7.6,
         "weather_code": 45,
         "fog_risk": "Low",
         "condition_label": "Morning mist / fog",
-        "weather_disruption_score": 16.0
+        "weather_disruption_score": 16.4
       },
       "live_advisory": "",
       "dci": {
@@ -2272,7 +2272,7 @@
           "highway_gridlock": 20.0,
           "transit_squeeze": 34.0,
           "epass_friction": 45.0,
-          "weather_disruption": 16.0
+          "weather_disruption": 16.4
         },
         "weighted_contributions": {
           "crowd_pressure": 5.75,
@@ -2280,7 +2280,7 @@
           "highway_gridlock": 4.0,
           "transit_squeeze": 5.1,
           "epass_friction": 4.5,
-          "weather_disruption": 1.28
+          "weather_disruption": 1.31
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2450,19 +2450,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 6.5,
-        "temp_max_c": 21.0,
+        "temp_min_c": 7.0,
+        "temp_max_c": 21.6,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 2,
-        "wind_max_kmh": 7.1,
+        "precip_prob_max_pct": 6,
+        "wind_max_kmh": 7.4,
         "weather_code": 45,
         "fog_risk": "High ghat fog risk",
         "condition_label": "Morning mist / fog",
-        "weather_disruption_score": 26.4
+        "weather_disruption_score": 27.3
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 26.4,
+        "dci_score": 26.5,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -2474,7 +2474,7 @@
           "highway_gridlock": 22.0,
           "transit_squeeze": 32.0,
           "epass_friction": 45.0,
-          "weather_disruption": 26.4
+          "weather_disruption": 27.3
         },
         "weighted_contributions": {
           "crowd_pressure": 6.0,
@@ -2482,7 +2482,7 @@
           "highway_gridlock": 4.4,
           "transit_squeeze": 4.8,
           "epass_friction": 4.5,
-          "weather_disruption": 2.11
+          "weather_disruption": 2.18
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2654,10 +2654,10 @@
         "source": "open_meteo_live",
         "live": true,
         "temp_min_c": 11.4,
-        "temp_max_c": 19.5,
+        "temp_max_c": 19.6,
         "rain_mm_3d_avg": 0.0,
         "precip_prob_max_pct": 0,
-        "wind_max_kmh": 6.5,
+        "wind_max_kmh": 7.0,
         "weather_code": 3,
         "fog_risk": "Early mist likely",
         "condition_label": "Overcast",
@@ -2856,19 +2856,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 4.6,
-        "temp_max_c": 15.8,
-        "rain_mm_3d_avg": 0.4,
-        "precip_prob_max_pct": 35,
-        "wind_max_kmh": 4.3,
+        "temp_min_c": 5.3,
+        "temp_max_c": 16.0,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 37,
+        "wind_max_kmh": 7.7,
         "weather_code": 3,
         "fog_risk": "Early mist likely",
         "condition_label": "Overcast",
-        "weather_disruption_score": 15.0
+        "weather_disruption_score": 14.1
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 30.7,
+        "dci_score": 30.6,
         "tier_id": "pleasant",
         "tier_label": "Pleasant & Manageable",
         "tier_short_label": "Low-Moderate Chaos",
@@ -2880,7 +2880,7 @@
           "highway_gridlock": 32.0,
           "transit_squeeze": 36.0,
           "epass_friction": 15.0,
-          "weather_disruption": 15.0
+          "weather_disruption": 14.1
         },
         "weighted_contributions": {
           "crowd_pressure": 8.5,
@@ -2888,7 +2888,7 @@
           "highway_gridlock": 6.4,
           "transit_squeeze": 5.4,
           "epass_friction": 1.5,
-          "weather_disruption": 1.2
+          "weather_disruption": 1.13
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2899,7 +2899,7 @@
           "weather_disruption": 0.08
         },
         "dominant_chaos_driver": "crowd_pressure",
-        "calmest_factor": "epass_friction"
+        "calmest_factor": "weather_disruption"
       },
       "rank": 9,
       "state_rank": 9,
@@ -3059,14 +3059,14 @@
         "source": "open_meteo_live",
         "live": true,
         "temp_min_c": 15.7,
-        "temp_max_c": 25.3,
+        "temp_max_c": 25.5,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 0,
-        "wind_max_kmh": 6.8,
+        "precip_prob_max_pct": 2,
+        "wind_max_kmh": 5.6,
         "weather_code": 3,
         "fog_risk": "Low",
         "condition_label": "Overcast",
-        "weather_disruption_score": 6.0
+        "weather_disruption_score": 6.4
       },
       "live_advisory": "",
       "dci": {
@@ -3082,7 +3082,7 @@
           "highway_gridlock": 33.0,
           "transit_squeeze": 28.0,
           "epass_friction": 25.0,
-          "weather_disruption": 6.0
+          "weather_disruption": 6.4
         },
         "weighted_contributions": {
           "crowd_pressure": 9.5,
@@ -3090,7 +3090,7 @@
           "highway_gridlock": 6.6,
           "transit_squeeze": 4.2,
           "epass_friction": 2.5,
-          "weather_disruption": 0.48
+          "weather_disruption": 0.51
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -3261,18 +3261,18 @@
         "source": "open_meteo_live",
         "live": true,
         "temp_min_c": 14.4,
-        "temp_max_c": 25.3,
+        "temp_max_c": 25.1,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 2,
-        "wind_max_kmh": 7.3,
+        "precip_prob_max_pct": 0,
+        "wind_max_kmh": 6.3,
         "weather_code": 3,
         "fog_risk": "Low",
         "condition_label": "Overcast",
-        "weather_disruption_score": 6.4
+        "weather_disruption_score": 6.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 65.7,
+        "dci_score": 65.6,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -3284,7 +3284,7 @@
           "highway_gridlock": 68.0,
           "transit_squeeze": 66.0,
           "epass_friction": 55.0,
-          "weather_disruption": 6.4
+          "weather_disruption": 6.0
         },
         "weighted_contributions": {
           "crowd_pressure": 19.0,
@@ -3292,7 +3292,7 @@
           "highway_gridlock": 13.6,
           "transit_squeeze": 9.9,
           "epass_friction": 5.5,
-          "weather_disruption": 0.51
+          "weather_disruption": 0.48
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -3314,7 +3314,7 @@
           "district": "Majuli (Assam)",
           "category": "Craft & Rural",
           "dci_score": 17.3,
-          "dci_saved": 48.4,
+          "dci_saved": 48.3,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2400,
           "epass_required": false
@@ -3325,7 +3325,7 @@
           "district": "Morigaon (Assam)",
           "category": "Wildlife & Forest",
           "dci_score": 30.8,
-          "dci_saved": 34.9,
+          "dci_saved": 34.8,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 4000,
           "epass_required": false
@@ -3484,19 +3484,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 0.1,
-        "temp_max_c": 15.2,
-        "rain_mm_3d_avg": 1.9,
-        "precip_prob_max_pct": 96,
-        "wind_max_kmh": 8.3,
-        "weather_code": 51,
+        "temp_min_c": -1.1,
+        "temp_max_c": 16.3,
+        "rain_mm_3d_avg": 1.1,
+        "precip_prob_max_pct": 90,
+        "wind_max_kmh": 11.4,
+        "weather_code": 3,
         "fog_risk": "Early mist likely",
-        "condition_label": "Light drizzle",
-        "weather_disruption_score": 44.2
+        "condition_label": "Overcast",
+        "weather_disruption_score": 40.3
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 75.5,
+        "dci_score": 75.2,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -3508,7 +3508,7 @@
           "highway_gridlock": 82.0,
           "transit_squeeze": 76.0,
           "epass_friction": 85.0,
-          "weather_disruption": 44.2
+          "weather_disruption": 40.3
         },
         "weighted_contributions": {
           "crowd_pressure": 18.75,
@@ -3516,7 +3516,7 @@
           "highway_gridlock": 16.4,
           "transit_squeeze": 11.4,
           "epass_friction": 8.5,
-          "weather_disruption": 3.54
+          "weather_disruption": 3.22
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -3538,7 +3538,7 @@
           "district": "Eastern West Khasi Hills (Meghalaya)",
           "category": "Hill Station",
           "dci_score": 22.4,
-          "dci_saved": 53.1,
+          "dci_saved": 52.8,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3500,
           "epass_required": false
@@ -3548,8 +3548,8 @@
           "name": "Ziro Pine Plateau & Hong Apatani Heritage Villages (Arunachal)",
           "district": "Lower Subansiri (Arunachal)",
           "category": "Hill Station",
-          "dci_score": 23.9,
-          "dci_saved": 51.6,
+          "dci_score": 24.0,
+          "dci_saved": 51.2,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3100,
           "epass_required": true
@@ -3559,8 +3559,8 @@
           "name": "Ravangla Buddha Park & Rinchenpong Kanchenjunga Ridge (Sikkim)",
           "district": "Namchi / Gyalshing (Sikkim)",
           "category": "Hill Station",
-          "dci_score": 30.7,
-          "dci_saved": 44.8,
+          "dci_score": 30.6,
+          "dci_saved": 44.6,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 4400,
           "epass_required": false
@@ -3720,19 +3720,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": -0.6,
-        "temp_max_c": 12.8,
-        "rain_mm_3d_avg": 0.5,
-        "precip_prob_max_pct": 24,
-        "wind_max_kmh": 6.9,
+        "temp_min_c": -2.3,
+        "temp_max_c": 13.2,
+        "rain_mm_3d_avg": 0.2,
+        "precip_prob_max_pct": 25,
+        "wind_max_kmh": 8.1,
         "weather_code": 3,
         "fog_risk": "Early mist likely",
         "condition_label": "Overcast",
-        "weather_disruption_score": 12.9
+        "weather_disruption_score": 12.1
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 76.8,
+        "dci_score": 76.7,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -3744,7 +3744,7 @@
           "highway_gridlock": 88.0,
           "transit_squeeze": 82.0,
           "epass_friction": 85.0,
-          "weather_disruption": 12.9
+          "weather_disruption": 12.1
         },
         "weighted_contributions": {
           "crowd_pressure": 19.75,
@@ -3752,7 +3752,7 @@
           "highway_gridlock": 17.6,
           "transit_squeeze": 12.3,
           "epass_friction": 8.5,
-          "weather_disruption": 1.03
+          "weather_disruption": 0.97
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -3774,7 +3774,7 @@
           "district": "Eastern West Khasi Hills (Meghalaya)",
           "category": "Hill Station",
           "dci_score": 22.4,
-          "dci_saved": 54.4,
+          "dci_saved": 54.3,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3500,
           "epass_required": false
@@ -3784,8 +3784,8 @@
           "name": "Ziro Pine Plateau & Hong Apatani Heritage Villages (Arunachal)",
           "district": "Lower Subansiri (Arunachal)",
           "category": "Hill Station",
-          "dci_score": 23.9,
-          "dci_saved": 52.9,
+          "dci_score": 24.0,
+          "dci_saved": 52.7,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3100,
           "epass_required": true
@@ -3795,8 +3795,8 @@
           "name": "Reiek Heritage Peak & Hmuifang Cloud Forest (Mizoram)",
           "district": "Aizawl (Mizoram)",
           "category": "Hill Station",
-          "dci_score": 26.4,
-          "dci_saved": 50.4,
+          "dci_score": 26.5,
+          "dci_saved": 50.2,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3000,
           "epass_required": true
@@ -3957,15 +3957,15 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 9.0,
+        "temp_min_c": 8.9,
         "temp_max_c": 19.6,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 4,
-        "wind_max_kmh": 8.7,
+        "precip_prob_max_pct": 0,
+        "wind_max_kmh": 9.0,
         "weather_code": 45,
         "fog_risk": "High ghat fog risk",
         "condition_label": "Morning mist / fog",
-        "weather_disruption_score": 26.9
+        "weather_disruption_score": 26.0
       },
       "live_advisory": "",
       "dci": {
@@ -3981,7 +3981,7 @@
           "highway_gridlock": 91.0,
           "transit_squeeze": 78.0,
           "epass_friction": 15.0,
-          "weather_disruption": 26.9
+          "weather_disruption": 26.0
         },
         "weighted_contributions": {
           "crowd_pressure": 22.25,
@@ -3989,7 +3989,7 @@
           "highway_gridlock": 18.2,
           "transit_squeeze": 11.7,
           "epass_friction": 1.5,
-          "weather_disruption": 2.15
+          "weather_disruption": 2.08
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -4189,11 +4189,11 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 8.8,
+        "temp_min_c": 9.0,
         "temp_max_c": 21.5,
         "rain_mm_3d_avg": 0.0,
         "precip_prob_max_pct": 0,
-        "wind_max_kmh": 10.7,
+        "wind_max_kmh": 9.6,
         "weather_code": 45,
         "fog_risk": "High ghat fog risk",
         "condition_label": "Morning mist / fog",
@@ -4427,18 +4427,18 @@
         "source": "open_meteo_live",
         "live": true,
         "temp_min_c": 8.0,
-        "temp_max_c": 18.5,
-        "rain_mm_3d_avg": 0.1,
-        "precip_prob_max_pct": 40,
-        "wind_max_kmh": 5.9,
+        "temp_max_c": 20.2,
+        "rain_mm_3d_avg": 0.3,
+        "precip_prob_max_pct": 31,
+        "wind_max_kmh": 6.4,
         "weather_code": 3,
         "fog_risk": "Early mist likely",
         "condition_label": "Overcast",
-        "weather_disruption_score": 15.1
+        "weather_disruption_score": 13.8
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 84.0,
+        "dci_score": 83.9,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -4450,7 +4450,7 @@
           "highway_gridlock": 89.0,
           "transit_squeeze": 84.0,
           "epass_friction": 80.0,
-          "weather_disruption": 15.1
+          "weather_disruption": 13.8
         },
         "weighted_contributions": {
           "crowd_pressure": 22.5,
@@ -4458,7 +4458,7 @@
           "highway_gridlock": 17.8,
           "transit_squeeze": 12.6,
           "epass_friction": 8.0,
-          "weather_disruption": 1.21
+          "weather_disruption": 1.1
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -4480,7 +4480,7 @@
           "district": "Kohima (Nagaland)",
           "category": "Hill Station",
           "dci_score": 26.8,
-          "dci_saved": 57.2,
+          "dci_saved": 57.1,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3300,
           "epass_required": true
@@ -4490,7 +4490,7 @@
           "name": "Ravangla Buddha Park & Rinchenpong Kanchenjunga Ridge (Sikkim)",
           "district": "Namchi / Gyalshing (Sikkim)",
           "category": "Hill Station",
-          "dci_score": 30.7,
+          "dci_score": 30.6,
           "dci_saved": 53.3,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 4400,
