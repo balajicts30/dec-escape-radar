@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-27T18:58:09+05:30",
+  "generated_at": "2026-12-28T03:53:16+05:30",
   "window": {
     "start_date": "2026-12-24",
     "end_date": "2026-12-31",
@@ -212,13 +212,13 @@
       "Shimla",
       "Sirmaur"
     ],
-    "lowest_dci": 24.0,
+    "lowest_dci": 21.5,
     "highest_dci": 93.2,
     "median_dci": 66.6,
-    "mean_dci": 56.4,
+    "mean_dci": 55.8,
     "tier_counts": {
-      "serene": 3,
-      "pleasant": 1,
+      "serene": 4,
+      "pleasant": 0,
       "busy": 2,
       "gridlock": 3
     },
@@ -232,7 +232,7 @@
         "district": "Sirmaur",
         "city_town": "Nahan / Dadahu",
         "category": "Backwaters & Wetland",
-        "dci_score": 24.0,
+        "dci_score": 21.5,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2850,
@@ -242,23 +242,6 @@
       },
       {
         "rank": 2,
-        "id": "hp-chamba-bharmour",
-        "name": "Chamba Heritage Chaugan & Chamera Lake Fjord",
-        "state_code": "HP",
-        "state_name": "Himachal Pradesh",
-        "district": "Chamba",
-        "city_town": "Chamba Town",
-        "category": "Heritage & Temple",
-        "dci_score": 26.2,
-        "tier_label": "Serene Escape",
-        "tier_color": "#10b981",
-        "dec_peak_adr_inr": 2750,
-        "surge_multiplier": 1.25,
-        "epass_required": false,
-        "top_quiet_swap": null
-      },
-      {
-        "rank": 3,
         "id": "hp-barot-uhl-valley",
         "name": "Barot Trout Valley & Nargu Cedar Sanctuary",
         "state_code": "HP",
@@ -266,11 +249,28 @@
         "district": "Mandi",
         "city_town": "Barot / Jogindernagar",
         "category": "Hill Station",
-        "dci_score": 26.6,
+        "dci_score": 26.1,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2700,
         "surge_multiplier": 1.29,
+        "epass_required": false,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 3,
+        "id": "hp-chamba-bharmour",
+        "name": "Chamba Heritage Chaugan & Chamera Lake Fjord",
+        "state_code": "HP",
+        "state_name": "Himachal Pradesh",
+        "district": "Chamba",
+        "city_town": "Chamba Town",
+        "category": "Heritage & Temple",
+        "dci_score": 27.0,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
+        "dec_peak_adr_inr": 2750,
+        "surge_multiplier": 1.25,
         "epass_required": false,
         "top_quiet_swap": null
       }
@@ -302,7 +302,7 @@
         "district": "Shimla",
         "city_town": "Shimla City",
         "category": "Hill Station",
-        "dci_score": 87.1,
+        "dci_score": 85.7,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 14200,
@@ -338,7 +338,7 @@
         "district": "Sirmaur",
         "city_town": "Nahan / Dadahu",
         "category": "Backwaters & Wetland",
-        "dci_score": 24.0,
+        "dci_score": 21.5,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2850,
@@ -348,23 +348,6 @@
       },
       {
         "rank": 2,
-        "id": "hp-chamba-bharmour",
-        "name": "Chamba Heritage Chaugan & Chamera Lake Fjord",
-        "state_code": "HP",
-        "state_name": "Himachal Pradesh",
-        "district": "Chamba",
-        "city_town": "Chamba Town",
-        "category": "Heritage & Temple",
-        "dci_score": 26.2,
-        "tier_label": "Serene Escape",
-        "tier_color": "#10b981",
-        "dec_peak_adr_inr": 2750,
-        "surge_multiplier": 1.25,
-        "epass_required": false,
-        "top_quiet_swap": null
-      },
-      {
-        "rank": 3,
         "id": "hp-barot-uhl-valley",
         "name": "Barot Trout Valley & Nargu Cedar Sanctuary",
         "state_code": "HP",
@@ -372,11 +355,28 @@
         "district": "Mandi",
         "city_town": "Barot / Jogindernagar",
         "category": "Hill Station",
-        "dci_score": 26.6,
+        "dci_score": 26.1,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2700,
         "surge_multiplier": 1.29,
+        "epass_required": false,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 3,
+        "id": "hp-chamba-bharmour",
+        "name": "Chamba Heritage Chaugan & Chamera Lake Fjord",
+        "state_code": "HP",
+        "state_name": "Himachal Pradesh",
+        "district": "Chamba",
+        "city_town": "Chamba Town",
+        "category": "Heritage & Temple",
+        "dci_score": 27.0,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
+        "dec_peak_adr_inr": 2750,
+        "surge_multiplier": 1.25,
         "epass_required": false,
         "top_quiet_swap": null
       },
@@ -389,9 +389,9 @@
         "district": "Kullu",
         "city_town": "Gushaini / Banjar",
         "category": "Waterfall & Gorge",
-        "dci_score": 31.0,
-        "tier_label": "Pleasant & Manageable",
-        "tier_color": "#0ea5e9",
+        "dci_score": 29.6,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
         "dec_peak_adr_inr": 3800,
         "surge_multiplier": 1.36,
         "epass_required": false,
@@ -412,7 +412,7 @@
         "dec_peak_adr_inr": 7800,
         "surge_multiplier": 2.29,
         "epass_required": false,
-        "top_quiet_swap": "Chamba Heritage Chaugan & Chamera Lake Fjord"
+        "top_quiet_swap": "Barot Trout Valley & Nargu Cedar Sanctuary"
       },
       {
         "rank": 6,
@@ -429,7 +429,7 @@
         "dec_peak_adr_inr": 8800,
         "surge_multiplier": 2.44,
         "epass_required": false,
-        "top_quiet_swap": "Chamba Heritage Chaugan & Chamera Lake Fjord"
+        "top_quiet_swap": "Barot Trout Valley & Nargu Cedar Sanctuary"
       },
       {
         "rank": 7,
@@ -457,7 +457,7 @@
         "district": "Shimla",
         "city_town": "Shimla City",
         "category": "Hill Station",
-        "dci_score": 87.1,
+        "dci_score": 85.7,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 14200,
@@ -510,7 +510,7 @@
         "district": "Shimla",
         "city_town": "Shimla City",
         "category": "Hill Station",
-        "dci_score": 87.1,
+        "dci_score": 85.7,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 14200,
@@ -550,7 +550,7 @@
         "dec_peak_adr_inr": 8800,
         "surge_multiplier": 2.44,
         "epass_required": false,
-        "top_quiet_swap": "Chamba Heritage Chaugan & Chamera Lake Fjord"
+        "top_quiet_swap": "Barot Trout Valley & Nargu Cedar Sanctuary"
       },
       {
         "rank": 5,
@@ -567,7 +567,7 @@
         "dec_peak_adr_inr": 7800,
         "surge_multiplier": 2.29,
         "epass_required": false,
-        "top_quiet_swap": "Chamba Heritage Chaugan & Chamera Lake Fjord"
+        "top_quiet_swap": "Barot Trout Valley & Nargu Cedar Sanctuary"
       },
       {
         "rank": 4,
@@ -578,9 +578,9 @@
         "district": "Kullu",
         "city_town": "Gushaini / Banjar",
         "category": "Waterfall & Gorge",
-        "dci_score": 31.0,
-        "tier_label": "Pleasant & Manageable",
-        "tier_color": "#0ea5e9",
+        "dci_score": 29.6,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
         "dec_peak_adr_inr": 3800,
         "surge_multiplier": 1.36,
         "epass_required": false,
@@ -588,23 +588,6 @@
       },
       {
         "rank": 3,
-        "id": "hp-barot-uhl-valley",
-        "name": "Barot Trout Valley & Nargu Cedar Sanctuary",
-        "state_code": "HP",
-        "state_name": "Himachal Pradesh",
-        "district": "Mandi",
-        "city_town": "Barot / Jogindernagar",
-        "category": "Hill Station",
-        "dci_score": 26.6,
-        "tier_label": "Serene Escape",
-        "tier_color": "#10b981",
-        "dec_peak_adr_inr": 2700,
-        "surge_multiplier": 1.29,
-        "epass_required": false,
-        "top_quiet_swap": null
-      },
-      {
-        "rank": 2,
         "id": "hp-chamba-bharmour",
         "name": "Chamba Heritage Chaugan & Chamera Lake Fjord",
         "state_code": "HP",
@@ -612,11 +595,28 @@
         "district": "Chamba",
         "city_town": "Chamba Town",
         "category": "Heritage & Temple",
-        "dci_score": 26.2,
+        "dci_score": 27.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2750,
         "surge_multiplier": 1.25,
+        "epass_required": false,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 2,
+        "id": "hp-barot-uhl-valley",
+        "name": "Barot Trout Valley & Nargu Cedar Sanctuary",
+        "state_code": "HP",
+        "state_name": "Himachal Pradesh",
+        "district": "Mandi",
+        "city_town": "Barot / Jogindernagar",
+        "category": "Hill Station",
+        "dci_score": 26.1,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
+        "dec_peak_adr_inr": 2700,
+        "surge_multiplier": 1.29,
         "epass_required": false,
         "top_quiet_swap": null
       },
@@ -629,7 +629,7 @@
         "district": "Sirmaur",
         "city_town": "Nahan / Dadahu",
         "category": "Backwaters & Wetland",
-        "dci_score": 24.0,
+        "dci_score": 21.5,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2850,
@@ -647,9 +647,9 @@
         "cities": [
           "Nahan / Dadahu"
         ],
-        "avg_dci": 24.0,
-        "min_dci": 24.0,
-        "max_dci": 24.0,
+        "avg_dci": 21.5,
+        "min_dci": 21.5,
+        "max_dci": 21.5,
         "best_location_id": "hp-nahan-renukaji",
         "best_location_name": "Renukaji Sacred Wetland & Nahan Shivalik Heritage",
         "worst_location_id": "hp-nahan-renukaji",
@@ -663,9 +663,9 @@
         "cities": [
           "Barot / Jogindernagar"
         ],
-        "avg_dci": 26.6,
-        "min_dci": 26.6,
-        "max_dci": 26.6,
+        "avg_dci": 26.1,
+        "min_dci": 26.1,
+        "max_dci": 26.1,
         "best_location_id": "hp-barot-uhl-valley",
         "best_location_name": "Barot Trout Valley & Nargu Cedar Sanctuary",
         "worst_location_id": "hp-barot-uhl-valley",
@@ -680,8 +680,8 @@
           "Chamba Town",
           "Dalhousie"
         ],
-        "avg_dci": 49.1,
-        "min_dci": 26.2,
+        "avg_dci": 49.5,
+        "min_dci": 27.0,
         "max_dci": 71.9,
         "best_location_id": "hp-chamba-bharmour",
         "best_location_name": "Chamba Heritage Chaugan & Chamera Lake Fjord",
@@ -714,8 +714,8 @@
           "Kasol / Manikaran",
           "Manali"
         ],
-        "avg_dci": 68.4,
-        "min_dci": 31.0,
+        "avg_dci": 67.9,
+        "min_dci": 29.6,
         "max_dci": 93.2,
         "best_location_id": "hp-tirthan-jibhi-ghushaini",
         "best_location_name": "Tirthan Valley (Ghushaini) & Great Himalayan NP Gate",
@@ -730,9 +730,9 @@
         "cities": [
           "Shimla City"
         ],
-        "avg_dci": 87.1,
-        "min_dci": 87.1,
-        "max_dci": 87.1,
+        "avg_dci": 85.7,
+        "min_dci": 85.7,
+        "max_dci": 85.7,
         "best_location_id": "hp-shimla-kufri",
         "best_location_name": "Shimla Ridge, Winter Carnival Mall & Kufri-Narkanda",
         "worst_location_id": "hp-shimla-kufri",
@@ -1050,19 +1050,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 5.6,
-        "temp_max_c": 21.1,
-        "rain_mm_3d_avg": 18.1,
-        "precip_prob_max_pct": 98,
-        "wind_max_kmh": 19.5,
+        "temp_min_c": 5.2,
+        "temp_max_c": 18.2,
+        "rain_mm_3d_avg": 5.2,
+        "precip_prob_max_pct": 99,
+        "wind_max_kmh": 16.1,
         "weather_code": 81,
         "fog_risk": "Low",
         "condition_label": "Moderate showers",
-        "weather_disruption_score": 83.6
+        "weather_disruption_score": 52.4
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 24.0,
+        "dci_score": 21.5,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1074,7 +1074,7 @@
           "highway_gridlock": 20.0,
           "transit_squeeze": 24.0,
           "epass_friction": 0.0,
-          "weather_disruption": 83.6
+          "weather_disruption": 52.4
         },
         "weighted_contributions": {
           "crowd_pressure": 5.5,
@@ -1082,7 +1082,7 @@
           "highway_gridlock": 4.0,
           "transit_squeeze": 3.6,
           "epass_friction": 0.0,
-          "weather_disruption": 6.69
+          "weather_disruption": 4.19
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1092,215 +1092,11 @@
           "epass_friction": 0.1,
           "weather_disruption": 0.08
         },
-        "dominant_chaos_driver": "weather_disruption",
+        "dominant_chaos_driver": "crowd_pressure",
         "calmest_factor": "epass_friction"
       },
       "rank": 1,
       "state_rank": 1,
-      "quiet_swaps_resolved": []
-    },
-    {
-      "id": "hp-chamba-bharmour",
-      "state_code": "HP",
-      "state_name": "Himachal Pradesh",
-      "name": "Chamba Heritage Chaugan & Chamera Lake Fjord",
-      "district": "Chamba",
-      "city_town": "Chamba Town",
-      "micro_locations": [
-        "10th-C Lakshmi Narayan Shikhara Temples",
-        "Chamera Emerald Reservoir",
-        "Bhuri Singh Museum",
-        "Chamba Rumal Guilds"
-      ],
-      "region": "Ravi Valley",
-      "category": "Heritage & Temple",
-      "coordinates": {
-        "lat": 32.5534,
-        "lon": 76.1258
-      },
-      "elevation_m": 1006,
-      "baseline_metrics": {
-        "crowd_pressure": 24,
-        "hotel_surge": 20,
-        "highway_gridlock": 23,
-        "transit_squeeze": 30,
-        "epass_friction": 0,
-        "weather_disruption": 19
-      },
-      "stay_economics": {
-        "normal_adr_inr": 2200,
-        "dec_peak_adr_inr": 2750,
-        "surge_multiplier": 1.25,
-        "est_occupancy_pct": 44,
-        "availability_status": "Good Room Availability",
-        "source": "calibrated_december_tariff_baseline"
-      },
-      "transit_baseline": {
-        "nearest_rail": "Pathankot Cantt (118 km)",
-        "nearest_airport": "Pathankot (120 km) / Amritsar (220 km)",
-        "rail_waitlist_pressure": 30,
-        "omnibus_fare_multiplier": 1.44
-      },
-      "epass_info": {
-        "required": false,
-        "status_label": "No E-Pass (Khajjiar Snow Watch)"
-      },
-      "origin_hubs": {
-        "chennai": {
-          "distance_km": 3132,
-          "normal_drive_hrs": 68.1,
-          "dec_drive_hrs": 75.2,
-          "delay_mins": 427
-        },
-        "bengaluru": {
-          "distance_km": 3099,
-          "normal_drive_hrs": 64.6,
-          "dec_drive_hrs": 71.3,
-          "delay_mins": 405
-        },
-        "coimbatore": {
-          "distance_km": 3403,
-          "normal_drive_hrs": 77.3,
-          "dec_drive_hrs": 85.4,
-          "delay_mins": 485
-        },
-        "madurai": {
-          "distance_km": 3585,
-          "normal_drive_hrs": 76.3,
-          "dec_drive_hrs": 84.3,
-          "delay_mins": 478
-        },
-        "trichy": {
-          "distance_km": 3457,
-          "normal_drive_hrs": 72.0,
-          "dec_drive_hrs": 79.6,
-          "delay_mins": 452
-        },
-        "kochi": {
-          "distance_km": 3572,
-          "normal_drive_hrs": 85.0,
-          "dec_drive_hrs": 93.9,
-          "delay_mins": 533
-        },
-        "mumbai": {
-          "distance_km": 2177,
-          "normal_drive_hrs": 44.4,
-          "dec_drive_hrs": 49.1,
-          "delay_mins": 279
-        },
-        "delhi": {
-          "distance_km": 639,
-          "normal_drive_hrs": 12.8,
-          "dec_drive_hrs": 14.1,
-          "delay_mins": 80
-        },
-        "srinagar": {
-          "distance_km": 299,
-          "normal_drive_hrs": 7.9,
-          "dec_drive_hrs": 8.7,
-          "delay_mins": 49
-        },
-        "guwahati": {
-          "distance_km": 2371,
-          "normal_drive_hrs": 59.3,
-          "dec_drive_hrs": 65.5,
-          "delay_mins": 372
-        },
-        "kolkata": {
-          "distance_km": 2324,
-          "normal_drive_hrs": 50.5,
-          "dec_drive_hrs": 55.8,
-          "delay_mins": 317
-        },
-        "portblair": {
-          "distance_km": 4089,
-          "normal_drive_hrs": 113.6,
-          "dec_drive_hrs": 125.5,
-          "delay_mins": 712
-        }
-      },
-      "is_quiet_swap_for": [
-        "hp-dalhousie-khajjiar",
-        "hp-dharamshala-mcleodganj"
-      ],
-      "recommended_quiet_swaps": [],
-      "best_for": [
-        "1,000-Yr Stone Temples",
-        "Sunny Winter Valley",
-        "Zero Snow Blockade"
-      ],
-      "highlights": [
-        "Lower Altitude = No Black-Ice Road Closures"
-      ],
-      "summary": "1,000-year-old Pahari stone temples and emerald Chamera fjord at comfortable 1,000m altitude—sunny days without black-ice jams.",
-      "insider_tip": "Base in Chamba town or Chamera lakefront while day-trippers get stuck on the frozen Dalhousie-Lakkar Mandi stretch.",
-      "traffic_live": {
-        "source": "calibrated_december_corridor_model",
-        "live": false,
-        "highway_gridlock_score": 23.0,
-        "primary_origin_hub": "Srinagar / Jammu",
-        "peak_delay_mins": 49,
-        "bottleneck_summary": "Free-flowing approach (49 min variance via NH44 Srinagar–Banihal / Tangmarg–Gulmarg Highway)"
-      },
-      "transit_live": {
-        "source": "calibrated_irctc_omnibus_model",
-        "live": false,
-        "transit_squeeze_score": 30.0,
-        "nearest_rail": "Pathankot Cantt (118 km)",
-        "nearest_airport": "Pathankot (120 km) / Amritsar (220 km)",
-        "rail_status_summary": "Good Seat Availability / Easy SETC & Local Rail",
-        "omnibus_fare_multiplier": 1.44
-      },
-      "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": -7.0,
-        "temp_max_c": 13.7,
-        "rain_mm_3d_avg": 32.1,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 7.9,
-        "weather_code": 81,
-        "fog_risk": "Low",
-        "condition_label": "Moderate showers",
-        "weather_disruption_score": 84.0
-      },
-      "live_advisory": "",
-      "dci": {
-        "dci_score": 26.2,
-        "tier_id": "serene",
-        "tier_label": "Serene Escape",
-        "tier_short_label": "Lowest Chaos",
-        "tier_color": "#10b981",
-        "recommendation": "Best to Visit Now — Easy stays, open roads, zero gridlock.",
-        "components": {
-          "crowd_pressure": 24.0,
-          "hotel_surge": 20.0,
-          "highway_gridlock": 23.0,
-          "transit_squeeze": 30.0,
-          "epass_friction": 0.0,
-          "weather_disruption": 84.0
-        },
-        "weighted_contributions": {
-          "crowd_pressure": 6.0,
-          "hotel_surge": 4.4,
-          "highway_gridlock": 4.6,
-          "transit_squeeze": 4.5,
-          "epass_friction": 0.0,
-          "weather_disruption": 6.72
-        },
-        "normalized_weights": {
-          "crowd_pressure": 0.25,
-          "hotel_surge": 0.22,
-          "highway_gridlock": 0.2,
-          "transit_squeeze": 0.15,
-          "epass_friction": 0.1,
-          "weather_disruption": 0.08
-        },
-        "dominant_chaos_driver": "weather_disruption",
-        "calmest_factor": "epass_friction"
-      },
-      "rank": 2,
-      "state_rank": 2,
       "quiet_swaps_resolved": []
     },
     {
@@ -1458,19 +1254,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": -6.1,
-        "temp_max_c": 14.4,
-        "rain_mm_3d_avg": 17.9,
+        "temp_min_c": -6.0,
+        "temp_max_c": 9.7,
+        "rain_mm_3d_avg": 13.1,
         "precip_prob_max_pct": 100,
-        "wind_max_kmh": 6.8,
+        "wind_max_kmh": 7.2,
         "weather_code": 81,
         "fog_risk": "Early mist likely",
         "condition_label": "Moderate showers",
-        "weather_disruption_score": 95.0
+        "weather_disruption_score": 88.9
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 26.6,
+        "dci_score": 26.1,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1482,7 +1278,7 @@
           "highway_gridlock": 22.0,
           "transit_squeeze": 28.0,
           "epass_friction": 0.0,
-          "weather_disruption": 95.0
+          "weather_disruption": 88.9
         },
         "weighted_contributions": {
           "crowd_pressure": 5.75,
@@ -1490,7 +1286,211 @@
           "highway_gridlock": 4.4,
           "transit_squeeze": 4.2,
           "epass_friction": 0.0,
-          "weather_disruption": 7.6
+          "weather_disruption": 7.11
+        },
+        "normalized_weights": {
+          "crowd_pressure": 0.25,
+          "hotel_surge": 0.22,
+          "highway_gridlock": 0.2,
+          "transit_squeeze": 0.15,
+          "epass_friction": 0.1,
+          "weather_disruption": 0.08
+        },
+        "dominant_chaos_driver": "weather_disruption",
+        "calmest_factor": "epass_friction"
+      },
+      "rank": 2,
+      "state_rank": 2,
+      "quiet_swaps_resolved": []
+    },
+    {
+      "id": "hp-chamba-bharmour",
+      "state_code": "HP",
+      "state_name": "Himachal Pradesh",
+      "name": "Chamba Heritage Chaugan & Chamera Lake Fjord",
+      "district": "Chamba",
+      "city_town": "Chamba Town",
+      "micro_locations": [
+        "10th-C Lakshmi Narayan Shikhara Temples",
+        "Chamera Emerald Reservoir",
+        "Bhuri Singh Museum",
+        "Chamba Rumal Guilds"
+      ],
+      "region": "Ravi Valley",
+      "category": "Heritage & Temple",
+      "coordinates": {
+        "lat": 32.5534,
+        "lon": 76.1258
+      },
+      "elevation_m": 1006,
+      "baseline_metrics": {
+        "crowd_pressure": 24,
+        "hotel_surge": 20,
+        "highway_gridlock": 23,
+        "transit_squeeze": 30,
+        "epass_friction": 0,
+        "weather_disruption": 19
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2200,
+        "dec_peak_adr_inr": 2750,
+        "surge_multiplier": 1.25,
+        "est_occupancy_pct": 44,
+        "availability_status": "Good Room Availability",
+        "source": "calibrated_december_tariff_baseline"
+      },
+      "transit_baseline": {
+        "nearest_rail": "Pathankot Cantt (118 km)",
+        "nearest_airport": "Pathankot (120 km) / Amritsar (220 km)",
+        "rail_waitlist_pressure": 30,
+        "omnibus_fare_multiplier": 1.44
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass (Khajjiar Snow Watch)"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 3132,
+          "normal_drive_hrs": 68.1,
+          "dec_drive_hrs": 75.2,
+          "delay_mins": 427
+        },
+        "bengaluru": {
+          "distance_km": 3099,
+          "normal_drive_hrs": 64.6,
+          "dec_drive_hrs": 71.3,
+          "delay_mins": 405
+        },
+        "coimbatore": {
+          "distance_km": 3403,
+          "normal_drive_hrs": 77.3,
+          "dec_drive_hrs": 85.4,
+          "delay_mins": 485
+        },
+        "madurai": {
+          "distance_km": 3585,
+          "normal_drive_hrs": 76.3,
+          "dec_drive_hrs": 84.3,
+          "delay_mins": 478
+        },
+        "trichy": {
+          "distance_km": 3457,
+          "normal_drive_hrs": 72.0,
+          "dec_drive_hrs": 79.6,
+          "delay_mins": 452
+        },
+        "kochi": {
+          "distance_km": 3572,
+          "normal_drive_hrs": 85.0,
+          "dec_drive_hrs": 93.9,
+          "delay_mins": 533
+        },
+        "mumbai": {
+          "distance_km": 2177,
+          "normal_drive_hrs": 44.4,
+          "dec_drive_hrs": 49.1,
+          "delay_mins": 279
+        },
+        "delhi": {
+          "distance_km": 639,
+          "normal_drive_hrs": 12.8,
+          "dec_drive_hrs": 14.1,
+          "delay_mins": 80
+        },
+        "srinagar": {
+          "distance_km": 299,
+          "normal_drive_hrs": 7.9,
+          "dec_drive_hrs": 8.7,
+          "delay_mins": 49
+        },
+        "guwahati": {
+          "distance_km": 2371,
+          "normal_drive_hrs": 59.3,
+          "dec_drive_hrs": 65.5,
+          "delay_mins": 372
+        },
+        "kolkata": {
+          "distance_km": 2324,
+          "normal_drive_hrs": 50.5,
+          "dec_drive_hrs": 55.8,
+          "delay_mins": 317
+        },
+        "portblair": {
+          "distance_km": 4089,
+          "normal_drive_hrs": 113.6,
+          "dec_drive_hrs": 125.5,
+          "delay_mins": 712
+        }
+      },
+      "is_quiet_swap_for": [
+        "hp-dalhousie-khajjiar",
+        "hp-dharamshala-mcleodganj"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "1,000-Yr Stone Temples",
+        "Sunny Winter Valley",
+        "Zero Snow Blockade"
+      ],
+      "highlights": [
+        "Lower Altitude = No Black-Ice Road Closures"
+      ],
+      "summary": "1,000-year-old Pahari stone temples and emerald Chamera fjord at comfortable 1,000m altitude—sunny days without black-ice jams.",
+      "insider_tip": "Base in Chamba town or Chamera lakefront while day-trippers get stuck on the frozen Dalhousie-Lakkar Mandi stretch.",
+      "traffic_live": {
+        "source": "calibrated_december_corridor_model",
+        "live": false,
+        "highway_gridlock_score": 23.0,
+        "primary_origin_hub": "Srinagar / Jammu",
+        "peak_delay_mins": 49,
+        "bottleneck_summary": "Free-flowing approach (49 min variance via NH44 Srinagar–Banihal / Tangmarg–Gulmarg Highway)"
+      },
+      "transit_live": {
+        "source": "calibrated_irctc_omnibus_model",
+        "live": false,
+        "transit_squeeze_score": 30.0,
+        "nearest_rail": "Pathankot Cantt (118 km)",
+        "nearest_airport": "Pathankot (120 km) / Amritsar (220 km)",
+        "rail_status_summary": "Good Seat Availability / Easy SETC & Local Rail",
+        "omnibus_fare_multiplier": 1.44
+      },
+      "weather_live": {
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": -8.9,
+        "temp_max_c": 15.2,
+        "rain_mm_3d_avg": 21.6,
+        "precip_prob_max_pct": 100,
+        "wind_max_kmh": 8.3,
+        "weather_code": 82,
+        "fog_risk": "Low",
+        "condition_label": "Heavy downpour",
+        "weather_disruption_score": 94.0
+      },
+      "live_advisory": "",
+      "dci": {
+        "dci_score": 27.0,
+        "tier_id": "serene",
+        "tier_label": "Serene Escape",
+        "tier_short_label": "Lowest Chaos",
+        "tier_color": "#10b981",
+        "recommendation": "Best to Visit Now — Easy stays, open roads, zero gridlock.",
+        "components": {
+          "crowd_pressure": 24.0,
+          "hotel_surge": 20.0,
+          "highway_gridlock": 23.0,
+          "transit_squeeze": 30.0,
+          "epass_friction": 0.0,
+          "weather_disruption": 94.0
+        },
+        "weighted_contributions": {
+          "crowd_pressure": 6.0,
+          "hotel_surge": 4.4,
+          "highway_gridlock": 4.6,
+          "transit_squeeze": 4.5,
+          "epass_friction": 0.0,
+          "weather_disruption": 7.52
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1662,31 +1662,31 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": -7.8,
-        "temp_max_c": 16.3,
-        "rain_mm_3d_avg": 9.2,
+        "temp_min_c": -5.1,
+        "temp_max_c": 12.5,
+        "rain_mm_3d_avg": 3.8,
         "precip_prob_max_pct": 100,
-        "wind_max_kmh": 15.7,
+        "wind_max_kmh": 8.5,
         "weather_code": 53,
         "fog_risk": "Early mist likely",
         "condition_label": "Moderate drizzle",
-        "weather_disruption_score": 68.4
+        "weather_disruption_score": 51.2
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 31.0,
-        "tier_id": "pleasant",
-        "tier_label": "Pleasant & Manageable",
-        "tier_short_label": "Low-Moderate Chaos",
-        "tier_color": "#0ea5e9",
-        "recommendation": "Good December Pick — Book hotels 48h ahead; start drives early.",
+        "dci_score": 29.6,
+        "tier_id": "serene",
+        "tier_label": "Serene Escape",
+        "tier_short_label": "Lowest Chaos",
+        "tier_color": "#10b981",
+        "recommendation": "Best to Visit Now — Easy stays, open roads, zero gridlock.",
         "components": {
           "crowd_pressure": 29.0,
           "hotel_surge": 30.0,
           "highway_gridlock": 27.0,
           "transit_squeeze": 32.0,
           "epass_friction": 15.0,
-          "weather_disruption": 68.4
+          "weather_disruption": 51.2
         },
         "weighted_contributions": {
           "crowd_pressure": 7.25,
@@ -1694,7 +1694,7 @@
           "highway_gridlock": 5.4,
           "transit_squeeze": 4.8,
           "epass_friction": 1.5,
-          "weather_disruption": 5.47
+          "weather_disruption": 4.1
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1865,11 +1865,11 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 0.5,
-        "temp_max_c": 10.5,
-        "rain_mm_3d_avg": 18.1,
+        "temp_min_c": 0.3,
+        "temp_max_c": 9.4,
+        "rain_mm_3d_avg": 21.8,
         "precip_prob_max_pct": 100,
-        "wind_max_kmh": 16.0,
+        "wind_max_kmh": 14.0,
         "weather_code": 95,
         "fog_risk": "Early mist likely",
         "condition_label": "Thunderstorm",
@@ -1914,25 +1914,25 @@
       "state_rank": 5,
       "quiet_swaps_resolved": [
         {
-          "id": "hp-chamba-bharmour",
-          "name": "Chamba Heritage Chaugan & Chamera Lake Fjord",
-          "district": "Chamba",
-          "category": "Heritage & Temple",
-          "dci_score": 26.2,
-          "dci_saved": 40.4,
-          "tier_label": "Serene Escape",
-          "dec_peak_adr_inr": 2750,
-          "epass_required": false
-        },
-        {
           "id": "hp-barot-uhl-valley",
           "name": "Barot Trout Valley & Nargu Cedar Sanctuary",
           "district": "Mandi",
           "category": "Hill Station",
-          "dci_score": 26.6,
-          "dci_saved": 40.0,
+          "dci_score": 26.1,
+          "dci_saved": 40.5,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2700,
+          "epass_required": false
+        },
+        {
+          "id": "hp-chamba-bharmour",
+          "name": "Chamba Heritage Chaugan & Chamera Lake Fjord",
+          "district": "Chamba",
+          "category": "Heritage & Temple",
+          "dci_score": 27.0,
+          "dci_saved": 39.6,
+          "tier_label": "Serene Escape",
+          "dec_peak_adr_inr": 2750,
           "epass_required": false
         }
       ]
@@ -2090,11 +2090,11 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": -12.2,
-        "temp_max_c": 8.8,
-        "rain_mm_3d_avg": 33.5,
+        "temp_min_c": -12.5,
+        "temp_max_c": 8.9,
+        "rain_mm_3d_avg": 27.8,
         "precip_prob_max_pct": 100,
-        "wind_max_kmh": 10.4,
+        "wind_max_kmh": 7.8,
         "weather_code": 86,
         "fog_risk": "Early mist likely",
         "condition_label": "Pleasant winter sky",
@@ -2139,25 +2139,25 @@
       "state_rank": 6,
       "quiet_swaps_resolved": [
         {
-          "id": "hp-chamba-bharmour",
-          "name": "Chamba Heritage Chaugan & Chamera Lake Fjord",
-          "district": "Chamba",
-          "category": "Heritage & Temple",
-          "dci_score": 26.2,
-          "dci_saved": 45.7,
-          "tier_label": "Serene Escape",
-          "dec_peak_adr_inr": 2750,
-          "epass_required": false
-        },
-        {
           "id": "hp-barot-uhl-valley",
           "name": "Barot Trout Valley & Nargu Cedar Sanctuary",
           "district": "Mandi",
           "category": "Hill Station",
-          "dci_score": 26.6,
-          "dci_saved": 45.3,
+          "dci_score": 26.1,
+          "dci_saved": 45.8,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2700,
+          "epass_required": false
+        },
+        {
+          "id": "hp-chamba-bharmour",
+          "name": "Chamba Heritage Chaugan & Chamera Lake Fjord",
+          "district": "Chamba",
+          "category": "Heritage & Temple",
+          "dci_score": 27.0,
+          "dci_saved": 44.9,
+          "tier_label": "Serene Escape",
+          "dec_peak_adr_inr": 2750,
           "epass_required": false
         }
       ]
@@ -2316,11 +2316,11 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": -12.7,
-        "temp_max_c": 17.0,
-        "rain_mm_3d_avg": 40.0,
+        "temp_min_c": -14.3,
+        "temp_max_c": 13.6,
+        "rain_mm_3d_avg": 32.8,
         "precip_prob_max_pct": 100,
-        "wind_max_kmh": 5.7,
+        "wind_max_kmh": 6.4,
         "weather_code": 81,
         "fog_risk": "Early mist likely",
         "condition_label": "Moderate showers",
@@ -2369,8 +2369,8 @@
           "name": "Barot Trout Valley & Nargu Cedar Sanctuary",
           "district": "Mandi",
           "category": "Hill Station",
-          "dci_score": 26.6,
-          "dci_saved": 54.3,
+          "dci_score": 26.1,
+          "dci_saved": 54.8,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2700,
           "epass_required": false
@@ -2380,9 +2380,9 @@
           "name": "Tirthan Valley (Ghushaini) & Great Himalayan NP Gate",
           "district": "Kullu",
           "category": "Waterfall & Gorge",
-          "dci_score": 31.0,
-          "dci_saved": 49.9,
-          "tier_label": "Pleasant & Manageable",
+          "dci_score": 29.6,
+          "dci_saved": 51.3,
+          "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3800,
           "epass_required": false
         }
@@ -2544,19 +2544,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": -5.7,
-        "temp_max_c": 13.5,
-        "rain_mm_3d_avg": 19.5,
-        "precip_prob_max_pct": 94,
-        "wind_max_kmh": 19.1,
+        "temp_min_c": -5.0,
+        "temp_max_c": 10.3,
+        "rain_mm_3d_avg": 9.0,
+        "precip_prob_max_pct": 100,
+        "wind_max_kmh": 16.1,
         "weather_code": 81,
         "fog_risk": "Early mist likely",
         "condition_label": "Moderate showers",
-        "weather_disruption_score": 93.7
+        "weather_disruption_score": 75.8
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 87.1,
+        "dci_score": 85.7,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -2568,7 +2568,7 @@
           "highway_gridlock": 93.0,
           "transit_squeeze": 88.0,
           "epass_friction": 25.0,
-          "weather_disruption": 93.7
+          "weather_disruption": 75.8
         },
         "weighted_contributions": {
           "crowd_pressure": 23.0,
@@ -2576,7 +2576,7 @@
           "highway_gridlock": 18.6,
           "transit_squeeze": 13.2,
           "epass_friction": 2.5,
-          "weather_disruption": 7.5
+          "weather_disruption": 6.06
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2597,8 +2597,8 @@
           "name": "Renukaji Sacred Wetland & Nahan Shivalik Heritage",
           "district": "Sirmaur",
           "category": "Backwaters & Wetland",
-          "dci_score": 24.0,
-          "dci_saved": 63.1,
+          "dci_score": 21.5,
+          "dci_saved": 64.2,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2850,
           "epass_required": false
@@ -2608,9 +2608,9 @@
           "name": "Tirthan Valley (Ghushaini) & Great Himalayan NP Gate",
           "district": "Kullu",
           "category": "Waterfall & Gorge",
-          "dci_score": 31.0,
+          "dci_score": 29.6,
           "dci_saved": 56.1,
-          "tier_label": "Pleasant & Manageable",
+          "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3800,
           "epass_required": false
         }
@@ -2773,11 +2773,11 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": -8.5,
-        "temp_max_c": 12.9,
-        "rain_mm_3d_avg": 30.3,
+        "temp_min_c": -9.8,
+        "temp_max_c": 11.4,
+        "rain_mm_3d_avg": 21.0,
         "precip_prob_max_pct": 100,
-        "wind_max_kmh": 7.4,
+        "wind_max_kmh": 7.9,
         "weather_code": 81,
         "fog_risk": "Early mist likely",
         "condition_label": "Moderate showers",
@@ -2826,8 +2826,8 @@
           "name": "Barot Trout Valley & Nargu Cedar Sanctuary",
           "district": "Mandi",
           "category": "Hill Station",
-          "dci_score": 26.6,
-          "dci_saved": 66.6,
+          "dci_score": 26.1,
+          "dci_saved": 67.1,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2700,
           "epass_required": false
@@ -2837,9 +2837,9 @@
           "name": "Tirthan Valley (Ghushaini) & Great Himalayan NP Gate",
           "district": "Kullu",
           "category": "Waterfall & Gorge",
-          "dci_score": 31.0,
-          "dci_saved": 62.2,
-          "tier_label": "Pleasant & Manageable",
+          "dci_score": 29.6,
+          "dci_saved": 63.6,
+          "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3800,
           "epass_required": false
         }
