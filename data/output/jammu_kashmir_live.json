@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-28T12:17:59+05:30",
+  "generated_at": "2026-12-29T04:04:29+05:30",
   "window": {
     "start_date": "2026-12-24",
     "end_date": "2026-12-31",
@@ -217,36 +217,19 @@
       "Srinagar",
       "Udhampur"
     ],
-    "lowest_dci": 20.2,
-    "highest_dci": 92.1,
-    "median_dci": 59.9,
-    "mean_dci": 50.8,
+    "lowest_dci": 16.8,
+    "highest_dci": 91.1,
+    "median_dci": 56.2,
+    "mean_dci": 48.1,
     "tier_counts": {
-      "serene": 4,
-      "pleasant": 2,
+      "serene": 5,
+      "pleasant": 1,
       "busy": 3,
       "gridlock": 3
     },
     "top_3_serene_picks": [
       {
         "rank": 1,
-        "id": "jk-mansar-surinsar",
-        "name": "Mansar & Surinsar Twin Sacred Wetlands",
-        "state_code": "JK",
-        "state_name": "Jammu & Kashmir",
-        "district": "Samba",
-        "city_town": "Mansar",
-        "category": "Backwaters & Wetland",
-        "dci_score": 20.2,
-        "tier_label": "Serene Escape",
-        "tier_color": "#10b981",
-        "dec_peak_adr_inr": 2550,
-        "surge_multiplier": 1.21,
-        "epass_required": false,
-        "top_quiet_swap": null
-      },
-      {
-        "rank": 2,
         "id": "jk-basohli-ranjit-sagar",
         "name": "Basohli Miniature Art Town & Ranjit Sagar Fjord",
         "state_code": "JK",
@@ -254,11 +237,28 @@
         "district": "Kathua",
         "city_town": "Basohli",
         "category": "Backwaters & Wetland",
-        "dci_score": 20.7,
+        "dci_score": 16.8,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2600,
         "surge_multiplier": 1.18,
+        "epass_required": false,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 2,
+        "id": "jk-mansar-surinsar",
+        "name": "Mansar & Surinsar Twin Sacred Wetlands",
+        "state_code": "JK",
+        "state_name": "Jammu & Kashmir",
+        "district": "Samba",
+        "city_town": "Mansar",
+        "category": "Backwaters & Wetland",
+        "dci_score": 18.5,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
+        "dec_peak_adr_inr": 2550,
+        "surge_multiplier": 1.21,
         "epass_required": false,
         "top_quiet_swap": null
       },
@@ -271,7 +271,7 @@
         "district": "Anantnag",
         "city_town": "Kokernag / Daksum",
         "category": "Waterfall & Gorge",
-        "dci_score": 26.0,
+        "dci_score": 23.3,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3600,
@@ -290,7 +290,7 @@
         "district": "Baramulla",
         "city_town": "Gulmarg / Tangmarg",
         "category": "Hill Station",
-        "dci_score": 92.1,
+        "dci_score": 91.1,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 26500,
@@ -307,13 +307,13 @@
         "district": "Reasi",
         "city_town": "Katra",
         "category": "Heritage & Temple",
-        "dci_score": 78.2,
+        "dci_score": 76.7,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 7800,
         "surge_multiplier": 2.79,
         "epass_required": true,
-        "top_quiet_swap": "Mansar & Surinsar Twin Sacred Wetlands"
+        "top_quiet_swap": "Basohli Miniature Art Town & Ranjit Sagar Fjord"
       },
       {
         "rank": 10,
@@ -324,7 +324,7 @@
         "district": "Srinagar",
         "city_town": "Srinagar City",
         "category": "Backwaters & Wetland",
-        "dci_score": 76.5,
+        "dci_score": 73.9,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 12400,
@@ -336,23 +336,6 @@
     "top_10_best_locations": [
       {
         "rank": 1,
-        "id": "jk-mansar-surinsar",
-        "name": "Mansar & Surinsar Twin Sacred Wetlands",
-        "state_code": "JK",
-        "state_name": "Jammu & Kashmir",
-        "district": "Samba",
-        "city_town": "Mansar",
-        "category": "Backwaters & Wetland",
-        "dci_score": 20.2,
-        "tier_label": "Serene Escape",
-        "tier_color": "#10b981",
-        "dec_peak_adr_inr": 2550,
-        "surge_multiplier": 1.21,
-        "epass_required": false,
-        "top_quiet_swap": null
-      },
-      {
-        "rank": 2,
         "id": "jk-basohli-ranjit-sagar",
         "name": "Basohli Miniature Art Town & Ranjit Sagar Fjord",
         "state_code": "JK",
@@ -360,11 +343,28 @@
         "district": "Kathua",
         "city_town": "Basohli",
         "category": "Backwaters & Wetland",
-        "dci_score": 20.7,
+        "dci_score": 16.8,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2600,
         "surge_multiplier": 1.18,
+        "epass_required": false,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 2,
+        "id": "jk-mansar-surinsar",
+        "name": "Mansar & Surinsar Twin Sacred Wetlands",
+        "state_code": "JK",
+        "state_name": "Jammu & Kashmir",
+        "district": "Samba",
+        "city_town": "Mansar",
+        "category": "Backwaters & Wetland",
+        "dci_score": 18.5,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
+        "dec_peak_adr_inr": 2550,
+        "surge_multiplier": 1.21,
         "epass_required": false,
         "top_quiet_swap": null
       },
@@ -377,7 +377,7 @@
         "district": "Anantnag",
         "city_town": "Kokernag / Daksum",
         "category": "Waterfall & Gorge",
-        "dci_score": 26.0,
+        "dci_score": 23.3,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3600,
@@ -394,7 +394,7 @@
         "district": "Doda",
         "city_town": "Bhaderwah",
         "category": "Hill Station",
-        "dci_score": 28.6,
+        "dci_score": 24.3,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3000,
@@ -411,9 +411,9 @@
         "district": "Ramban",
         "city_town": "Sanasar",
         "category": "Hill Station",
-        "dci_score": 31.6,
-        "tier_label": "Pleasant & Manageable",
-        "tier_color": "#0ea5e9",
+        "dci_score": 27.9,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
         "dec_peak_adr_inr": 4000,
         "surge_multiplier": 1.38,
         "epass_required": false,
@@ -428,7 +428,7 @@
         "district": "Budgam",
         "city_town": "Khan Sahib / Chrari Sharief",
         "category": "Hill Station",
-        "dci_score": 35.3,
+        "dci_score": 32.9,
         "tier_label": "Pleasant & Manageable",
         "tier_color": "#0ea5e9",
         "dec_peak_adr_inr": 4400,
@@ -445,33 +445,16 @@
         "district": "Udhampur",
         "city_town": "Patnitop / Kud",
         "category": "Hill Station",
-        "dci_score": 59.9,
+        "dci_score": 56.2,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 7900,
         "surge_multiplier": 2.19,
         "epass_required": false,
-        "top_quiet_swap": "Mansar & Surinsar Twin Sacred Wetlands"
+        "top_quiet_swap": "Basohli Miniature Art Town & Ranjit Sagar Fjord"
       },
       {
         "rank": 8,
-        "id": "jk-sonamarg-thajiwas",
-        "name": "Sonamarg Zoji-La Gateway & Thajiwas Glacier Base",
-        "state_code": "JK",
-        "state_name": "Jammu & Kashmir",
-        "district": "Ganderbal",
-        "city_town": "Sonamarg / Gagangir",
-        "category": "Waterfall & Gorge",
-        "dci_score": 69.9,
-        "tier_label": "Busy Holiday Zone",
-        "tier_color": "#f59e0b",
-        "dec_peak_adr_inr": 9900,
-        "surge_multiplier": 2.36,
-        "epass_required": true,
-        "top_quiet_swap": "Daksum Bringhi Trout Gorge & Kokernag Springs"
-      },
-      {
-        "rank": 9,
         "id": "jk-pahalgam-betaab-aru",
         "name": "Pahalgam Lidder Valley, Betaab, Aru & Chandanwari",
         "state_code": "JK",
@@ -479,12 +462,29 @@
         "district": "Anantnag",
         "city_town": "Pahalgam",
         "category": "Hill Station",
-        "dci_score": 70.3,
+        "dci_score": 67.8,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 14200,
         "surge_multiplier": 2.73,
         "epass_required": false,
+        "top_quiet_swap": "Daksum Bringhi Trout Gorge & Kokernag Springs"
+      },
+      {
+        "rank": 9,
+        "id": "jk-sonamarg-thajiwas",
+        "name": "Sonamarg Zoji-La Gateway & Thajiwas Glacier Base",
+        "state_code": "JK",
+        "state_name": "Jammu & Kashmir",
+        "district": "Ganderbal",
+        "city_town": "Sonamarg / Gagangir",
+        "category": "Waterfall & Gorge",
+        "dci_score": 68.0,
+        "tier_label": "Busy Holiday Zone",
+        "tier_color": "#f59e0b",
+        "dec_peak_adr_inr": 9900,
+        "surge_multiplier": 2.36,
+        "epass_required": true,
         "top_quiet_swap": "Daksum Bringhi Trout Gorge & Kokernag Springs"
       },
       {
@@ -496,7 +496,7 @@
         "district": "Srinagar",
         "city_town": "Srinagar City",
         "category": "Backwaters & Wetland",
-        "dci_score": 76.5,
+        "dci_score": 73.9,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 12400,
@@ -515,7 +515,7 @@
         "district": "Baramulla",
         "city_town": "Gulmarg / Tangmarg",
         "category": "Hill Station",
-        "dci_score": 92.1,
+        "dci_score": 91.1,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 26500,
@@ -532,13 +532,13 @@
         "district": "Reasi",
         "city_town": "Katra",
         "category": "Heritage & Temple",
-        "dci_score": 78.2,
+        "dci_score": 76.7,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 7800,
         "surge_multiplier": 2.79,
         "epass_required": true,
-        "top_quiet_swap": "Mansar & Surinsar Twin Sacred Wetlands"
+        "top_quiet_swap": "Basohli Miniature Art Town & Ranjit Sagar Fjord"
       },
       {
         "rank": 10,
@@ -549,7 +549,7 @@
         "district": "Srinagar",
         "city_town": "Srinagar City",
         "category": "Backwaters & Wetland",
-        "dci_score": 76.5,
+        "dci_score": 73.9,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 12400,
@@ -559,23 +559,6 @@
       },
       {
         "rank": 9,
-        "id": "jk-pahalgam-betaab-aru",
-        "name": "Pahalgam Lidder Valley, Betaab, Aru & Chandanwari",
-        "state_code": "JK",
-        "state_name": "Jammu & Kashmir",
-        "district": "Anantnag",
-        "city_town": "Pahalgam",
-        "category": "Hill Station",
-        "dci_score": 70.3,
-        "tier_label": "Busy Holiday Zone",
-        "tier_color": "#f59e0b",
-        "dec_peak_adr_inr": 14200,
-        "surge_multiplier": 2.73,
-        "epass_required": false,
-        "top_quiet_swap": "Daksum Bringhi Trout Gorge & Kokernag Springs"
-      },
-      {
-        "rank": 8,
         "id": "jk-sonamarg-thajiwas",
         "name": "Sonamarg Zoji-La Gateway & Thajiwas Glacier Base",
         "state_code": "JK",
@@ -583,12 +566,29 @@
         "district": "Ganderbal",
         "city_town": "Sonamarg / Gagangir",
         "category": "Waterfall & Gorge",
-        "dci_score": 69.9,
+        "dci_score": 68.0,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 9900,
         "surge_multiplier": 2.36,
         "epass_required": true,
+        "top_quiet_swap": "Daksum Bringhi Trout Gorge & Kokernag Springs"
+      },
+      {
+        "rank": 8,
+        "id": "jk-pahalgam-betaab-aru",
+        "name": "Pahalgam Lidder Valley, Betaab, Aru & Chandanwari",
+        "state_code": "JK",
+        "state_name": "Jammu & Kashmir",
+        "district": "Anantnag",
+        "city_town": "Pahalgam",
+        "category": "Hill Station",
+        "dci_score": 67.8,
+        "tier_label": "Busy Holiday Zone",
+        "tier_color": "#f59e0b",
+        "dec_peak_adr_inr": 14200,
+        "surge_multiplier": 2.73,
+        "epass_required": false,
         "top_quiet_swap": "Daksum Bringhi Trout Gorge & Kokernag Springs"
       },
       {
@@ -600,13 +600,13 @@
         "district": "Udhampur",
         "city_town": "Patnitop / Kud",
         "category": "Hill Station",
-        "dci_score": 59.9,
+        "dci_score": 56.2,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 7900,
         "surge_multiplier": 2.19,
         "epass_required": false,
-        "top_quiet_swap": "Mansar & Surinsar Twin Sacred Wetlands"
+        "top_quiet_swap": "Basohli Miniature Art Town & Ranjit Sagar Fjord"
       },
       {
         "rank": 6,
@@ -617,7 +617,7 @@
         "district": "Budgam",
         "city_town": "Khan Sahib / Chrari Sharief",
         "category": "Hill Station",
-        "dci_score": 35.3,
+        "dci_score": 32.9,
         "tier_label": "Pleasant & Manageable",
         "tier_color": "#0ea5e9",
         "dec_peak_adr_inr": 4400,
@@ -634,9 +634,9 @@
         "district": "Ramban",
         "city_town": "Sanasar",
         "category": "Hill Station",
-        "dci_score": 31.6,
-        "tier_label": "Pleasant & Manageable",
-        "tier_color": "#0ea5e9",
+        "dci_score": 27.9,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
         "dec_peak_adr_inr": 4000,
         "surge_multiplier": 1.38,
         "epass_required": false,
@@ -651,7 +651,7 @@
         "district": "Doda",
         "city_town": "Bhaderwah",
         "category": "Hill Station",
-        "dci_score": 28.6,
+        "dci_score": 24.3,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3000,
@@ -668,7 +668,7 @@
         "district": "Anantnag",
         "city_town": "Kokernag / Daksum",
         "category": "Waterfall & Gorge",
-        "dci_score": 26.0,
+        "dci_score": 23.3,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3600,
@@ -681,34 +681,34 @@
       {
         "state_code": "JK",
         "state_name": "Jammu & Kashmir",
-        "district": "Samba",
-        "clusters_count": 1,
-        "cities": [
-          "Mansar"
-        ],
-        "avg_dci": 20.2,
-        "min_dci": 20.2,
-        "max_dci": 20.2,
-        "best_location_id": "jk-mansar-surinsar",
-        "best_location_name": "Mansar & Surinsar Twin Sacred Wetlands",
-        "worst_location_id": "jk-mansar-surinsar",
-        "worst_location_name": "Mansar & Surinsar Twin Sacred Wetlands"
-      },
-      {
-        "state_code": "JK",
-        "state_name": "Jammu & Kashmir",
         "district": "Kathua",
         "clusters_count": 1,
         "cities": [
           "Basohli"
         ],
-        "avg_dci": 20.7,
-        "min_dci": 20.7,
-        "max_dci": 20.7,
+        "avg_dci": 16.8,
+        "min_dci": 16.8,
+        "max_dci": 16.8,
         "best_location_id": "jk-basohli-ranjit-sagar",
         "best_location_name": "Basohli Miniature Art Town & Ranjit Sagar Fjord",
         "worst_location_id": "jk-basohli-ranjit-sagar",
         "worst_location_name": "Basohli Miniature Art Town & Ranjit Sagar Fjord"
+      },
+      {
+        "state_code": "JK",
+        "state_name": "Jammu & Kashmir",
+        "district": "Samba",
+        "clusters_count": 1,
+        "cities": [
+          "Mansar"
+        ],
+        "avg_dci": 18.5,
+        "min_dci": 18.5,
+        "max_dci": 18.5,
+        "best_location_id": "jk-mansar-surinsar",
+        "best_location_name": "Mansar & Surinsar Twin Sacred Wetlands",
+        "worst_location_id": "jk-mansar-surinsar",
+        "worst_location_name": "Mansar & Surinsar Twin Sacred Wetlands"
       },
       {
         "state_code": "JK",
@@ -718,9 +718,9 @@
         "cities": [
           "Bhaderwah"
         ],
-        "avg_dci": 28.6,
-        "min_dci": 28.6,
-        "max_dci": 28.6,
+        "avg_dci": 24.3,
+        "min_dci": 24.3,
+        "max_dci": 24.3,
         "best_location_id": "jk-bhaderwah-jai-valley",
         "best_location_name": "Bhaderwah (Mini Kashmir) & Jai Cedar Valley",
         "worst_location_id": "jk-bhaderwah-jai-valley",
@@ -734,9 +734,9 @@
         "cities": [
           "Sanasar"
         ],
-        "avg_dci": 31.6,
-        "min_dci": 31.6,
-        "max_dci": 31.6,
+        "avg_dci": 27.9,
+        "min_dci": 27.9,
+        "max_dci": 27.9,
         "best_location_id": "jk-sanasar-meadow",
         "best_location_name": "Sanasar Paragliding Cup & Shanta Ridge",
         "worst_location_id": "jk-sanasar-meadow",
@@ -750,9 +750,9 @@
         "cities": [
           "Khan Sahib / Chrari Sharief"
         ],
-        "avg_dci": 35.3,
-        "min_dci": 35.3,
-        "max_dci": 35.3,
+        "avg_dci": 32.9,
+        "min_dci": 32.9,
+        "max_dci": 32.9,
         "best_location_id": "jk-doodhpathri-yusmarg",
         "best_location_name": "Doodhpathri & Yusmarg Frozen Pine Meadows",
         "worst_location_id": "jk-doodhpathri-yusmarg",
@@ -767,9 +767,9 @@
           "Kokernag / Daksum",
           "Pahalgam"
         ],
-        "avg_dci": 48.1,
-        "min_dci": 26.0,
-        "max_dci": 70.3,
+        "avg_dci": 45.5,
+        "min_dci": 23.3,
+        "max_dci": 67.8,
         "best_location_id": "jk-daksum-sinthan-foothills",
         "best_location_name": "Daksum Bringhi Trout Gorge & Kokernag Springs",
         "worst_location_id": "jk-pahalgam-betaab-aru",
@@ -783,9 +783,9 @@
         "cities": [
           "Patnitop / Kud"
         ],
-        "avg_dci": 59.9,
-        "min_dci": 59.9,
-        "max_dci": 59.9,
+        "avg_dci": 56.2,
+        "min_dci": 56.2,
+        "max_dci": 56.2,
         "best_location_id": "jk-patnitop-nathatop",
         "best_location_name": "Patnitop Cedar Plateau & Nathatop Snow Point",
         "worst_location_id": "jk-patnitop-nathatop",
@@ -799,9 +799,9 @@
         "cities": [
           "Sonamarg / Gagangir"
         ],
-        "avg_dci": 69.9,
-        "min_dci": 69.9,
-        "max_dci": 69.9,
+        "avg_dci": 68.0,
+        "min_dci": 68.0,
+        "max_dci": 68.0,
         "best_location_id": "jk-sonamarg-thajiwas",
         "best_location_name": "Sonamarg Zoji-La Gateway & Thajiwas Glacier Base",
         "worst_location_id": "jk-sonamarg-thajiwas",
@@ -815,9 +815,9 @@
         "cities": [
           "Srinagar City"
         ],
-        "avg_dci": 76.5,
-        "min_dci": 76.5,
-        "max_dci": 76.5,
+        "avg_dci": 73.9,
+        "min_dci": 73.9,
+        "max_dci": 73.9,
         "best_location_id": "jk-srinagar-dal-boulevard",
         "best_location_name": "Srinagar Dal Lake Boulevard, Shikara Ghats & Lal Chowk",
         "worst_location_id": "jk-srinagar-dal-boulevard",
@@ -831,9 +831,9 @@
         "cities": [
           "Katra"
         ],
-        "avg_dci": 78.2,
-        "min_dci": 78.2,
-        "max_dci": 78.2,
+        "avg_dci": 76.7,
+        "min_dci": 76.7,
+        "max_dci": 76.7,
         "best_location_id": "jk-katra-vaishno-devi",
         "best_location_name": "Katra Vaishno Devi Base Camp & Bhawan Yatra Track",
         "worst_location_id": "jk-katra-vaishno-devi",
@@ -847,9 +847,9 @@
         "cities": [
           "Gulmarg / Tangmarg"
         ],
-        "avg_dci": 92.1,
-        "min_dci": 92.1,
-        "max_dci": 92.1,
+        "avg_dci": 91.1,
+        "min_dci": 91.1,
+        "max_dci": 91.1,
         "best_location_id": "jk-gulmarg-gondola",
         "best_location_name": "Gulmarg Ski Bowl, Kongdoori & Apharwat Gondola",
         "worst_location_id": "jk-gulmarg-gondola",
@@ -1014,211 +1014,6 @@
   ],
   "destinations": [
     {
-      "id": "jk-mansar-surinsar",
-      "state_code": "JK",
-      "state_name": "Jammu & Kashmir",
-      "name": "Mansar & Surinsar Twin Sacred Wetlands",
-      "district": "Samba",
-      "city_town": "Mansar",
-      "micro_locations": [
-        "Mansar Ramsar Lake",
-        "Surinsar Lotus Sanctuary",
-        "Sheshnag Shrine",
-        "Wildlife Deer Park"
-      ],
-      "region": "Jammu Foothills",
-      "coordinates": {
-        "lat": 32.6975,
-        "lon": 75.1481
-      },
-      "category": "Backwaters & Wetland",
-      "elevation_m": 665,
-      "baseline_metrics": {
-        "crowd_pressure": 23,
-        "hotel_surge": 19,
-        "highway_gridlock": 21,
-        "transit_squeeze": 25,
-        "epass_friction": 0,
-        "weather_disruption": 14
-      },
-      "stay_economics": {
-        "normal_adr_inr": 2100,
-        "dec_peak_adr_inr": 2550,
-        "surge_multiplier": 1.21,
-        "est_occupancy_pct": 43,
-        "availability_status": "Good Room Availability",
-        "source": "calibrated_december_tariff_baseline"
-      },
-      "transit_baseline": {
-        "nearest_rail": "Udhampur (38 km) / Jammu Tawi (62 km)",
-        "nearest_airport": "Jammu (62 km)",
-        "rail_waitlist_pressure": 25,
-        "omnibus_fare_multiplier": 1.36
-      },
-      "epass_info": {
-        "required": false,
-        "status_label": "No E-Pass"
-      },
-      "origin_hubs": {
-        "chennai": {
-          "distance_km": 3184,
-          "normal_drive_hrs": 69.2,
-          "dec_drive_hrs": 75.8,
-          "delay_mins": 396
-        },
-        "bengaluru": {
-          "distance_km": 3135,
-          "normal_drive_hrs": 65.3,
-          "dec_drive_hrs": 71.5,
-          "delay_mins": 374
-        },
-        "coimbatore": {
-          "distance_km": 3433,
-          "normal_drive_hrs": 78.0,
-          "dec_drive_hrs": 85.5,
-          "delay_mins": 447
-        },
-        "madurai": {
-          "distance_km": 3622,
-          "normal_drive_hrs": 77.1,
-          "dec_drive_hrs": 84.4,
-          "delay_mins": 441
-        },
-        "trichy": {
-          "distance_km": 3497,
-          "normal_drive_hrs": 72.9,
-          "dec_drive_hrs": 79.8,
-          "delay_mins": 417
-        },
-        "kochi": {
-          "distance_km": 3598,
-          "normal_drive_hrs": 85.7,
-          "dec_drive_hrs": 93.8,
-          "delay_mins": 491
-        },
-        "mumbai": {
-          "distance_km": 2175,
-          "normal_drive_hrs": 44.4,
-          "dec_drive_hrs": 48.6,
-          "delay_mins": 254
-        },
-        "delhi": {
-          "distance_km": 703,
-          "normal_drive_hrs": 14.1,
-          "dec_drive_hrs": 15.4,
-          "delay_mins": 81
-        },
-        "srinagar": {
-          "distance_km": 224,
-          "normal_drive_hrs": 5.9,
-          "dec_drive_hrs": 6.5,
-          "delay_mins": 34
-        },
-        "guwahati": {
-          "distance_km": 2501,
-          "normal_drive_hrs": 62.5,
-          "dec_drive_hrs": 68.5,
-          "delay_mins": 358
-        },
-        "kolkata": {
-          "distance_km": 2440,
-          "normal_drive_hrs": 53.0,
-          "dec_drive_hrs": 58.1,
-          "delay_mins": 304
-        },
-        "portblair": {
-          "distance_km": 4191,
-          "normal_drive_hrs": 116.4,
-          "dec_drive_hrs": 127.5,
-          "delay_mins": 667
-        }
-      },
-      "is_quiet_swap_for": [
-        "jk-katra-vaishno-devi",
-        "jk-patnitop-nathatop"
-      ],
-      "recommended_quiet_swaps": [],
-      "best_for": [
-        "Ramsar Winter Birding",
-        "1.5 Hrs from Jammu",
-        "Family"
-      ],
-      "highlights": [
-        "Zero Highway Snow Jam",
-        "Easy Day Loop"
-      ],
-      "summary": "Ramsar-listed forested twin lakes 60 km from Jammu offering calm winter birding while NH44 mountain tunnels queue up.",
-      "insider_tip": "Take the scenic Jammu–Surinsar–Mansar forest bypass road early morning.",
-      "traffic_live": {
-        "source": "calibrated_december_corridor_model",
-        "live": false,
-        "highway_gridlock_score": 21.0,
-        "primary_origin_hub": "Srinagar / Jammu",
-        "peak_delay_mins": 34,
-        "bottleneck_summary": "Free-flowing approach (34 min variance via NH44 Srinagar–Banihal / Tangmarg–Gulmarg Highway)"
-      },
-      "transit_live": {
-        "source": "calibrated_irctc_omnibus_model",
-        "live": false,
-        "transit_squeeze_score": 25.0,
-        "nearest_rail": "Udhampur (38 km) / Jammu Tawi (62 km)",
-        "nearest_airport": "Jammu (62 km)",
-        "rail_status_summary": "Good Seat Availability / Easy SETC & Local Rail",
-        "omnibus_fare_multiplier": 1.36
-      },
-      "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 3.3,
-        "temp_max_c": 14.9,
-        "rain_mm_3d_avg": 0.2,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 8.8,
-        "weather_code": 51,
-        "fog_risk": "Low",
-        "condition_label": "Light drizzle",
-        "weather_disruption_score": 28.6
-      },
-      "live_advisory": "",
-      "dci": {
-        "dci_score": 20.2,
-        "tier_id": "serene",
-        "tier_label": "Serene Escape",
-        "tier_short_label": "Lowest Chaos",
-        "tier_color": "#10b981",
-        "recommendation": "Best to Visit Now — Easy stays, open roads, zero gridlock.",
-        "components": {
-          "crowd_pressure": 23.0,
-          "hotel_surge": 19.0,
-          "highway_gridlock": 21.0,
-          "transit_squeeze": 25.0,
-          "epass_friction": 0.0,
-          "weather_disruption": 28.6
-        },
-        "weighted_contributions": {
-          "crowd_pressure": 5.75,
-          "hotel_surge": 4.18,
-          "highway_gridlock": 4.2,
-          "transit_squeeze": 3.75,
-          "epass_friction": 0.0,
-          "weather_disruption": 2.29
-        },
-        "normalized_weights": {
-          "crowd_pressure": 0.25,
-          "hotel_surge": 0.22,
-          "highway_gridlock": 0.2,
-          "transit_squeeze": 0.15,
-          "epass_friction": 0.1,
-          "weather_disruption": 0.08
-        },
-        "dominant_chaos_driver": "crowd_pressure",
-        "calmest_factor": "epass_friction"
-      },
-      "rank": 1,
-      "state_rank": 1,
-      "quiet_swaps_resolved": []
-    },
-    {
       "id": "jk-basohli-ranjit-sagar",
       "state_code": "JK",
       "state_name": "Jammu & Kashmir",
@@ -1374,19 +1169,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 4.4,
-        "temp_max_c": 15.9,
-        "rain_mm_3d_avg": 9.8,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 13.2,
-        "weather_code": 81,
+        "temp_min_c": 4.2,
+        "temp_max_c": 16.6,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 60,
+        "wind_max_kmh": 12.0,
+        "weather_code": 3,
         "fog_risk": "Low",
-        "condition_label": "Moderate showers",
-        "weather_disruption_score": 67.4
+        "condition_label": "Overcast",
+        "weather_disruption_score": 19.2
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 20.7,
+        "dci_score": 16.8,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1398,7 +1193,7 @@
           "highway_gridlock": 16.0,
           "transit_squeeze": 24.0,
           "epass_friction": 0.0,
-          "weather_disruption": 67.4
+          "weather_disruption": 19.2
         },
         "weighted_contributions": {
           "crowd_pressure": 4.75,
@@ -1406,7 +1201,7 @@
           "highway_gridlock": 3.2,
           "transit_squeeze": 3.6,
           "epass_friction": 0.0,
-          "weather_disruption": 5.39
+          "weather_disruption": 1.54
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1416,7 +1211,212 @@
           "epass_friction": 0.1,
           "weather_disruption": 0.08
         },
-        "dominant_chaos_driver": "weather_disruption",
+        "dominant_chaos_driver": "crowd_pressure",
+        "calmest_factor": "epass_friction"
+      },
+      "rank": 1,
+      "state_rank": 1,
+      "quiet_swaps_resolved": []
+    },
+    {
+      "id": "jk-mansar-surinsar",
+      "state_code": "JK",
+      "state_name": "Jammu & Kashmir",
+      "name": "Mansar & Surinsar Twin Sacred Wetlands",
+      "district": "Samba",
+      "city_town": "Mansar",
+      "micro_locations": [
+        "Mansar Ramsar Lake",
+        "Surinsar Lotus Sanctuary",
+        "Sheshnag Shrine",
+        "Wildlife Deer Park"
+      ],
+      "region": "Jammu Foothills",
+      "coordinates": {
+        "lat": 32.6975,
+        "lon": 75.1481
+      },
+      "category": "Backwaters & Wetland",
+      "elevation_m": 665,
+      "baseline_metrics": {
+        "crowd_pressure": 23,
+        "hotel_surge": 19,
+        "highway_gridlock": 21,
+        "transit_squeeze": 25,
+        "epass_friction": 0,
+        "weather_disruption": 14
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2100,
+        "dec_peak_adr_inr": 2550,
+        "surge_multiplier": 1.21,
+        "est_occupancy_pct": 43,
+        "availability_status": "Good Room Availability",
+        "source": "calibrated_december_tariff_baseline"
+      },
+      "transit_baseline": {
+        "nearest_rail": "Udhampur (38 km) / Jammu Tawi (62 km)",
+        "nearest_airport": "Jammu (62 km)",
+        "rail_waitlist_pressure": 25,
+        "omnibus_fare_multiplier": 1.36
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "No E-Pass"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 3184,
+          "normal_drive_hrs": 69.2,
+          "dec_drive_hrs": 75.8,
+          "delay_mins": 396
+        },
+        "bengaluru": {
+          "distance_km": 3135,
+          "normal_drive_hrs": 65.3,
+          "dec_drive_hrs": 71.5,
+          "delay_mins": 374
+        },
+        "coimbatore": {
+          "distance_km": 3433,
+          "normal_drive_hrs": 78.0,
+          "dec_drive_hrs": 85.5,
+          "delay_mins": 447
+        },
+        "madurai": {
+          "distance_km": 3622,
+          "normal_drive_hrs": 77.1,
+          "dec_drive_hrs": 84.4,
+          "delay_mins": 441
+        },
+        "trichy": {
+          "distance_km": 3497,
+          "normal_drive_hrs": 72.9,
+          "dec_drive_hrs": 79.8,
+          "delay_mins": 417
+        },
+        "kochi": {
+          "distance_km": 3598,
+          "normal_drive_hrs": 85.7,
+          "dec_drive_hrs": 93.8,
+          "delay_mins": 491
+        },
+        "mumbai": {
+          "distance_km": 2175,
+          "normal_drive_hrs": 44.4,
+          "dec_drive_hrs": 48.6,
+          "delay_mins": 254
+        },
+        "delhi": {
+          "distance_km": 703,
+          "normal_drive_hrs": 14.1,
+          "dec_drive_hrs": 15.4,
+          "delay_mins": 81
+        },
+        "srinagar": {
+          "distance_km": 224,
+          "normal_drive_hrs": 5.9,
+          "dec_drive_hrs": 6.5,
+          "delay_mins": 34
+        },
+        "guwahati": {
+          "distance_km": 2501,
+          "normal_drive_hrs": 62.5,
+          "dec_drive_hrs": 68.5,
+          "delay_mins": 358
+        },
+        "kolkata": {
+          "distance_km": 2440,
+          "normal_drive_hrs": 53.0,
+          "dec_drive_hrs": 58.1,
+          "delay_mins": 304
+        },
+        "portblair": {
+          "distance_km": 4191,
+          "normal_drive_hrs": 116.4,
+          "dec_drive_hrs": 127.5,
+          "delay_mins": 667
+        }
+      },
+      "is_quiet_swap_for": [
+        "jk-katra-vaishno-devi",
+        "jk-patnitop-nathatop"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Ramsar Winter Birding",
+        "1.5 Hrs from Jammu",
+        "Family"
+      ],
+      "highlights": [
+        "Zero Highway Snow Jam",
+        "Easy Day Loop"
+      ],
+      "summary": "Ramsar-listed forested twin lakes 60 km from Jammu offering calm winter birding while NH44 mountain tunnels queue up.",
+      "insider_tip": "Take the scenic Jammu–Surinsar–Mansar forest bypass road early morning.",
+      "traffic_live": {
+        "source": "calibrated_december_corridor_model",
+        "live": false,
+        "highway_gridlock_score": 21.0,
+        "primary_origin_hub": "Srinagar / Jammu",
+        "peak_delay_mins": 34,
+        "bottleneck_summary": "Free-flowing approach (34 min variance via NH44 Srinagar–Banihal / Tangmarg–Gulmarg Highway)"
+      },
+      "transit_live": {
+        "source": "calibrated_irctc_omnibus_model",
+        "live": false,
+        "transit_squeeze_score": 25.0,
+        "nearest_rail": "Udhampur (38 km) / Jammu Tawi (62 km)",
+        "nearest_airport": "Jammu (62 km)",
+        "rail_status_summary": "Good Seat Availability / Easy SETC & Local Rail",
+        "omnibus_fare_multiplier": 1.36
+      },
+      "weather_live": {
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 3.1,
+        "temp_max_c": 16.5,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 8,
+        "wind_max_kmh": 7.2,
+        "weather_code": 1,
+        "fog_risk": "Low",
+        "condition_label": "Mainly clear",
+        "weather_disruption_score": 7.8
+      },
+      "live_advisory": "",
+      "dci": {
+        "dci_score": 18.5,
+        "tier_id": "serene",
+        "tier_label": "Serene Escape",
+        "tier_short_label": "Lowest Chaos",
+        "tier_color": "#10b981",
+        "recommendation": "Best to Visit Now — Easy stays, open roads, zero gridlock.",
+        "components": {
+          "crowd_pressure": 23.0,
+          "hotel_surge": 19.0,
+          "highway_gridlock": 21.0,
+          "transit_squeeze": 25.0,
+          "epass_friction": 0.0,
+          "weather_disruption": 7.8
+        },
+        "weighted_contributions": {
+          "crowd_pressure": 5.75,
+          "hotel_surge": 4.18,
+          "highway_gridlock": 4.2,
+          "transit_squeeze": 3.75,
+          "epass_friction": 0.0,
+          "weather_disruption": 0.62
+        },
+        "normalized_weights": {
+          "crowd_pressure": 0.25,
+          "hotel_surge": 0.22,
+          "highway_gridlock": 0.2,
+          "transit_squeeze": 0.15,
+          "epass_friction": 0.1,
+          "weather_disruption": 0.08
+        },
+        "dominant_chaos_driver": "crowd_pressure",
         "calmest_factor": "epass_friction"
       },
       "rank": 2,
@@ -1577,19 +1577,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": -14.2,
-        "temp_max_c": 2.2,
-        "rain_mm_3d_avg": 4.1,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 7.6,
-        "weather_code": 86,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Pleasant winter sky",
-        "weather_disruption_score": 70.1
+        "temp_min_c": -13.6,
+        "temp_max_c": 1.1,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 48,
+        "wind_max_kmh": 7.5,
+        "weather_code": 45,
+        "fog_risk": "High ghat fog risk",
+        "condition_label": "Morning mist / fog",
+        "weather_disruption_score": 36.6
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 26.0,
+        "dci_score": 23.3,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1601,7 +1601,7 @@
           "highway_gridlock": 23.0,
           "transit_squeeze": 30.0,
           "epass_friction": 0.0,
-          "weather_disruption": 70.1
+          "weather_disruption": 36.6
         },
         "weighted_contributions": {
           "crowd_pressure": 6.0,
@@ -1609,7 +1609,7 @@
           "highway_gridlock": 4.6,
           "transit_squeeze": 4.5,
           "epass_friction": 0.0,
-          "weather_disruption": 5.61
+          "weather_disruption": 2.93
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1781,19 +1781,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": -14.8,
-        "temp_max_c": 9.6,
-        "rain_mm_3d_avg": 13.6,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 9.5,
-        "weather_code": 86,
+        "temp_min_c": -15.2,
+        "temp_max_c": 12.5,
+        "rain_mm_3d_avg": 0.7,
+        "precip_prob_max_pct": 74,
+        "wind_max_kmh": 9.2,
+        "weather_code": 80,
         "fog_risk": "Early mist likely",
-        "condition_label": "Pleasant winter sky",
-        "weather_disruption_score": 98.0
+        "condition_label": "Scattered rain showers",
+        "weather_disruption_score": 43.5
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 28.6,
+        "dci_score": 24.3,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1805,7 +1805,7 @@
           "highway_gridlock": 26.0,
           "transit_squeeze": 30.0,
           "epass_friction": 0.0,
-          "weather_disruption": 98.0
+          "weather_disruption": 43.5
         },
         "weighted_contributions": {
           "crowd_pressure": 6.25,
@@ -1813,7 +1813,7 @@
           "highway_gridlock": 5.2,
           "transit_squeeze": 4.5,
           "epass_friction": 0.0,
-          "weather_disruption": 7.84
+          "weather_disruption": 3.48
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1823,7 +1823,7 @@
           "epass_friction": 0.1,
           "weather_disruption": 0.08
         },
-        "dominant_chaos_driver": "weather_disruption",
+        "dominant_chaos_driver": "crowd_pressure",
         "calmest_factor": "epass_friction"
       },
       "rank": 4,
@@ -1984,31 +1984,31 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": -14.6,
-        "temp_max_c": 3.9,
-        "rain_mm_3d_avg": 1.6,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 5.6,
-        "weather_code": 86,
+        "temp_min_c": -13.9,
+        "temp_max_c": 6.7,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 43,
+        "wind_max_kmh": 4.9,
+        "weather_code": 51,
         "fog_risk": "Early mist likely",
-        "condition_label": "Pleasant winter sky",
-        "weather_disruption_score": 62.1
+        "condition_label": "Light drizzle",
+        "weather_disruption_score": 15.5
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 31.6,
-        "tier_id": "pleasant",
-        "tier_label": "Pleasant & Manageable",
-        "tier_short_label": "Low-Moderate Chaos",
-        "tier_color": "#0ea5e9",
-        "recommendation": "Good December Pick — Book hotels 48h ahead; start drives early.",
+        "dci_score": 27.9,
+        "tier_id": "serene",
+        "tier_label": "Serene Escape",
+        "tier_short_label": "Lowest Chaos",
+        "tier_color": "#10b981",
+        "recommendation": "Best to Visit Now — Easy stays, open roads, zero gridlock.",
         "components": {
           "crowd_pressure": 33.0,
           "hotel_surge": 34.0,
           "highway_gridlock": 32.0,
           "transit_squeeze": 30.0,
           "epass_friction": 0.0,
-          "weather_disruption": 62.1
+          "weather_disruption": 15.5
         },
         "weighted_contributions": {
           "crowd_pressure": 8.25,
@@ -2016,7 +2016,7 @@
           "highway_gridlock": 6.4,
           "transit_squeeze": 4.5,
           "epass_friction": 0.0,
-          "weather_disruption": 4.97
+          "weather_disruption": 1.24
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2037,8 +2037,8 @@
           "name": "Mansar & Surinsar Twin Sacred Wetlands",
           "district": "Samba",
           "category": "Backwaters & Wetland",
-          "dci_score": 20.2,
-          "dci_saved": 11.4,
+          "dci_score": 18.5,
+          "dci_saved": 9.4,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2550,
           "epass_required": false
@@ -2200,19 +2200,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": -13.1,
-        "temp_max_c": -1.2,
-        "rain_mm_3d_avg": 2.7,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 5.4,
-        "weather_code": 86,
+        "temp_min_c": -13.3,
+        "temp_max_c": 0.1,
+        "rain_mm_3d_avg": 0.1,
+        "precip_prob_max_pct": 79,
+        "wind_max_kmh": 4.9,
+        "weather_code": 1,
         "fog_risk": "Early mist likely",
-        "condition_label": "Pleasant winter sky",
-        "weather_disruption_score": 65.6
+        "condition_label": "Mainly clear",
+        "weather_disruption_score": 34.7
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 35.3,
+        "dci_score": 32.9,
         "tier_id": "pleasant",
         "tier_label": "Pleasant & Manageable",
         "tier_short_label": "Low-Moderate Chaos",
@@ -2224,7 +2224,7 @@
           "highway_gridlock": 34.0,
           "transit_squeeze": 34.0,
           "epass_friction": 15.0,
-          "weather_disruption": 65.6
+          "weather_disruption": 34.7
         },
         "weighted_contributions": {
           "crowd_pressure": 9.0,
@@ -2232,7 +2232,7 @@
           "highway_gridlock": 6.8,
           "transit_squeeze": 5.1,
           "epass_friction": 1.5,
-          "weather_disruption": 5.25
+          "weather_disruption": 2.78
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2405,19 +2405,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": -14.6,
-        "temp_max_c": 3.9,
-        "rain_mm_3d_avg": 1.6,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 5.6,
-        "weather_code": 86,
+        "temp_min_c": -14.0,
+        "temp_max_c": 6.6,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 43,
+        "wind_max_kmh": 4.9,
+        "weather_code": 51,
         "fog_risk": "Early mist likely",
-        "condition_label": "Pleasant winter sky",
-        "weather_disruption_score": 62.1
+        "condition_label": "Light drizzle",
+        "weather_disruption_score": 15.5
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 59.9,
+        "dci_score": 56.2,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -2429,7 +2429,7 @@
           "highway_gridlock": 66.0,
           "transit_squeeze": 58.0,
           "epass_friction": 15.0,
-          "weather_disruption": 62.1
+          "weather_disruption": 15.5
         },
         "weighted_contributions": {
           "crowd_pressure": 17.0,
@@ -2437,7 +2437,7 @@
           "highway_gridlock": 13.2,
           "transit_squeeze": 8.7,
           "epass_friction": 1.5,
-          "weather_disruption": 4.97
+          "weather_disruption": 1.24
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2454,25 +2454,25 @@
       "state_rank": 7,
       "quiet_swaps_resolved": [
         {
-          "id": "jk-mansar-surinsar",
-          "name": "Mansar & Surinsar Twin Sacred Wetlands",
-          "district": "Samba",
-          "category": "Backwaters & Wetland",
-          "dci_score": 20.2,
-          "dci_saved": 39.7,
-          "tier_label": "Serene Escape",
-          "dec_peak_adr_inr": 2550,
-          "epass_required": false
-        },
-        {
           "id": "jk-basohli-ranjit-sagar",
           "name": "Basohli Miniature Art Town & Ranjit Sagar Fjord",
           "district": "Kathua",
           "category": "Backwaters & Wetland",
-          "dci_score": 20.7,
-          "dci_saved": 39.2,
+          "dci_score": 16.8,
+          "dci_saved": 39.4,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2600,
+          "epass_required": false
+        },
+        {
+          "id": "jk-mansar-surinsar",
+          "name": "Mansar & Surinsar Twin Sacred Wetlands",
+          "district": "Samba",
+          "category": "Backwaters & Wetland",
+          "dci_score": 18.5,
+          "dci_saved": 37.7,
+          "tier_label": "Serene Escape",
+          "dec_peak_adr_inr": 2550,
           "epass_required": false
         },
         {
@@ -2480,8 +2480,234 @@
           "name": "Bhaderwah (Mini Kashmir) & Jai Cedar Valley",
           "district": "Doda",
           "category": "Hill Station",
-          "dci_score": 28.6,
-          "dci_saved": 31.3,
+          "dci_score": 24.3,
+          "dci_saved": 31.9,
+          "tier_label": "Serene Escape",
+          "dec_peak_adr_inr": 3000,
+          "epass_required": false
+        }
+      ]
+    },
+    {
+      "id": "jk-pahalgam-betaab-aru",
+      "state_code": "JK",
+      "state_name": "Jammu & Kashmir",
+      "name": "Pahalgam Lidder Valley, Betaab, Aru & Chandanwari",
+      "district": "Anantnag",
+      "city_town": "Pahalgam",
+      "micro_locations": [
+        "Betaab Valley",
+        "Aru Snow Village",
+        "Baisaran Pine Meadow",
+        "Lidder Riverfront"
+      ],
+      "region": "Lidder Valley",
+      "coordinates": {
+        "lat": 34.0161,
+        "lon": 75.315
+      },
+      "category": "Hill Station",
+      "elevation_m": 2200,
+      "baseline_metrics": {
+        "crowd_pressure": 78,
+        "hotel_surge": 82,
+        "highway_gridlock": 74,
+        "transit_squeeze": 70,
+        "epass_friction": 25,
+        "weather_disruption": 25
+      },
+      "stay_economics": {
+        "normal_adr_inr": 5200,
+        "dec_peak_adr_inr": 14200,
+        "surge_multiplier": 2.73,
+        "est_occupancy_pct": 88,
+        "availability_status": "Tight Availability",
+        "source": "calibrated_december_tariff_baseline"
+      },
+      "transit_baseline": {
+        "nearest_rail": "Anantnag (45 km)",
+        "nearest_airport": "Srinagar (91 km)",
+        "rail_waitlist_pressure": 70,
+        "omnibus_fare_multiplier": 2.01
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Mandatory Local Union Cab Rule for Aru/Betaab"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 3381,
+          "normal_drive_hrs": 73.5,
+          "dec_drive_hrs": 98.2,
+          "delay_mins": 1483
+        },
+        "bengaluru": {
+          "distance_km": 3339,
+          "normal_drive_hrs": 69.6,
+          "dec_drive_hrs": 93.0,
+          "delay_mins": 1404
+        },
+        "coimbatore": {
+          "distance_km": 3639,
+          "normal_drive_hrs": 82.7,
+          "dec_drive_hrs": 110.5,
+          "delay_mins": 1669
+        },
+        "madurai": {
+          "distance_km": 3825,
+          "normal_drive_hrs": 81.4,
+          "dec_drive_hrs": 108.8,
+          "delay_mins": 1642
+        },
+        "trichy": {
+          "distance_km": 3700,
+          "normal_drive_hrs": 77.1,
+          "dec_drive_hrs": 103.0,
+          "delay_mins": 1556
+        },
+        "kochi": {
+          "distance_km": 3805,
+          "normal_drive_hrs": 90.6,
+          "dec_drive_hrs": 121.1,
+          "delay_mins": 1828
+        },
+        "mumbai": {
+          "distance_km": 2384,
+          "normal_drive_hrs": 48.7,
+          "dec_drive_hrs": 65.0,
+          "delay_mins": 982
+        },
+        "delhi": {
+          "distance_km": 890,
+          "normal_drive_hrs": 17.8,
+          "dec_drive_hrs": 23.8,
+          "delay_mins": 359
+        },
+        "srinagar": {
+          "distance_km": 69,
+          "normal_drive_hrs": 2.4,
+          "dec_drive_hrs": 3.2,
+          "delay_mins": 49
+        },
+        "guwahati": {
+          "distance_km": 2560,
+          "normal_drive_hrs": 64.0,
+          "dec_drive_hrs": 85.5,
+          "delay_mins": 1292
+        },
+        "kolkata": {
+          "distance_km": 2556,
+          "normal_drive_hrs": 55.6,
+          "dec_drive_hrs": 74.3,
+          "delay_mins": 1121
+        },
+        "portblair": {
+          "distance_km": 4335,
+          "normal_drive_hrs": 120.4,
+          "dec_drive_hrs": 160.9,
+          "delay_mins": 2430
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "jk-daksum-sinthan-foothills",
+        "jk-bhaderwah-jai-valley"
+      ],
+      "best_for": [
+        "2.7x Heated Resort Surge",
+        "Mandatory Local Cab Queue"
+      ],
+      "highlights": [
+        "NYE Honeymoon & Family Peak"
+      ],
+      "summary": "Chilla-i-Kalan winter charm meets peak Christmas tourism—central heating hotels surge nearly 3x and local cab stands queue up.",
+      "insider_tip": "Swap 48 km south in the same Anantnag district to serene Daksum & Kokernag.",
+      "traffic_live": {
+        "source": "calibrated_december_corridor_model",
+        "live": false,
+        "highway_gridlock_score": 74.0,
+        "primary_origin_hub": "Srinagar / Jammu",
+        "peak_delay_mins": 49,
+        "bottleneck_summary": "Moderate holiday buildup (49 min extra via NH44 Srinagar–Banihal / Tangmarg–Gulmarg Highway)"
+      },
+      "transit_live": {
+        "source": "calibrated_irctc_omnibus_model",
+        "live": false,
+        "transit_squeeze_score": 70.0,
+        "nearest_rail": "Anantnag (45 km)",
+        "nearest_airport": "Srinagar (91 km)",
+        "rail_status_summary": "RAC / WL 35–75 (Tatkal Only)",
+        "omnibus_fare_multiplier": 2.01
+      },
+      "weather_live": {
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": -17.1,
+        "temp_max_c": 0.8,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 21,
+        "wind_max_kmh": 7.3,
+        "weather_code": 45,
+        "fog_risk": "High ghat fog risk",
+        "condition_label": "Morning mist / fog",
+        "weather_disruption_score": 30.6
+      },
+      "live_advisory": "",
+      "dci": {
+        "dci_score": 67.8,
+        "tier_id": "busy",
+        "tier_label": "Busy Holiday Zone",
+        "tier_short_label": "High Crowd Alert",
+        "tier_color": "#f59e0b",
+        "recommendation": "Plan Carefully — Expect 1.6x–2.1x hotel surge and peak temple/beach queues.",
+        "components": {
+          "crowd_pressure": 78.0,
+          "hotel_surge": 82.0,
+          "highway_gridlock": 74.0,
+          "transit_squeeze": 70.0,
+          "epass_friction": 25.0,
+          "weather_disruption": 30.6
+        },
+        "weighted_contributions": {
+          "crowd_pressure": 19.5,
+          "hotel_surge": 18.04,
+          "highway_gridlock": 14.8,
+          "transit_squeeze": 10.5,
+          "epass_friction": 2.5,
+          "weather_disruption": 2.45
+        },
+        "normalized_weights": {
+          "crowd_pressure": 0.25,
+          "hotel_surge": 0.22,
+          "highway_gridlock": 0.2,
+          "transit_squeeze": 0.15,
+          "epass_friction": 0.1,
+          "weather_disruption": 0.08
+        },
+        "dominant_chaos_driver": "crowd_pressure",
+        "calmest_factor": "epass_friction"
+      },
+      "rank": 8,
+      "state_rank": 8,
+      "quiet_swaps_resolved": [
+        {
+          "id": "jk-daksum-sinthan-foothills",
+          "name": "Daksum Bringhi Trout Gorge & Kokernag Springs",
+          "district": "Anantnag",
+          "category": "Waterfall & Gorge",
+          "dci_score": 23.3,
+          "dci_saved": 44.5,
+          "tier_label": "Serene Escape",
+          "dec_peak_adr_inr": 3600,
+          "epass_required": false
+        },
+        {
+          "id": "jk-bhaderwah-jai-valley",
+          "name": "Bhaderwah (Mini Kashmir) & Jai Cedar Valley",
+          "district": "Doda",
+          "category": "Hill Station",
+          "dci_score": 24.3,
+          "dci_saved": 43.5,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3000,
           "epass_required": false
@@ -2641,19 +2867,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": -22.0,
-        "temp_max_c": 0.0,
-        "rain_mm_3d_avg": 4.9,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 8.9,
-        "weather_code": 86,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Pleasant winter sky",
-        "weather_disruption_score": 72.7
+        "temp_min_c": -22.1,
+        "temp_max_c": 0.6,
+        "rain_mm_3d_avg": 1.6,
+        "precip_prob_max_pct": 84,
+        "wind_max_kmh": 8.7,
+        "weather_code": 45,
+        "fog_risk": "High ghat fog risk",
+        "condition_label": "Morning mist / fog",
+        "weather_disruption_score": 49.6
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 69.9,
+        "dci_score": 68.0,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -2665,7 +2891,7 @@
           "highway_gridlock": 78.0,
           "transit_squeeze": 68.0,
           "epass_friction": 40.0,
-          "weather_disruption": 72.7
+          "weather_disruption": 49.6
         },
         "weighted_contributions": {
           "crowd_pressure": 18.0,
@@ -2673,233 +2899,7 @@
           "highway_gridlock": 15.6,
           "transit_squeeze": 10.2,
           "epass_friction": 4.0,
-          "weather_disruption": 5.82
-        },
-        "normalized_weights": {
-          "crowd_pressure": 0.25,
-          "hotel_surge": 0.22,
-          "highway_gridlock": 0.2,
-          "transit_squeeze": 0.15,
-          "epass_friction": 0.1,
-          "weather_disruption": 0.08
-        },
-        "dominant_chaos_driver": "crowd_pressure",
-        "calmest_factor": "epass_friction"
-      },
-      "rank": 8,
-      "state_rank": 8,
-      "quiet_swaps_resolved": [
-        {
-          "id": "jk-daksum-sinthan-foothills",
-          "name": "Daksum Bringhi Trout Gorge & Kokernag Springs",
-          "district": "Anantnag",
-          "category": "Waterfall & Gorge",
-          "dci_score": 26.0,
-          "dci_saved": 43.9,
-          "tier_label": "Serene Escape",
-          "dec_peak_adr_inr": 3600,
-          "epass_required": false
-        },
-        {
-          "id": "jk-doodhpathri-yusmarg",
-          "name": "Doodhpathri & Yusmarg Frozen Pine Meadows",
-          "district": "Budgam",
-          "category": "Hill Station",
-          "dci_score": 35.3,
-          "dci_saved": 34.6,
-          "tier_label": "Pleasant & Manageable",
-          "dec_peak_adr_inr": 4400,
-          "epass_required": false
-        }
-      ]
-    },
-    {
-      "id": "jk-pahalgam-betaab-aru",
-      "state_code": "JK",
-      "state_name": "Jammu & Kashmir",
-      "name": "Pahalgam Lidder Valley, Betaab, Aru & Chandanwari",
-      "district": "Anantnag",
-      "city_town": "Pahalgam",
-      "micro_locations": [
-        "Betaab Valley",
-        "Aru Snow Village",
-        "Baisaran Pine Meadow",
-        "Lidder Riverfront"
-      ],
-      "region": "Lidder Valley",
-      "coordinates": {
-        "lat": 34.0161,
-        "lon": 75.315
-      },
-      "category": "Hill Station",
-      "elevation_m": 2200,
-      "baseline_metrics": {
-        "crowd_pressure": 78,
-        "hotel_surge": 82,
-        "highway_gridlock": 74,
-        "transit_squeeze": 70,
-        "epass_friction": 25,
-        "weather_disruption": 25
-      },
-      "stay_economics": {
-        "normal_adr_inr": 5200,
-        "dec_peak_adr_inr": 14200,
-        "surge_multiplier": 2.73,
-        "est_occupancy_pct": 88,
-        "availability_status": "Tight Availability",
-        "source": "calibrated_december_tariff_baseline"
-      },
-      "transit_baseline": {
-        "nearest_rail": "Anantnag (45 km)",
-        "nearest_airport": "Srinagar (91 km)",
-        "rail_waitlist_pressure": 70,
-        "omnibus_fare_multiplier": 2.01
-      },
-      "epass_info": {
-        "required": false,
-        "status_label": "Mandatory Local Union Cab Rule for Aru/Betaab"
-      },
-      "origin_hubs": {
-        "chennai": {
-          "distance_km": 3381,
-          "normal_drive_hrs": 73.5,
-          "dec_drive_hrs": 98.2,
-          "delay_mins": 1483
-        },
-        "bengaluru": {
-          "distance_km": 3339,
-          "normal_drive_hrs": 69.6,
-          "dec_drive_hrs": 93.0,
-          "delay_mins": 1404
-        },
-        "coimbatore": {
-          "distance_km": 3639,
-          "normal_drive_hrs": 82.7,
-          "dec_drive_hrs": 110.5,
-          "delay_mins": 1669
-        },
-        "madurai": {
-          "distance_km": 3825,
-          "normal_drive_hrs": 81.4,
-          "dec_drive_hrs": 108.8,
-          "delay_mins": 1642
-        },
-        "trichy": {
-          "distance_km": 3700,
-          "normal_drive_hrs": 77.1,
-          "dec_drive_hrs": 103.0,
-          "delay_mins": 1556
-        },
-        "kochi": {
-          "distance_km": 3805,
-          "normal_drive_hrs": 90.6,
-          "dec_drive_hrs": 121.1,
-          "delay_mins": 1828
-        },
-        "mumbai": {
-          "distance_km": 2384,
-          "normal_drive_hrs": 48.7,
-          "dec_drive_hrs": 65.0,
-          "delay_mins": 982
-        },
-        "delhi": {
-          "distance_km": 890,
-          "normal_drive_hrs": 17.8,
-          "dec_drive_hrs": 23.8,
-          "delay_mins": 359
-        },
-        "srinagar": {
-          "distance_km": 69,
-          "normal_drive_hrs": 2.4,
-          "dec_drive_hrs": 3.2,
-          "delay_mins": 49
-        },
-        "guwahati": {
-          "distance_km": 2560,
-          "normal_drive_hrs": 64.0,
-          "dec_drive_hrs": 85.5,
-          "delay_mins": 1292
-        },
-        "kolkata": {
-          "distance_km": 2556,
-          "normal_drive_hrs": 55.6,
-          "dec_drive_hrs": 74.3,
-          "delay_mins": 1121
-        },
-        "portblair": {
-          "distance_km": 4335,
-          "normal_drive_hrs": 120.4,
-          "dec_drive_hrs": 160.9,
-          "delay_mins": 2430
-        }
-      },
-      "is_quiet_swap_for": [],
-      "recommended_quiet_swaps": [
-        "jk-daksum-sinthan-foothills",
-        "jk-bhaderwah-jai-valley"
-      ],
-      "best_for": [
-        "2.7x Heated Resort Surge",
-        "Mandatory Local Cab Queue"
-      ],
-      "highlights": [
-        "NYE Honeymoon & Family Peak"
-      ],
-      "summary": "Chilla-i-Kalan winter charm meets peak Christmas tourism—central heating hotels surge nearly 3x and local cab stands queue up.",
-      "insider_tip": "Swap 48 km south in the same Anantnag district to serene Daksum & Kokernag.",
-      "traffic_live": {
-        "source": "calibrated_december_corridor_model",
-        "live": false,
-        "highway_gridlock_score": 74.0,
-        "primary_origin_hub": "Srinagar / Jammu",
-        "peak_delay_mins": 49,
-        "bottleneck_summary": "Moderate holiday buildup (49 min extra via NH44 Srinagar–Banihal / Tangmarg–Gulmarg Highway)"
-      },
-      "transit_live": {
-        "source": "calibrated_irctc_omnibus_model",
-        "live": false,
-        "transit_squeeze_score": 70.0,
-        "nearest_rail": "Anantnag (45 km)",
-        "nearest_airport": "Srinagar (91 km)",
-        "rail_status_summary": "RAC / WL 35–75 (Tatkal Only)",
-        "omnibus_fare_multiplier": 2.01
-      },
-      "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": -17.3,
-        "temp_max_c": 2.4,
-        "rain_mm_3d_avg": 1.7,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 10.6,
-        "weather_code": 85,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Pleasant winter sky",
-        "weather_disruption_score": 62.4
-      },
-      "live_advisory": "",
-      "dci": {
-        "dci_score": 70.3,
-        "tier_id": "busy",
-        "tier_label": "Busy Holiday Zone",
-        "tier_short_label": "High Crowd Alert",
-        "tier_color": "#f59e0b",
-        "recommendation": "Plan Carefully — Expect 1.6x–2.1x hotel surge and peak temple/beach queues.",
-        "components": {
-          "crowd_pressure": 78.0,
-          "hotel_surge": 82.0,
-          "highway_gridlock": 74.0,
-          "transit_squeeze": 70.0,
-          "epass_friction": 25.0,
-          "weather_disruption": 62.4
-        },
-        "weighted_contributions": {
-          "crowd_pressure": 19.5,
-          "hotel_surge": 18.04,
-          "highway_gridlock": 14.8,
-          "transit_squeeze": 10.5,
-          "epass_friction": 2.5,
-          "weather_disruption": 4.99
+          "weather_disruption": 3.97
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2920,21 +2920,21 @@
           "name": "Daksum Bringhi Trout Gorge & Kokernag Springs",
           "district": "Anantnag",
           "category": "Waterfall & Gorge",
-          "dci_score": 26.0,
-          "dci_saved": 44.3,
+          "dci_score": 23.3,
+          "dci_saved": 44.7,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3600,
           "epass_required": false
         },
         {
-          "id": "jk-bhaderwah-jai-valley",
-          "name": "Bhaderwah (Mini Kashmir) & Jai Cedar Valley",
-          "district": "Doda",
+          "id": "jk-doodhpathri-yusmarg",
+          "name": "Doodhpathri & Yusmarg Frozen Pine Meadows",
+          "district": "Budgam",
           "category": "Hill Station",
-          "dci_score": 28.6,
-          "dci_saved": 41.7,
-          "tier_label": "Serene Escape",
-          "dec_peak_adr_inr": 3000,
+          "dci_score": 32.9,
+          "dci_saved": 35.1,
+          "tier_label": "Pleasant & Manageable",
+          "dec_peak_adr_inr": 4400,
           "epass_required": false
         }
       ]
@@ -3096,19 +3096,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": -18.0,
-        "temp_max_c": 3.2,
-        "rain_mm_3d_avg": 0.5,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 7.0,
-        "weather_code": 85,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Pleasant winter sky",
-        "weather_disruption_score": 58.6
+        "temp_min_c": -17.8,
+        "temp_max_c": -0.5,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 2,
+        "wind_max_kmh": 3.7,
+        "weather_code": 45,
+        "fog_risk": "High ghat fog risk",
+        "condition_label": "Morning mist / fog",
+        "weather_disruption_score": 26.4
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 76.5,
+        "dci_score": 73.9,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -3120,7 +3120,7 @@
           "highway_gridlock": 82.0,
           "transit_squeeze": 80.0,
           "epass_friction": 10.0,
-          "weather_disruption": 58.6
+          "weather_disruption": 26.4
         },
         "weighted_contributions": {
           "crowd_pressure": 21.0,
@@ -3128,7 +3128,7 @@
           "highway_gridlock": 16.4,
           "transit_squeeze": 12.0,
           "epass_friction": 1.0,
-          "weather_disruption": 4.69
+          "weather_disruption": 2.11
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -3149,8 +3149,8 @@
           "name": "Daksum Bringhi Trout Gorge & Kokernag Springs",
           "district": "Anantnag",
           "category": "Waterfall & Gorge",
-          "dci_score": 26.0,
-          "dci_saved": 50.5,
+          "dci_score": 23.3,
+          "dci_saved": 50.6,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3600,
           "epass_required": false
@@ -3160,8 +3160,8 @@
           "name": "Doodhpathri & Yusmarg Frozen Pine Meadows",
           "district": "Budgam",
           "category": "Hill Station",
-          "dci_score": 35.3,
-          "dci_saved": 41.2,
+          "dci_score": 32.9,
+          "dci_saved": 41.0,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 4400,
           "epass_required": false
@@ -3324,19 +3324,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 2.1,
-        "temp_max_c": 15.4,
-        "rain_mm_3d_avg": 0.2,
-        "precip_prob_max_pct": 94,
-        "wind_max_kmh": 14.1,
-        "weather_code": 51,
+        "temp_min_c": 2.3,
+        "temp_max_c": 17.9,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 9,
+        "wind_max_kmh": 13.5,
+        "weather_code": 1,
         "fog_risk": "Low",
-        "condition_label": "Light drizzle",
-        "weather_disruption_score": 27.3
+        "condition_label": "Mainly clear",
+        "weather_disruption_score": 8.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 78.2,
+        "dci_score": 76.7,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -3348,7 +3348,7 @@
           "highway_gridlock": 78.0,
           "transit_squeeze": 88.0,
           "epass_friction": 65.0,
-          "weather_disruption": 27.3
+          "weather_disruption": 8.0
         },
         "weighted_contributions": {
           "crowd_pressure": 22.25,
@@ -3356,7 +3356,7 @@
           "highway_gridlock": 15.6,
           "transit_squeeze": 13.2,
           "epass_friction": 6.5,
-          "weather_disruption": 2.18
+          "weather_disruption": 0.64
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -3373,25 +3373,25 @@
       "state_rank": 11,
       "quiet_swaps_resolved": [
         {
-          "id": "jk-mansar-surinsar",
-          "name": "Mansar & Surinsar Twin Sacred Wetlands",
-          "district": "Samba",
-          "category": "Backwaters & Wetland",
-          "dci_score": 20.2,
-          "dci_saved": 58.0,
-          "tier_label": "Serene Escape",
-          "dec_peak_adr_inr": 2550,
-          "epass_required": false
-        },
-        {
           "id": "jk-basohli-ranjit-sagar",
           "name": "Basohli Miniature Art Town & Ranjit Sagar Fjord",
           "district": "Kathua",
           "category": "Backwaters & Wetland",
-          "dci_score": 20.7,
-          "dci_saved": 57.5,
+          "dci_score": 16.8,
+          "dci_saved": 59.9,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2600,
+          "epass_required": false
+        },
+        {
+          "id": "jk-mansar-surinsar",
+          "name": "Mansar & Surinsar Twin Sacred Wetlands",
+          "district": "Samba",
+          "category": "Backwaters & Wetland",
+          "dci_score": 18.5,
+          "dci_saved": 58.2,
+          "tier_label": "Serene Escape",
+          "dec_peak_adr_inr": 2550,
           "epass_required": false
         }
       ]
@@ -3553,19 +3553,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": -15.1,
-        "temp_max_c": -1.8,
-        "rain_mm_3d_avg": 0.1,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 9.9,
-        "weather_code": 71,
+        "temp_min_c": -13.8,
+        "temp_max_c": -0.2,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 79,
+        "wind_max_kmh": 5.5,
+        "weather_code": 2,
         "fog_risk": "Early mist likely",
-        "condition_label": "Pleasant winter sky",
-        "weather_disruption_score": 47.3
+        "condition_label": "Partly cloudy",
+        "weather_disruption_score": 34.4
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 92.1,
+        "dci_score": 91.1,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -3577,7 +3577,7 @@
           "highway_gridlock": 94.0,
           "transit_squeeze": 88.0,
           "epass_friction": 85.0,
-          "weather_disruption": 47.3
+          "weather_disruption": 34.4
         },
         "weighted_contributions": {
           "crowd_pressure": 24.0,
@@ -3585,7 +3585,7 @@
           "highway_gridlock": 18.8,
           "transit_squeeze": 13.2,
           "epass_friction": 8.5,
-          "weather_disruption": 3.78
+          "weather_disruption": 2.75
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -3606,8 +3606,8 @@
           "name": "Daksum Bringhi Trout Gorge & Kokernag Springs",
           "district": "Anantnag",
           "category": "Waterfall & Gorge",
-          "dci_score": 26.0,
-          "dci_saved": 66.1,
+          "dci_score": 23.3,
+          "dci_saved": 67.8,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3600,
           "epass_required": false
@@ -3617,8 +3617,8 @@
           "name": "Bhaderwah (Mini Kashmir) & Jai Cedar Valley",
           "district": "Doda",
           "category": "Hill Station",
-          "dci_score": 28.6,
-          "dci_saved": 63.5,
+          "dci_score": 24.3,
+          "dci_saved": 66.8,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3000,
           "epass_required": false
@@ -3628,8 +3628,8 @@
           "name": "Doodhpathri & Yusmarg Frozen Pine Meadows",
           "district": "Budgam",
           "category": "Hill Station",
-          "dci_score": 35.3,
-          "dci_saved": 56.8,
+          "dci_score": 32.9,
+          "dci_saved": 58.2,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 4400,
           "epass_required": false

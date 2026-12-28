@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-28T12:18:00+05:30",
+  "generated_at": "2026-12-29T04:04:30+05:30",
   "window": {
     "start_date": "2026-12-24",
     "end_date": "2026-12-31",
@@ -216,10 +216,10 @@
       "Thiruvananthapuram",
       "Wayanad"
     ],
-    "lowest_dci": 19.7,
+    "lowest_dci": 19.6,
     "highest_dci": 84.1,
-    "median_dci": 47.1,
-    "mean_dci": 49.5,
+    "median_dci": 47.2,
+    "mean_dci": 49.2,
     "tier_counts": {
       "serene": 5,
       "pleasant": 2,
@@ -236,7 +236,7 @@
         "district": "Kollam",
         "city_town": "Munroe Island / Kundara",
         "category": "Backwaters & Wetland",
-        "dci_score": 19.7,
+        "dci_score": 19.6,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3000,
@@ -253,7 +253,7 @@
         "district": "Kollam",
         "city_town": "Thenmala / Punalur",
         "category": "Wildlife & Forest",
-        "dci_score": 23.2,
+        "dci_score": 22.5,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2900,
@@ -270,7 +270,7 @@
         "district": "Palakkad",
         "city_town": "Nemmara / Palakkad",
         "category": "Hill Station",
-        "dci_score": 24.1,
+        "dci_score": 23.9,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3500,
@@ -306,7 +306,7 @@
         "district": "Ernakulam",
         "city_town": "Fort Kochi",
         "category": "Heritage & Temple",
-        "dci_score": 78.2,
+        "dci_score": 78.5,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 13900,
@@ -323,7 +323,7 @@
         "district": "Wayanad",
         "city_town": "Kalpetta / Vythiri",
         "category": "Hill Station",
-        "dci_score": 74.8,
+        "dci_score": 74.5,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 12200,
@@ -342,7 +342,7 @@
         "district": "Kollam",
         "city_town": "Munroe Island / Kundara",
         "category": "Backwaters & Wetland",
-        "dci_score": 19.7,
+        "dci_score": 19.6,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3000,
@@ -359,7 +359,7 @@
         "district": "Kollam",
         "city_town": "Thenmala / Punalur",
         "category": "Wildlife & Forest",
-        "dci_score": 23.2,
+        "dci_score": 22.5,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2900,
@@ -376,7 +376,7 @@
         "district": "Palakkad",
         "city_town": "Nemmara / Palakkad",
         "category": "Hill Station",
-        "dci_score": 24.1,
+        "dci_score": 23.9,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3500,
@@ -393,7 +393,7 @@
         "district": "Kasaragod",
         "city_town": "Bekal / Nileshwar",
         "category": "Coastal & Beach",
-        "dci_score": 24.4,
+        "dci_score": 23.9,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 5100,
@@ -410,7 +410,7 @@
         "district": "Pathanamthitta",
         "city_town": "Vandiperiyar",
         "category": "Wildlife & Forest",
-        "dci_score": 27.8,
+        "dci_score": 28.5,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3800,
@@ -427,7 +427,7 @@
         "district": "Idukki",
         "city_town": "Vagamon",
         "category": "Hill Station",
-        "dci_score": 41.7,
+        "dci_score": 39.8,
         "tier_label": "Pleasant & Manageable",
         "tier_color": "#0ea5e9",
         "dec_peak_adr_inr": 5600,
@@ -444,7 +444,7 @@
         "district": "Kottayam",
         "city_town": "Kumarakom",
         "category": "Backwaters & Wetland",
-        "dci_score": 47.1,
+        "dci_score": 47.2,
         "tier_label": "Pleasant & Manageable",
         "tier_color": "#0ea5e9",
         "dec_peak_adr_inr": 11800,
@@ -461,7 +461,7 @@
         "district": "Idukki",
         "city_town": "Kumily / Thekkady",
         "category": "Wildlife & Forest",
-        "dci_score": 64.8,
+        "dci_score": 63.0,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 8800,
@@ -478,7 +478,7 @@
         "district": "Thiruvananthapuram",
         "city_town": "Varkala",
         "category": "Coastal & Beach",
-        "dci_score": 64.9,
+        "dci_score": 64.8,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 9900,
@@ -495,7 +495,7 @@
         "district": "Alappuzha",
         "city_town": "Alappuzha Town",
         "category": "Backwaters & Wetland",
-        "dci_score": 68.3,
+        "dci_score": 69.1,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 18500,
@@ -531,7 +531,7 @@
         "district": "Ernakulam",
         "city_town": "Fort Kochi",
         "category": "Heritage & Temple",
-        "dci_score": 78.2,
+        "dci_score": 78.5,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 13900,
@@ -548,7 +548,7 @@
         "district": "Wayanad",
         "city_town": "Kalpetta / Vythiri",
         "category": "Hill Station",
-        "dci_score": 74.8,
+        "dci_score": 74.5,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 12200,
@@ -565,7 +565,7 @@
         "district": "Alappuzha",
         "city_town": "Alappuzha Town",
         "category": "Backwaters & Wetland",
-        "dci_score": 68.3,
+        "dci_score": 69.1,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 18500,
@@ -582,7 +582,7 @@
         "district": "Thiruvananthapuram",
         "city_town": "Varkala",
         "category": "Coastal & Beach",
-        "dci_score": 64.9,
+        "dci_score": 64.8,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 9900,
@@ -599,7 +599,7 @@
         "district": "Idukki",
         "city_town": "Kumily / Thekkady",
         "category": "Wildlife & Forest",
-        "dci_score": 64.8,
+        "dci_score": 63.0,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 8800,
@@ -616,7 +616,7 @@
         "district": "Kottayam",
         "city_town": "Kumarakom",
         "category": "Backwaters & Wetland",
-        "dci_score": 47.1,
+        "dci_score": 47.2,
         "tier_label": "Pleasant & Manageable",
         "tier_color": "#0ea5e9",
         "dec_peak_adr_inr": 11800,
@@ -633,7 +633,7 @@
         "district": "Idukki",
         "city_town": "Vagamon",
         "category": "Hill Station",
-        "dci_score": 41.7,
+        "dci_score": 39.8,
         "tier_label": "Pleasant & Manageable",
         "tier_color": "#0ea5e9",
         "dec_peak_adr_inr": 5600,
@@ -650,7 +650,7 @@
         "district": "Pathanamthitta",
         "city_town": "Vandiperiyar",
         "category": "Wildlife & Forest",
-        "dci_score": 27.8,
+        "dci_score": 28.5,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3800,
@@ -667,7 +667,7 @@
         "district": "Kasaragod",
         "city_town": "Bekal / Nileshwar",
         "category": "Coastal & Beach",
-        "dci_score": 24.4,
+        "dci_score": 23.9,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 5100,
@@ -686,29 +686,13 @@
           "Munroe Island / Kundara",
           "Thenmala / Punalur"
         ],
-        "avg_dci": 21.4,
-        "min_dci": 19.7,
-        "max_dci": 23.2,
+        "avg_dci": 21.1,
+        "min_dci": 19.6,
+        "max_dci": 22.5,
         "best_location_id": "kl-munroe-island",
         "best_location_name": "Munroe Island (Mundrothuruthu) Canal Lattice",
         "worst_location_id": "kl-thenmala-shendurney",
         "worst_location_name": "Thenmala Eco-Forest & Palaruvi Cascade"
-      },
-      {
-        "state_code": "KL",
-        "state_name": "Kerala",
-        "district": "Palakkad",
-        "clusters_count": 1,
-        "cities": [
-          "Nemmara / Palakkad"
-        ],
-        "avg_dci": 24.1,
-        "min_dci": 24.1,
-        "max_dci": 24.1,
-        "best_location_id": "kl-nelliyampathy-hills",
-        "best_location_name": "Nelliyampathy Orange & Tea Ridge",
-        "worst_location_id": "kl-nelliyampathy-hills",
-        "worst_location_name": "Nelliyampathy Orange & Tea Ridge"
       },
       {
         "state_code": "KL",
@@ -718,13 +702,29 @@
         "cities": [
           "Bekal / Nileshwar"
         ],
-        "avg_dci": 24.4,
-        "min_dci": 24.4,
-        "max_dci": 24.4,
+        "avg_dci": 23.9,
+        "min_dci": 23.9,
+        "max_dci": 23.9,
         "best_location_id": "kl-bekal-valiyaparamba",
         "best_location_name": "Bekal Sea Fort & Valiyaparamba Backwater Spit",
         "worst_location_id": "kl-bekal-valiyaparamba",
         "worst_location_name": "Bekal Sea Fort & Valiyaparamba Backwater Spit"
+      },
+      {
+        "state_code": "KL",
+        "state_name": "Kerala",
+        "district": "Palakkad",
+        "clusters_count": 1,
+        "cities": [
+          "Nemmara / Palakkad"
+        ],
+        "avg_dci": 23.9,
+        "min_dci": 23.9,
+        "max_dci": 23.9,
+        "best_location_id": "kl-nelliyampathy-hills",
+        "best_location_name": "Nelliyampathy Orange & Tea Ridge",
+        "worst_location_id": "kl-nelliyampathy-hills",
+        "worst_location_name": "Nelliyampathy Orange & Tea Ridge"
       },
       {
         "state_code": "KL",
@@ -734,9 +734,9 @@
         "cities": [
           "Vandiperiyar"
         ],
-        "avg_dci": 27.8,
-        "min_dci": 27.8,
-        "max_dci": 27.8,
+        "avg_dci": 28.5,
+        "min_dci": 28.5,
+        "max_dci": 28.5,
         "best_location_id": "kl-gavi-vandiperiyar",
         "best_location_name": "Gavi Cardamom Rainforest Reserve",
         "worst_location_id": "kl-gavi-vandiperiyar",
@@ -750,9 +750,9 @@
         "cities": [
           "Kumarakom"
         ],
-        "avg_dci": 47.1,
-        "min_dci": 47.1,
-        "max_dci": 47.1,
+        "avg_dci": 47.2,
+        "min_dci": 47.2,
+        "max_dci": 47.2,
         "best_location_id": "kl-kumarakom-backwaters",
         "best_location_name": "Kumarakom Bird Sanctuary & Vembanad Lagoon",
         "worst_location_id": "kl-kumarakom-backwaters",
@@ -768,8 +768,8 @@
           "Munnar",
           "Vagamon"
         ],
-        "avg_dci": 63.5,
-        "min_dci": 41.7,
+        "avg_dci": 62.3,
+        "min_dci": 39.8,
         "max_dci": 84.1,
         "best_location_id": "kl-vagamon-meadows",
         "best_location_name": "Vagamon Pine Valley & Ulupponi Meadows",
@@ -784,9 +784,9 @@
         "cities": [
           "Varkala"
         ],
-        "avg_dci": 64.9,
-        "min_dci": 64.9,
-        "max_dci": 64.9,
+        "avg_dci": 64.8,
+        "min_dci": 64.8,
+        "max_dci": 64.8,
         "best_location_id": "kl-varkala-cliff",
         "best_location_name": "Varkala North Cliff, Edava & Kappil Estuary",
         "worst_location_id": "kl-varkala-cliff",
@@ -800,9 +800,9 @@
         "cities": [
           "Alappuzha Town"
         ],
-        "avg_dci": 68.3,
-        "min_dci": 68.3,
-        "max_dci": 68.3,
+        "avg_dci": 69.1,
+        "min_dci": 69.1,
+        "max_dci": 69.1,
         "best_location_id": "kl-alleppey-houseboats",
         "best_location_name": "Alleppey (Alappuzha) Punnamada Houseboat Hub & Marari",
         "worst_location_id": "kl-alleppey-houseboats",
@@ -816,9 +816,9 @@
         "cities": [
           "Kalpetta / Vythiri"
         ],
-        "avg_dci": 74.8,
-        "min_dci": 74.8,
-        "max_dci": 74.8,
+        "avg_dci": 74.5,
+        "min_dci": 74.5,
+        "max_dci": 74.5,
         "best_location_id": "kl-wayanad-vythiri",
         "best_location_name": "Wayanad (Vythiri, Thamarassery Ghat & Edakkal)",
         "worst_location_id": "kl-wayanad-vythiri",
@@ -832,9 +832,9 @@
         "cities": [
           "Fort Kochi"
         ],
-        "avg_dci": 78.2,
-        "min_dci": 78.2,
-        "max_dci": 78.2,
+        "avg_dci": 78.5,
+        "min_dci": 78.5,
+        "max_dci": 78.5,
         "best_location_id": "kl-fort-kochi-carnival",
         "best_location_name": "Fort Kochi Cochin Carnival & Mattancherry Heritage Zone",
         "worst_location_id": "kl-fort-kochi-carnival",
@@ -1154,19 +1154,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 24.9,
-        "temp_max_c": 33.0,
-        "rain_mm_3d_avg": 1.7,
-        "precip_prob_max_pct": 96,
-        "wind_max_kmh": 19.5,
-        "weather_code": 0,
+        "temp_min_c": 24.6,
+        "temp_max_c": 33.1,
+        "rain_mm_3d_avg": 2.2,
+        "precip_prob_max_pct": 84,
+        "wind_max_kmh": 15.0,
+        "weather_code": 53,
         "fog_risk": "Low",
-        "condition_label": "Clear winter sky",
-        "weather_disruption_score": 32.6
+        "condition_label": "Moderate drizzle",
+        "weather_disruption_score": 31.5
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 19.7,
+        "dci_score": 19.6,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1178,7 +1178,7 @@
           "highway_gridlock": 18.0,
           "transit_squeeze": 24.0,
           "epass_friction": 0.0,
-          "weather_disruption": 32.6
+          "weather_disruption": 31.5
         },
         "weighted_contributions": {
           "crowd_pressure": 5.5,
@@ -1186,7 +1186,7 @@
           "highway_gridlock": 3.6,
           "transit_squeeze": 3.6,
           "epass_friction": 0.0,
-          "weather_disruption": 2.61
+          "weather_disruption": 2.52
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1357,19 +1357,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 24.5,
-        "temp_max_c": 33.6,
-        "rain_mm_3d_avg": 1.6,
-        "precip_prob_max_pct": 88,
-        "wind_max_kmh": 23.9,
-        "weather_code": 2,
+        "temp_min_c": 24.6,
+        "temp_max_c": 33.4,
+        "rain_mm_3d_avg": 0.8,
+        "precip_prob_max_pct": 64,
+        "wind_max_kmh": 24.9,
+        "weather_code": 53,
         "fog_risk": "Low",
-        "condition_label": "Partly cloudy",
-        "weather_disruption_score": 30.5
+        "condition_label": "Moderate drizzle",
+        "weather_disruption_score": 22.6
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 23.2,
+        "dci_score": 22.5,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1381,7 +1381,7 @@
           "highway_gridlock": 23.0,
           "transit_squeeze": 25.0,
           "epass_friction": 15.0,
-          "weather_disruption": 30.5
+          "weather_disruption": 22.6
         },
         "weighted_contributions": {
           "crowd_pressure": 6.25,
@@ -1389,7 +1389,7 @@
           "highway_gridlock": 4.6,
           "transit_squeeze": 3.75,
           "epass_friction": 1.5,
-          "weather_disruption": 2.44
+          "weather_disruption": 1.81
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1563,19 +1563,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 17.6,
-        "temp_max_c": 27.7,
-        "rain_mm_3d_avg": 0.2,
-        "precip_prob_max_pct": 35,
-        "wind_max_kmh": 16.5,
+        "temp_min_c": 18.2,
+        "temp_max_c": 28.2,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 24,
+        "wind_max_kmh": 17.5,
         "weather_code": 3,
         "fog_risk": "Early mist likely",
         "condition_label": "Overcast",
-        "weather_disruption_score": 14.3
+        "weather_disruption_score": 11.3
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 24.1,
+        "dci_score": 23.9,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1587,7 +1587,7 @@
           "highway_gridlock": 24.0,
           "transit_squeeze": 26.0,
           "epass_friction": 20.0,
-          "weather_disruption": 14.3
+          "weather_disruption": 11.3
         },
         "weighted_contributions": {
           "crowd_pressure": 6.75,
@@ -1595,7 +1595,7 @@
           "highway_gridlock": 4.8,
           "transit_squeeze": 3.9,
           "epass_friction": 2.0,
-          "weather_disruption": 1.14
+          "weather_disruption": 0.9
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1767,19 +1767,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 24.5,
-        "temp_max_c": 33.6,
+        "temp_min_c": 24.7,
+        "temp_max_c": 33.5,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 37,
-        "wind_max_kmh": 15.6,
-        "weather_code": 1,
+        "precip_prob_max_pct": 8,
+        "wind_max_kmh": 15.0,
+        "weather_code": 51,
         "fog_risk": "Low",
-        "condition_label": "Mainly clear",
-        "weather_disruption_score": 14.1
+        "condition_label": "Light drizzle",
+        "weather_disruption_score": 7.8
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 24.4,
+        "dci_score": 23.9,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1791,7 +1791,7 @@
           "highway_gridlock": 22.0,
           "transit_squeeze": 32.0,
           "epass_friction": 0.0,
-          "weather_disruption": 14.1
+          "weather_disruption": 7.8
         },
         "weighted_contributions": {
           "crowd_pressure": 7.25,
@@ -1799,7 +1799,7 @@
           "highway_gridlock": 4.4,
           "transit_squeeze": 4.8,
           "epass_friction": 0.0,
-          "weather_disruption": 1.13
+          "weather_disruption": 0.62
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1971,19 +1971,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 16.3,
-        "temp_max_c": 25.5,
-        "rain_mm_3d_avg": 1.5,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 15.3,
-        "weather_code": 51,
+        "temp_min_c": 16.8,
+        "temp_max_c": 26.6,
+        "rain_mm_3d_avg": 2.2,
+        "precip_prob_max_pct": 91,
+        "wind_max_kmh": 16.0,
+        "weather_code": 80,
         "fog_risk": "Low",
-        "condition_label": "Light drizzle",
-        "weather_disruption_score": 32.8
+        "condition_label": "Scattered rain showers",
+        "weather_disruption_score": 41.1
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 27.8,
+        "dci_score": 28.5,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1995,7 +1995,7 @@
           "highway_gridlock": 20.0,
           "transit_squeeze": 30.0,
           "epass_friction": 50.0,
-          "weather_disruption": 32.8
+          "weather_disruption": 41.1
         },
         "weighted_contributions": {
           "crowd_pressure": 6.0,
@@ -2003,7 +2003,7 @@
           "highway_gridlock": 4.0,
           "transit_squeeze": 4.5,
           "epass_friction": 5.0,
-          "weather_disruption": 2.62
+          "weather_disruption": 3.29
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2178,19 +2178,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 17.6,
-        "temp_max_c": 27.8,
-        "rain_mm_3d_avg": 0.7,
-        "precip_prob_max_pct": 88,
-        "wind_max_kmh": 16.5,
-        "weather_code": 45,
-        "fog_risk": "High ghat fog risk",
-        "condition_label": "Morning mist / fog",
-        "weather_disruption_score": 47.6
+        "temp_min_c": 17.9,
+        "temp_max_c": 27.4,
+        "rain_mm_3d_avg": 0.8,
+        "precip_prob_max_pct": 73,
+        "wind_max_kmh": 16.6,
+        "weather_code": 53,
+        "fog_risk": "Early mist likely",
+        "condition_label": "Moderate drizzle",
+        "weather_disruption_score": 24.6
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 41.7,
+        "dci_score": 39.8,
         "tier_id": "pleasant",
         "tier_label": "Pleasant & Manageable",
         "tier_short_label": "Low-Moderate Chaos",
@@ -2202,7 +2202,7 @@
           "highway_gridlock": 44.0,
           "transit_squeeze": 42.0,
           "epass_friction": 0.0,
-          "weather_disruption": 47.6
+          "weather_disruption": 24.6
         },
         "weighted_contributions": {
           "crowd_pressure": 12.0,
@@ -2210,7 +2210,7 @@
           "highway_gridlock": 8.8,
           "transit_squeeze": 6.3,
           "epass_friction": 0.0,
-          "weather_disruption": 3.81
+          "weather_disruption": 1.97
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2231,8 +2231,8 @@
           "name": "Nelliyampathy Orange & Tea Ridge",
           "district": "Palakkad",
           "category": "Hill Station",
-          "dci_score": 24.1,
-          "dci_saved": 17.6,
+          "dci_score": 23.9,
+          "dci_saved": 15.9,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3500,
           "epass_required": false
@@ -2242,8 +2242,8 @@
           "name": "Gavi Cardamom Rainforest Reserve",
           "district": "Pathanamthitta",
           "category": "Wildlife & Forest",
-          "dci_score": 27.8,
-          "dci_saved": 13.9,
+          "dci_score": 28.5,
+          "dci_saved": 11.3,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3800,
           "epass_required": true
@@ -2405,19 +2405,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 24.7,
-        "temp_max_c": 32.2,
-        "rain_mm_3d_avg": 0.9,
-        "precip_prob_max_pct": 51,
-        "wind_max_kmh": 15.0,
-        "weather_code": 1,
+        "temp_min_c": 24.8,
+        "temp_max_c": 32.5,
+        "rain_mm_3d_avg": 1.3,
+        "precip_prob_max_pct": 49,
+        "wind_max_kmh": 14.2,
+        "weather_code": 51,
         "fog_risk": "Low",
-        "condition_label": "Mainly clear",
-        "weather_disruption_score": 20.1
+        "condition_label": "Light drizzle",
+        "weather_disruption_score": 20.9
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 47.1,
+        "dci_score": 47.2,
         "tier_id": "pleasant",
         "tier_label": "Pleasant & Manageable",
         "tier_short_label": "Low-Moderate Chaos",
@@ -2429,7 +2429,7 @@
           "highway_gridlock": 48.0,
           "transit_squeeze": 46.0,
           "epass_friction": 0.0,
-          "weather_disruption": 20.1
+          "weather_disruption": 20.9
         },
         "weighted_contributions": {
           "crowd_pressure": 14.5,
@@ -2437,7 +2437,7 @@
           "highway_gridlock": 9.6,
           "transit_squeeze": 6.9,
           "epass_friction": 0.0,
-          "weather_disruption": 1.61
+          "weather_disruption": 1.67
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2458,8 +2458,8 @@
           "name": "Munroe Island (Mundrothuruthu) Canal Lattice",
           "district": "Kollam",
           "category": "Backwaters & Wetland",
-          "dci_score": 19.7,
-          "dci_saved": 27.4,
+          "dci_score": 19.6,
+          "dci_saved": 27.6,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3000,
           "epass_required": false
@@ -2469,8 +2469,8 @@
           "name": "Bekal Sea Fort & Valiyaparamba Backwater Spit",
           "district": "Kasaragod",
           "category": "Coastal & Beach",
-          "dci_score": 24.4,
-          "dci_saved": 22.7,
+          "dci_score": 23.9,
+          "dci_saved": 23.3,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 5100,
           "epass_required": false
@@ -2632,19 +2632,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 18.2,
-        "temp_max_c": 27.8,
-        "rain_mm_3d_avg": 1.0,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 16.4,
-        "weather_code": 45,
-        "fog_risk": "High ghat fog risk",
-        "condition_label": "Morning mist / fog",
-        "weather_disruption_score": 51.2
+        "temp_min_c": 18.3,
+        "temp_max_c": 28.1,
+        "rain_mm_3d_avg": 0.7,
+        "precip_prob_max_pct": 91,
+        "wind_max_kmh": 18.3,
+        "weather_code": 55,
+        "fog_risk": "Low",
+        "condition_label": "Dense drizzle",
+        "weather_disruption_score": 28.3
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 64.8,
+        "dci_score": 63.0,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -2656,7 +2656,7 @@
           "highway_gridlock": 70.0,
           "transit_squeeze": 66.0,
           "epass_friction": 25.0,
-          "weather_disruption": 51.2
+          "weather_disruption": 28.3
         },
         "weighted_contributions": {
           "crowd_pressure": 18.5,
@@ -2664,7 +2664,7 @@
           "highway_gridlock": 14.0,
           "transit_squeeze": 9.9,
           "epass_friction": 2.5,
-          "weather_disruption": 4.1
+          "weather_disruption": 2.26
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2685,8 +2685,8 @@
           "name": "Thenmala Eco-Forest & Palaruvi Cascade",
           "district": "Kollam",
           "category": "Wildlife & Forest",
-          "dci_score": 23.2,
-          "dci_saved": 41.6,
+          "dci_score": 22.5,
+          "dci_saved": 40.5,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2900,
           "epass_required": false
@@ -2696,8 +2696,8 @@
           "name": "Gavi Cardamom Rainforest Reserve",
           "district": "Pathanamthitta",
           "category": "Wildlife & Forest",
-          "dci_score": 27.8,
-          "dci_saved": 37.0,
+          "dci_score": 28.5,
+          "dci_saved": 34.5,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3800,
           "epass_required": true
@@ -2859,19 +2859,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 24.9,
-        "temp_max_c": 33.4,
-        "rain_mm_3d_avg": 1.6,
-        "precip_prob_max_pct": 89,
-        "wind_max_kmh": 18.3,
-        "weather_code": 0,
+        "temp_min_c": 24.8,
+        "temp_max_c": 33.5,
+        "rain_mm_3d_avg": 2.2,
+        "precip_prob_max_pct": 73,
+        "wind_max_kmh": 18.2,
+        "weather_code": 53,
         "fog_risk": "Low",
-        "condition_label": "Clear winter sky",
-        "weather_disruption_score": 30.7
+        "condition_label": "Moderate drizzle",
+        "weather_disruption_score": 29.1
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 64.9,
+        "dci_score": 64.8,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -2883,7 +2883,7 @@
           "highway_gridlock": 68.0,
           "transit_squeeze": 74.0,
           "epass_friction": 0.0,
-          "weather_disruption": 30.7
+          "weather_disruption": 29.1
         },
         "weighted_contributions": {
           "crowd_pressure": 19.75,
@@ -2891,7 +2891,7 @@
           "highway_gridlock": 13.6,
           "transit_squeeze": 11.1,
           "epass_friction": 0.0,
-          "weather_disruption": 2.46
+          "weather_disruption": 2.33
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2912,7 +2912,7 @@
           "name": "Munroe Island (Mundrothuruthu) Canal Lattice",
           "district": "Kollam",
           "category": "Backwaters & Wetland",
-          "dci_score": 19.7,
+          "dci_score": 19.6,
           "dci_saved": 45.2,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3000,
@@ -2923,8 +2923,8 @@
           "name": "Bekal Sea Fort & Valiyaparamba Backwater Spit",
           "district": "Kasaragod",
           "category": "Coastal & Beach",
-          "dci_score": 24.4,
-          "dci_saved": 40.5,
+          "dci_score": 23.9,
+          "dci_saved": 40.9,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 5100,
           "epass_required": false
@@ -3084,19 +3084,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 24.7,
-        "temp_max_c": 31.0,
+        "temp_min_c": 25.2,
+        "temp_max_c": 31.2,
         "rain_mm_3d_avg": 1.0,
-        "precip_prob_max_pct": 51,
-        "wind_max_kmh": 15.5,
-        "weather_code": 1,
+        "precip_prob_max_pct": 49,
+        "wind_max_kmh": 14.9,
+        "weather_code": 45,
         "fog_risk": "Low",
-        "condition_label": "Mainly clear",
-        "weather_disruption_score": 20.4
+        "condition_label": "Morning mist / fog",
+        "weather_disruption_score": 30.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 68.3,
+        "dci_score": 69.1,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -3108,7 +3108,7 @@
           "highway_gridlock": 76.0,
           "transit_squeeze": 74.0,
           "epass_friction": 0.0,
-          "weather_disruption": 20.4
+          "weather_disruption": 30.0
         },
         "weighted_contributions": {
           "crowd_pressure": 21.0,
@@ -3116,7 +3116,7 @@
           "highway_gridlock": 15.2,
           "transit_squeeze": 11.1,
           "epass_friction": 0.0,
-          "weather_disruption": 1.63
+          "weather_disruption": 2.4
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -3137,8 +3137,8 @@
           "name": "Munroe Island (Mundrothuruthu) Canal Lattice",
           "district": "Kollam",
           "category": "Backwaters & Wetland",
-          "dci_score": 19.7,
-          "dci_saved": 48.6,
+          "dci_score": 19.6,
+          "dci_saved": 49.5,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3000,
           "epass_required": false
@@ -3148,8 +3148,8 @@
           "name": "Bekal Sea Fort & Valiyaparamba Backwater Spit",
           "district": "Kasaragod",
           "category": "Coastal & Beach",
-          "dci_score": 24.4,
-          "dci_saved": 43.9,
+          "dci_score": 23.9,
+          "dci_saved": 45.2,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 5100,
           "epass_required": false
@@ -3309,19 +3309,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 17.0,
-        "temp_max_c": 29.8,
-        "rain_mm_3d_avg": 0.8,
-        "precip_prob_max_pct": 53,
-        "wind_max_kmh": 12.0,
-        "weather_code": 1,
+        "temp_min_c": 18.3,
+        "temp_max_c": 30.6,
+        "rain_mm_3d_avg": 0.6,
+        "precip_prob_max_pct": 39,
+        "wind_max_kmh": 12.5,
+        "weather_code": 51,
         "fog_risk": "Low",
-        "condition_label": "Mainly clear",
-        "weather_disruption_score": 20.2
+        "condition_label": "Light drizzle",
+        "weather_disruption_score": 16.5
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 74.8,
+        "dci_score": 74.5,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -3333,7 +3333,7 @@
           "highway_gridlock": 88.0,
           "transit_squeeze": 76.0,
           "epass_friction": 15.0,
-          "weather_disruption": 20.2
+          "weather_disruption": 16.5
         },
         "weighted_contributions": {
           "crowd_pressure": 21.5,
@@ -3341,7 +3341,7 @@
           "highway_gridlock": 17.6,
           "transit_squeeze": 11.4,
           "epass_friction": 1.5,
-          "weather_disruption": 1.62
+          "weather_disruption": 1.32
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -3362,8 +3362,8 @@
           "name": "Nelliyampathy Orange & Tea Ridge",
           "district": "Palakkad",
           "category": "Hill Station",
-          "dci_score": 24.1,
-          "dci_saved": 50.7,
+          "dci_score": 23.9,
+          "dci_saved": 50.6,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3500,
           "epass_required": false
@@ -3526,19 +3526,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 24.4,
-        "temp_max_c": 33.3,
-        "rain_mm_3d_avg": 1.8,
-        "precip_prob_max_pct": 53,
-        "wind_max_kmh": 17.2,
-        "weather_code": 1,
+        "temp_min_c": 25.3,
+        "temp_max_c": 33.6,
+        "rain_mm_3d_avg": 2.1,
+        "precip_prob_max_pct": 63,
+        "wind_max_kmh": 15.5,
+        "weather_code": 53,
         "fog_risk": "Low",
-        "condition_label": "Mainly clear",
-        "weather_disruption_score": 23.4
+        "condition_label": "Moderate drizzle",
+        "weather_disruption_score": 26.6
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 78.2,
+        "dci_score": 78.5,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -3550,7 +3550,7 @@
           "highway_gridlock": 89.0,
           "transit_squeeze": 78.0,
           "epass_friction": 20.0,
-          "weather_disruption": 23.4
+          "weather_disruption": 26.6
         },
         "weighted_contributions": {
           "crowd_pressure": 22.75,
@@ -3558,7 +3558,7 @@
           "highway_gridlock": 17.8,
           "transit_squeeze": 11.7,
           "epass_friction": 2.0,
-          "weather_disruption": 1.87
+          "weather_disruption": 2.13
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -3579,8 +3579,8 @@
           "name": "Munroe Island (Mundrothuruthu) Canal Lattice",
           "district": "Kollam",
           "category": "Backwaters & Wetland",
-          "dci_score": 19.7,
-          "dci_saved": 58.5,
+          "dci_score": 19.6,
+          "dci_saved": 58.9,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3000,
           "epass_required": false
@@ -3590,8 +3590,8 @@
           "name": "Bekal Sea Fort & Valiyaparamba Backwater Spit",
           "district": "Kasaragod",
           "category": "Coastal & Beach",
-          "dci_score": 24.4,
-          "dci_saved": 53.8,
+          "dci_score": 23.9,
+          "dci_saved": 54.6,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 5100,
           "epass_required": false
@@ -3755,15 +3755,15 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 14.1,
-        "temp_max_c": 24.5,
-        "rain_mm_3d_avg": 2.0,
-        "precip_prob_max_pct": 98,
-        "wind_max_kmh": 9.3,
-        "weather_code": 51,
+        "temp_min_c": 15.0,
+        "temp_max_c": 24.6,
+        "rain_mm_3d_avg": 2.5,
+        "precip_prob_max_pct": 96,
+        "wind_max_kmh": 10.1,
+        "weather_code": 55,
         "fog_risk": "Early mist likely",
-        "condition_label": "Light drizzle",
-        "weather_disruption_score": 45.0
+        "condition_label": "Dense drizzle",
+        "weather_disruption_score": 46.1
       },
       "live_advisory": "",
       "dci": {
@@ -3779,7 +3779,7 @@
           "highway_gridlock": 92.0,
           "transit_squeeze": 84.0,
           "epass_friction": 30.0,
-          "weather_disruption": 45.0
+          "weather_disruption": 46.1
         },
         "weighted_contributions": {
           "crowd_pressure": 23.5,
@@ -3787,7 +3787,7 @@
           "highway_gridlock": 18.4,
           "transit_squeeze": 12.6,
           "epass_friction": 3.0,
-          "weather_disruption": 3.6
+          "weather_disruption": 3.69
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -3808,8 +3808,8 @@
           "name": "Nelliyampathy Orange & Tea Ridge",
           "district": "Palakkad",
           "category": "Hill Station",
-          "dci_score": 24.1,
-          "dci_saved": 60.0,
+          "dci_score": 23.9,
+          "dci_saved": 60.2,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3500,
           "epass_required": false
@@ -3819,8 +3819,8 @@
           "name": "Gavi Cardamom Rainforest Reserve",
           "district": "Pathanamthitta",
           "category": "Wildlife & Forest",
-          "dci_score": 27.8,
-          "dci_saved": 56.3,
+          "dci_score": 28.5,
+          "dci_saved": 55.6,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3800,
           "epass_required": true
@@ -3830,8 +3830,8 @@
           "name": "Vagamon Pine Valley & Ulupponi Meadows",
           "district": "Idukki",
           "category": "Hill Station",
-          "dci_score": 41.7,
-          "dci_saved": 42.4,
+          "dci_score": 39.8,
+          "dci_saved": 44.3,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 5600,
           "epass_required": false

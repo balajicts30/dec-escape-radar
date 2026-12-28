@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-28T12:17:59+05:30",
+  "generated_at": "2026-12-29T04:04:29+05:30",
   "window": {
     "start_date": "2026-12-24",
     "end_date": "2026-12-31",
@@ -211,36 +211,19 @@
       "South East Delhi",
       "South West Delhi"
     ],
-    "lowest_dci": 21.5,
-    "highest_dci": 73.5,
-    "median_dci": 54.1,
-    "mean_dci": 44.8,
+    "lowest_dci": 19.0,
+    "highest_dci": 71.7,
+    "median_dci": 52.5,
+    "mean_dci": 42.6,
     "tier_counts": {
       "serene": 3,
       "pleasant": 1,
-      "busy": 3,
-      "gridlock": 1
+      "busy": 4,
+      "gridlock": 0
     },
     "top_3_serene_picks": [
       {
         "rank": 1,
-        "id": "dl-asola-bhardwaj-lake",
-        "name": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel",
-        "state_code": "DL",
-        "state_name": "Delhi NCR",
-        "district": "South Delhi",
-        "city_town": "Tughlakabad / Surajkund Road",
-        "category": "Wildlife & Forest",
-        "dci_score": 21.5,
-        "tier_label": "Serene Escape",
-        "tier_color": "#10b981",
-        "dec_peak_adr_inr": 4600,
-        "surge_multiplier": 1.21,
-        "epass_required": false,
-        "top_quiet_swap": null
-      },
-      {
-        "rank": 2,
         "id": "dl-sultanpur-najafgarh-wetlands",
         "name": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt",
         "state_code": "DL",
@@ -248,11 +231,28 @@
         "district": "South West Delhi",
         "city_town": "Najafgarh / Wazirabad",
         "category": "Backwaters & Wetland",
-        "dci_score": 23.0,
+        "dci_score": 19.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3900,
         "surge_multiplier": 1.22,
+        "epass_required": false,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 2,
+        "id": "dl-asola-bhardwaj-lake",
+        "name": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South Delhi",
+        "city_town": "Tughlakabad / Surajkund Road",
+        "category": "Wildlife & Forest",
+        "dci_score": 19.7,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
+        "dec_peak_adr_inr": 4600,
+        "surge_multiplier": 1.21,
         "epass_required": false,
         "top_quiet_swap": null
       },
@@ -265,7 +265,7 @@
         "district": "South Delhi",
         "city_town": "Mehrauli",
         "category": "Heritage & Temple",
-        "dci_score": 27.7,
+        "dci_score": 26.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 5400,
@@ -284,13 +284,13 @@
         "district": "New Delhi",
         "city_town": "Connaught Place",
         "category": "Heritage & Temple",
-        "dci_score": 73.5,
-        "tier_label": "Peak Gridlock — Avoid",
-        "tier_color": "#ef4444",
+        "dci_score": 71.7,
+        "tier_label": "Busy Holiday Zone",
+        "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 16500,
         "surge_multiplier": 2.43,
         "epass_required": false,
-        "top_quiet_swap": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel"
+        "top_quiet_swap": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt"
       },
       {
         "rank": 7,
@@ -301,7 +301,7 @@
         "district": "Central Delhi",
         "city_town": "Shahjahanabad",
         "category": "Heritage & Temple",
-        "dci_score": 65.0,
+        "dci_score": 62.6,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 7600,
@@ -318,7 +318,7 @@
         "district": "South Delhi",
         "city_town": "Hauz Khas / Saket",
         "category": "Heritage & Temple",
-        "dci_score": 60.8,
+        "dci_score": 59.1,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 10800,
@@ -330,23 +330,6 @@
     "top_10_best_locations": [
       {
         "rank": 1,
-        "id": "dl-asola-bhardwaj-lake",
-        "name": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel",
-        "state_code": "DL",
-        "state_name": "Delhi NCR",
-        "district": "South Delhi",
-        "city_town": "Tughlakabad / Surajkund Road",
-        "category": "Wildlife & Forest",
-        "dci_score": 21.5,
-        "tier_label": "Serene Escape",
-        "tier_color": "#10b981",
-        "dec_peak_adr_inr": 4600,
-        "surge_multiplier": 1.21,
-        "epass_required": false,
-        "top_quiet_swap": null
-      },
-      {
-        "rank": 2,
         "id": "dl-sultanpur-najafgarh-wetlands",
         "name": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt",
         "state_code": "DL",
@@ -354,11 +337,28 @@
         "district": "South West Delhi",
         "city_town": "Najafgarh / Wazirabad",
         "category": "Backwaters & Wetland",
-        "dci_score": 23.0,
+        "dci_score": 19.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3900,
         "surge_multiplier": 1.22,
+        "epass_required": false,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 2,
+        "id": "dl-asola-bhardwaj-lake",
+        "name": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South Delhi",
+        "city_town": "Tughlakabad / Surajkund Road",
+        "category": "Wildlife & Forest",
+        "dci_score": 19.7,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
+        "dec_peak_adr_inr": 4600,
+        "surge_multiplier": 1.21,
         "epass_required": false,
         "top_quiet_swap": null
       },
@@ -371,7 +371,7 @@
         "district": "South Delhi",
         "city_town": "Mehrauli",
         "category": "Heritage & Temple",
-        "dci_score": 27.7,
+        "dci_score": 26.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 5400,
@@ -388,7 +388,7 @@
         "district": "New Delhi",
         "city_town": "Lodhi Colony",
         "category": "Heritage & Temple",
-        "dci_score": 32.4,
+        "dci_score": 30.6,
         "tier_label": "Pleasant & Manageable",
         "tier_color": "#0ea5e9",
         "dec_peak_adr_inr": 7400,
@@ -405,7 +405,7 @@
         "district": "South East Delhi",
         "city_town": "Nizamuddin",
         "category": "Heritage & Temple",
-        "dci_score": 54.1,
+        "dci_score": 52.5,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 9600,
@@ -422,7 +422,7 @@
         "district": "South Delhi",
         "city_town": "Hauz Khas / Saket",
         "category": "Heritage & Temple",
-        "dci_score": 60.8,
+        "dci_score": 59.1,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 10800,
@@ -439,7 +439,7 @@
         "district": "Central Delhi",
         "city_town": "Shahjahanabad",
         "category": "Heritage & Temple",
-        "dci_score": 65.0,
+        "dci_score": 62.6,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 7600,
@@ -456,13 +456,13 @@
         "district": "New Delhi",
         "city_town": "Connaught Place",
         "category": "Heritage & Temple",
-        "dci_score": 73.5,
-        "tier_label": "Peak Gridlock — Avoid",
-        "tier_color": "#ef4444",
+        "dci_score": 71.7,
+        "tier_label": "Busy Holiday Zone",
+        "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 16500,
         "surge_multiplier": 2.43,
         "epass_required": false,
-        "top_quiet_swap": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel"
+        "top_quiet_swap": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt"
       }
     ],
     "worst_10_avoid_locations": [
@@ -475,13 +475,13 @@
         "district": "New Delhi",
         "city_town": "Connaught Place",
         "category": "Heritage & Temple",
-        "dci_score": 73.5,
-        "tier_label": "Peak Gridlock — Avoid",
-        "tier_color": "#ef4444",
+        "dci_score": 71.7,
+        "tier_label": "Busy Holiday Zone",
+        "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 16500,
         "surge_multiplier": 2.43,
         "epass_required": false,
-        "top_quiet_swap": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel"
+        "top_quiet_swap": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt"
       },
       {
         "rank": 7,
@@ -492,7 +492,7 @@
         "district": "Central Delhi",
         "city_town": "Shahjahanabad",
         "category": "Heritage & Temple",
-        "dci_score": 65.0,
+        "dci_score": 62.6,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 7600,
@@ -509,7 +509,7 @@
         "district": "South Delhi",
         "city_town": "Hauz Khas / Saket",
         "category": "Heritage & Temple",
-        "dci_score": 60.8,
+        "dci_score": 59.1,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 10800,
@@ -526,7 +526,7 @@
         "district": "South East Delhi",
         "city_town": "Nizamuddin",
         "category": "Heritage & Temple",
-        "dci_score": 54.1,
+        "dci_score": 52.5,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 9600,
@@ -543,7 +543,7 @@
         "district": "New Delhi",
         "city_town": "Lodhi Colony",
         "category": "Heritage & Temple",
-        "dci_score": 32.4,
+        "dci_score": 30.6,
         "tier_label": "Pleasant & Manageable",
         "tier_color": "#0ea5e9",
         "dec_peak_adr_inr": 7400,
@@ -560,7 +560,7 @@
         "district": "South Delhi",
         "city_town": "Mehrauli",
         "category": "Heritage & Temple",
-        "dci_score": 27.7,
+        "dci_score": 26.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 5400,
@@ -570,23 +570,6 @@
       },
       {
         "rank": 2,
-        "id": "dl-sultanpur-najafgarh-wetlands",
-        "name": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt",
-        "state_code": "DL",
-        "state_name": "Delhi NCR",
-        "district": "South West Delhi",
-        "city_town": "Najafgarh / Wazirabad",
-        "category": "Backwaters & Wetland",
-        "dci_score": 23.0,
-        "tier_label": "Serene Escape",
-        "tier_color": "#10b981",
-        "dec_peak_adr_inr": 3900,
-        "surge_multiplier": 1.22,
-        "epass_required": false,
-        "top_quiet_swap": null
-      },
-      {
-        "rank": 1,
         "id": "dl-asola-bhardwaj-lake",
         "name": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel",
         "state_code": "DL",
@@ -594,11 +577,28 @@
         "district": "South Delhi",
         "city_town": "Tughlakabad / Surajkund Road",
         "category": "Wildlife & Forest",
-        "dci_score": 21.5,
+        "dci_score": 19.7,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4600,
         "surge_multiplier": 1.21,
+        "epass_required": false,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 1,
+        "id": "dl-sultanpur-najafgarh-wetlands",
+        "name": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt",
+        "state_code": "DL",
+        "state_name": "Delhi NCR",
+        "district": "South West Delhi",
+        "city_town": "Najafgarh / Wazirabad",
+        "category": "Backwaters & Wetland",
+        "dci_score": 19.0,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
+        "dec_peak_adr_inr": 3900,
+        "surge_multiplier": 1.22,
         "epass_required": false,
         "top_quiet_swap": null
       }
@@ -612,9 +612,9 @@
         "cities": [
           "Najafgarh / Wazirabad"
         ],
-        "avg_dci": 23.0,
-        "min_dci": 23.0,
-        "max_dci": 23.0,
+        "avg_dci": 19.0,
+        "min_dci": 19.0,
+        "max_dci": 19.0,
         "best_location_id": "dl-sultanpur-najafgarh-wetlands",
         "best_location_name": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt",
         "worst_location_id": "dl-sultanpur-najafgarh-wetlands",
@@ -630,9 +630,9 @@
           "Mehrauli",
           "Tughlakabad / Surajkund Road"
         ],
-        "avg_dci": 36.7,
-        "min_dci": 21.5,
-        "max_dci": 60.8,
+        "avg_dci": 34.9,
+        "min_dci": 19.7,
+        "max_dci": 59.1,
         "best_location_id": "dl-asola-bhardwaj-lake",
         "best_location_name": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel",
         "worst_location_id": "dl-qutub-hauz-khas",
@@ -647,9 +647,9 @@
           "Connaught Place",
           "Lodhi Colony"
         ],
-        "avg_dci": 53.0,
-        "min_dci": 32.4,
-        "max_dci": 73.5,
+        "avg_dci": 51.2,
+        "min_dci": 30.6,
+        "max_dci": 71.7,
         "best_location_id": "dl-lodhi-art-safdarjung",
         "best_location_name": "Lodhi Art District Murals, Safdarjung Tomb & Amrita Sher-Gil Lane",
         "worst_location_id": "dl-india-gate-cp",
@@ -663,9 +663,9 @@
         "cities": [
           "Nizamuddin"
         ],
-        "avg_dci": 54.1,
-        "min_dci": 54.1,
-        "max_dci": 54.1,
+        "avg_dci": 52.5,
+        "min_dci": 52.5,
+        "max_dci": 52.5,
         "best_location_id": "dl-humayun-sunder-nursery",
         "best_location_name": "Sunder Nursery Heritage Park & Humayun's Tomb Complex",
         "worst_location_id": "dl-humayun-sunder-nursery",
@@ -679,9 +679,9 @@
         "cities": [
           "Shahjahanabad"
         ],
-        "avg_dci": 65.0,
-        "min_dci": 65.0,
-        "max_dci": 65.0,
+        "avg_dci": 62.6,
+        "min_dci": 62.6,
+        "max_dci": 62.6,
         "best_location_id": "dl-old-delhi-chandni-chowk",
         "best_location_name": "Old Delhi (Red Fort, Chandni Chowk, Jama Masjid & Dariba)",
         "worst_location_id": "dl-old-delhi-chandni-chowk",
@@ -846,6 +846,208 @@
   ],
   "destinations": [
     {
+      "id": "dl-sultanpur-najafgarh-wetlands",
+      "state_code": "DL",
+      "state_name": "Delhi NCR",
+      "name": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt",
+      "district": "South West Delhi",
+      "city_town": "Najafgarh / Wazirabad",
+      "micro_locations": [
+        "Najafgarh Sahibi Wetland",
+        "Yamuna Biodiversity Park",
+        "Okhla Bird Sanctuary"
+      ],
+      "region": "Delhi Wetland Ring",
+      "coordinates": {
+        "lat": 28.5112,
+        "lon": 76.9355
+      },
+      "category": "Backwaters & Wetland",
+      "elevation_m": 214,
+      "baseline_metrics": {
+        "crowd_pressure": 19,
+        "hotel_surge": 22,
+        "highway_gridlock": 24,
+        "transit_squeeze": 20,
+        "epass_friction": 10,
+        "weather_disruption": 24
+      },
+      "stay_economics": {
+        "normal_adr_inr": 3200,
+        "dec_peak_adr_inr": 3900,
+        "surge_multiplier": 1.22,
+        "est_occupancy_pct": 46,
+        "availability_status": "Good Room Availability",
+        "source": "calibrated_december_tariff_baseline"
+      },
+      "transit_baseline": {
+        "nearest_rail": "Dwarka Sector 21 Metro (16 km)",
+        "nearest_airport": "Delhi IGI (21 km)",
+        "rail_waitlist_pressure": 20,
+        "omnibus_fare_multiplier": 1.29
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Sanctuary Morning Entry"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 2187,
+          "normal_drive_hrs": 47.5,
+          "dec_drive_hrs": 52.7,
+          "delay_mins": 311
+        },
+        "bengaluru": {
+          "distance_km": 2162,
+          "normal_drive_hrs": 45.0,
+          "dec_drive_hrs": 50.0,
+          "delay_mins": 295
+        },
+        "coimbatore": {
+          "distance_km": 2432,
+          "normal_drive_hrs": 55.3,
+          "dec_drive_hrs": 61.3,
+          "delay_mins": 362
+        },
+        "madurai": {
+          "distance_km": 2588,
+          "normal_drive_hrs": 55.1,
+          "dec_drive_hrs": 61.1,
+          "delay_mins": 360
+        },
+        "trichy": {
+          "distance_km": 2474,
+          "normal_drive_hrs": 51.5,
+          "dec_drive_hrs": 57.2,
+          "delay_mins": 337
+        },
+        "kochi": {
+          "distance_km": 2584,
+          "normal_drive_hrs": 61.5,
+          "dec_drive_hrs": 68.2,
+          "delay_mins": 403
+        },
+        "mumbai": {
+          "distance_km": 1409,
+          "normal_drive_hrs": 28.8,
+          "dec_drive_hrs": 31.9,
+          "delay_mins": 188
+        },
+        "delhi": {
+          "distance_km": 36,
+          "normal_drive_hrs": 0.7,
+          "dec_drive_hrs": 0.8,
+          "delay_mins": 5
+        },
+        "srinagar": {
+          "distance_km": 815,
+          "normal_drive_hrs": 21.4,
+          "dec_drive_hrs": 23.8,
+          "delay_mins": 140
+        },
+        "guwahati": {
+          "distance_km": 1856,
+          "normal_drive_hrs": 46.4,
+          "dec_drive_hrs": 51.5,
+          "delay_mins": 304
+        },
+        "kolkata": {
+          "distance_km": 1653,
+          "normal_drive_hrs": 35.9,
+          "dec_drive_hrs": 39.9,
+          "delay_mins": 235
+        },
+        "portblair": {
+          "distance_km": 3117,
+          "normal_drive_hrs": 86.6,
+          "dec_drive_hrs": 96.0,
+          "delay_mins": 567
+        }
+      },
+      "is_quiet_swap_for": [
+        "dl-india-gate-cp"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Bar-Headed Geese & Flamingos",
+        "Photographers",
+        "Peaceful Walks"
+      ],
+      "highlights": [
+        "Peak Dec Migratory Arrival"
+      ],
+      "summary": "Thousands of Central Asian migratory geese, pochards, and flamingos winter across Delhi's western wetlands in late December.",
+      "insider_tip": "Carry binoculars for 8:00 AM–11:00 AM sun; avoid pre-7 AM dense winter fog drives.",
+      "traffic_live": {
+        "source": "calibrated_december_corridor_model",
+        "live": false,
+        "highway_gridlock_score": 24.0,
+        "primary_origin_hub": "Delhi NCR",
+        "peak_delay_mins": 5,
+        "bottleneck_summary": "Free-flowing approach (5 min variance via NH44 North Corridor / Delhi Ring & Airport Hub)"
+      },
+      "transit_live": {
+        "source": "calibrated_irctc_omnibus_model",
+        "live": false,
+        "transit_squeeze_score": 20.0,
+        "nearest_rail": "Dwarka Sector 21 Metro (16 km)",
+        "nearest_airport": "Delhi IGI (21 km)",
+        "rail_status_summary": "Good Seat Availability / Easy SETC & Local Rail",
+        "omnibus_fare_multiplier": 1.29
+      },
+      "weather_live": {
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 5.1,
+        "temp_max_c": 17.1,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 5,
+        "wind_max_kmh": 15.2,
+        "weather_code": 0,
+        "fog_risk": "Low",
+        "condition_label": "Clear winter sky",
+        "weather_disruption_score": 7.1
+      },
+      "live_advisory": "",
+      "dci": {
+        "dci_score": 19.0,
+        "tier_id": "serene",
+        "tier_label": "Serene Escape",
+        "tier_short_label": "Lowest Chaos",
+        "tier_color": "#10b981",
+        "recommendation": "Best to Visit Now — Easy stays, open roads, zero gridlock.",
+        "components": {
+          "crowd_pressure": 19.0,
+          "hotel_surge": 22.0,
+          "highway_gridlock": 24.0,
+          "transit_squeeze": 20.0,
+          "epass_friction": 10.0,
+          "weather_disruption": 7.1
+        },
+        "weighted_contributions": {
+          "crowd_pressure": 4.75,
+          "hotel_surge": 4.84,
+          "highway_gridlock": 4.8,
+          "transit_squeeze": 3.0,
+          "epass_friction": 1.0,
+          "weather_disruption": 0.57
+        },
+        "normalized_weights": {
+          "crowd_pressure": 0.25,
+          "hotel_surge": 0.22,
+          "highway_gridlock": 0.2,
+          "transit_squeeze": 0.15,
+          "epass_friction": 0.1,
+          "weather_disruption": 0.08
+        },
+        "dominant_chaos_driver": "hotel_surge",
+        "calmest_factor": "weather_disruption"
+      },
+      "rank": 1,
+      "state_rank": 1,
+      "quiet_swaps_resolved": []
+    },
+    {
       "id": "dl-asola-bhardwaj-lake",
       "state_code": "DL",
       "state_name": "Delhi NCR",
@@ -999,19 +1201,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 6.4,
-        "temp_max_c": 19.3,
-        "rain_mm_3d_avg": 0.9,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 12.3,
-        "weather_code": 53,
+        "temp_min_c": 5.9,
+        "temp_max_c": 16.8,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 15,
+        "wind_max_kmh": 13.1,
+        "weather_code": 3,
         "fog_risk": "Low",
-        "condition_label": "Moderate drizzle",
-        "weather_disruption_score": 30.9
+        "condition_label": "Overcast",
+        "weather_disruption_score": 9.3
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 21.5,
+        "dci_score": 19.7,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1023,7 +1225,7 @@
           "highway_gridlock": 25.0,
           "transit_squeeze": 18.0,
           "epass_friction": 10.0,
-          "weather_disruption": 30.9
+          "weather_disruption": 9.3
         },
         "weighted_contributions": {
           "crowd_pressure": 5.0,
@@ -1031,7 +1233,7 @@
           "highway_gridlock": 5.0,
           "transit_squeeze": 2.7,
           "epass_friction": 1.0,
-          "weather_disruption": 2.47
+          "weather_disruption": 0.74
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1042,209 +1244,7 @@
           "weather_disruption": 0.08
         },
         "dominant_chaos_driver": "hotel_surge",
-        "calmest_factor": "epass_friction"
-      },
-      "rank": 1,
-      "state_rank": 1,
-      "quiet_swaps_resolved": []
-    },
-    {
-      "id": "dl-sultanpur-najafgarh-wetlands",
-      "state_code": "DL",
-      "state_name": "Delhi NCR",
-      "name": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt",
-      "district": "South West Delhi",
-      "city_town": "Najafgarh / Wazirabad",
-      "micro_locations": [
-        "Najafgarh Sahibi Wetland",
-        "Yamuna Biodiversity Park",
-        "Okhla Bird Sanctuary"
-      ],
-      "region": "Delhi Wetland Ring",
-      "coordinates": {
-        "lat": 28.5112,
-        "lon": 76.9355
-      },
-      "category": "Backwaters & Wetland",
-      "elevation_m": 214,
-      "baseline_metrics": {
-        "crowd_pressure": 19,
-        "hotel_surge": 22,
-        "highway_gridlock": 24,
-        "transit_squeeze": 20,
-        "epass_friction": 10,
-        "weather_disruption": 24
-      },
-      "stay_economics": {
-        "normal_adr_inr": 3200,
-        "dec_peak_adr_inr": 3900,
-        "surge_multiplier": 1.22,
-        "est_occupancy_pct": 46,
-        "availability_status": "Good Room Availability",
-        "source": "calibrated_december_tariff_baseline"
-      },
-      "transit_baseline": {
-        "nearest_rail": "Dwarka Sector 21 Metro (16 km)",
-        "nearest_airport": "Delhi IGI (21 km)",
-        "rail_waitlist_pressure": 20,
-        "omnibus_fare_multiplier": 1.29
-      },
-      "epass_info": {
-        "required": false,
-        "status_label": "Sanctuary Morning Entry"
-      },
-      "origin_hubs": {
-        "chennai": {
-          "distance_km": 2187,
-          "normal_drive_hrs": 47.5,
-          "dec_drive_hrs": 52.7,
-          "delay_mins": 311
-        },
-        "bengaluru": {
-          "distance_km": 2162,
-          "normal_drive_hrs": 45.0,
-          "dec_drive_hrs": 50.0,
-          "delay_mins": 295
-        },
-        "coimbatore": {
-          "distance_km": 2432,
-          "normal_drive_hrs": 55.3,
-          "dec_drive_hrs": 61.3,
-          "delay_mins": 362
-        },
-        "madurai": {
-          "distance_km": 2588,
-          "normal_drive_hrs": 55.1,
-          "dec_drive_hrs": 61.1,
-          "delay_mins": 360
-        },
-        "trichy": {
-          "distance_km": 2474,
-          "normal_drive_hrs": 51.5,
-          "dec_drive_hrs": 57.2,
-          "delay_mins": 337
-        },
-        "kochi": {
-          "distance_km": 2584,
-          "normal_drive_hrs": 61.5,
-          "dec_drive_hrs": 68.2,
-          "delay_mins": 403
-        },
-        "mumbai": {
-          "distance_km": 1409,
-          "normal_drive_hrs": 28.8,
-          "dec_drive_hrs": 31.9,
-          "delay_mins": 188
-        },
-        "delhi": {
-          "distance_km": 36,
-          "normal_drive_hrs": 0.7,
-          "dec_drive_hrs": 0.8,
-          "delay_mins": 5
-        },
-        "srinagar": {
-          "distance_km": 815,
-          "normal_drive_hrs": 21.4,
-          "dec_drive_hrs": 23.8,
-          "delay_mins": 140
-        },
-        "guwahati": {
-          "distance_km": 1856,
-          "normal_drive_hrs": 46.4,
-          "dec_drive_hrs": 51.5,
-          "delay_mins": 304
-        },
-        "kolkata": {
-          "distance_km": 1653,
-          "normal_drive_hrs": 35.9,
-          "dec_drive_hrs": 39.9,
-          "delay_mins": 235
-        },
-        "portblair": {
-          "distance_km": 3117,
-          "normal_drive_hrs": 86.6,
-          "dec_drive_hrs": 96.0,
-          "delay_mins": 567
-        }
-      },
-      "is_quiet_swap_for": [
-        "dl-india-gate-cp"
-      ],
-      "recommended_quiet_swaps": [],
-      "best_for": [
-        "Bar-Headed Geese & Flamingos",
-        "Photographers",
-        "Peaceful Walks"
-      ],
-      "highlights": [
-        "Peak Dec Migratory Arrival"
-      ],
-      "summary": "Thousands of Central Asian migratory geese, pochards, and flamingos winter across Delhi's western wetlands in late December.",
-      "insider_tip": "Carry binoculars for 8:00 AM–11:00 AM sun; avoid pre-7 AM dense winter fog drives.",
-      "traffic_live": {
-        "source": "calibrated_december_corridor_model",
-        "live": false,
-        "highway_gridlock_score": 24.0,
-        "primary_origin_hub": "Delhi NCR",
-        "peak_delay_mins": 5,
-        "bottleneck_summary": "Free-flowing approach (5 min variance via NH44 North Corridor / Delhi Ring & Airport Hub)"
-      },
-      "transit_live": {
-        "source": "calibrated_irctc_omnibus_model",
-        "live": false,
-        "transit_squeeze_score": 20.0,
-        "nearest_rail": "Dwarka Sector 21 Metro (16 km)",
-        "nearest_airport": "Delhi IGI (21 km)",
-        "rail_status_summary": "Good Seat Availability / Easy SETC & Local Rail",
-        "omnibus_fare_multiplier": 1.29
-      },
-      "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 5.5,
-        "temp_max_c": 19.3,
-        "rain_mm_3d_avg": 3.5,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 15.6,
-        "weather_code": 95,
-        "fog_risk": "Low",
-        "condition_label": "Thunderstorm",
-        "weather_disruption_score": 57.2
-      },
-      "live_advisory": "",
-      "dci": {
-        "dci_score": 23.0,
-        "tier_id": "serene",
-        "tier_label": "Serene Escape",
-        "tier_short_label": "Lowest Chaos",
-        "tier_color": "#10b981",
-        "recommendation": "Best to Visit Now — Easy stays, open roads, zero gridlock.",
-        "components": {
-          "crowd_pressure": 19.0,
-          "hotel_surge": 22.0,
-          "highway_gridlock": 24.0,
-          "transit_squeeze": 20.0,
-          "epass_friction": 10.0,
-          "weather_disruption": 57.2
-        },
-        "weighted_contributions": {
-          "crowd_pressure": 4.75,
-          "hotel_surge": 4.84,
-          "highway_gridlock": 4.8,
-          "transit_squeeze": 3.0,
-          "epass_friction": 1.0,
-          "weather_disruption": 4.58
-        },
-        "normalized_weights": {
-          "crowd_pressure": 0.25,
-          "hotel_surge": 0.22,
-          "highway_gridlock": 0.2,
-          "transit_squeeze": 0.15,
-          "epass_friction": 0.1,
-          "weather_disruption": 0.08
-        },
-        "dominant_chaos_driver": "hotel_surge",
-        "calmest_factor": "epass_friction"
+        "calmest_factor": "weather_disruption"
       },
       "rank": 2,
       "state_rank": 2,
@@ -1405,19 +1405,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 6.2,
-        "temp_max_c": 19.3,
-        "rain_mm_3d_avg": 0.9,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 13.3,
-        "weather_code": 53,
+        "temp_min_c": 5.8,
+        "temp_max_c": 17.0,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 15,
+        "wind_max_kmh": 13.1,
+        "weather_code": 1,
         "fog_risk": "Low",
-        "condition_label": "Moderate drizzle",
-        "weather_disruption_score": 30.9
+        "condition_label": "Mainly clear",
+        "weather_disruption_score": 9.3
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 27.7,
+        "dci_score": 26.0,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1429,7 +1429,7 @@
           "highway_gridlock": 35.0,
           "transit_squeeze": 20.0,
           "epass_friction": 0.0,
-          "weather_disruption": 30.9
+          "weather_disruption": 9.3
         },
         "weighted_contributions": {
           "crowd_pressure": 7.75,
@@ -1437,7 +1437,7 @@
           "highway_gridlock": 7.0,
           "transit_squeeze": 3.0,
           "epass_friction": 0.0,
-          "weather_disruption": 2.47
+          "weather_disruption": 0.74
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1610,19 +1610,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 6.4,
-        "temp_max_c": 19.5,
-        "rain_mm_3d_avg": 1.1,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 12.9,
-        "weather_code": 55,
+        "temp_min_c": 5.9,
+        "temp_max_c": 17.0,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 15,
+        "wind_max_kmh": 12.3,
+        "weather_code": 1,
         "fog_risk": "Low",
-        "condition_label": "Dense drizzle",
-        "weather_disruption_score": 31.5
+        "condition_label": "Mainly clear",
+        "weather_disruption_score": 9.3
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 32.4,
+        "dci_score": 30.6,
         "tier_id": "pleasant",
         "tier_label": "Pleasant & Manageable",
         "tier_short_label": "Low-Moderate Chaos",
@@ -1634,7 +1634,7 @@
           "highway_gridlock": 39.0,
           "transit_squeeze": 22.0,
           "epass_friction": 0.0,
-          "weather_disruption": 31.5
+          "weather_disruption": 9.3
         },
         "weighted_contributions": {
           "crowd_pressure": 9.5,
@@ -1642,7 +1642,7 @@
           "highway_gridlock": 7.8,
           "transit_squeeze": 3.3,
           "epass_friction": 0.0,
-          "weather_disruption": 2.52
+          "weather_disruption": 0.74
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1813,19 +1813,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 6.6,
-        "temp_max_c": 19.6,
-        "rain_mm_3d_avg": 0.6,
-        "precip_prob_max_pct": 100,
+        "temp_min_c": 6.1,
+        "temp_max_c": 16.8,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 15,
         "wind_max_kmh": 11.9,
-        "weather_code": 53,
+        "weather_code": 2,
         "fog_risk": "Low",
-        "condition_label": "Moderate drizzle",
-        "weather_disruption_score": 29.9
+        "condition_label": "Partly cloudy",
+        "weather_disruption_score": 9.3
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 54.1,
+        "dci_score": 52.5,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -1837,7 +1837,7 @@
           "highway_gridlock": 76.0,
           "transit_squeeze": 35.0,
           "epass_friction": 0.0,
-          "weather_disruption": 29.9
+          "weather_disruption": 9.3
         },
         "weighted_contributions": {
           "crowd_pressure": 18.5,
@@ -1845,7 +1845,7 @@
           "highway_gridlock": 15.2,
           "transit_squeeze": 5.25,
           "epass_friction": 0.0,
-          "weather_disruption": 2.39
+          "weather_disruption": 0.74
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1866,8 +1866,8 @@
           "name": "Mehrauli Archaeological Park, Jamali Kamali & Sanjay Van",
           "district": "South Delhi",
           "category": "Heritage & Temple",
-          "dci_score": 27.7,
-          "dci_saved": 26.4,
+          "dci_score": 26.0,
+          "dci_saved": 26.5,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 5400,
           "epass_required": false
@@ -1877,8 +1877,8 @@
           "name": "Lodhi Art District Murals, Safdarjung Tomb & Amrita Sher-Gil Lane",
           "district": "New Delhi",
           "category": "Heritage & Temple",
-          "dci_score": 32.4,
-          "dci_saved": 21.7,
+          "dci_score": 30.6,
+          "dci_saved": 21.9,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 7400,
           "epass_required": false
@@ -2038,19 +2038,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 6.2,
-        "temp_max_c": 19.3,
-        "rain_mm_3d_avg": 0.9,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 13.3,
-        "weather_code": 53,
+        "temp_min_c": 5.8,
+        "temp_max_c": 17.0,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 15,
+        "wind_max_kmh": 13.1,
+        "weather_code": 1,
         "fog_risk": "Low",
-        "condition_label": "Moderate drizzle",
-        "weather_disruption_score": 30.9
+        "condition_label": "Mainly clear",
+        "weather_disruption_score": 9.3
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 60.8,
+        "dci_score": 59.1,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -2062,7 +2062,7 @@
           "highway_gridlock": 84.0,
           "transit_squeeze": 42.0,
           "epass_friction": 0.0,
-          "weather_disruption": 30.9
+          "weather_disruption": 9.3
         },
         "weighted_contributions": {
           "crowd_pressure": 20.25,
@@ -2070,7 +2070,7 @@
           "highway_gridlock": 16.8,
           "transit_squeeze": 6.3,
           "epass_friction": 0.0,
-          "weather_disruption": 2.47
+          "weather_disruption": 0.74
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2091,8 +2091,8 @@
           "name": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel",
           "district": "South Delhi",
           "category": "Wildlife & Forest",
-          "dci_score": 21.5,
-          "dci_saved": 39.3,
+          "dci_score": 19.7,
+          "dci_saved": 39.4,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4600,
           "epass_required": false
@@ -2102,7 +2102,7 @@
           "name": "Mehrauli Archaeological Park, Jamali Kamali & Sanjay Van",
           "district": "South Delhi",
           "category": "Heritage & Temple",
-          "dci_score": 27.7,
+          "dci_score": 26.0,
           "dci_saved": 33.1,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 5400,
@@ -2264,19 +2264,19 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 6.6,
-        "temp_max_c": 19.4,
-        "rain_mm_3d_avg": 0.9,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 11.7,
-        "weather_code": 80,
+        "temp_min_c": 6.0,
+        "temp_max_c": 16.9,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 14,
+        "wind_max_kmh": 11.8,
+        "weather_code": 1,
         "fog_risk": "Low",
-        "condition_label": "Scattered rain showers",
-        "weather_disruption_score": 38.9
+        "condition_label": "Mainly clear",
+        "weather_disruption_score": 9.1
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 65.0,
+        "dci_score": 62.6,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -2288,7 +2288,7 @@
           "highway_gridlock": 89.0,
           "transit_squeeze": 55.0,
           "epass_friction": 0.0,
-          "weather_disruption": 38.9
+          "weather_disruption": 9.1
         },
         "weighted_contributions": {
           "crowd_pressure": 21.75,
@@ -2296,7 +2296,7 @@
           "highway_gridlock": 17.8,
           "transit_squeeze": 8.25,
           "epass_friction": 0.0,
-          "weather_disruption": 3.11
+          "weather_disruption": 0.73
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2317,8 +2317,8 @@
           "name": "Mehrauli Archaeological Park, Jamali Kamali & Sanjay Van",
           "district": "South Delhi",
           "category": "Heritage & Temple",
-          "dci_score": 27.7,
-          "dci_saved": 37.3,
+          "dci_score": 26.0,
+          "dci_saved": 36.6,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 5400,
           "epass_required": false
@@ -2328,8 +2328,8 @@
           "name": "Lodhi Art District Murals, Safdarjung Tomb & Amrita Sher-Gil Lane",
           "district": "New Delhi",
           "category": "Heritage & Temple",
-          "dci_score": 32.4,
-          "dci_saved": 32.6,
+          "dci_score": 30.6,
+          "dci_saved": 32.0,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 7400,
           "epass_required": false
@@ -2491,31 +2491,31 @@
       "weather_live": {
         "source": "open_meteo_live",
         "live": true,
-        "temp_min_c": 6.5,
-        "temp_max_c": 19.6,
-        "rain_mm_3d_avg": 1.1,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 12.9,
-        "weather_code": 55,
+        "temp_min_c": 6.0,
+        "temp_max_c": 17.1,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 15,
+        "wind_max_kmh": 12.3,
+        "weather_code": 1,
         "fog_risk": "Low",
-        "condition_label": "Dense drizzle",
-        "weather_disruption_score": 31.5
+        "condition_label": "Mainly clear",
+        "weather_disruption_score": 9.3
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 73.5,
-        "tier_id": "gridlock",
-        "tier_label": "Peak Gridlock — Avoid",
-        "tier_short_label": "Extreme Chaos",
-        "tier_color": "#ef4444",
-        "recommendation": "Avoid Dec 24–31 — Severe ghat jams, 2.5x+ surge, E-Pass/parking saturation. Use Quiet Swap!",
+        "dci_score": 71.7,
+        "tier_id": "busy",
+        "tier_label": "Busy Holiday Zone",
+        "tier_short_label": "High Crowd Alert",
+        "tier_color": "#f59e0b",
+        "recommendation": "Plan Carefully — Expect 1.6x–2.1x hotel surge and peak temple/beach queues.",
         "components": {
           "crowd_pressure": 93.0,
           "hotel_surge": 80.0,
           "highway_gridlock": 94.0,
           "transit_squeeze": 52.0,
           "epass_friction": 35.0,
-          "weather_disruption": 31.5
+          "weather_disruption": 9.3
         },
         "weighted_contributions": {
           "crowd_pressure": 23.25,
@@ -2523,7 +2523,7 @@
           "highway_gridlock": 18.8,
           "transit_squeeze": 7.8,
           "epass_friction": 3.5,
-          "weather_disruption": 2.52
+          "weather_disruption": 0.74
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2540,25 +2540,25 @@
       "state_rank": 8,
       "quiet_swaps_resolved": [
         {
-          "id": "dl-asola-bhardwaj-lake",
-          "name": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel",
-          "district": "South Delhi",
-          "category": "Wildlife & Forest",
-          "dci_score": 21.5,
-          "dci_saved": 52.0,
-          "tier_label": "Serene Escape",
-          "dec_peak_adr_inr": 4600,
-          "epass_required": false
-        },
-        {
           "id": "dl-sultanpur-najafgarh-wetlands",
           "name": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt",
           "district": "South West Delhi",
           "category": "Backwaters & Wetland",
-          "dci_score": 23.0,
-          "dci_saved": 50.5,
+          "dci_score": 19.0,
+          "dci_saved": 52.7,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3900,
+          "epass_required": false
+        },
+        {
+          "id": "dl-asola-bhardwaj-lake",
+          "name": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel",
+          "district": "South Delhi",
+          "category": "Wildlife & Forest",
+          "dci_score": 19.7,
+          "dci_saved": 52.0,
+          "tier_label": "Serene Escape",
+          "dec_peak_adr_inr": 4600,
           "epass_required": false
         },
         {
@@ -2566,7 +2566,7 @@
           "name": "Lodhi Art District Murals, Safdarjung Tomb & Amrita Sher-Gil Lane",
           "district": "New Delhi",
           "category": "Heritage & Temple",
-          "dci_score": 32.4,
+          "dci_score": 30.6,
           "dci_saved": 41.1,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 7400,
