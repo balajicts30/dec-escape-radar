@@ -162,9 +162,12 @@
         </div>
 
         <!-- Sidebar Footer -->
-        <div class="px-4 py-3 border-t border-emerald-900/70 text-[11px] text-emerald-300/80 space-y-0.5">
+        <div class="px-4 py-3 border-t border-emerald-900/70 text-[11px] text-emerald-300/80 space-y-1">
           <div id="sidebarWeatherBadge" class="text-amber-300 font-bold">Weather Radar Connected</div>
           <div id="sidebarUpdatedLabel" class="truncate">Updated: —</div>
+          <div class="pt-1 border-t border-emerald-900/60 text-[10px] text-emerald-200/90 font-semibold">
+            By <span class="text-white font-bold">Balaji Lakshmipathi</span> <span class="text-amber-300">{L-PATH}</span>
+          </div>
         </div>
       </div>
     </aside>
@@ -191,14 +194,14 @@
       <header class="bg-white/95 backdrop-blur border-b border-slate-200/90 sticky top-0 z-30 shadow-sm">
         <div class="w-full px-3 sm:px-5 lg:px-6 py-2.5 space-y-2.5">
           <!-- Row 1: Sidebar Toggle + Radar-வழி Logo & Tagline + Calendar CTA + State Selector -->
-          <div class="flex items-center justify-between gap-2">
-            <div class="flex items-center gap-2.5 min-w-0">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2 min-w-0">
               <!-- Mobile Drawer Open (< lg) -->
               <button
                 id="openSidebarBtn"
                 type="button"
                 aria-label="Open Navigation Sidebar"
-                class="lg:hidden h-10 w-10 shrink-0 rounded-xl border border-emerald-200 bg-emerald-50/70 hover:bg-emerald-100 flex items-center justify-center text-emerald-950"
+                class="lg:hidden h-9 w-9 shrink-0 rounded-xl border border-emerald-200 bg-emerald-50/70 hover:bg-emerald-100 flex items-center justify-center text-emerald-950"
               >
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
@@ -219,18 +222,18 @@
               </button>
 
               <!-- Brand Emblem + Radar-வழி Title + Official Tagline -->
-              <a href="?state=ALL" class="flex items-center gap-2.5 min-w-0">
-                <img src="./assets/favicon.svg" alt="Radar-Vazhi Emblem" class="hidden sm:block h-10 w-10 shrink-0 rounded-xl shadow-sm" />
+              <a href="?state=ALL" class="flex items-center gap-2 min-w-0">
+                <img src="./assets/favicon.svg" alt="Radar-Vazhi Emblem" class="hidden sm:block h-9 w-9 shrink-0 rounded-xl shadow-sm" />
                 <div class="min-w-0">
                   <div class="flex flex-wrap items-center gap-1.5">
-                    <h1 id="portalMainTitle" class="text-base sm:text-xl font-extrabold tracking-tight text-slate-900 truncate">
+                    <h1 id="portalMainTitle" class="text-sm sm:text-xl font-extrabold tracking-tight text-slate-900 truncate">
                       Radar-<span class="tamil-script text-emerald-700">வழி</span>
                     </h1>
                     <span id="portalScopeBadge" class="hidden md:inline-block text-[11px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-800 border border-emerald-200 whitespace-nowrap">
                       All India • 9 Regions
                     </span>
                   </div>
-                  <p id="portalSubtitle" class="text-[11px] sm:text-xs font-semibold text-amber-700 truncate">
+                  <p id="portalSubtitle" class="text-[10px] sm:text-xs font-semibold text-amber-700 truncate">
                     Plan your next travel with Radar-Vazhi
                   </p>
                 </div>
@@ -239,23 +242,23 @@
 
             <!-- Right Controls: Future Calendar Button + State Switcher + Mobile Filter Button -->
             <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
-              <!-- Prominent Calendar Future Planner Screen Switcher Button -->
+              <!-- Prominent Calendar Future Planner Screen Switcher Button (Hidden on < sm since bottom nav & hero have Calendar, preventing mobile header crowding!) -->
               <button
                 id="headerCalendarScreenBtn"
                 type="button"
-                class="h-9 px-2.5 sm:px-3.5 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-extrabold text-xs flex items-center gap-1.5 shadow-sm transition"
+                class="hidden sm:inline-flex h-9 px-3 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-extrabold text-xs items-center gap-1.5 shadow-sm transition"
               >
                 <span>📅</span>
                 <span id="headerCalendarBtnLabel" class="whitespace-nowrap">Future Calendar</span>
               </button>
 
-              <!-- State Portal Switcher -->
-              <div class="flex items-center bg-emerald-50 border border-emerald-300 rounded-xl px-2 sm:px-2.5 py-1.5">
+              <!-- Compact State Portal Switcher -->
+              <div class="flex items-center bg-emerald-50 border border-emerald-300 rounded-xl px-2 py-1">
                 <label for="headerStatePageSelect" class="sr-only">Switch State Portal</label>
                 <select
                   id="headerStatePageSelect"
                   aria-label="Switch State Portal"
-                  class="custom-select bg-transparent text-xs sm:text-sm font-extrabold text-emerald-950 focus:outline-none cursor-pointer max-w-[125px] sm:max-w-[210px] truncate"
+                  class="custom-select header-state-select bg-transparent text-[11px] sm:text-xs font-bold text-emerald-950 focus:outline-none cursor-pointer max-w-[112px] sm:max-w-[190px] truncate"
                 >
                   <option value="ALL">All India (9)</option>
                 </select>
@@ -265,13 +268,13 @@
               <button
                 id="openMobileFilterBtn"
                 type="button"
-                class="md:hidden h-9 px-2.5 rounded-xl bg-emerald-950 text-white text-xs font-bold flex items-center gap-1 shadow-sm"
+                class="md:hidden h-8 px-2 rounded-xl bg-emerald-950 text-white text-[11px] font-bold flex items-center gap-1 shadow-sm"
               >
                 <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M3 4h18M7 12h10m-7 8h4" />
                 </svg>
-                <span>Filters</span>
-                <span id="mobileFilterBadge" class="hidden px-1.5 py-0.2 rounded-full bg-amber-400 text-slate-950 text-[10px] font-extrabold">0</span>
+                <span>Filter</span>
+                <span id="mobileFilterBadge" class="hidden px-1 py-0.2 rounded-full bg-amber-400 text-slate-950 text-[10px] font-extrabold">0</span>
               </button>
 
               <!-- Desktop Utility Buttons -->
@@ -987,13 +990,86 @@
 
       </main>
 
-      <footer class="w-full px-4 lg:px-6 mt-10 pt-6 border-t border-slate-200 text-xs text-slate-500 flex flex-wrap items-center justify-between gap-3">
+      <!-- =================================================================== -->
+      <!-- SHARED FEEDBACK & IMPROVEMENTS BOX (Visible on both Live & Calendar)-->
+      <!-- =================================================================== -->
+      <section id="feedbackSection" class="w-full px-3 sm:px-5 lg:px-6 mt-8">
+        <div class="bg-white rounded-2xl border border-emerald-200/90 shadow-sm p-4 sm:p-6">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 pb-4 border-b border-slate-100">
+            <div>
+              <span class="text-[11px] font-extrabold uppercase tracking-wider text-emerald-700">Community Input</span>
+              <h2 class="text-base sm:text-lg font-extrabold text-slate-900">Share Feedback &amp; Improvements for Radar-<span class="tamil-script text-emerald-700">வழி</span></h2>
+              <p class="text-xs text-slate-500">Suggest a new state/district, report live road/crowd updates, or share feature ideas.</p>
+            </div>
+            <span class="self-start md:self-center px-3 py-1 rounded-full bg-amber-50 border border-amber-200 text-amber-900 text-[11px] font-bold">
+              Curated by Balaji Lakshmipathi {L-PATH}
+            </span>
+          </div>
+
+          <form id="portalFeedbackForm" class="mt-4 grid grid-cols-1 md:grid-cols-12 gap-3.5">
+            <div class="md:col-span-4">
+              <label for="fbName" class="block text-[11px] font-bold uppercase tracking-wider text-slate-600 mb-1">Your Name *</label>
+              <input id="fbName" type="text" required placeholder="e.g. Karthik Subramanian" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-xs sm:text-sm bg-slate-50 focus:bg-white focus:border-emerald-700 focus:outline-none" />
+            </div>
+
+            <div class="md:col-span-4">
+              <label for="fbEmail" class="block text-[11px] font-bold uppercase tracking-wider text-slate-600 mb-1">Your Email *</label>
+              <input id="fbEmail" type="email" required placeholder="you@example.com" class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-xs sm:text-sm bg-slate-50 focus:bg-white focus:border-emerald-700 focus:outline-none" />
+            </div>
+
+            <div class="md:col-span-4">
+              <label for="fbCategory" class="block text-[11px] font-bold uppercase tracking-wider text-slate-600 mb-1">Topic</label>
+              <select id="fbCategory" class="custom-select w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-xs sm:text-sm font-semibold bg-slate-50 focus:bg-white focus:border-emerald-700 focus:outline-none">
+                <option value="Feature Improvement">Feature Improvement</option>
+                <option value="New State / District Request">New State / District Request</option>
+                <option value="Live Crowd / Road Update">Live Crowd / Road Update</option>
+                <option value="Bug / UI Alignment">Bug / UI Alignment</option>
+                <option value="General Appreciation">General Appreciation</option>
+              </select>
+            </div>
+
+            <div class="md:col-span-12">
+              <label for="fbMessage" class="block text-[11px] font-bold uppercase tracking-wider text-slate-600 mb-1">Feedback / Improvement Details *</label>
+              <textarea id="fbMessage" rows="3" required placeholder="Tell us what you loved or what we should add next..." class="w-full rounded-xl border border-slate-300 px-3.5 py-2.5 text-xs sm:text-sm bg-slate-50 focus:bg-white focus:border-emerald-700 focus:outline-none resize-y"></textarea>
+            </div>
+
+            <div class="md:col-span-12 flex flex-wrap items-center justify-between gap-3 pt-1">
+              <div id="fbStatusBanner" class="hidden text-xs font-bold px-3 py-2 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900"></div>
+              <div class="flex flex-wrap items-center gap-2 ml-auto">
+                <button
+                  type="submit"
+                  class="px-5 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-600 text-white font-extrabold text-xs shadow-sm transition"
+                >
+                  Submit Feedback
+                </button>
+                <button
+                  id="fbGithubIssueBtn"
+                  type="button"
+                  class="px-3.5 py-2.5 rounded-xl border border-slate-300 hover:bg-slate-50 text-slate-700 font-bold text-xs transition"
+                >
+                  Send via GitHub Issue &nearr;
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <!-- Recent Local Feedback Log (if any submitted in this browser) -->
+          <div id="fbRecentListWrapper" class="hidden mt-4 pt-3 border-t border-slate-100 space-y-2">
+            <div class="text-[11px] font-extrabold uppercase tracking-wider text-slate-500">Your Recent Submitted Feedback</div>
+            <div id="fbRecentList" class="space-y-1.5"></div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="w-full px-4 lg:px-6 mt-8 pt-6 border-t border-slate-200 text-xs text-slate-500 flex flex-wrap items-center justify-between gap-3">
         <div class="flex items-center gap-2">
           <img src="./assets/favicon.svg" alt="Radar-Vazhi" class="h-6 w-6 rounded-md" />
           <span><strong>Radar-<span class="tamil-script text-emerald-700">வழி</span> (Radar-Vazhi)</strong> &bull; <em>Plan your next travel with Radar-Vazhi</em></span>
         </div>
-        <div>
-          9 Indian Regions &bull; Future Date Calendar &amp; WeatherNext/RainViewer Weather Radar Ready.
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="font-bold text-slate-700">Developed by Balaji Lakshmipathi <span class="text-emerald-700">{L-PATH}</span></span>
+          <span>&bull;</span>
+          <span>9 Indian Regions &bull; Weather Radar Ready</span>
         </div>
       </footer>
 

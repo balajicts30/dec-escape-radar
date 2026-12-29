@@ -3266,10 +3266,104 @@
     throw new Error(`Could not load ${jsonFileName}. Run \`python etl/pipeline.py\` first.`);
   }
 
+  function initFeedbackBox() {
+    const STORAGE_KEY = "radar_vazhi_feedback_v1";
+    const form = document.getElementById("portalFeedbackForm");
+    const ghBtn = document.getElementById("fbGithubIssueBtn");
+    const statusEl = document.getElementById("fbStatusBanner");
+    const listWrap = document.getElementById("fbRecentListWrapper");
+    const listEl = document.getElementById("fbRecentList");
+    if (!form) return;
+
+    function loadFeedbacks() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+      } catch {
+        return [];
+      }
+    }
+
+    function renderRecentFeedbacks() {
+      const items = loadFeedbacks();
+      if (!items.length) {
+        listWrap.classList.add("hidden");
+        return;
+      }
+      listWrap.classList.remove("hidden");
+      listEl.innerHTML = items
+        .slice(0, 5)
+        .map(
+          (fb) => `
+          <div class="rounded-xl bg-slate-50 border border-slate-200 px-3 py-2 text-xs flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="font-extrabold text-slate-900">${escapeHtml(fb.name)}</span>
+              <span class="text-slate-500">(${escapeHtml(fb.email)})</span>
+              <span class="ml-1.5 px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 font-bold text-[10px]">${escapeHtml(fb.category)}</span>
+              <div class="text-slate-700 mt-0.5">${escapeHtml(fb.message)}</div>
+            </div>
+            <span class="text-[10px] text-slate-400">${escapeHtml(fb.submittedAt)}</span>
+          </div>
+        `
+        )
+        .join("");
+    }
+
+    function openGithubFeedbackIssue(name, email, category, message) {
+      const title = encodeURIComponent(`[Radar-Vazhi Feedback] ${category} — ${name || "User"}`);
+      const body = encodeURIComponent(
+        `### Radar-வழி (Radar-Vazhi) User Feedback\n\n` +
+          `- **Name:** ${name || "Not provided"}\n` +
+          `- **Email:** ${email || "Not provided"}\n` +
+          `- **Topic:** ${category}\n` +
+          `- **Active Portal Scope:** ${state.pageStateCode} (${state.activeScreen})\n\n` +
+          `### Feedback / Improvement\n${message || ""}\n`
+      );
+      window.open(`https://github.com/balajicts30/dec-escape-radar/issues/new?title=${title}&body=${body}`, "_blank", "noopener");
+    }
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("fbName").value.trim();
+      const email = document.getElementById("fbEmail").value.trim();
+      const category = document.getElementById("fbCategory").value;
+      const message = document.getElementById("fbMessage").value.trim();
+      if (!name || !email || !message) return;
+
+      const items = loadFeedbacks();
+      items.unshift({
+        name,
+        email,
+        category,
+        message,
+        stateScope: state.pageStateCode,
+        submittedAt: new Date().toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" }),
+      });
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(items.slice(0, 20)));
+      } catch {}
+
+      statusEl.textContent = `Thank you, ${name}! Your feedback has been recorded. You can also tap "Send via GitHub Issue" to notify Balaji directly.`;
+      statusEl.classList.remove("hidden");
+      form.reset();
+      renderRecentFeedbacks();
+    });
+
+    ghBtn?.addEventListener("click", () => {
+      const name = document.getElementById("fbName").value.trim();
+      const email = document.getElementById("fbEmail").value.trim();
+      const category = document.getElementById("fbCategory").value;
+      const message = document.getElementById("fbMessage").value.trim();
+      openGithubFeedbackIssue(name, email, category, message);
+    });
+
+    renderRecentFeedbacks();
+  }
+
   async function bootstrap() {
     loadLocalOverrides();
     document.getElementById("originHubSelect").value = state.filters.originHub;
     bindUIEvents();
+    initFeedbackBox();
     renderCalendarPresets();
 
     try {
