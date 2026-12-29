@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-29T12:46:51+05:30",
+  "generated_at": "2026-12-30T01:33:34+05:30",
   "window": {
     "start_date": "2026-12-24",
     "end_date": "2026-12-31",
@@ -174,8 +174,8 @@
   },
   "connector_health": {
     "weather_openmeteo": {
-      "mode": "live_open_meteo",
-      "live_clusters": 9,
+      "mode": "calibrated_climatology_fallback",
+      "live_clusters": 0,
       "total_clusters": 9
     },
     "traffic_routes": {
@@ -212,10 +212,10 @@
       "Shimla",
       "Sirmaur"
     ],
-    "lowest_dci": 21.9,
-    "highest_dci": 93.1,
-    "median_dci": 62.3,
-    "mean_dci": 54.5,
+    "lowest_dci": 18.4,
+    "highest_dci": 88.3,
+    "median_dci": 60.6,
+    "mean_dci": 51.1,
     "tier_counts": {
       "serene": 4,
       "pleasant": 0,
@@ -232,7 +232,7 @@
         "district": "Sirmaur",
         "city_town": "Nahan / Dadahu",
         "category": "Backwaters & Wetland",
-        "dci_score": 21.9,
+        "dci_score": 18.4,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2850,
@@ -249,7 +249,7 @@
         "district": "Mandi",
         "city_town": "Barot / Jogindernagar",
         "category": "Hill Station",
-        "dci_score": 23.6,
+        "dci_score": 20.6,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2700,
@@ -266,7 +266,7 @@
         "district": "Chamba",
         "city_town": "Chamba Town",
         "category": "Heritage & Temple",
-        "dci_score": 24.2,
+        "dci_score": 21.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2750,
@@ -285,7 +285,7 @@
         "district": "Kullu",
         "city_town": "Manali",
         "category": "Hill Station",
-        "dci_score": 93.1,
+        "dci_score": 88.3,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 16500,
@@ -302,7 +302,7 @@
         "district": "Shimla",
         "city_town": "Shimla City",
         "category": "Hill Station",
-        "dci_score": 84.2,
+        "dci_score": 81.8,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 14200,
@@ -319,7 +319,7 @@
         "district": "Kullu",
         "city_town": "Kasol / Manikaran",
         "category": "Waterfall & Gorge",
-        "dci_score": 81.1,
+        "dci_score": 75.3,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 9200,
@@ -338,7 +338,7 @@
         "district": "Sirmaur",
         "city_town": "Nahan / Dadahu",
         "category": "Backwaters & Wetland",
-        "dci_score": 21.9,
+        "dci_score": 18.4,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2850,
@@ -355,7 +355,7 @@
         "district": "Mandi",
         "city_town": "Barot / Jogindernagar",
         "category": "Hill Station",
-        "dci_score": 23.6,
+        "dci_score": 20.6,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2700,
@@ -372,7 +372,7 @@
         "district": "Chamba",
         "city_town": "Chamba Town",
         "category": "Heritage & Temple",
-        "dci_score": 24.2,
+        "dci_score": 21.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2750,
@@ -389,7 +389,7 @@
         "district": "Kullu",
         "city_town": "Gushaini / Banjar",
         "category": "Waterfall & Gorge",
-        "dci_score": 29.9,
+        "dci_score": 27.3,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3800,
@@ -406,7 +406,7 @@
         "district": "Kangra",
         "city_town": "Dharamshala / McLeodGanj",
         "category": "Hill Station",
-        "dci_score": 62.3,
+        "dci_score": 60.6,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 7800,
@@ -423,7 +423,7 @@
         "district": "Chamba",
         "city_town": "Dalhousie",
         "category": "Hill Station",
-        "dci_score": 70.2,
+        "dci_score": 66.3,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 8800,
@@ -440,7 +440,7 @@
         "district": "Kullu",
         "city_town": "Kasol / Manikaran",
         "category": "Waterfall & Gorge",
-        "dci_score": 81.1,
+        "dci_score": 75.3,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 9200,
@@ -457,7 +457,7 @@
         "district": "Shimla",
         "city_town": "Shimla City",
         "category": "Hill Station",
-        "dci_score": 84.2,
+        "dci_score": 81.8,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 14200,
@@ -474,7 +474,7 @@
         "district": "Kullu",
         "city_town": "Manali",
         "category": "Hill Station",
-        "dci_score": 93.1,
+        "dci_score": 88.3,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 16500,
@@ -493,7 +493,7 @@
         "district": "Kullu",
         "city_town": "Manali",
         "category": "Hill Station",
-        "dci_score": 93.1,
+        "dci_score": 88.3,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 16500,
@@ -510,7 +510,7 @@
         "district": "Shimla",
         "city_town": "Shimla City",
         "category": "Hill Station",
-        "dci_score": 84.2,
+        "dci_score": 81.8,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 14200,
@@ -527,7 +527,7 @@
         "district": "Kullu",
         "city_town": "Kasol / Manikaran",
         "category": "Waterfall & Gorge",
-        "dci_score": 81.1,
+        "dci_score": 75.3,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 9200,
@@ -544,7 +544,7 @@
         "district": "Chamba",
         "city_town": "Dalhousie",
         "category": "Hill Station",
-        "dci_score": 70.2,
+        "dci_score": 66.3,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 8800,
@@ -561,7 +561,7 @@
         "district": "Kangra",
         "city_town": "Dharamshala / McLeodGanj",
         "category": "Hill Station",
-        "dci_score": 62.3,
+        "dci_score": 60.6,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 7800,
@@ -578,7 +578,7 @@
         "district": "Kullu",
         "city_town": "Gushaini / Banjar",
         "category": "Waterfall & Gorge",
-        "dci_score": 29.9,
+        "dci_score": 27.3,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3800,
@@ -595,7 +595,7 @@
         "district": "Chamba",
         "city_town": "Chamba Town",
         "category": "Heritage & Temple",
-        "dci_score": 24.2,
+        "dci_score": 21.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2750,
@@ -612,7 +612,7 @@
         "district": "Mandi",
         "city_town": "Barot / Jogindernagar",
         "category": "Hill Station",
-        "dci_score": 23.6,
+        "dci_score": 20.6,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2700,
@@ -629,7 +629,7 @@
         "district": "Sirmaur",
         "city_town": "Nahan / Dadahu",
         "category": "Backwaters & Wetland",
-        "dci_score": 21.9,
+        "dci_score": 18.4,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2850,
@@ -647,9 +647,9 @@
         "cities": [
           "Nahan / Dadahu"
         ],
-        "avg_dci": 21.9,
-        "min_dci": 21.9,
-        "max_dci": 21.9,
+        "avg_dci": 18.4,
+        "min_dci": 18.4,
+        "max_dci": 18.4,
         "best_location_id": "hp-nahan-renukaji",
         "best_location_name": "Renukaji Sacred Wetland & Nahan Shivalik Heritage",
         "worst_location_id": "hp-nahan-renukaji",
@@ -663,9 +663,9 @@
         "cities": [
           "Barot / Jogindernagar"
         ],
-        "avg_dci": 23.6,
-        "min_dci": 23.6,
-        "max_dci": 23.6,
+        "avg_dci": 20.6,
+        "min_dci": 20.6,
+        "max_dci": 20.6,
         "best_location_id": "hp-barot-uhl-valley",
         "best_location_name": "Barot Trout Valley & Nargu Cedar Sanctuary",
         "worst_location_id": "hp-barot-uhl-valley",
@@ -680,9 +680,9 @@
           "Chamba Town",
           "Dalhousie"
         ],
-        "avg_dci": 47.2,
-        "min_dci": 24.2,
-        "max_dci": 70.2,
+        "avg_dci": 43.6,
+        "min_dci": 21.0,
+        "max_dci": 66.3,
         "best_location_id": "hp-chamba-bharmour",
         "best_location_name": "Chamba Heritage Chaugan & Chamera Lake Fjord",
         "worst_location_id": "hp-dalhousie-khajjiar",
@@ -696,9 +696,9 @@
         "cities": [
           "Dharamshala / McLeodGanj"
         ],
-        "avg_dci": 62.3,
-        "min_dci": 62.3,
-        "max_dci": 62.3,
+        "avg_dci": 60.6,
+        "min_dci": 60.6,
+        "max_dci": 60.6,
         "best_location_id": "hp-dharamshala-mcleodganj",
         "best_location_name": "McLeodGanj, Dharamkot, Naddi & Bir-Billing Circuit",
         "worst_location_id": "hp-dharamshala-mcleodganj",
@@ -714,9 +714,9 @@
           "Kasol / Manikaran",
           "Manali"
         ],
-        "avg_dci": 68.0,
-        "min_dci": 29.9,
-        "max_dci": 93.1,
+        "avg_dci": 63.6,
+        "min_dci": 27.3,
+        "max_dci": 88.3,
         "best_location_id": "hp-tirthan-jibhi-ghushaini",
         "best_location_name": "Tirthan Valley (Ghushaini) & Great Himalayan NP Gate",
         "worst_location_id": "hp-manali-solang-atal",
@@ -730,9 +730,9 @@
         "cities": [
           "Shimla City"
         ],
-        "avg_dci": 84.2,
-        "min_dci": 84.2,
-        "max_dci": 84.2,
+        "avg_dci": 81.8,
+        "min_dci": 81.8,
+        "max_dci": 81.8,
         "best_location_id": "hp-shimla-kufri",
         "best_location_name": "Shimla Ridge, Winter Carnival Mall & Kufri-Narkanda",
         "worst_location_id": "hp-shimla-kufri",
@@ -1048,21 +1048,20 @@
         "omnibus_fare_multiplier": 1.35
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 5.5,
-        "temp_max_c": 17.6,
-        "rain_mm_3d_avg": 6.7,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 9.4,
-        "weather_code": 81,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 22.5,
+        "temp_max_c": 29.5,
+        "rain_mm_3d_avg": 0.7,
+        "precip_prob_max_pct": 29,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Moderate showers",
-        "weather_disruption_score": 57.4
+        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
+        "weather_disruption_score": 14.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 21.9,
+        "dci_score": 18.4,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1074,7 +1073,7 @@
           "highway_gridlock": 20.0,
           "transit_squeeze": 24.0,
           "epass_friction": 0.0,
-          "weather_disruption": 57.4
+          "weather_disruption": 14.0
         },
         "weighted_contributions": {
           "crowd_pressure": 5.5,
@@ -1082,7 +1081,7 @@
           "highway_gridlock": 4.0,
           "transit_squeeze": 3.6,
           "epass_friction": 0.0,
-          "weather_disruption": 4.59
+          "weather_disruption": 1.12
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1252,21 +1251,20 @@
         "omnibus_fare_multiplier": 1.41
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": -3.8,
-        "temp_max_c": 11.5,
-        "rain_mm_3d_avg": 3.5,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 7.3,
-        "weather_code": 81,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Moderate showers",
-        "weather_disruption_score": 58.2
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 10.5,
+        "temp_max_c": 19.5,
+        "rain_mm_3d_avg": 2.8,
+        "precip_prob_max_pct": 42,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Moderate dawn ghat mist",
+        "condition_label": "Crisp chill & dawn mist",
+        "weather_disruption_score": 20.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 23.6,
+        "dci_score": 20.6,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1278,7 +1276,7 @@
           "highway_gridlock": 22.0,
           "transit_squeeze": 28.0,
           "epass_friction": 0.0,
-          "weather_disruption": 58.2
+          "weather_disruption": 20.0
         },
         "weighted_contributions": {
           "crowd_pressure": 5.75,
@@ -1286,7 +1284,7 @@
           "highway_gridlock": 4.4,
           "transit_squeeze": 4.2,
           "epass_friction": 0.0,
-          "weather_disruption": 4.66
+          "weather_disruption": 1.6
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1456,21 +1454,20 @@
         "omnibus_fare_multiplier": 1.44
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": -8.7,
-        "temp_max_c": 16.7,
-        "rain_mm_3d_avg": 7.2,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 8.9,
-        "weather_code": 81,
-        "fog_risk": "Low",
-        "condition_label": "Moderate showers",
-        "weather_disruption_score": 59.0
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 14.5,
+        "temp_max_c": 24.0,
+        "rain_mm_3d_avg": 2.4,
+        "precip_prob_max_pct": 39,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Light early mist",
+        "condition_label": "Cool pleasant hill breeze",
+        "weather_disruption_score": 19.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 24.2,
+        "dci_score": 21.0,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1482,7 +1479,7 @@
           "highway_gridlock": 23.0,
           "transit_squeeze": 30.0,
           "epass_friction": 0.0,
-          "weather_disruption": 59.0
+          "weather_disruption": 19.0
         },
         "weighted_contributions": {
           "crowd_pressure": 6.0,
@@ -1490,7 +1487,7 @@
           "highway_gridlock": 4.6,
           "transit_squeeze": 4.5,
           "epass_friction": 0.0,
-          "weather_disruption": 4.72
+          "weather_disruption": 1.52
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1660,21 +1657,20 @@
         "omnibus_fare_multiplier": 1.46
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": -3.8,
-        "temp_max_c": 12.9,
-        "rain_mm_3d_avg": 2.2,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 7.7,
-        "weather_code": 80,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Scattered rain showers",
-        "weather_disruption_score": 54.0
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 14.5,
+        "temp_max_c": 24.0,
+        "rain_mm_3d_avg": 3.5,
+        "precip_prob_max_pct": 46,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Light early mist",
+        "condition_label": "Cool pleasant hill breeze",
+        "weather_disruption_score": 22.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 29.9,
+        "dci_score": 27.3,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1686,7 +1682,7 @@
           "highway_gridlock": 27.0,
           "transit_squeeze": 32.0,
           "epass_friction": 15.0,
-          "weather_disruption": 54.0
+          "weather_disruption": 22.0
         },
         "weighted_contributions": {
           "crowd_pressure": 7.25,
@@ -1694,7 +1690,7 @@
           "highway_gridlock": 5.4,
           "transit_squeeze": 4.8,
           "epass_friction": 1.5,
-          "weather_disruption": 4.32
+          "weather_disruption": 1.76
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1863,21 +1859,20 @@
         "omnibus_fare_multiplier": 1.99
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 1.2,
-        "temp_max_c": 10.9,
-        "rain_mm_3d_avg": 1.8,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 11.8,
-        "weather_code": 53,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Moderate drizzle",
-        "weather_disruption_score": 44.8
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 14.5,
+        "temp_max_c": 24.0,
+        "rain_mm_3d_avg": 3.8,
+        "precip_prob_max_pct": 48,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Light early mist",
+        "condition_label": "Cool pleasant hill breeze",
+        "weather_disruption_score": 23.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 62.3,
+        "dci_score": 60.6,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -1889,7 +1884,7 @@
           "highway_gridlock": 71.0,
           "transit_squeeze": 68.0,
           "epass_friction": 0.0,
-          "weather_disruption": 44.8
+          "weather_disruption": 23.0
         },
         "weighted_contributions": {
           "crowd_pressure": 18.5,
@@ -1897,7 +1892,7 @@
           "highway_gridlock": 14.2,
           "transit_squeeze": 10.2,
           "epass_friction": 0.0,
-          "weather_disruption": 3.58
+          "weather_disruption": 1.84
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1918,8 +1913,8 @@
           "name": "Barot Trout Valley & Nargu Cedar Sanctuary",
           "district": "Mandi",
           "category": "Hill Station",
-          "dci_score": 23.6,
-          "dci_saved": 38.7,
+          "dci_score": 20.6,
+          "dci_saved": 40.0,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2700,
           "epass_required": false
@@ -1929,8 +1924,8 @@
           "name": "Chamba Heritage Chaugan & Chamera Lake Fjord",
           "district": "Chamba",
           "category": "Heritage & Temple",
-          "dci_score": 24.2,
-          "dci_saved": 38.1,
+          "dci_score": 21.0,
+          "dci_saved": 39.6,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2750,
           "epass_required": false
@@ -2088,21 +2083,20 @@
         "omnibus_fare_multiplier": 2.01
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": -10.1,
-        "temp_max_c": 10.0,
-        "rain_mm_3d_avg": 6.1,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 7.8,
-        "weather_code": 86,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Pleasant winter sky",
-        "weather_disruption_score": 76.5
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 10.5,
+        "temp_max_c": 19.5,
+        "rain_mm_3d_avg": 5.6,
+        "precip_prob_max_pct": 58,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Moderate dawn ghat mist",
+        "condition_label": "Crisp chill & dawn mist",
+        "weather_disruption_score": 28.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 70.2,
+        "dci_score": 66.3,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -2114,7 +2108,7 @@
           "highway_gridlock": 78.0,
           "transit_squeeze": 70.0,
           "epass_friction": 20.0,
-          "weather_disruption": 76.5
+          "weather_disruption": 28.0
         },
         "weighted_contributions": {
           "crowd_pressure": 19.25,
@@ -2122,7 +2116,7 @@
           "highway_gridlock": 15.6,
           "transit_squeeze": 10.5,
           "epass_friction": 2.0,
-          "weather_disruption": 6.12
+          "weather_disruption": 2.24
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2143,8 +2137,8 @@
           "name": "Barot Trout Valley & Nargu Cedar Sanctuary",
           "district": "Mandi",
           "category": "Hill Station",
-          "dci_score": 23.6,
-          "dci_saved": 46.6,
+          "dci_score": 20.6,
+          "dci_saved": 45.7,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2700,
           "epass_required": false
@@ -2154,8 +2148,8 @@
           "name": "Chamba Heritage Chaugan & Chamera Lake Fjord",
           "district": "Chamba",
           "category": "Heritage & Temple",
-          "dci_score": 24.2,
-          "dci_saved": 46.0,
+          "dci_score": 21.0,
+          "dci_saved": 45.3,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2750,
           "epass_required": false
@@ -2314,21 +2308,20 @@
         "omnibus_fare_multiplier": 2.13
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": -13.5,
-        "temp_max_c": 13.6,
-        "rain_mm_3d_avg": 18.2,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 5.9,
-        "weather_code": 86,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Pleasant winter sky",
-        "weather_disruption_score": 98.0
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 14.5,
+        "temp_max_c": 24.0,
+        "rain_mm_3d_avg": 4.5,
+        "precip_prob_max_pct": 52,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Light early mist",
+        "condition_label": "Cool pleasant hill breeze",
+        "weather_disruption_score": 25.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 81.1,
+        "dci_score": 75.3,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -2340,7 +2333,7 @@
           "highway_gridlock": 88.0,
           "transit_squeeze": 78.0,
           "epass_friction": 15.0,
-          "weather_disruption": 98.0
+          "weather_disruption": 25.0
         },
         "weighted_contributions": {
           "crowd_pressure": 21.5,
@@ -2348,7 +2341,7 @@
           "highway_gridlock": 17.6,
           "transit_squeeze": 11.7,
           "epass_friction": 1.5,
-          "weather_disruption": 7.84
+          "weather_disruption": 2.0
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2369,8 +2362,8 @@
           "name": "Barot Trout Valley & Nargu Cedar Sanctuary",
           "district": "Mandi",
           "category": "Hill Station",
-          "dci_score": 23.6,
-          "dci_saved": 57.5,
+          "dci_score": 20.6,
+          "dci_saved": 54.7,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2700,
           "epass_required": false
@@ -2380,8 +2373,8 @@
           "name": "Tirthan Valley (Ghushaini) & Great Himalayan NP Gate",
           "district": "Kullu",
           "category": "Waterfall & Gorge",
-          "dci_score": 29.9,
-          "dci_saved": 51.2,
+          "dci_score": 27.3,
+          "dci_saved": 48.0,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3800,
           "epass_required": false
@@ -2542,21 +2535,20 @@
         "omnibus_fare_multiplier": 2.28
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": -4.3,
-        "temp_max_c": 11.9,
-        "rain_mm_3d_avg": 3.1,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 12.7,
-        "weather_code": 80,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Scattered rain showers",
-        "weather_disruption_score": 56.9
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 10.5,
+        "temp_max_c": 19.5,
+        "rain_mm_3d_avg": 5.2,
+        "precip_prob_max_pct": 56,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Moderate dawn ghat mist",
+        "condition_label": "Crisp chill & dawn mist",
+        "weather_disruption_score": 27.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 84.2,
+        "dci_score": 81.8,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -2568,7 +2560,7 @@
           "highway_gridlock": 93.0,
           "transit_squeeze": 88.0,
           "epass_friction": 25.0,
-          "weather_disruption": 56.9
+          "weather_disruption": 27.0
         },
         "weighted_contributions": {
           "crowd_pressure": 23.0,
@@ -2576,7 +2568,7 @@
           "highway_gridlock": 18.6,
           "transit_squeeze": 13.2,
           "epass_friction": 2.5,
-          "weather_disruption": 4.55
+          "weather_disruption": 2.16
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2597,8 +2589,8 @@
           "name": "Renukaji Sacred Wetland & Nahan Shivalik Heritage",
           "district": "Sirmaur",
           "category": "Backwaters & Wetland",
-          "dci_score": 21.9,
-          "dci_saved": 62.3,
+          "dci_score": 18.4,
+          "dci_saved": 63.4,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2850,
           "epass_required": false
@@ -2608,8 +2600,8 @@
           "name": "Tirthan Valley (Ghushaini) & Great Himalayan NP Gate",
           "district": "Kullu",
           "category": "Waterfall & Gorge",
-          "dci_score": 29.9,
-          "dci_saved": 54.3,
+          "dci_score": 27.3,
+          "dci_saved": 54.5,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3800,
           "epass_required": false
@@ -2771,21 +2763,20 @@
         "omnibus_fare_multiplier": 2.3
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": -8.7,
-        "temp_max_c": 11.8,
-        "rain_mm_3d_avg": 11.7,
-        "precip_prob_max_pct": 100,
-        "wind_max_kmh": 9.0,
-        "weather_code": 85,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Pleasant winter sky",
-        "weather_disruption_score": 94.4
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 10.5,
+        "temp_max_c": 19.5,
+        "rain_mm_3d_avg": 7.7,
+        "precip_prob_max_pct": 71,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Moderate dawn ghat mist",
+        "condition_label": "Crisp chill & dawn mist",
+        "weather_disruption_score": 34.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 93.1,
+        "dci_score": 88.3,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -2797,7 +2788,7 @@
           "highway_gridlock": 97.0,
           "transit_squeeze": 90.0,
           "epass_friction": 55.0,
-          "weather_disruption": 94.4
+          "weather_disruption": 34.0
         },
         "weighted_contributions": {
           "crowd_pressure": 24.0,
@@ -2805,7 +2796,7 @@
           "highway_gridlock": 19.4,
           "transit_squeeze": 13.5,
           "epass_friction": 5.5,
-          "weather_disruption": 7.55
+          "weather_disruption": 2.72
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2816,7 +2807,7 @@
           "weather_disruption": 0.08
         },
         "dominant_chaos_driver": "crowd_pressure",
-        "calmest_factor": "epass_friction"
+        "calmest_factor": "weather_disruption"
       },
       "rank": 9,
       "state_rank": 9,
@@ -2826,8 +2817,8 @@
           "name": "Barot Trout Valley & Nargu Cedar Sanctuary",
           "district": "Mandi",
           "category": "Hill Station",
-          "dci_score": 23.6,
-          "dci_saved": 69.5,
+          "dci_score": 20.6,
+          "dci_saved": 67.7,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2700,
           "epass_required": false
@@ -2837,8 +2828,8 @@
           "name": "Tirthan Valley (Ghushaini) & Great Himalayan NP Gate",
           "district": "Kullu",
           "category": "Waterfall & Gorge",
-          "dci_score": 29.9,
-          "dci_saved": 63.2,
+          "dci_score": 27.3,
+          "dci_saved": 61.0,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3800,
           "epass_required": false

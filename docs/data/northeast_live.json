@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-29T12:46:50+05:30",
+  "generated_at": "2026-12-30T01:33:34+05:30",
   "window": {
     "start_date": "2026-12-24",
     "end_date": "2026-12-31",
@@ -174,8 +174,8 @@
   },
   "connector_health": {
     "weather_openmeteo": {
-      "mode": "live_open_meteo",
-      "live_clusters": 16,
+      "mode": "calibrated_climatology_fallback",
+      "live_clusters": 0,
       "total_clusters": 16
     },
     "traffic_routes": {
@@ -221,9 +221,9 @@
       "Unakoti (Tripura)",
       "West Garo Hills (Meghalaya)"
     ],
-    "lowest_dci": 15.6,
-    "highest_dci": 85.1,
-    "median_dci": 30.8,
+    "lowest_dci": 16.1,
+    "highest_dci": 84.9,
+    "median_dci": 31.0,
     "mean_dci": 43.6,
     "tier_counts": {
       "serene": 8,
@@ -241,7 +241,7 @@
         "district": "Unakoti (Tripura)",
         "city_town": "Kailashahar / Vanghmun",
         "category": "Heritage & Temple",
-        "dci_score": 15.6,
+        "dci_score": 16.1,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2250,
@@ -258,7 +258,7 @@
         "district": "Majuli (Assam)",
         "city_town": "Garamur / Kamalabari",
         "category": "Craft & Rural",
-        "dci_score": 17.3,
+        "dci_score": 17.9,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2400,
@@ -275,7 +275,7 @@
         "district": "West Garo Hills (Meghalaya)",
         "city_town": "Tura / Rongram",
         "category": "Waterfall & Gorge",
-        "dci_score": 19.2,
+        "dci_score": 19.6,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2900,
@@ -294,7 +294,7 @@
         "district": "Gangtok (Sikkim)",
         "city_town": "Gangtok City",
         "category": "Hill Station",
-        "dci_score": 85.1,
+        "dci_score": 84.9,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 12800,
@@ -304,23 +304,6 @@
       },
       {
         "rank": 15,
-        "id": "ne-shillong-police-bazar",
-        "name": "Shillong Police Bazar, Ward's Lake, Umiam & Laitlum (Meghalaya)",
-        "state_code": "NE",
-        "state_name": "North Eastern States",
-        "district": "East Khasi Hills (Meghalaya)",
-        "city_town": "Shillong City",
-        "category": "Hill Station",
-        "dci_score": 77.8,
-        "tier_label": "Peak Gridlock — Avoid",
-        "tier_color": "#ef4444",
-        "dec_peak_adr_inr": 13200,
-        "surge_multiplier": 3.0,
-        "epass_required": false,
-        "top_quiet_swap": "Unakoti 8th-C Rock Reliefs & Jampui Orange Ridge (Tripura)"
-      },
-      {
-        "rank": 14,
         "id": "ne-tawang-sela-bumla",
         "name": "Tawang Monastery, Sela Pass & Madhuri Lake (Arunachal)",
         "state_code": "NE",
@@ -328,13 +311,30 @@
         "district": "Tawang (Arunachal)",
         "city_town": "Tawang / Dirang",
         "category": "Hill Station",
-        "dci_score": 76.7,
+        "dci_score": 78.5,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 10500,
         "surge_multiplier": 2.62,
         "epass_required": true,
         "top_quiet_swap": "Mawphanlur Seven-Lake Knolls & Nongkhnum River Island (Meghalaya)"
+      },
+      {
+        "rank": 14,
+        "id": "ne-shillong-police-bazar",
+        "name": "Shillong Police Bazar, Ward's Lake, Umiam & Laitlum (Meghalaya)",
+        "state_code": "NE",
+        "state_name": "North Eastern States",
+        "district": "East Khasi Hills (Meghalaya)",
+        "city_town": "Shillong City",
+        "category": "Hill Station",
+        "dci_score": 78.4,
+        "tier_label": "Peak Gridlock — Avoid",
+        "tier_color": "#ef4444",
+        "dec_peak_adr_inr": 13200,
+        "surge_multiplier": 3.0,
+        "epass_required": false,
+        "top_quiet_swap": "Unakoti 8th-C Rock Reliefs & Jampui Orange Ridge (Tripura)"
       }
     ],
     "top_10_best_locations": [
@@ -347,7 +347,7 @@
         "district": "Unakoti (Tripura)",
         "city_town": "Kailashahar / Vanghmun",
         "category": "Heritage & Temple",
-        "dci_score": 15.6,
+        "dci_score": 16.1,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2250,
@@ -364,7 +364,7 @@
         "district": "Majuli (Assam)",
         "city_town": "Garamur / Kamalabari",
         "category": "Craft & Rural",
-        "dci_score": 17.3,
+        "dci_score": 17.9,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2400,
@@ -381,7 +381,7 @@
         "district": "West Garo Hills (Meghalaya)",
         "city_town": "Tura / Rongram",
         "category": "Waterfall & Gorge",
-        "dci_score": 19.2,
+        "dci_score": 19.6,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2900,
@@ -398,7 +398,7 @@
         "district": "Eastern West Khasi Hills (Meghalaya)",
         "city_town": "Markasa / Nongstoin",
         "category": "Hill Station",
-        "dci_score": 20.8,
+        "dci_score": 21.4,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3500,
@@ -408,6 +408,23 @@
       },
       {
         "rank": 5,
+        "id": "ne-ziro-apatani-valley",
+        "name": "Ziro Pine Plateau & Hong Apatani Heritage Villages (Arunachal)",
+        "state_code": "NE",
+        "state_name": "North Eastern States",
+        "district": "Lower Subansiri (Arunachal)",
+        "city_town": "Ziro / Hapoli",
+        "category": "Hill Station",
+        "dci_score": 24.6,
+        "tier_label": "Serene Escape",
+        "tier_color": "#10b981",
+        "dec_peak_adr_inr": 3100,
+        "surge_multiplier": 1.24,
+        "epass_required": true,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 6,
         "id": "ne-loktak-sendra-keibul",
         "name": "Loktak Phumdi Floating Lake & Keibul Lamjao Sangai Park (Manipur)",
         "state_code": "NE",
@@ -415,7 +432,7 @@
         "district": "Bishnupur (Manipur)",
         "city_town": "Moirang / Sendra",
         "category": "Backwaters & Wetland",
-        "dci_score": 24.2,
+        "dci_score": 24.6,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2800,
@@ -424,7 +441,7 @@
         "top_quiet_swap": null
       },
       {
-        "rank": 6,
+        "rank": 7,
         "id": "ne-aizawl-reiek-hwaifang",
         "name": "Reiek Heritage Peak & Hmuifang Cloud Forest (Mizoram)",
         "state_code": "NE",
@@ -432,28 +449,11 @@
         "district": "Aizawl (Mizoram)",
         "city_town": "Aizawl / Reiek",
         "category": "Hill Station",
-        "dci_score": 24.9,
+        "dci_score": 25.4,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3000,
         "surge_multiplier": 1.25,
-        "epass_required": true,
-        "top_quiet_swap": null
-      },
-      {
-        "rank": 7,
-        "id": "ne-ziro-apatani-valley",
-        "name": "Ziro Pine Plateau & Hong Apatani Heritage Villages (Arunachal)",
-        "state_code": "NE",
-        "state_name": "North Eastern States",
-        "district": "Lower Subansiri (Arunachal)",
-        "city_town": "Ziro / Hapoli",
-        "category": "Hill Station",
-        "dci_score": 26.8,
-        "tier_label": "Serene Escape",
-        "tier_color": "#10b981",
-        "dec_peak_adr_inr": 3100,
-        "surge_multiplier": 1.24,
         "epass_required": true,
         "top_quiet_swap": null
       },
@@ -466,7 +466,7 @@
         "district": "Kohima (Nagaland)",
         "city_town": "Khonoma",
         "category": "Hill Station",
-        "dci_score": 29.0,
+        "dci_score": 27.5,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3300,
@@ -476,23 +476,6 @@
       },
       {
         "rank": 9,
-        "id": "ne-pobitora-manas",
-        "name": "Pobitora One-Horned Rhino Sanctuary & Manas Foothills (Assam)",
-        "state_code": "NE",
-        "state_name": "North Eastern States",
-        "district": "Morigaon (Assam)",
-        "city_town": "Mayong / Pobitora",
-        "category": "Wildlife & Forest",
-        "dci_score": 30.8,
-        "tier_label": "Pleasant & Manageable",
-        "tier_color": "#0ea5e9",
-        "dec_peak_adr_inr": 4000,
-        "surge_multiplier": 1.38,
-        "epass_required": false,
-        "top_quiet_swap": null
-      },
-      {
-        "rank": 10,
         "id": "ne-ravangla-rinchenpong",
         "name": "Ravangla Buddha Park & Rinchenpong Kanchenjunga Ridge (Sikkim)",
         "state_code": "NE",
@@ -500,11 +483,28 @@
         "district": "Namchi / Gyalshing (Sikkim)",
         "city_town": "Ravangla / Rinchenpong",
         "category": "Hill Station",
-        "dci_score": 32.1,
+        "dci_score": 31.0,
         "tier_label": "Pleasant & Manageable",
         "tier_color": "#0ea5e9",
         "dec_peak_adr_inr": 4400,
         "surge_multiplier": 1.42,
+        "epass_required": false,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 10,
+        "id": "ne-pobitora-manas",
+        "name": "Pobitora One-Horned Rhino Sanctuary & Manas Foothills (Assam)",
+        "state_code": "NE",
+        "state_name": "North Eastern States",
+        "district": "Morigaon (Assam)",
+        "city_town": "Mayong / Pobitora",
+        "category": "Wildlife & Forest",
+        "dci_score": 31.3,
+        "tier_label": "Pleasant & Manageable",
+        "tier_color": "#0ea5e9",
+        "dec_peak_adr_inr": 4000,
+        "surge_multiplier": 1.38,
         "epass_required": false,
         "top_quiet_swap": null
       }
@@ -519,7 +519,7 @@
         "district": "Gangtok (Sikkim)",
         "city_town": "Gangtok City",
         "category": "Hill Station",
-        "dci_score": 85.1,
+        "dci_score": 84.9,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 12800,
@@ -529,23 +529,6 @@
       },
       {
         "rank": 15,
-        "id": "ne-shillong-police-bazar",
-        "name": "Shillong Police Bazar, Ward's Lake, Umiam & Laitlum (Meghalaya)",
-        "state_code": "NE",
-        "state_name": "North Eastern States",
-        "district": "East Khasi Hills (Meghalaya)",
-        "city_town": "Shillong City",
-        "category": "Hill Station",
-        "dci_score": 77.8,
-        "tier_label": "Peak Gridlock — Avoid",
-        "tier_color": "#ef4444",
-        "dec_peak_adr_inr": 13200,
-        "surge_multiplier": 3.0,
-        "epass_required": false,
-        "top_quiet_swap": "Unakoti 8th-C Rock Reliefs & Jampui Orange Ridge (Tripura)"
-      },
-      {
-        "rank": 14,
         "id": "ne-tawang-sela-bumla",
         "name": "Tawang Monastery, Sela Pass & Madhuri Lake (Arunachal)",
         "state_code": "NE",
@@ -553,13 +536,30 @@
         "district": "Tawang (Arunachal)",
         "city_town": "Tawang / Dirang",
         "category": "Hill Station",
-        "dci_score": 76.7,
+        "dci_score": 78.5,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 10500,
         "surge_multiplier": 2.62,
         "epass_required": true,
         "top_quiet_swap": "Mawphanlur Seven-Lake Knolls & Nongkhnum River Island (Meghalaya)"
+      },
+      {
+        "rank": 14,
+        "id": "ne-shillong-police-bazar",
+        "name": "Shillong Police Bazar, Ward's Lake, Umiam & Laitlum (Meghalaya)",
+        "state_code": "NE",
+        "state_name": "North Eastern States",
+        "district": "East Khasi Hills (Meghalaya)",
+        "city_town": "Shillong City",
+        "category": "Hill Station",
+        "dci_score": 78.4,
+        "tier_label": "Peak Gridlock — Avoid",
+        "tier_color": "#ef4444",
+        "dec_peak_adr_inr": 13200,
+        "surge_multiplier": 3.0,
+        "epass_required": false,
+        "top_quiet_swap": "Unakoti 8th-C Rock Reliefs & Jampui Orange Ridge (Tripura)"
       },
       {
         "rank": 13,
@@ -570,7 +570,7 @@
         "district": "East Khasi Hills (Meghalaya)",
         "city_town": "Sohra / Dawki",
         "category": "Waterfall & Gorge",
-        "dci_score": 75.6,
+        "dci_score": 76.2,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 11800,
@@ -587,7 +587,7 @@
         "district": "Mangan (Sikkim)",
         "city_town": "Lachung",
         "category": "Hill Station",
-        "dci_score": 75.0,
+        "dci_score": 74.3,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 10200,
@@ -604,7 +604,7 @@
         "district": "Golaghat (Assam)",
         "city_town": "Kohora",
         "category": "Wildlife & Forest",
-        "dci_score": 67.0,
+        "dci_score": 66.4,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 11200,
@@ -614,23 +614,6 @@
       },
       {
         "rank": 10,
-        "id": "ne-ravangla-rinchenpong",
-        "name": "Ravangla Buddha Park & Rinchenpong Kanchenjunga Ridge (Sikkim)",
-        "state_code": "NE",
-        "state_name": "North Eastern States",
-        "district": "Namchi / Gyalshing (Sikkim)",
-        "city_town": "Ravangla / Rinchenpong",
-        "category": "Hill Station",
-        "dci_score": 32.1,
-        "tier_label": "Pleasant & Manageable",
-        "tier_color": "#0ea5e9",
-        "dec_peak_adr_inr": 4400,
-        "surge_multiplier": 1.42,
-        "epass_required": false,
-        "top_quiet_swap": null
-      },
-      {
-        "rank": 9,
         "id": "ne-pobitora-manas",
         "name": "Pobitora One-Horned Rhino Sanctuary & Manas Foothills (Assam)",
         "state_code": "NE",
@@ -638,11 +621,28 @@
         "district": "Morigaon (Assam)",
         "city_town": "Mayong / Pobitora",
         "category": "Wildlife & Forest",
-        "dci_score": 30.8,
+        "dci_score": 31.3,
         "tier_label": "Pleasant & Manageable",
         "tier_color": "#0ea5e9",
         "dec_peak_adr_inr": 4000,
         "surge_multiplier": 1.38,
+        "epass_required": false,
+        "top_quiet_swap": null
+      },
+      {
+        "rank": 9,
+        "id": "ne-ravangla-rinchenpong",
+        "name": "Ravangla Buddha Park & Rinchenpong Kanchenjunga Ridge (Sikkim)",
+        "state_code": "NE",
+        "state_name": "North Eastern States",
+        "district": "Namchi / Gyalshing (Sikkim)",
+        "city_town": "Ravangla / Rinchenpong",
+        "category": "Hill Station",
+        "dci_score": 31.0,
+        "tier_label": "Pleasant & Manageable",
+        "tier_color": "#0ea5e9",
+        "dec_peak_adr_inr": 4400,
+        "surge_multiplier": 1.42,
         "epass_required": false,
         "top_quiet_swap": null
       },
@@ -655,7 +655,7 @@
         "district": "Kohima (Nagaland)",
         "city_town": "Khonoma",
         "category": "Hill Station",
-        "dci_score": 29.0,
+        "dci_score": 27.5,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3300,
@@ -665,18 +665,18 @@
       },
       {
         "rank": 7,
-        "id": "ne-ziro-apatani-valley",
-        "name": "Ziro Pine Plateau & Hong Apatani Heritage Villages (Arunachal)",
+        "id": "ne-aizawl-reiek-hwaifang",
+        "name": "Reiek Heritage Peak & Hmuifang Cloud Forest (Mizoram)",
         "state_code": "NE",
         "state_name": "North Eastern States",
-        "district": "Lower Subansiri (Arunachal)",
-        "city_town": "Ziro / Hapoli",
+        "district": "Aizawl (Mizoram)",
+        "city_town": "Aizawl / Reiek",
         "category": "Hill Station",
-        "dci_score": 26.8,
+        "dci_score": 25.4,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
-        "dec_peak_adr_inr": 3100,
-        "surge_multiplier": 1.24,
+        "dec_peak_adr_inr": 3000,
+        "surge_multiplier": 1.25,
         "epass_required": true,
         "top_quiet_swap": null
       }
@@ -690,9 +690,9 @@
         "cities": [
           "Kailashahar / Vanghmun"
         ],
-        "avg_dci": 15.6,
-        "min_dci": 15.6,
-        "max_dci": 15.6,
+        "avg_dci": 16.1,
+        "min_dci": 16.1,
+        "max_dci": 16.1,
         "best_location_id": "ne-unakoti-jampui",
         "best_location_name": "Unakoti 8th-C Rock Reliefs & Jampui Orange Ridge (Tripura)",
         "worst_location_id": "ne-unakoti-jampui",
@@ -706,9 +706,9 @@
         "cities": [
           "Garamur / Kamalabari"
         ],
-        "avg_dci": 17.3,
-        "min_dci": 17.3,
-        "max_dci": 17.3,
+        "avg_dci": 17.9,
+        "min_dci": 17.9,
+        "max_dci": 17.9,
         "best_location_id": "ne-majuli-river-island",
         "best_location_name": "Majuli Brahmaputra River Island & Satra Mask Villages (Assam)",
         "worst_location_id": "ne-majuli-river-island",
@@ -722,9 +722,9 @@
         "cities": [
           "Tura / Rongram"
         ],
-        "avg_dci": 19.2,
-        "min_dci": 19.2,
-        "max_dci": 19.2,
+        "avg_dci": 19.6,
+        "min_dci": 19.6,
+        "max_dci": 19.6,
         "best_location_id": "ne-west-garo-nokrek",
         "best_location_name": "Nokrek Citrus Biosphere, Wari Chora Canyon & Simsang (Meghalaya)",
         "worst_location_id": "ne-west-garo-nokrek",
@@ -738,9 +738,9 @@
         "cities": [
           "Markasa / Nongstoin"
         ],
-        "avg_dci": 20.8,
-        "min_dci": 20.8,
-        "max_dci": 20.8,
+        "avg_dci": 21.4,
+        "min_dci": 21.4,
+        "max_dci": 21.4,
         "best_location_id": "ne-mawphanlur-nongkhnum",
         "best_location_name": "Mawphanlur Seven-Lake Knolls & Nongkhnum River Island (Meghalaya)",
         "worst_location_id": "ne-mawphanlur-nongkhnum",
@@ -754,29 +754,13 @@
         "cities": [
           "Moirang / Sendra"
         ],
-        "avg_dci": 24.2,
-        "min_dci": 24.2,
-        "max_dci": 24.2,
+        "avg_dci": 24.6,
+        "min_dci": 24.6,
+        "max_dci": 24.6,
         "best_location_id": "ne-loktak-sendra-keibul",
         "best_location_name": "Loktak Phumdi Floating Lake & Keibul Lamjao Sangai Park (Manipur)",
         "worst_location_id": "ne-loktak-sendra-keibul",
         "worst_location_name": "Loktak Phumdi Floating Lake & Keibul Lamjao Sangai Park (Manipur)"
-      },
-      {
-        "state_code": "NE",
-        "state_name": "North Eastern States",
-        "district": "Aizawl (Mizoram)",
-        "clusters_count": 1,
-        "cities": [
-          "Aizawl / Reiek"
-        ],
-        "avg_dci": 24.9,
-        "min_dci": 24.9,
-        "max_dci": 24.9,
-        "best_location_id": "ne-aizawl-reiek-hwaifang",
-        "best_location_name": "Reiek Heritage Peak & Hmuifang Cloud Forest (Mizoram)",
-        "worst_location_id": "ne-aizawl-reiek-hwaifang",
-        "worst_location_name": "Reiek Heritage Peak & Hmuifang Cloud Forest (Mizoram)"
       },
       {
         "state_code": "NE",
@@ -786,13 +770,29 @@
         "cities": [
           "Ziro / Hapoli"
         ],
-        "avg_dci": 26.8,
-        "min_dci": 26.8,
-        "max_dci": 26.8,
+        "avg_dci": 24.6,
+        "min_dci": 24.6,
+        "max_dci": 24.6,
         "best_location_id": "ne-ziro-apatani-valley",
         "best_location_name": "Ziro Pine Plateau & Hong Apatani Heritage Villages (Arunachal)",
         "worst_location_id": "ne-ziro-apatani-valley",
         "worst_location_name": "Ziro Pine Plateau & Hong Apatani Heritage Villages (Arunachal)"
+      },
+      {
+        "state_code": "NE",
+        "state_name": "North Eastern States",
+        "district": "Aizawl (Mizoram)",
+        "clusters_count": 1,
+        "cities": [
+          "Aizawl / Reiek"
+        ],
+        "avg_dci": 25.4,
+        "min_dci": 25.4,
+        "max_dci": 25.4,
+        "best_location_id": "ne-aizawl-reiek-hwaifang",
+        "best_location_name": "Reiek Heritage Peak & Hmuifang Cloud Forest (Mizoram)",
+        "worst_location_id": "ne-aizawl-reiek-hwaifang",
+        "worst_location_name": "Reiek Heritage Peak & Hmuifang Cloud Forest (Mizoram)"
       },
       {
         "state_code": "NE",
@@ -802,29 +802,13 @@
         "cities": [
           "Khonoma"
         ],
-        "avg_dci": 29.0,
-        "min_dci": 29.0,
-        "max_dci": 29.0,
+        "avg_dci": 27.5,
+        "min_dci": 27.5,
+        "max_dci": 27.5,
         "best_location_id": "ne-dzukou-khonoma",
         "best_location_name": "Khonoma Green Naga Village & Dzükou Valley Base (Nagaland)",
         "worst_location_id": "ne-dzukou-khonoma",
         "worst_location_name": "Khonoma Green Naga Village & Dzükou Valley Base (Nagaland)"
-      },
-      {
-        "state_code": "NE",
-        "state_name": "North Eastern States",
-        "district": "Morigaon (Assam)",
-        "clusters_count": 1,
-        "cities": [
-          "Mayong / Pobitora"
-        ],
-        "avg_dci": 30.8,
-        "min_dci": 30.8,
-        "max_dci": 30.8,
-        "best_location_id": "ne-pobitora-manas",
-        "best_location_name": "Pobitora One-Horned Rhino Sanctuary & Manas Foothills (Assam)",
-        "worst_location_id": "ne-pobitora-manas",
-        "worst_location_name": "Pobitora One-Horned Rhino Sanctuary & Manas Foothills (Assam)"
       },
       {
         "state_code": "NE",
@@ -834,13 +818,29 @@
         "cities": [
           "Ravangla / Rinchenpong"
         ],
-        "avg_dci": 32.1,
-        "min_dci": 32.1,
-        "max_dci": 32.1,
+        "avg_dci": 31.0,
+        "min_dci": 31.0,
+        "max_dci": 31.0,
         "best_location_id": "ne-ravangla-rinchenpong",
         "best_location_name": "Ravangla Buddha Park & Rinchenpong Kanchenjunga Ridge (Sikkim)",
         "worst_location_id": "ne-ravangla-rinchenpong",
         "worst_location_name": "Ravangla Buddha Park & Rinchenpong Kanchenjunga Ridge (Sikkim)"
+      },
+      {
+        "state_code": "NE",
+        "state_name": "North Eastern States",
+        "district": "Morigaon (Assam)",
+        "clusters_count": 1,
+        "cities": [
+          "Mayong / Pobitora"
+        ],
+        "avg_dci": 31.3,
+        "min_dci": 31.3,
+        "max_dci": 31.3,
+        "best_location_id": "ne-pobitora-manas",
+        "best_location_name": "Pobitora One-Horned Rhino Sanctuary & Manas Foothills (Assam)",
+        "worst_location_id": "ne-pobitora-manas",
+        "worst_location_name": "Pobitora One-Horned Rhino Sanctuary & Manas Foothills (Assam)"
       },
       {
         "state_code": "NE",
@@ -850,9 +850,9 @@
         "cities": [
           "Kohora"
         ],
-        "avg_dci": 67.0,
-        "min_dci": 67.0,
-        "max_dci": 67.0,
+        "avg_dci": 66.4,
+        "min_dci": 66.4,
+        "max_dci": 66.4,
         "best_location_id": "ne-kaziranga-kohora",
         "best_location_name": "Kaziranga National Park (Kohora, Bagori & Agoratoli) (Assam)",
         "worst_location_id": "ne-kaziranga-kohora",
@@ -866,9 +866,9 @@
         "cities": [
           "Lachung"
         ],
-        "avg_dci": 75.0,
-        "min_dci": 75.0,
-        "max_dci": 75.0,
+        "avg_dci": 74.3,
+        "min_dci": 74.3,
+        "max_dci": 74.3,
         "best_location_id": "ne-lachung-yumthang",
         "best_location_name": "Lachung, Yumthang Snow Valley & Zero Point (North Sikkim)",
         "worst_location_id": "ne-lachung-yumthang",
@@ -883,9 +883,9 @@
           "Shillong City",
           "Sohra / Dawki"
         ],
-        "avg_dci": 76.7,
-        "min_dci": 75.6,
-        "max_dci": 77.8,
+        "avg_dci": 77.3,
+        "min_dci": 76.2,
+        "max_dci": 78.4,
         "best_location_id": "ne-cherrapunji-dawki",
         "best_location_name": "Cherrapunji (Sohra), Dawki Umngot Crystal River & Mawlynnong (Meghalaya)",
         "worst_location_id": "ne-shillong-police-bazar",
@@ -899,9 +899,9 @@
         "cities": [
           "Tawang / Dirang"
         ],
-        "avg_dci": 76.7,
-        "min_dci": 76.7,
-        "max_dci": 76.7,
+        "avg_dci": 78.5,
+        "min_dci": 78.5,
+        "max_dci": 78.5,
         "best_location_id": "ne-tawang-sela-bumla",
         "best_location_name": "Tawang Monastery, Sela Pass & Madhuri Lake (Arunachal)",
         "worst_location_id": "ne-tawang-sela-bumla",
@@ -915,9 +915,9 @@
         "cities": [
           "Gangtok City"
         ],
-        "avg_dci": 85.1,
-        "min_dci": 85.1,
-        "max_dci": 85.1,
+        "avg_dci": 84.9,
+        "min_dci": 84.9,
+        "max_dci": 84.9,
         "best_location_id": "ne-gangtok-mg-tsomgo",
         "best_location_name": "Gangtok MG Marg, Tsomgo Frozen Lake & Nathu-La Pass (Sikkim)",
         "worst_location_id": "ne-gangtok-mg-tsomgo",
@@ -1232,21 +1232,20 @@
         "omnibus_fare_multiplier": 1.38
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 14.2,
-        "temp_max_c": 26.2,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 0,
-        "wind_max_kmh": 7.4,
-        "weather_code": 3,
+        "precip_prob_max_pct": 25,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.0
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 12.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 15.6,
+        "dci_score": 16.1,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1258,7 +1257,7 @@
           "highway_gridlock": 16.0,
           "transit_squeeze": 26.0,
           "epass_friction": 0.0,
-          "weather_disruption": 6.0
+          "weather_disruption": 12.0
         },
         "weighted_contributions": {
           "crowd_pressure": 4.5,
@@ -1266,7 +1265,7 @@
           "highway_gridlock": 3.2,
           "transit_squeeze": 3.9,
           "epass_friction": 0.0,
-          "weather_disruption": 0.48
+          "weather_disruption": 0.96
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1436,21 +1435,20 @@
         "omnibus_fare_multiplier": 1.41
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 14.8,
-        "temp_max_c": 24.7,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 2,
-        "wind_max_kmh": 9.7,
-        "weather_code": 3,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 0.7,
+        "precip_prob_max_pct": 29,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.4
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 14.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 17.3,
+        "dci_score": 17.9,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1462,7 +1460,7 @@
           "highway_gridlock": 17.0,
           "transit_squeeze": 28.0,
           "epass_friction": 0.0,
-          "weather_disruption": 6.4
+          "weather_disruption": 14.0
         },
         "weighted_contributions": {
           "crowd_pressure": 5.25,
@@ -1470,7 +1468,7 @@
           "highway_gridlock": 3.4,
           "transit_squeeze": 4.2,
           "epass_friction": 0.0,
-          "weather_disruption": 0.51
+          "weather_disruption": 1.12
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1639,21 +1637,20 @@
         "omnibus_fare_multiplier": 1.41
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 8.4,
-        "temp_max_c": 18.1,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 12,
-        "wind_max_kmh": 7.2,
-        "weather_code": 51,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Light drizzle",
-        "weather_disruption_score": 8.6
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 14.5,
+        "temp_max_c": 24.0,
+        "rain_mm_3d_avg": 0.3,
+        "precip_prob_max_pct": 27,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Light early mist",
+        "condition_label": "Cool pleasant hill breeze",
+        "weather_disruption_score": 13.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 19.2,
+        "dci_score": 19.6,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1665,7 +1662,7 @@
           "highway_gridlock": 21.0,
           "transit_squeeze": 28.0,
           "epass_friction": 0.0,
-          "weather_disruption": 8.6
+          "weather_disruption": 13.0
         },
         "weighted_contributions": {
           "crowd_pressure": 5.75,
@@ -1673,7 +1670,7 @@
           "highway_gridlock": 4.2,
           "transit_squeeze": 4.2,
           "epass_friction": 0.0,
-          "weather_disruption": 0.69
+          "weather_disruption": 1.04
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1841,21 +1838,20 @@
         "omnibus_fare_multiplier": 1.42
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 3.1,
-        "temp_max_c": 20.0,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 4,
-        "wind_max_kmh": 14.0,
-        "weather_code": 51,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Light drizzle",
-        "weather_disruption_score": 6.9
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 14.5,
+        "temp_max_c": 24.0,
+        "rain_mm_3d_avg": 0.7,
+        "precip_prob_max_pct": 29,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Light early mist",
+        "condition_label": "Cool pleasant hill breeze",
+        "weather_disruption_score": 14.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 20.8,
+        "dci_score": 21.4,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1867,7 +1863,7 @@
           "highway_gridlock": 22.0,
           "transit_squeeze": 29.0,
           "epass_friction": 0.0,
-          "weather_disruption": 6.9
+          "weather_disruption": 14.0
         },
         "weighted_contributions": {
           "crowd_pressure": 6.25,
@@ -1875,7 +1871,7 @@
           "highway_gridlock": 4.4,
           "transit_squeeze": 4.35,
           "epass_friction": 0.0,
-          "weather_disruption": 0.55
+          "weather_disruption": 1.12
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1890,409 +1886,6 @@
       },
       "rank": 4,
       "state_rank": 4,
-      "quiet_swaps_resolved": []
-    },
-    {
-      "id": "ne-loktak-sendra-keibul",
-      "state_code": "NE",
-      "state_name": "North Eastern States",
-      "name": "Loktak Phumdi Floating Lake & Keibul Lamjao Sangai Park (Manipur)",
-      "district": "Bishnupur (Manipur)",
-      "city_town": "Moirang / Sendra",
-      "micro_locations": [
-        "Sendra Hillock Panorama",
-        "Keibul Lamjao Floating National Park",
-        "INA Memorial Moirang"
-      ],
-      "region": "Imphal Valley South",
-      "coordinates": {
-        "lat": 24.5367,
-        "lon": 93.7916
-      },
-      "category": "Backwaters & Wetland",
-      "elevation_m": 768,
-      "baseline_metrics": {
-        "crowd_pressure": 23,
-        "hotel_surge": 19,
-        "highway_gridlock": 20,
-        "transit_squeeze": 34,
-        "epass_friction": 45,
-        "weather_disruption": 13
-      },
-      "stay_economics": {
-        "normal_adr_inr": 2300,
-        "dec_peak_adr_inr": 2800,
-        "surge_multiplier": 1.22,
-        "est_occupancy_pct": 43,
-        "availability_status": "Good Room Availability",
-        "source": "calibrated_december_tariff_baseline"
-      },
-      "transit_baseline": {
-        "nearest_rail": "Imphal / Jiribam",
-        "nearest_airport": "Imphal Tulihal (46 km)",
-        "rail_waitlist_pressure": 34,
-        "omnibus_fare_multiplier": 1.49
-      },
-      "epass_info": {
-        "required": true,
-        "status_label": "Manipur e-ILP Required"
-      },
-      "origin_hubs": {
-        "chennai": {
-          "distance_km": 2384,
-          "normal_drive_hrs": 51.8,
-          "dec_drive_hrs": 56.5,
-          "delay_mins": 283
-        },
-        "bengaluru": {
-          "distance_km": 2665,
-          "normal_drive_hrs": 55.5,
-          "dec_drive_hrs": 60.6,
-          "delay_mins": 303
-        },
-        "coimbatore": {
-          "distance_km": 2909,
-          "normal_drive_hrs": 66.1,
-          "dec_drive_hrs": 72.1,
-          "delay_mins": 361
-        },
-        "madurai": {
-          "distance_km": 2902,
-          "normal_drive_hrs": 61.7,
-          "dec_drive_hrs": 67.4,
-          "delay_mins": 337
-        },
-        "trichy": {
-          "distance_km": 2760,
-          "normal_drive_hrs": 57.5,
-          "dec_drive_hrs": 62.7,
-          "delay_mins": 314
-        },
-        "kochi": {
-          "distance_km": 3081,
-          "normal_drive_hrs": 73.4,
-          "dec_drive_hrs": 80.0,
-          "delay_mins": 400
-        },
-        "mumbai": {
-          "distance_km": 2800,
-          "normal_drive_hrs": 57.1,
-          "dec_drive_hrs": 62.3,
-          "delay_mins": 312
-        },
-        "delhi": {
-          "distance_km": 2136,
-          "normal_drive_hrs": 42.7,
-          "dec_drive_hrs": 46.6,
-          "delay_mins": 233
-        },
-        "srinagar": {
-          "distance_km": 2650,
-          "normal_drive_hrs": 69.7,
-          "dec_drive_hrs": 76.1,
-          "delay_mins": 380
-        },
-        "guwahati": {
-          "distance_km": 341,
-          "normal_drive_hrs": 8.5,
-          "dec_drive_hrs": 9.3,
-          "delay_mins": 46
-        },
-        "kolkata": {
-          "distance_km": 743,
-          "normal_drive_hrs": 16.2,
-          "dec_drive_hrs": 17.6,
-          "delay_mins": 88
-        },
-        "portblair": {
-          "distance_km": 1800,
-          "normal_drive_hrs": 50.0,
-          "dec_drive_hrs": 54.5,
-          "delay_mins": 273
-        }
-      },
-      "is_quiet_swap_for": [
-        "ne-shillong-police-bazar"
-      ],
-      "recommended_quiet_swaps": [],
-      "best_for": [
-        "World's Only Floating National Park",
-        "Dancing Brow-Antlered Deer"
-      ],
-      "highlights": [
-        "Mirror-Calm Winter Sunrise"
-      ],
-      "summary": "Circular floating biomass islands (phumdis) dotting Northeast India's largest freshwater lake under crisp December skies.",
-      "insider_tip": "Watch dawn mist lift over the phumdi rings from Sendra hilltop cottage at 6:00 AM.",
-      "traffic_live": {
-        "source": "calibrated_december_corridor_model",
-        "live": false,
-        "highway_gridlock_score": 20.0,
-        "primary_origin_hub": "Guwahati",
-        "peak_delay_mins": 46,
-        "bottleneck_summary": "Free-flowing approach (46 min variance via NH27 Brahmaputra / NH6 Guwahati–Shillong Gateway)"
-      },
-      "transit_live": {
-        "source": "calibrated_irctc_omnibus_model",
-        "live": false,
-        "transit_squeeze_score": 34.0,
-        "nearest_rail": "Imphal / Jiribam",
-        "nearest_airport": "Imphal Tulihal (46 km)",
-        "rail_status_summary": "Good Seat Availability / Easy SETC & Local Rail",
-        "omnibus_fare_multiplier": 1.49
-      },
-      "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 11.3,
-        "temp_max_c": 23.9,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 8,
-        "wind_max_kmh": 12.2,
-        "weather_code": 3,
-        "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 7.8
-      },
-      "live_advisory": "",
-      "dci": {
-        "dci_score": 24.2,
-        "tier_id": "serene",
-        "tier_label": "Serene Escape",
-        "tier_short_label": "Lowest Chaos",
-        "tier_color": "#10b981",
-        "recommendation": "Best to Visit Now — Easy stays, open roads, zero gridlock.",
-        "components": {
-          "crowd_pressure": 23.0,
-          "hotel_surge": 19.0,
-          "highway_gridlock": 20.0,
-          "transit_squeeze": 34.0,
-          "epass_friction": 45.0,
-          "weather_disruption": 7.8
-        },
-        "weighted_contributions": {
-          "crowd_pressure": 5.75,
-          "hotel_surge": 4.18,
-          "highway_gridlock": 4.0,
-          "transit_squeeze": 5.1,
-          "epass_friction": 4.5,
-          "weather_disruption": 0.62
-        },
-        "normalized_weights": {
-          "crowd_pressure": 0.25,
-          "hotel_surge": 0.22,
-          "highway_gridlock": 0.2,
-          "transit_squeeze": 0.15,
-          "epass_friction": 0.1,
-          "weather_disruption": 0.08
-        },
-        "dominant_chaos_driver": "crowd_pressure",
-        "calmest_factor": "weather_disruption"
-      },
-      "rank": 5,
-      "state_rank": 5,
-      "quiet_swaps_resolved": []
-    },
-    {
-      "id": "ne-aizawl-reiek-hwaifang",
-      "state_code": "NE",
-      "state_name": "North Eastern States",
-      "name": "Reiek Heritage Peak & Hmuifang Cloud Forest (Mizoram)",
-      "district": "Aizawl (Mizoram)",
-      "city_town": "Aizawl / Reiek",
-      "micro_locations": [
-        "Reiek Cliff Crest",
-        "Mizo Traditional Village",
-        "Hmuifang Virgin Forest",
-        "Solomon's Temple"
-      ],
-      "region": "Lushai Hills",
-      "coordinates": {
-        "lat": 23.6914,
-        "lon": 92.6063
-      },
-      "category": "Hill Station",
-      "elevation_m": 1465,
-      "baseline_metrics": {
-        "crowd_pressure": 24,
-        "hotel_surge": 21,
-        "highway_gridlock": 22,
-        "transit_squeeze": 32,
-        "epass_friction": 45,
-        "weather_disruption": 13
-      },
-      "stay_economics": {
-        "normal_adr_inr": 2400,
-        "dec_peak_adr_inr": 3000,
-        "surge_multiplier": 1.25,
-        "est_occupancy_pct": 45,
-        "availability_status": "Good Room Availability",
-        "source": "calibrated_december_tariff_baseline"
-      },
-      "transit_baseline": {
-        "nearest_rail": "Sairang / Silchar (175 km)",
-        "nearest_airport": "Aizawl Lengpui (35 km)",
-        "rail_waitlist_pressure": 32,
-        "omnibus_fare_multiplier": 1.46
-      },
-      "epass_info": {
-        "required": true,
-        "status_label": "Mizoram ILP (Available Online / Lengpui Airport)"
-      },
-      "origin_hubs": {
-        "chennai": {
-          "distance_km": 2492,
-          "normal_drive_hrs": 54.2,
-          "dec_drive_hrs": 59.6,
-          "delay_mins": 325
-        },
-        "bengaluru": {
-          "distance_km": 2812,
-          "normal_drive_hrs": 58.6,
-          "dec_drive_hrs": 64.4,
-          "delay_mins": 352
-        },
-        "coimbatore": {
-          "distance_km": 3088,
-          "normal_drive_hrs": 70.2,
-          "dec_drive_hrs": 77.2,
-          "delay_mins": 421
-        },
-        "madurai": {
-          "distance_km": 3080,
-          "normal_drive_hrs": 65.5,
-          "dec_drive_hrs": 72.1,
-          "delay_mins": 393
-        },
-        "trichy": {
-          "distance_km": 2919,
-          "normal_drive_hrs": 60.8,
-          "dec_drive_hrs": 66.9,
-          "delay_mins": 365
-        },
-        "kochi": {
-          "distance_km": 3283,
-          "normal_drive_hrs": 78.2,
-          "dec_drive_hrs": 86.0,
-          "delay_mins": 469
-        },
-        "mumbai": {
-          "distance_km": 2988,
-          "normal_drive_hrs": 61.0,
-          "dec_drive_hrs": 67.1,
-          "delay_mins": 366
-        },
-        "delhi": {
-          "distance_km": 2314,
-          "normal_drive_hrs": 46.3,
-          "dec_drive_hrs": 50.9,
-          "delay_mins": 278
-        },
-        "srinagar": {
-          "distance_km": 2951,
-          "normal_drive_hrs": 77.7,
-          "dec_drive_hrs": 85.4,
-          "delay_mins": 466
-        },
-        "guwahati": {
-          "distance_km": 407,
-          "normal_drive_hrs": 10.2,
-          "dec_drive_hrs": 11.2,
-          "delay_mins": 61
-        },
-        "kolkata": {
-          "distance_km": 641,
-          "normal_drive_hrs": 13.9,
-          "dec_drive_hrs": 15.3,
-          "delay_mins": 84
-        },
-        "portblair": {
-          "distance_km": 1906,
-          "normal_drive_hrs": 52.9,
-          "dec_drive_hrs": 58.2,
-          "delay_mins": 318
-        }
-      },
-      "is_quiet_swap_for": [
-        "ne-shillong-police-bazar"
-      ],
-      "recommended_quiet_swaps": [],
-      "best_for": [
-        "Discipline No-Honking Traffic Culture!",
-        "Festive Mizo Christmas Lights"
-      ],
-      "highlights": [
-        "Zero Road Rage — Silent Lane Discipline"
-      ],
-      "summary": "Experience India's most courteous, no-honking traffic culture alongside dazzling Mizo Christmas choir illuminations and Reiek cliff views.",
-      "insider_tip": "Note: Most Aizawl shops close peacefully Dec 25–26 for community Christmas feasts—confirm homestay meals ahead.",
-      "traffic_live": {
-        "source": "calibrated_december_corridor_model",
-        "live": false,
-        "highway_gridlock_score": 22.0,
-        "primary_origin_hub": "Guwahati",
-        "peak_delay_mins": 61,
-        "bottleneck_summary": "Free-flowing approach (61 min variance via NH27 Brahmaputra / NH6 Guwahati–Shillong Gateway)"
-      },
-      "transit_live": {
-        "source": "calibrated_irctc_omnibus_model",
-        "live": false,
-        "transit_squeeze_score": 32.0,
-        "nearest_rail": "Sairang / Silchar (175 km)",
-        "nearest_airport": "Aizawl Lengpui (35 km)",
-        "rail_status_summary": "Good Seat Availability / Easy SETC & Local Rail",
-        "omnibus_fare_multiplier": 1.46
-      },
-      "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 7.6,
-        "temp_max_c": 21.0,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 3,
-        "wind_max_kmh": 9.7,
-        "weather_code": 3,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.7
-      },
-      "live_advisory": "",
-      "dci": {
-        "dci_score": 24.9,
-        "tier_id": "serene",
-        "tier_label": "Serene Escape",
-        "tier_short_label": "Lowest Chaos",
-        "tier_color": "#10b981",
-        "recommendation": "Best to Visit Now — Easy stays, open roads, zero gridlock.",
-        "components": {
-          "crowd_pressure": 24.0,
-          "hotel_surge": 21.0,
-          "highway_gridlock": 22.0,
-          "transit_squeeze": 32.0,
-          "epass_friction": 45.0,
-          "weather_disruption": 6.7
-        },
-        "weighted_contributions": {
-          "crowd_pressure": 6.0,
-          "hotel_surge": 4.62,
-          "highway_gridlock": 4.4,
-          "transit_squeeze": 4.8,
-          "epass_friction": 4.5,
-          "weather_disruption": 0.54
-        },
-        "normalized_weights": {
-          "crowd_pressure": 0.25,
-          "hotel_surge": 0.22,
-          "highway_gridlock": 0.2,
-          "transit_squeeze": 0.15,
-          "epass_friction": 0.1,
-          "weather_disruption": 0.08
-        },
-        "dominant_chaos_driver": "crowd_pressure",
-        "calmest_factor": "weather_disruption"
-      },
-      "rank": 6,
-      "state_rank": 6,
       "quiet_swaps_resolved": []
     },
     {
@@ -2448,21 +2041,20 @@
         "omnibus_fare_multiplier": 1.46
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 5.6,
-        "temp_max_c": 17.4,
-        "rain_mm_3d_avg": 1.3,
-        "precip_prob_max_pct": 55,
-        "wind_max_kmh": 6.1,
-        "weather_code": 45,
-        "fog_risk": "High ghat fog risk",
-        "condition_label": "Morning mist / fog",
-        "weather_disruption_score": 42.3
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 14.5,
+        "temp_max_c": 24.0,
+        "rain_mm_3d_avg": 1.0,
+        "precip_prob_max_pct": 31,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Light early mist",
+        "condition_label": "Cool pleasant hill breeze",
+        "weather_disruption_score": 15.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 26.8,
+        "dci_score": 24.6,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -2474,7 +2066,7 @@
           "highway_gridlock": 21.0,
           "transit_squeeze": 32.0,
           "epass_friction": 45.0,
-          "weather_disruption": 42.3
+          "weather_disruption": 15.0
         },
         "weighted_contributions": {
           "crowd_pressure": 5.5,
@@ -2482,7 +2074,7 @@
           "highway_gridlock": 4.2,
           "transit_squeeze": 4.8,
           "epass_friction": 4.5,
-          "weather_disruption": 3.38
+          "weather_disruption": 1.2
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2493,7 +2085,408 @@
           "weather_disruption": 0.08
         },
         "dominant_chaos_driver": "crowd_pressure",
-        "calmest_factor": "hotel_surge"
+        "calmest_factor": "weather_disruption"
+      },
+      "rank": 5,
+      "state_rank": 5,
+      "quiet_swaps_resolved": []
+    },
+    {
+      "id": "ne-loktak-sendra-keibul",
+      "state_code": "NE",
+      "state_name": "North Eastern States",
+      "name": "Loktak Phumdi Floating Lake & Keibul Lamjao Sangai Park (Manipur)",
+      "district": "Bishnupur (Manipur)",
+      "city_town": "Moirang / Sendra",
+      "micro_locations": [
+        "Sendra Hillock Panorama",
+        "Keibul Lamjao Floating National Park",
+        "INA Memorial Moirang"
+      ],
+      "region": "Imphal Valley South",
+      "coordinates": {
+        "lat": 24.5367,
+        "lon": 93.7916
+      },
+      "category": "Backwaters & Wetland",
+      "elevation_m": 768,
+      "baseline_metrics": {
+        "crowd_pressure": 23,
+        "hotel_surge": 19,
+        "highway_gridlock": 20,
+        "transit_squeeze": 34,
+        "epass_friction": 45,
+        "weather_disruption": 13
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2300,
+        "dec_peak_adr_inr": 2800,
+        "surge_multiplier": 1.22,
+        "est_occupancy_pct": 43,
+        "availability_status": "Good Room Availability",
+        "source": "calibrated_december_tariff_baseline"
+      },
+      "transit_baseline": {
+        "nearest_rail": "Imphal / Jiribam",
+        "nearest_airport": "Imphal Tulihal (46 km)",
+        "rail_waitlist_pressure": 34,
+        "omnibus_fare_multiplier": 1.49
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Manipur e-ILP Required"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 2384,
+          "normal_drive_hrs": 51.8,
+          "dec_drive_hrs": 56.5,
+          "delay_mins": 283
+        },
+        "bengaluru": {
+          "distance_km": 2665,
+          "normal_drive_hrs": 55.5,
+          "dec_drive_hrs": 60.6,
+          "delay_mins": 303
+        },
+        "coimbatore": {
+          "distance_km": 2909,
+          "normal_drive_hrs": 66.1,
+          "dec_drive_hrs": 72.1,
+          "delay_mins": 361
+        },
+        "madurai": {
+          "distance_km": 2902,
+          "normal_drive_hrs": 61.7,
+          "dec_drive_hrs": 67.4,
+          "delay_mins": 337
+        },
+        "trichy": {
+          "distance_km": 2760,
+          "normal_drive_hrs": 57.5,
+          "dec_drive_hrs": 62.7,
+          "delay_mins": 314
+        },
+        "kochi": {
+          "distance_km": 3081,
+          "normal_drive_hrs": 73.4,
+          "dec_drive_hrs": 80.0,
+          "delay_mins": 400
+        },
+        "mumbai": {
+          "distance_km": 2800,
+          "normal_drive_hrs": 57.1,
+          "dec_drive_hrs": 62.3,
+          "delay_mins": 312
+        },
+        "delhi": {
+          "distance_km": 2136,
+          "normal_drive_hrs": 42.7,
+          "dec_drive_hrs": 46.6,
+          "delay_mins": 233
+        },
+        "srinagar": {
+          "distance_km": 2650,
+          "normal_drive_hrs": 69.7,
+          "dec_drive_hrs": 76.1,
+          "delay_mins": 380
+        },
+        "guwahati": {
+          "distance_km": 341,
+          "normal_drive_hrs": 8.5,
+          "dec_drive_hrs": 9.3,
+          "delay_mins": 46
+        },
+        "kolkata": {
+          "distance_km": 743,
+          "normal_drive_hrs": 16.2,
+          "dec_drive_hrs": 17.6,
+          "delay_mins": 88
+        },
+        "portblair": {
+          "distance_km": 1800,
+          "normal_drive_hrs": 50.0,
+          "dec_drive_hrs": 54.5,
+          "delay_mins": 273
+        }
+      },
+      "is_quiet_swap_for": [
+        "ne-shillong-police-bazar"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "World's Only Floating National Park",
+        "Dancing Brow-Antlered Deer"
+      ],
+      "highlights": [
+        "Mirror-Calm Winter Sunrise"
+      ],
+      "summary": "Circular floating biomass islands (phumdis) dotting Northeast India's largest freshwater lake under crisp December skies.",
+      "insider_tip": "Watch dawn mist lift over the phumdi rings from Sendra hilltop cottage at 6:00 AM.",
+      "traffic_live": {
+        "source": "calibrated_december_corridor_model",
+        "live": false,
+        "highway_gridlock_score": 20.0,
+        "primary_origin_hub": "Guwahati",
+        "peak_delay_mins": 46,
+        "bottleneck_summary": "Free-flowing approach (46 min variance via NH27 Brahmaputra / NH6 Guwahati–Shillong Gateway)"
+      },
+      "transit_live": {
+        "source": "calibrated_irctc_omnibus_model",
+        "live": false,
+        "transit_squeeze_score": 34.0,
+        "nearest_rail": "Imphal / Jiribam",
+        "nearest_airport": "Imphal Tulihal (46 km)",
+        "rail_status_summary": "Good Seat Availability / Easy SETC & Local Rail",
+        "omnibus_fare_multiplier": 1.49
+      },
+      "weather_live": {
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 22.5,
+        "temp_max_c": 29.5,
+        "rain_mm_3d_avg": 0.3,
+        "precip_prob_max_pct": 27,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Low",
+        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
+        "weather_disruption_score": 13.0
+      },
+      "live_advisory": "",
+      "dci": {
+        "dci_score": 24.6,
+        "tier_id": "serene",
+        "tier_label": "Serene Escape",
+        "tier_short_label": "Lowest Chaos",
+        "tier_color": "#10b981",
+        "recommendation": "Best to Visit Now — Easy stays, open roads, zero gridlock.",
+        "components": {
+          "crowd_pressure": 23.0,
+          "hotel_surge": 19.0,
+          "highway_gridlock": 20.0,
+          "transit_squeeze": 34.0,
+          "epass_friction": 45.0,
+          "weather_disruption": 13.0
+        },
+        "weighted_contributions": {
+          "crowd_pressure": 5.75,
+          "hotel_surge": 4.18,
+          "highway_gridlock": 4.0,
+          "transit_squeeze": 5.1,
+          "epass_friction": 4.5,
+          "weather_disruption": 1.04
+        },
+        "normalized_weights": {
+          "crowd_pressure": 0.25,
+          "hotel_surge": 0.22,
+          "highway_gridlock": 0.2,
+          "transit_squeeze": 0.15,
+          "epass_friction": 0.1,
+          "weather_disruption": 0.08
+        },
+        "dominant_chaos_driver": "crowd_pressure",
+        "calmest_factor": "weather_disruption"
+      },
+      "rank": 6,
+      "state_rank": 6,
+      "quiet_swaps_resolved": []
+    },
+    {
+      "id": "ne-aizawl-reiek-hwaifang",
+      "state_code": "NE",
+      "state_name": "North Eastern States",
+      "name": "Reiek Heritage Peak & Hmuifang Cloud Forest (Mizoram)",
+      "district": "Aizawl (Mizoram)",
+      "city_town": "Aizawl / Reiek",
+      "micro_locations": [
+        "Reiek Cliff Crest",
+        "Mizo Traditional Village",
+        "Hmuifang Virgin Forest",
+        "Solomon's Temple"
+      ],
+      "region": "Lushai Hills",
+      "coordinates": {
+        "lat": 23.6914,
+        "lon": 92.6063
+      },
+      "category": "Hill Station",
+      "elevation_m": 1465,
+      "baseline_metrics": {
+        "crowd_pressure": 24,
+        "hotel_surge": 21,
+        "highway_gridlock": 22,
+        "transit_squeeze": 32,
+        "epass_friction": 45,
+        "weather_disruption": 13
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2400,
+        "dec_peak_adr_inr": 3000,
+        "surge_multiplier": 1.25,
+        "est_occupancy_pct": 45,
+        "availability_status": "Good Room Availability",
+        "source": "calibrated_december_tariff_baseline"
+      },
+      "transit_baseline": {
+        "nearest_rail": "Sairang / Silchar (175 km)",
+        "nearest_airport": "Aizawl Lengpui (35 km)",
+        "rail_waitlist_pressure": 32,
+        "omnibus_fare_multiplier": 1.46
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Mizoram ILP (Available Online / Lengpui Airport)"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 2492,
+          "normal_drive_hrs": 54.2,
+          "dec_drive_hrs": 59.6,
+          "delay_mins": 325
+        },
+        "bengaluru": {
+          "distance_km": 2812,
+          "normal_drive_hrs": 58.6,
+          "dec_drive_hrs": 64.4,
+          "delay_mins": 352
+        },
+        "coimbatore": {
+          "distance_km": 3088,
+          "normal_drive_hrs": 70.2,
+          "dec_drive_hrs": 77.2,
+          "delay_mins": 421
+        },
+        "madurai": {
+          "distance_km": 3080,
+          "normal_drive_hrs": 65.5,
+          "dec_drive_hrs": 72.1,
+          "delay_mins": 393
+        },
+        "trichy": {
+          "distance_km": 2919,
+          "normal_drive_hrs": 60.8,
+          "dec_drive_hrs": 66.9,
+          "delay_mins": 365
+        },
+        "kochi": {
+          "distance_km": 3283,
+          "normal_drive_hrs": 78.2,
+          "dec_drive_hrs": 86.0,
+          "delay_mins": 469
+        },
+        "mumbai": {
+          "distance_km": 2988,
+          "normal_drive_hrs": 61.0,
+          "dec_drive_hrs": 67.1,
+          "delay_mins": 366
+        },
+        "delhi": {
+          "distance_km": 2314,
+          "normal_drive_hrs": 46.3,
+          "dec_drive_hrs": 50.9,
+          "delay_mins": 278
+        },
+        "srinagar": {
+          "distance_km": 2951,
+          "normal_drive_hrs": 77.7,
+          "dec_drive_hrs": 85.4,
+          "delay_mins": 466
+        },
+        "guwahati": {
+          "distance_km": 407,
+          "normal_drive_hrs": 10.2,
+          "dec_drive_hrs": 11.2,
+          "delay_mins": 61
+        },
+        "kolkata": {
+          "distance_km": 641,
+          "normal_drive_hrs": 13.9,
+          "dec_drive_hrs": 15.3,
+          "delay_mins": 84
+        },
+        "portblair": {
+          "distance_km": 1906,
+          "normal_drive_hrs": 52.9,
+          "dec_drive_hrs": 58.2,
+          "delay_mins": 318
+        }
+      },
+      "is_quiet_swap_for": [
+        "ne-shillong-police-bazar"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Discipline No-Honking Traffic Culture!",
+        "Festive Mizo Christmas Lights"
+      ],
+      "highlights": [
+        "Zero Road Rage — Silent Lane Discipline"
+      ],
+      "summary": "Experience India's most courteous, no-honking traffic culture alongside dazzling Mizo Christmas choir illuminations and Reiek cliff views.",
+      "insider_tip": "Note: Most Aizawl shops close peacefully Dec 25–26 for community Christmas feasts—confirm homestay meals ahead.",
+      "traffic_live": {
+        "source": "calibrated_december_corridor_model",
+        "live": false,
+        "highway_gridlock_score": 22.0,
+        "primary_origin_hub": "Guwahati",
+        "peak_delay_mins": 61,
+        "bottleneck_summary": "Free-flowing approach (61 min variance via NH27 Brahmaputra / NH6 Guwahati–Shillong Gateway)"
+      },
+      "transit_live": {
+        "source": "calibrated_irctc_omnibus_model",
+        "live": false,
+        "transit_squeeze_score": 32.0,
+        "nearest_rail": "Sairang / Silchar (175 km)",
+        "nearest_airport": "Aizawl Lengpui (35 km)",
+        "rail_status_summary": "Good Seat Availability / Easy SETC & Local Rail",
+        "omnibus_fare_multiplier": 1.46
+      },
+      "weather_live": {
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 14.5,
+        "temp_max_c": 24.0,
+        "rain_mm_3d_avg": 0.3,
+        "precip_prob_max_pct": 27,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Light early mist",
+        "condition_label": "Cool pleasant hill breeze",
+        "weather_disruption_score": 13.0
+      },
+      "live_advisory": "",
+      "dci": {
+        "dci_score": 25.4,
+        "tier_id": "serene",
+        "tier_label": "Serene Escape",
+        "tier_short_label": "Lowest Chaos",
+        "tier_color": "#10b981",
+        "recommendation": "Best to Visit Now — Easy stays, open roads, zero gridlock.",
+        "components": {
+          "crowd_pressure": 24.0,
+          "hotel_surge": 21.0,
+          "highway_gridlock": 22.0,
+          "transit_squeeze": 32.0,
+          "epass_friction": 45.0,
+          "weather_disruption": 13.0
+        },
+        "weighted_contributions": {
+          "crowd_pressure": 6.0,
+          "hotel_surge": 4.62,
+          "highway_gridlock": 4.4,
+          "transit_squeeze": 4.8,
+          "epass_friction": 4.5,
+          "weather_disruption": 1.04
+        },
+        "normalized_weights": {
+          "crowd_pressure": 0.25,
+          "hotel_surge": 0.22,
+          "highway_gridlock": 0.2,
+          "transit_squeeze": 0.15,
+          "epass_friction": 0.1,
+          "weather_disruption": 0.08
+        },
+        "dominant_chaos_driver": "crowd_pressure",
+        "calmest_factor": "weather_disruption"
       },
       "rank": 7,
       "state_rank": 7,
@@ -2651,21 +2644,20 @@
         "omnibus_fare_multiplier": 1.46
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 8.6,
-        "temp_max_c": 18.5,
-        "rain_mm_3d_avg": 0.5,
-        "precip_prob_max_pct": 65,
-        "wind_max_kmh": 7.7,
-        "weather_code": 3,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 32.9
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 14.5,
+        "temp_max_c": 24.0,
+        "rain_mm_3d_avg": 0.7,
+        "precip_prob_max_pct": 29,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Light early mist",
+        "condition_label": "Cool pleasant hill breeze",
+        "weather_disruption_score": 14.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 29.0,
+        "dci_score": 27.5,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -2677,7 +2669,7 @@
           "highway_gridlock": 24.0,
           "transit_squeeze": 32.0,
           "epass_friction": 45.0,
-          "weather_disruption": 32.9
+          "weather_disruption": 14.0
         },
         "weighted_contributions": {
           "crowd_pressure": 6.75,
@@ -2685,209 +2677,7 @@
           "highway_gridlock": 4.8,
           "transit_squeeze": 4.8,
           "epass_friction": 4.5,
-          "weather_disruption": 2.63
-        },
-        "normalized_weights": {
-          "crowd_pressure": 0.25,
-          "hotel_surge": 0.22,
-          "highway_gridlock": 0.2,
-          "transit_squeeze": 0.15,
-          "epass_friction": 0.1,
-          "weather_disruption": 0.08
-        },
-        "dominant_chaos_driver": "crowd_pressure",
-        "calmest_factor": "highway_gridlock"
-      },
-      "rank": 8,
-      "state_rank": 8,
-      "quiet_swaps_resolved": []
-    },
-    {
-      "id": "ne-pobitora-manas",
-      "state_code": "NE",
-      "state_name": "North Eastern States",
-      "name": "Pobitora One-Horned Rhino Sanctuary & Manas Foothills (Assam)",
-      "district": "Morigaon (Assam)",
-      "city_town": "Mayong / Pobitora",
-      "micro_locations": [
-        "Pobitora Highest Rhino Density Grasslands",
-        "Haduk Hanging Bridge",
-        "Brahmaputra River Dolphin Boat"
-      ],
-      "region": "Brahmaputra South Bank",
-      "coordinates": {
-        "lat": 26.2338,
-        "lon": 92.0526
-      },
-      "category": "Wildlife & Forest",
-      "elevation_m": 62,
-      "baseline_metrics": {
-        "crowd_pressure": 38,
-        "hotel_surge": 34,
-        "highway_gridlock": 33,
-        "transit_squeeze": 28,
-        "epass_friction": 25,
-        "weather_disruption": 13
-      },
-      "stay_economics": {
-        "normal_adr_inr": 2900,
-        "dec_peak_adr_inr": 4000,
-        "surge_multiplier": 1.38,
-        "est_occupancy_pct": 54,
-        "availability_status": "Good Room Availability",
-        "source": "calibrated_december_tariff_baseline"
-      },
-      "transit_baseline": {
-        "nearest_rail": "Guwahati (46 km) / Jagiroad (24 km)",
-        "nearest_airport": "Guwahati (64 km)",
-        "rail_waitlist_pressure": 28,
-        "omnibus_fare_multiplier": 1.41
-      },
-      "epass_info": {
-        "required": false,
-        "status_label": "Forest Jeep/Elephant Safari Ticket"
-      },
-      "origin_hubs": {
-        "chennai": {
-          "distance_km": 2388,
-          "normal_drive_hrs": 51.9,
-          "dec_drive_hrs": 59.7,
-          "delay_mins": 467
-        },
-        "bengaluru": {
-          "distance_km": 2638,
-          "normal_drive_hrs": 55.0,
-          "dec_drive_hrs": 63.2,
-          "delay_mins": 495
-        },
-        "coimbatore": {
-          "distance_km": 2897,
-          "normal_drive_hrs": 65.8,
-          "dec_drive_hrs": 75.7,
-          "delay_mins": 593
-        },
-        "madurai": {
-          "distance_km": 2915,
-          "normal_drive_hrs": 62.0,
-          "dec_drive_hrs": 71.3,
-          "delay_mins": 558
-        },
-        "trichy": {
-          "distance_km": 2771,
-          "normal_drive_hrs": 57.7,
-          "dec_drive_hrs": 66.4,
-          "delay_mins": 520
-        },
-        "kochi": {
-          "distance_km": 3073,
-          "normal_drive_hrs": 73.2,
-          "dec_drive_hrs": 84.1,
-          "delay_mins": 658
-        },
-        "mumbai": {
-          "distance_km": 2649,
-          "normal_drive_hrs": 54.1,
-          "dec_drive_hrs": 62.2,
-          "delay_mins": 487
-        },
-        "delhi": {
-          "distance_km": 1860,
-          "normal_drive_hrs": 37.2,
-          "dec_drive_hrs": 42.8,
-          "delay_mins": 335
-        },
-        "srinagar": {
-          "distance_km": 2339,
-          "normal_drive_hrs": 61.6,
-          "dec_drive_hrs": 70.8,
-          "delay_mins": 554
-        },
-        "guwahati": {
-          "distance_km": 41,
-          "normal_drive_hrs": 1.0,
-          "dec_drive_hrs": 1.2,
-          "delay_mins": 9
-        },
-        "kolkata": {
-          "distance_km": 691,
-          "normal_drive_hrs": 15.0,
-          "dec_drive_hrs": 17.3,
-          "delay_mins": 135
-        },
-        "portblair": {
-          "distance_km": 2033,
-          "normal_drive_hrs": 56.5,
-          "dec_drive_hrs": 64.9,
-          "delay_mins": 508
-        }
-      },
-      "is_quiet_swap_for": [
-        "ne-kaziranga-kohora"
-      ],
-      "recommended_quiet_swaps": [],
-      "best_for": [
-        "Highest Rhino Density on Earth",
-        "1 Hr from Guwahati",
-        "Guaranteed Sightings"
-      ],
-      "highlights": [
-        "1/3rd of Kaziranga Safari Rush"
-      ],
-      "summary": "Holds the world's highest density of Greater One-Horned Rhinos just 60 minutes from Guwahati—spot 15+ rhinos without Kaziranga's NH715 rush.",
-      "insider_tip": "Take the 7:30 AM jeep safari at Pobitora and return comfortably by lunch.",
-      "traffic_live": {
-        "source": "calibrated_december_corridor_model",
-        "live": false,
-        "highway_gridlock_score": 33.0,
-        "primary_origin_hub": "Guwahati",
-        "peak_delay_mins": 9,
-        "bottleneck_summary": "Free-flowing approach (9 min variance via NH27 Brahmaputra / NH6 Guwahati–Shillong Gateway)"
-      },
-      "transit_live": {
-        "source": "calibrated_irctc_omnibus_model",
-        "live": false,
-        "transit_squeeze_score": 28.0,
-        "nearest_rail": "Guwahati (46 km) / Jagiroad (24 km)",
-        "nearest_airport": "Guwahati (64 km)",
-        "rail_status_summary": "Good Seat Availability / Easy SETC & Local Rail",
-        "omnibus_fare_multiplier": 1.41
-      },
-      "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 15.7,
-        "temp_max_c": 25.0,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 0,
-        "wind_max_kmh": 8.8,
-        "weather_code": 3,
-        "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.0
-      },
-      "live_advisory": "",
-      "dci": {
-        "dci_score": 30.8,
-        "tier_id": "pleasant",
-        "tier_label": "Pleasant & Manageable",
-        "tier_short_label": "Low-Moderate Chaos",
-        "tier_color": "#0ea5e9",
-        "recommendation": "Good December Pick — Book hotels 48h ahead; start drives early.",
-        "components": {
-          "crowd_pressure": 38.0,
-          "hotel_surge": 34.0,
-          "highway_gridlock": 33.0,
-          "transit_squeeze": 28.0,
-          "epass_friction": 25.0,
-          "weather_disruption": 6.0
-        },
-        "weighted_contributions": {
-          "crowd_pressure": 9.5,
-          "hotel_surge": 7.48,
-          "highway_gridlock": 6.6,
-          "transit_squeeze": 4.2,
-          "epass_friction": 2.5,
-          "weather_disruption": 0.48
+          "weather_disruption": 1.12
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2900,8 +2690,8 @@
         "dominant_chaos_driver": "crowd_pressure",
         "calmest_factor": "weather_disruption"
       },
-      "rank": 9,
-      "state_rank": 9,
+      "rank": 8,
+      "state_rank": 8,
       "quiet_swaps_resolved": []
     },
     {
@@ -3056,21 +2846,20 @@
         "omnibus_fare_multiplier": 1.52
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 2.8,
-        "temp_max_c": 13.6,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 70,
-        "wind_max_kmh": 6.4,
-        "weather_code": 51,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Light drizzle",
-        "weather_disruption_score": 32.4
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 10.5,
+        "temp_max_c": 19.5,
+        "rain_mm_3d_avg": 2.4,
+        "precip_prob_max_pct": 39,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Moderate dawn ghat mist",
+        "condition_label": "Crisp chill & dawn mist",
+        "weather_disruption_score": 19.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 32.1,
+        "dci_score": 31.0,
         "tier_id": "pleasant",
         "tier_label": "Pleasant & Manageable",
         "tier_short_label": "Low-Moderate Chaos",
@@ -3082,7 +2871,7 @@
           "highway_gridlock": 32.0,
           "transit_squeeze": 36.0,
           "epass_friction": 15.0,
-          "weather_disruption": 32.4
+          "weather_disruption": 19.0
         },
         "weighted_contributions": {
           "crowd_pressure": 8.5,
@@ -3090,7 +2879,7 @@
           "highway_gridlock": 6.4,
           "transit_squeeze": 5.4,
           "epass_friction": 1.5,
-          "weather_disruption": 2.59
+          "weather_disruption": 1.52
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -3102,6 +2891,207 @@
         },
         "dominant_chaos_driver": "crowd_pressure",
         "calmest_factor": "epass_friction"
+      },
+      "rank": 9,
+      "state_rank": 9,
+      "quiet_swaps_resolved": []
+    },
+    {
+      "id": "ne-pobitora-manas",
+      "state_code": "NE",
+      "state_name": "North Eastern States",
+      "name": "Pobitora One-Horned Rhino Sanctuary & Manas Foothills (Assam)",
+      "district": "Morigaon (Assam)",
+      "city_town": "Mayong / Pobitora",
+      "micro_locations": [
+        "Pobitora Highest Rhino Density Grasslands",
+        "Haduk Hanging Bridge",
+        "Brahmaputra River Dolphin Boat"
+      ],
+      "region": "Brahmaputra South Bank",
+      "coordinates": {
+        "lat": 26.2338,
+        "lon": 92.0526
+      },
+      "category": "Wildlife & Forest",
+      "elevation_m": 62,
+      "baseline_metrics": {
+        "crowd_pressure": 38,
+        "hotel_surge": 34,
+        "highway_gridlock": 33,
+        "transit_squeeze": 28,
+        "epass_friction": 25,
+        "weather_disruption": 13
+      },
+      "stay_economics": {
+        "normal_adr_inr": 2900,
+        "dec_peak_adr_inr": 4000,
+        "surge_multiplier": 1.38,
+        "est_occupancy_pct": 54,
+        "availability_status": "Good Room Availability",
+        "source": "calibrated_december_tariff_baseline"
+      },
+      "transit_baseline": {
+        "nearest_rail": "Guwahati (46 km) / Jagiroad (24 km)",
+        "nearest_airport": "Guwahati (64 km)",
+        "rail_waitlist_pressure": 28,
+        "omnibus_fare_multiplier": 1.41
+      },
+      "epass_info": {
+        "required": false,
+        "status_label": "Forest Jeep/Elephant Safari Ticket"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 2388,
+          "normal_drive_hrs": 51.9,
+          "dec_drive_hrs": 59.7,
+          "delay_mins": 467
+        },
+        "bengaluru": {
+          "distance_km": 2638,
+          "normal_drive_hrs": 55.0,
+          "dec_drive_hrs": 63.2,
+          "delay_mins": 495
+        },
+        "coimbatore": {
+          "distance_km": 2897,
+          "normal_drive_hrs": 65.8,
+          "dec_drive_hrs": 75.7,
+          "delay_mins": 593
+        },
+        "madurai": {
+          "distance_km": 2915,
+          "normal_drive_hrs": 62.0,
+          "dec_drive_hrs": 71.3,
+          "delay_mins": 558
+        },
+        "trichy": {
+          "distance_km": 2771,
+          "normal_drive_hrs": 57.7,
+          "dec_drive_hrs": 66.4,
+          "delay_mins": 520
+        },
+        "kochi": {
+          "distance_km": 3073,
+          "normal_drive_hrs": 73.2,
+          "dec_drive_hrs": 84.1,
+          "delay_mins": 658
+        },
+        "mumbai": {
+          "distance_km": 2649,
+          "normal_drive_hrs": 54.1,
+          "dec_drive_hrs": 62.2,
+          "delay_mins": 487
+        },
+        "delhi": {
+          "distance_km": 1860,
+          "normal_drive_hrs": 37.2,
+          "dec_drive_hrs": 42.8,
+          "delay_mins": 335
+        },
+        "srinagar": {
+          "distance_km": 2339,
+          "normal_drive_hrs": 61.6,
+          "dec_drive_hrs": 70.8,
+          "delay_mins": 554
+        },
+        "guwahati": {
+          "distance_km": 41,
+          "normal_drive_hrs": 1.0,
+          "dec_drive_hrs": 1.2,
+          "delay_mins": 9
+        },
+        "kolkata": {
+          "distance_km": 691,
+          "normal_drive_hrs": 15.0,
+          "dec_drive_hrs": 17.3,
+          "delay_mins": 135
+        },
+        "portblair": {
+          "distance_km": 2033,
+          "normal_drive_hrs": 56.5,
+          "dec_drive_hrs": 64.9,
+          "delay_mins": 508
+        }
+      },
+      "is_quiet_swap_for": [
+        "ne-kaziranga-kohora"
+      ],
+      "recommended_quiet_swaps": [],
+      "best_for": [
+        "Highest Rhino Density on Earth",
+        "1 Hr from Guwahati",
+        "Guaranteed Sightings"
+      ],
+      "highlights": [
+        "1/3rd of Kaziranga Safari Rush"
+      ],
+      "summary": "Holds the world's highest density of Greater One-Horned Rhinos just 60 minutes from Guwahati—spot 15+ rhinos without Kaziranga's NH715 rush.",
+      "insider_tip": "Take the 7:30 AM jeep safari at Pobitora and return comfortably by lunch.",
+      "traffic_live": {
+        "source": "calibrated_december_corridor_model",
+        "live": false,
+        "highway_gridlock_score": 33.0,
+        "primary_origin_hub": "Guwahati",
+        "peak_delay_mins": 9,
+        "bottleneck_summary": "Free-flowing approach (9 min variance via NH27 Brahmaputra / NH6 Guwahati–Shillong Gateway)"
+      },
+      "transit_live": {
+        "source": "calibrated_irctc_omnibus_model",
+        "live": false,
+        "transit_squeeze_score": 28.0,
+        "nearest_rail": "Guwahati (46 km) / Jagiroad (24 km)",
+        "nearest_airport": "Guwahati (64 km)",
+        "rail_status_summary": "Good Seat Availability / Easy SETC & Local Rail",
+        "omnibus_fare_multiplier": 1.41
+      },
+      "weather_live": {
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 0.3,
+        "precip_prob_max_pct": 27,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Low",
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 13.0
+      },
+      "live_advisory": "",
+      "dci": {
+        "dci_score": 31.3,
+        "tier_id": "pleasant",
+        "tier_label": "Pleasant & Manageable",
+        "tier_short_label": "Low-Moderate Chaos",
+        "tier_color": "#0ea5e9",
+        "recommendation": "Good December Pick — Book hotels 48h ahead; start drives early.",
+        "components": {
+          "crowd_pressure": 38.0,
+          "hotel_surge": 34.0,
+          "highway_gridlock": 33.0,
+          "transit_squeeze": 28.0,
+          "epass_friction": 25.0,
+          "weather_disruption": 13.0
+        },
+        "weighted_contributions": {
+          "crowd_pressure": 9.5,
+          "hotel_surge": 7.48,
+          "highway_gridlock": 6.6,
+          "transit_squeeze": 4.2,
+          "epass_friction": 2.5,
+          "weather_disruption": 1.04
+        },
+        "normalized_weights": {
+          "crowd_pressure": 0.25,
+          "hotel_surge": 0.22,
+          "highway_gridlock": 0.2,
+          "transit_squeeze": 0.15,
+          "epass_friction": 0.1,
+          "weather_disruption": 0.08
+        },
+        "dominant_chaos_driver": "crowd_pressure",
+        "calmest_factor": "weather_disruption"
       },
       "rank": 10,
       "state_rank": 10,
@@ -3258,21 +3248,20 @@
         "omnibus_fare_multiplier": 1.96
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 15.1,
-        "temp_max_c": 24.6,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 79,
-        "wind_max_kmh": 6.4,
-        "weather_code": 3,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 1.0,
+        "precip_prob_max_pct": 31,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 23.4
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 15.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 67.0,
+        "dci_score": 66.4,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -3284,7 +3273,7 @@
           "highway_gridlock": 68.0,
           "transit_squeeze": 66.0,
           "epass_friction": 55.0,
-          "weather_disruption": 23.4
+          "weather_disruption": 15.0
         },
         "weighted_contributions": {
           "crowd_pressure": 19.0,
@@ -3292,7 +3281,7 @@
           "highway_gridlock": 13.6,
           "transit_squeeze": 9.9,
           "epass_friction": 5.5,
-          "weather_disruption": 1.87
+          "weather_disruption": 1.2
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -3313,8 +3302,8 @@
           "name": "Majuli Brahmaputra River Island & Satra Mask Villages (Assam)",
           "district": "Majuli (Assam)",
           "category": "Craft & Rural",
-          "dci_score": 17.3,
-          "dci_saved": 49.7,
+          "dci_score": 17.9,
+          "dci_saved": 48.5,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2400,
           "epass_required": false
@@ -3324,8 +3313,8 @@
           "name": "Pobitora One-Horned Rhino Sanctuary & Manas Foothills (Assam)",
           "district": "Morigaon (Assam)",
           "category": "Wildlife & Forest",
-          "dci_score": 30.8,
-          "dci_saved": 36.2,
+          "dci_score": 31.3,
+          "dci_saved": 35.1,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 4000,
           "epass_required": false
@@ -3482,21 +3471,20 @@
         "omnibus_fare_multiplier": 2.1
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": -1.4,
-        "temp_max_c": 12.1,
-        "rain_mm_3d_avg": 0.6,
-        "precip_prob_max_pct": 84,
-        "wind_max_kmh": 9.2,
-        "weather_code": 51,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Light drizzle",
-        "weather_disruption_score": 37.4
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 10.5,
+        "temp_max_c": 19.5,
+        "rain_mm_3d_avg": 5.9,
+        "precip_prob_max_pct": 60,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Moderate dawn ghat mist",
+        "condition_label": "Crisp chill & dawn mist",
+        "weather_disruption_score": 29.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 75.0,
+        "dci_score": 74.3,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -3508,7 +3496,7 @@
           "highway_gridlock": 82.0,
           "transit_squeeze": 76.0,
           "epass_friction": 85.0,
-          "weather_disruption": 37.4
+          "weather_disruption": 29.0
         },
         "weighted_contributions": {
           "crowd_pressure": 18.75,
@@ -3516,7 +3504,7 @@
           "highway_gridlock": 16.4,
           "transit_squeeze": 11.4,
           "epass_friction": 8.5,
-          "weather_disruption": 2.99
+          "weather_disruption": 2.32
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -3537,21 +3525,21 @@
           "name": "Mawphanlur Seven-Lake Knolls & Nongkhnum River Island (Meghalaya)",
           "district": "Eastern West Khasi Hills (Meghalaya)",
           "category": "Hill Station",
-          "dci_score": 20.8,
-          "dci_saved": 54.2,
+          "dci_score": 21.4,
+          "dci_saved": 52.9,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3500,
           "epass_required": false
         },
         {
-          "id": "ne-aizawl-reiek-hwaifang",
-          "name": "Reiek Heritage Peak & Hmuifang Cloud Forest (Mizoram)",
-          "district": "Aizawl (Mizoram)",
+          "id": "ne-ziro-apatani-valley",
+          "name": "Ziro Pine Plateau & Hong Apatani Heritage Villages (Arunachal)",
+          "district": "Lower Subansiri (Arunachal)",
           "category": "Hill Station",
-          "dci_score": 24.9,
-          "dci_saved": 50.1,
+          "dci_score": 24.6,
+          "dci_saved": 49.7,
           "tier_label": "Serene Escape",
-          "dec_peak_adr_inr": 3000,
+          "dec_peak_adr_inr": 3100,
           "epass_required": true
         },
         {
@@ -3559,8 +3547,8 @@
           "name": "Ravangla Buddha Park & Rinchenpong Kanchenjunga Ridge (Sikkim)",
           "district": "Namchi / Gyalshing (Sikkim)",
           "category": "Hill Station",
-          "dci_score": 32.1,
-          "dci_saved": 42.9,
+          "dci_score": 31.0,
+          "dci_saved": 43.3,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 4400,
           "epass_required": false
@@ -3719,21 +3707,20 @@
         "omnibus_fare_multiplier": 2.13
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 6.2,
-        "temp_max_c": 19.8,
-        "rain_mm_3d_avg": 0.2,
-        "precip_prob_max_pct": 0,
-        "wind_max_kmh": 11.1,
-        "weather_code": 3,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.6
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 14.5,
+        "temp_max_c": 24.0,
+        "rain_mm_3d_avg": 0.7,
+        "precip_prob_max_pct": 29,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Light early mist",
+        "condition_label": "Cool pleasant hill breeze",
+        "weather_disruption_score": 14.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 75.6,
+        "dci_score": 76.2,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -3745,7 +3732,7 @@
           "highway_gridlock": 91.0,
           "transit_squeeze": 78.0,
           "epass_friction": 15.0,
-          "weather_disruption": 6.6
+          "weather_disruption": 14.0
         },
         "weighted_contributions": {
           "crowd_pressure": 22.25,
@@ -3753,7 +3740,7 @@
           "highway_gridlock": 18.2,
           "transit_squeeze": 11.7,
           "epass_friction": 1.5,
-          "weather_disruption": 0.53
+          "weather_disruption": 1.12
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -3774,8 +3761,8 @@
           "name": "Nokrek Citrus Biosphere, Wari Chora Canyon & Simsang (Meghalaya)",
           "district": "West Garo Hills (Meghalaya)",
           "category": "Waterfall & Gorge",
-          "dci_score": 19.2,
-          "dci_saved": 56.4,
+          "dci_score": 19.6,
+          "dci_saved": 56.6,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2900,
           "epass_required": false
@@ -3785,247 +3772,11 @@
           "name": "Mawphanlur Seven-Lake Knolls & Nongkhnum River Island (Meghalaya)",
           "district": "Eastern West Khasi Hills (Meghalaya)",
           "category": "Hill Station",
-          "dci_score": 20.8,
+          "dci_score": 21.4,
           "dci_saved": 54.8,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3500,
           "epass_required": false
-        }
-      ]
-    },
-    {
-      "id": "ne-tawang-sela-bumla",
-      "state_code": "NE",
-      "state_name": "North Eastern States",
-      "name": "Tawang Monastery, Sela Pass & Madhuri Lake (Arunachal)",
-      "district": "Tawang (Arunachal)",
-      "city_town": "Tawang / Dirang",
-      "micro_locations": [
-        "Tawang Galden Namgey Lhatse",
-        "Sela Tunnel & Frozen Sela Lake",
-        "Shonga-tser Madhuri Lake",
-        "Bum-La Pass"
-      ],
-      "region": "Western Arunachal",
-      "coordinates": {
-        "lat": 27.5861,
-        "lon": 91.8594
-      },
-      "category": "Hill Station",
-      "elevation_m": 3048,
-      "baseline_metrics": {
-        "crowd_pressure": 79,
-        "hotel_surge": 80,
-        "highway_gridlock": 88,
-        "transit_squeeze": 82,
-        "epass_friction": 85,
-        "weather_disruption": 34
-      },
-      "stay_economics": {
-        "normal_adr_inr": 4000,
-        "dec_peak_adr_inr": 10500,
-        "surge_multiplier": 2.62,
-        "est_occupancy_pct": 87,
-        "availability_status": "Tight Availability",
-        "source": "calibrated_december_tariff_baseline"
-      },
-      "transit_baseline": {
-        "nearest_rail": "Tezpur / Rangapara (315 km)",
-        "nearest_airport": "Tezpur (320 km) / Guwahati (445 km)",
-        "rail_waitlist_pressure": 82,
-        "omnibus_fare_multiplier": 2.19
-      },
-      "epass_info": {
-        "required": true,
-        "status_label": "Arunachal ILP + Bum-La Army Pass + Sela Snow Chain Check"
-      },
-      "origin_hubs": {
-        "chennai": {
-          "distance_km": 2857,
-          "normal_drive_hrs": 62.1,
-          "dec_drive_hrs": 87.0,
-          "delay_mins": 1491
-        },
-        "bengaluru": {
-          "distance_km": 3123,
-          "normal_drive_hrs": 65.1,
-          "dec_drive_hrs": 91.1,
-          "delay_mins": 1561
-        },
-        "coimbatore": {
-          "distance_km": 3424,
-          "normal_drive_hrs": 77.8,
-          "dec_drive_hrs": 108.9,
-          "delay_mins": 1868
-        },
-        "madurai": {
-          "distance_km": 3457,
-          "normal_drive_hrs": 73.6,
-          "dec_drive_hrs": 103.0,
-          "delay_mins": 1765
-        },
-        "trichy": {
-          "distance_km": 3293,
-          "normal_drive_hrs": 68.6,
-          "dec_drive_hrs": 96.0,
-          "delay_mins": 1646
-        },
-        "kochi": {
-          "distance_km": 3625,
-          "normal_drive_hrs": 86.3,
-          "dec_drive_hrs": 120.8,
-          "delay_mins": 2071
-        },
-        "mumbai": {
-          "distance_km": 3057,
-          "normal_drive_hrs": 62.4,
-          "dec_drive_hrs": 87.3,
-          "delay_mins": 1497
-        },
-        "delhi": {
-          "distance_km": 2046,
-          "normal_drive_hrs": 40.9,
-          "dec_drive_hrs": 57.3,
-          "delay_mins": 982
-        },
-        "srinagar": {
-          "distance_km": 2526,
-          "normal_drive_hrs": 66.5,
-          "dec_drive_hrs": 93.1,
-          "delay_mins": 1595
-        },
-        "guwahati": {
-          "distance_km": 228,
-          "normal_drive_hrs": 7.6,
-          "dec_drive_hrs": 10.6,
-          "delay_mins": 182
-        },
-        "kolkata": {
-          "distance_km": 936,
-          "normal_drive_hrs": 20.3,
-          "dec_drive_hrs": 28.5,
-          "delay_mins": 488
-        },
-        "portblair": {
-          "distance_km": 2524,
-          "normal_drive_hrs": 70.1,
-          "dec_drive_hrs": 98.2,
-          "delay_mins": 1683
-        }
-      },
-      "is_quiet_swap_for": [],
-      "recommended_quiet_swaps": [
-        "ne-ziro-apatani-valley"
-      ],
-      "best_for": [
-        "Sub-Zero Black Ice on Bum-La/Madhuri",
-        "12-Hr Mountain Drive"
-      ],
-      "highlights": [
-        "2.6x Heated Hotel Surge"
-      ],
-      "summary": "Even with the Sela Tunnel easing passage, sub-zero black ice toward Madhuri Lake and limited heated rooms make Dec 25–31 intense.",
-      "insider_tip": "Swap to sunlit Ziro Pine Valley (1,500m) via Itanagar airport for effortless Arunachal winter travel.",
-      "traffic_live": {
-        "source": "calibrated_december_corridor_model",
-        "live": false,
-        "highway_gridlock_score": 88.0,
-        "primary_origin_hub": "Guwahati",
-        "peak_delay_mins": 182,
-        "bottleneck_summary": "Severe ghat/toll tailbacks (182+ min peak delay via NH27 Brahmaputra / NH6 Guwahati–Shillong Gateway)"
-      },
-      "transit_live": {
-        "source": "calibrated_irctc_omnibus_model",
-        "live": false,
-        "transit_squeeze_score": 82.0,
-        "nearest_rail": "Tezpur / Rangapara (315 km)",
-        "nearest_airport": "Tezpur (320 km) / Guwahati (445 km)",
-        "rail_status_summary": "WL 90–160+ (Regret on Express / Toy Train)",
-        "omnibus_fare_multiplier": 2.19
-      },
-      "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": -3.9,
-        "temp_max_c": 10.6,
-        "rain_mm_3d_avg": 0.4,
-        "precip_prob_max_pct": 22,
-        "wind_max_kmh": 8.0,
-        "weather_code": 53,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Moderate drizzle",
-        "weather_disruption_score": 12.1
-      },
-      "live_advisory": "",
-      "dci": {
-        "dci_score": 76.7,
-        "tier_id": "gridlock",
-        "tier_label": "Peak Gridlock — Avoid",
-        "tier_short_label": "Extreme Chaos",
-        "tier_color": "#ef4444",
-        "recommendation": "Avoid Dec 24–31 — Severe ghat jams, 2.5x+ surge, E-Pass/parking saturation. Use Quiet Swap!",
-        "components": {
-          "crowd_pressure": 79.0,
-          "hotel_surge": 80.0,
-          "highway_gridlock": 88.0,
-          "transit_squeeze": 82.0,
-          "epass_friction": 85.0,
-          "weather_disruption": 12.1
-        },
-        "weighted_contributions": {
-          "crowd_pressure": 19.75,
-          "hotel_surge": 17.6,
-          "highway_gridlock": 17.6,
-          "transit_squeeze": 12.3,
-          "epass_friction": 8.5,
-          "weather_disruption": 0.97
-        },
-        "normalized_weights": {
-          "crowd_pressure": 0.25,
-          "hotel_surge": 0.22,
-          "highway_gridlock": 0.2,
-          "transit_squeeze": 0.15,
-          "epass_friction": 0.1,
-          "weather_disruption": 0.08
-        },
-        "dominant_chaos_driver": "crowd_pressure",
-        "calmest_factor": "weather_disruption"
-      },
-      "rank": 14,
-      "state_rank": 14,
-      "quiet_swaps_resolved": [
-        {
-          "id": "ne-mawphanlur-nongkhnum",
-          "name": "Mawphanlur Seven-Lake Knolls & Nongkhnum River Island (Meghalaya)",
-          "district": "Eastern West Khasi Hills (Meghalaya)",
-          "category": "Hill Station",
-          "dci_score": 20.8,
-          "dci_saved": 55.9,
-          "tier_label": "Serene Escape",
-          "dec_peak_adr_inr": 3500,
-          "epass_required": false
-        },
-        {
-          "id": "ne-aizawl-reiek-hwaifang",
-          "name": "Reiek Heritage Peak & Hmuifang Cloud Forest (Mizoram)",
-          "district": "Aizawl (Mizoram)",
-          "category": "Hill Station",
-          "dci_score": 24.9,
-          "dci_saved": 51.8,
-          "tier_label": "Serene Escape",
-          "dec_peak_adr_inr": 3000,
-          "epass_required": true
-        },
-        {
-          "id": "ne-ziro-apatani-valley",
-          "name": "Ziro Pine Plateau & Hong Apatani Heritage Villages (Arunachal)",
-          "district": "Lower Subansiri (Arunachal)",
-          "category": "Hill Station",
-          "dci_score": 26.8,
-          "dci_saved": 49.9,
-          "tier_label": "Serene Escape",
-          "dec_peak_adr_inr": 3100,
-          "epass_required": true
         }
       ]
     },
@@ -4187,21 +3938,20 @@
         "omnibus_fare_multiplier": 2.19
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 6.3,
-        "temp_max_c": 20.1,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 6,
-        "wind_max_kmh": 12.1,
-        "weather_code": 3,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 7.3
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 14.5,
+        "temp_max_c": 24.0,
+        "rain_mm_3d_avg": 1.0,
+        "precip_prob_max_pct": 31,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Light early mist",
+        "condition_label": "Cool pleasant hill breeze",
+        "weather_disruption_score": 15.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 77.8,
+        "dci_score": 78.4,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -4213,7 +3963,7 @@
           "highway_gridlock": 94.0,
           "transit_squeeze": 82.0,
           "epass_friction": 10.0,
-          "weather_disruption": 7.3
+          "weather_disruption": 15.0
         },
         "weighted_contributions": {
           "crowd_pressure": 23.0,
@@ -4221,7 +3971,242 @@
           "highway_gridlock": 18.8,
           "transit_squeeze": 12.3,
           "epass_friction": 1.0,
-          "weather_disruption": 0.58
+          "weather_disruption": 1.2
+        },
+        "normalized_weights": {
+          "crowd_pressure": 0.25,
+          "hotel_surge": 0.22,
+          "highway_gridlock": 0.2,
+          "transit_squeeze": 0.15,
+          "epass_friction": 0.1,
+          "weather_disruption": 0.08
+        },
+        "dominant_chaos_driver": "crowd_pressure",
+        "calmest_factor": "epass_friction"
+      },
+      "rank": 14,
+      "state_rank": 14,
+      "quiet_swaps_resolved": [
+        {
+          "id": "ne-unakoti-jampui",
+          "name": "Unakoti 8th-C Rock Reliefs & Jampui Orange Ridge (Tripura)",
+          "district": "Unakoti (Tripura)",
+          "category": "Heritage & Temple",
+          "dci_score": 16.1,
+          "dci_saved": 62.3,
+          "tier_label": "Serene Escape",
+          "dec_peak_adr_inr": 2250,
+          "epass_required": false
+        },
+        {
+          "id": "ne-majuli-river-island",
+          "name": "Majuli Brahmaputra River Island & Satra Mask Villages (Assam)",
+          "district": "Majuli (Assam)",
+          "category": "Craft & Rural",
+          "dci_score": 17.9,
+          "dci_saved": 60.5,
+          "tier_label": "Serene Escape",
+          "dec_peak_adr_inr": 2400,
+          "epass_required": false
+        },
+        {
+          "id": "ne-west-garo-nokrek",
+          "name": "Nokrek Citrus Biosphere, Wari Chora Canyon & Simsang (Meghalaya)",
+          "district": "West Garo Hills (Meghalaya)",
+          "category": "Waterfall & Gorge",
+          "dci_score": 19.6,
+          "dci_saved": 58.8,
+          "tier_label": "Serene Escape",
+          "dec_peak_adr_inr": 2900,
+          "epass_required": false
+        }
+      ]
+    },
+    {
+      "id": "ne-tawang-sela-bumla",
+      "state_code": "NE",
+      "state_name": "North Eastern States",
+      "name": "Tawang Monastery, Sela Pass & Madhuri Lake (Arunachal)",
+      "district": "Tawang (Arunachal)",
+      "city_town": "Tawang / Dirang",
+      "micro_locations": [
+        "Tawang Galden Namgey Lhatse",
+        "Sela Tunnel & Frozen Sela Lake",
+        "Shonga-tser Madhuri Lake",
+        "Bum-La Pass"
+      ],
+      "region": "Western Arunachal",
+      "coordinates": {
+        "lat": 27.5861,
+        "lon": 91.8594
+      },
+      "category": "Hill Station",
+      "elevation_m": 3048,
+      "baseline_metrics": {
+        "crowd_pressure": 79,
+        "hotel_surge": 80,
+        "highway_gridlock": 88,
+        "transit_squeeze": 82,
+        "epass_friction": 85,
+        "weather_disruption": 34
+      },
+      "stay_economics": {
+        "normal_adr_inr": 4000,
+        "dec_peak_adr_inr": 10500,
+        "surge_multiplier": 2.62,
+        "est_occupancy_pct": 87,
+        "availability_status": "Tight Availability",
+        "source": "calibrated_december_tariff_baseline"
+      },
+      "transit_baseline": {
+        "nearest_rail": "Tezpur / Rangapara (315 km)",
+        "nearest_airport": "Tezpur (320 km) / Guwahati (445 km)",
+        "rail_waitlist_pressure": 82,
+        "omnibus_fare_multiplier": 2.19
+      },
+      "epass_info": {
+        "required": true,
+        "status_label": "Arunachal ILP + Bum-La Army Pass + Sela Snow Chain Check"
+      },
+      "origin_hubs": {
+        "chennai": {
+          "distance_km": 2857,
+          "normal_drive_hrs": 62.1,
+          "dec_drive_hrs": 87.0,
+          "delay_mins": 1491
+        },
+        "bengaluru": {
+          "distance_km": 3123,
+          "normal_drive_hrs": 65.1,
+          "dec_drive_hrs": 91.1,
+          "delay_mins": 1561
+        },
+        "coimbatore": {
+          "distance_km": 3424,
+          "normal_drive_hrs": 77.8,
+          "dec_drive_hrs": 108.9,
+          "delay_mins": 1868
+        },
+        "madurai": {
+          "distance_km": 3457,
+          "normal_drive_hrs": 73.6,
+          "dec_drive_hrs": 103.0,
+          "delay_mins": 1765
+        },
+        "trichy": {
+          "distance_km": 3293,
+          "normal_drive_hrs": 68.6,
+          "dec_drive_hrs": 96.0,
+          "delay_mins": 1646
+        },
+        "kochi": {
+          "distance_km": 3625,
+          "normal_drive_hrs": 86.3,
+          "dec_drive_hrs": 120.8,
+          "delay_mins": 2071
+        },
+        "mumbai": {
+          "distance_km": 3057,
+          "normal_drive_hrs": 62.4,
+          "dec_drive_hrs": 87.3,
+          "delay_mins": 1497
+        },
+        "delhi": {
+          "distance_km": 2046,
+          "normal_drive_hrs": 40.9,
+          "dec_drive_hrs": 57.3,
+          "delay_mins": 982
+        },
+        "srinagar": {
+          "distance_km": 2526,
+          "normal_drive_hrs": 66.5,
+          "dec_drive_hrs": 93.1,
+          "delay_mins": 1595
+        },
+        "guwahati": {
+          "distance_km": 228,
+          "normal_drive_hrs": 7.6,
+          "dec_drive_hrs": 10.6,
+          "delay_mins": 182
+        },
+        "kolkata": {
+          "distance_km": 936,
+          "normal_drive_hrs": 20.3,
+          "dec_drive_hrs": 28.5,
+          "delay_mins": 488
+        },
+        "portblair": {
+          "distance_km": 2524,
+          "normal_drive_hrs": 70.1,
+          "dec_drive_hrs": 98.2,
+          "delay_mins": 1683
+        }
+      },
+      "is_quiet_swap_for": [],
+      "recommended_quiet_swaps": [
+        "ne-ziro-apatani-valley"
+      ],
+      "best_for": [
+        "Sub-Zero Black Ice on Bum-La/Madhuri",
+        "12-Hr Mountain Drive"
+      ],
+      "highlights": [
+        "2.6x Heated Hotel Surge"
+      ],
+      "summary": "Even with the Sela Tunnel easing passage, sub-zero black ice toward Madhuri Lake and limited heated rooms make Dec 25–31 intense.",
+      "insider_tip": "Swap to sunlit Ziro Pine Valley (1,500m) via Itanagar airport for effortless Arunachal winter travel.",
+      "traffic_live": {
+        "source": "calibrated_december_corridor_model",
+        "live": false,
+        "highway_gridlock_score": 88.0,
+        "primary_origin_hub": "Guwahati",
+        "peak_delay_mins": 182,
+        "bottleneck_summary": "Severe ghat/toll tailbacks (182+ min peak delay via NH27 Brahmaputra / NH6 Guwahati–Shillong Gateway)"
+      },
+      "transit_live": {
+        "source": "calibrated_irctc_omnibus_model",
+        "live": false,
+        "transit_squeeze_score": 82.0,
+        "nearest_rail": "Tezpur / Rangapara (315 km)",
+        "nearest_airport": "Tezpur (320 km) / Guwahati (445 km)",
+        "rail_status_summary": "WL 90–160+ (Regret on Express / Toy Train)",
+        "omnibus_fare_multiplier": 2.19
+      },
+      "weather_live": {
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 10.5,
+        "temp_max_c": 19.5,
+        "rain_mm_3d_avg": 7.7,
+        "precip_prob_max_pct": 71,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Moderate dawn ghat mist",
+        "condition_label": "Crisp chill & dawn mist",
+        "weather_disruption_score": 34.0
+      },
+      "live_advisory": "",
+      "dci": {
+        "dci_score": 78.5,
+        "tier_id": "gridlock",
+        "tier_label": "Peak Gridlock — Avoid",
+        "tier_short_label": "Extreme Chaos",
+        "tier_color": "#ef4444",
+        "recommendation": "Avoid Dec 24–31 — Severe ghat jams, 2.5x+ surge, E-Pass/parking saturation. Use Quiet Swap!",
+        "components": {
+          "crowd_pressure": 79.0,
+          "hotel_surge": 80.0,
+          "highway_gridlock": 88.0,
+          "transit_squeeze": 82.0,
+          "epass_friction": 85.0,
+          "weather_disruption": 34.0
+        },
+        "weighted_contributions": {
+          "crowd_pressure": 19.75,
+          "hotel_surge": 17.6,
+          "highway_gridlock": 17.6,
+          "transit_squeeze": 12.3,
+          "epass_friction": 8.5,
+          "weather_disruption": 2.72
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -4238,37 +4223,37 @@
       "state_rank": 15,
       "quiet_swaps_resolved": [
         {
-          "id": "ne-unakoti-jampui",
-          "name": "Unakoti 8th-C Rock Reliefs & Jampui Orange Ridge (Tripura)",
-          "district": "Unakoti (Tripura)",
-          "category": "Heritage & Temple",
-          "dci_score": 15.6,
-          "dci_saved": 62.2,
+          "id": "ne-mawphanlur-nongkhnum",
+          "name": "Mawphanlur Seven-Lake Knolls & Nongkhnum River Island (Meghalaya)",
+          "district": "Eastern West Khasi Hills (Meghalaya)",
+          "category": "Hill Station",
+          "dci_score": 21.4,
+          "dci_saved": 57.1,
           "tier_label": "Serene Escape",
-          "dec_peak_adr_inr": 2250,
+          "dec_peak_adr_inr": 3500,
           "epass_required": false
         },
         {
-          "id": "ne-majuli-river-island",
-          "name": "Majuli Brahmaputra River Island & Satra Mask Villages (Assam)",
-          "district": "Majuli (Assam)",
-          "category": "Craft & Rural",
-          "dci_score": 17.3,
-          "dci_saved": 60.5,
+          "id": "ne-ziro-apatani-valley",
+          "name": "Ziro Pine Plateau & Hong Apatani Heritage Villages (Arunachal)",
+          "district": "Lower Subansiri (Arunachal)",
+          "category": "Hill Station",
+          "dci_score": 24.6,
+          "dci_saved": 53.9,
           "tier_label": "Serene Escape",
-          "dec_peak_adr_inr": 2400,
-          "epass_required": false
+          "dec_peak_adr_inr": 3100,
+          "epass_required": true
         },
         {
-          "id": "ne-west-garo-nokrek",
-          "name": "Nokrek Citrus Biosphere, Wari Chora Canyon & Simsang (Meghalaya)",
-          "district": "West Garo Hills (Meghalaya)",
-          "category": "Waterfall & Gorge",
-          "dci_score": 19.2,
-          "dci_saved": 58.6,
+          "id": "ne-aizawl-reiek-hwaifang",
+          "name": "Reiek Heritage Peak & Hmuifang Cloud Forest (Mizoram)",
+          "district": "Aizawl (Mizoram)",
+          "category": "Hill Station",
+          "dci_score": 25.4,
+          "dci_saved": 53.1,
           "tier_label": "Serene Escape",
-          "dec_peak_adr_inr": 2900,
-          "epass_required": false
+          "dec_peak_adr_inr": 3000,
+          "epass_required": true
         }
       ]
     },
@@ -4424,21 +4409,20 @@
         "omnibus_fare_multiplier": 2.22
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 4.6,
-        "temp_max_c": 18.9,
-        "rain_mm_3d_avg": 0.3,
-        "precip_prob_max_pct": 51,
-        "wind_max_kmh": 7.9,
-        "weather_code": 51,
-        "fog_risk": "Early mist likely",
-        "condition_label": "Light drizzle",
-        "weather_disruption_score": 29.2
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 14.5,
+        "temp_max_c": 24.0,
+        "rain_mm_3d_avg": 5.2,
+        "precip_prob_max_pct": 56,
+        "wind_max_kmh": 12.0,
+        "fog_risk": "Light early mist",
+        "condition_label": "Cool pleasant hill breeze",
+        "weather_disruption_score": 27.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 85.1,
+        "dci_score": 84.9,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -4450,7 +4434,7 @@
           "highway_gridlock": 89.0,
           "transit_squeeze": 84.0,
           "epass_friction": 80.0,
-          "weather_disruption": 29.2
+          "weather_disruption": 27.0
         },
         "weighted_contributions": {
           "crowd_pressure": 22.5,
@@ -4458,7 +4442,7 @@
           "highway_gridlock": 17.8,
           "transit_squeeze": 12.6,
           "epass_friction": 8.0,
-          "weather_disruption": 2.34
+          "weather_disruption": 2.16
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -4479,8 +4463,8 @@
           "name": "Khonoma Green Naga Village & Dzükou Valley Base (Nagaland)",
           "district": "Kohima (Nagaland)",
           "category": "Hill Station",
-          "dci_score": 29.0,
-          "dci_saved": 56.1,
+          "dci_score": 27.5,
+          "dci_saved": 57.4,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3300,
           "epass_required": true
@@ -4490,8 +4474,8 @@
           "name": "Ravangla Buddha Park & Rinchenpong Kanchenjunga Ridge (Sikkim)",
           "district": "Namchi / Gyalshing (Sikkim)",
           "category": "Hill Station",
-          "dci_score": 32.1,
-          "dci_saved": 53.0,
+          "dci_score": 31.0,
+          "dci_saved": 53.9,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 4400,
           "epass_required": false
