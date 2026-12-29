@@ -533,13 +533,24 @@
             </div>
           </div>
 
-          <!-- Full Date-Adjusted Destination & Weather Radar Cards -->
-          <div class="space-y-3">
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <h3 id="futureCardsHeading" class="text-base sm:text-lg font-extrabold text-slate-900">All Places Ranked for Your Selected Dates</h3>
-              <span class="text-xs text-slate-500">Includes Google Weather / WeatherNext Forecast Link &amp; Quiet Swaps</span>
+          <!-- Full Date-Adjusted Destination & Weather Radar Cards (Collapsed by default) -->
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h3 id="futureCardsHeading" class="text-sm sm:text-base font-extrabold text-slate-900">All Places Ranked for Your Selected Dates</h3>
+                <p class="text-xs text-slate-500">Collapsed by default to keep the page compact. Expand to browse every location card &amp; Google Weather link.</p>
+              </div>
+              <button
+                id="toggleFutureCardsBtn"
+                type="button"
+                aria-expanded="false"
+                class="px-3.5 py-2 rounded-xl bg-emerald-950 hover:bg-emerald-900 text-white font-extrabold text-xs flex items-center gap-1.5 shadow-sm transition"
+              >
+                <span id="toggleFutureCardsLabel">Expand All Locations</span>
+                <span id="toggleFutureCardsIcon">▾</span>
+              </button>
             </div>
-            <div id="futureDestinationsGrid" class="grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-3 gap-4"></div>
+            <div id="futureDestinationsGrid" class="hidden grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-3 gap-4 pt-2 border-t border-slate-100"></div>
           </div>
         </section>
       </main>
@@ -979,13 +990,24 @@
           </div>
         </section>
 
-        <!-- SECTION 4: ALL RANKED DESTINATION CARDS -->
-        <section id="sectionAllCards" class="space-y-3">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <h2 id="allCardsHeading" class="text-base sm:text-lg font-extrabold text-slate-900">Complete Ranked Destination Directory (Low &rarr; High DCI)</h2>
-            <span class="text-xs text-slate-500">Tap <strong>Full Brief</strong> for 12-hub matrix, Google Weather forecast &amp; 6-signal breakdown</span>
+        <!-- SECTION 4: ALL RANKED DESTINATION CARDS (Collapsed by default for compact single-page UX) -->
+        <section id="sectionAllCards" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-4 sm:p-5 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 id="allCardsHeading" class="text-sm sm:text-base font-extrabold text-slate-900">Complete Ranked Destination Directory (Low &rarr; High DCI)</h2>
+              <p class="text-xs text-slate-500">Collapsed by default so the portal stays compact. Expand anytime to browse all location cards &amp; compare.</p>
+            </div>
+            <button
+              id="toggleAllCardsBtn"
+              type="button"
+              aria-expanded="false"
+              class="px-3.5 py-2 rounded-xl bg-emerald-950 hover:bg-emerald-900 text-white font-extrabold text-xs flex items-center gap-1.5 shadow-sm transition"
+            >
+              <span id="toggleAllCardsLabel">Expand All Locations</span>
+              <span id="toggleAllCardsIcon">▾</span>
+            </button>
           </div>
-          <div id="destinationsGrid" class="grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-3 gap-4"></div>
+          <div id="destinationsGrid" class="hidden grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-3 gap-4 pt-2 border-t border-slate-100"></div>
         </section>
 
       </main>

@@ -907,6 +907,10 @@
     // Render All Future Destination Cards
     document.getElementById("futureCardsHeading").textContent =
       `Ranked Suggestions & Weather Radar for ${winInfo.startIso} → ${winInfo.endIso} (${filtered.length} Places)`;
+    const futureGridEl = document.getElementById("futureDestinationsGrid");
+    if (futureGridEl) {
+      setFutureCardsExpanded(!futureGridEl.classList.contains("hidden"));
+    }
 
     const grid = document.getElementById("futureDestinationsGrid");
     grid.innerHTML = filtered
@@ -1722,6 +1726,10 @@
     document.getElementById("mobileResultsShort").textContent = `${state.filteredDestinations.length}/${state.scoredDestinations.length} spots`;
     document.getElementById("navTabCount").textContent = String(state.filteredDestinations.length);
     document.getElementById("sidebarSpotsCount").textContent = String(state.filteredDestinations.length);
+    const allCardsGrid = document.getElementById("destinationsGrid");
+    if (allCardsGrid) {
+      setAllCardsExpanded(!allCardsGrid.classList.contains("hidden"));
+    }
   }
 
   function renderKPIsAndExecutiveSummary() {
@@ -2875,11 +2883,40 @@
     URL.revokeObjectURL(url);
   }
 
+  function setAllCardsExpanded(expanded) {
+    const grid = document.getElementById("destinationsGrid");
+    const btn = document.getElementById("toggleAllCardsBtn");
+    const label = document.getElementById("toggleAllCardsLabel");
+    const icon = document.getElementById("toggleAllCardsIcon");
+    if (!grid || !btn) return;
+    grid.classList.toggle("hidden", !expanded);
+    btn.setAttribute("aria-expanded", expanded ? "true" : "false");
+    const count = state.filteredDestinations.length;
+    if (label) label.textContent = expanded ? `Collapse Locations (${count})` : `Expand All Locations (${count})`;
+    if (icon) icon.textContent = expanded ? "▴" : "▾";
+  }
+
+  function setFutureCardsExpanded(expanded) {
+    const grid = document.getElementById("futureDestinationsGrid");
+    const btn = document.getElementById("toggleFutureCardsBtn");
+    const label = document.getElementById("toggleFutureCardsLabel");
+    const icon = document.getElementById("toggleFutureCardsIcon");
+    if (!grid || !btn) return;
+    grid.classList.toggle("hidden", !expanded);
+    btn.setAttribute("aria-expanded", expanded ? "true" : "false");
+    const count = state.calendar.filteredItems.length;
+    if (label) label.textContent = expanded ? `Collapse Locations (${count})` : `Expand All Locations (${count})`;
+    if (icon) icon.textContent = expanded ? "▴" : "▾";
+  }
+
   function activateViewTab(tabId, scrollToTarget = true) {
     if (state.activeScreen !== "live") {
       switchPortalScreen("live");
     }
     closeAllDrawers();
+    if (tabId === "all-cards") {
+      setAllCardsExpanded(true);
+    }
     document.querySelectorAll("[data-view-tab]").forEach((btn) => {
       btn.classList.toggle("active", btn.getAttribute("data-view-tab") === tabId);
     });
@@ -2922,6 +2959,15 @@
 
   function bindUIEvents() {
     // 1. Desktop & Mobile Sidebar Controls
+    document.getElementById("toggleAllCardsBtn")?.addEventListener("click", () => {
+      const grid = document.getElementById("destinationsGrid");
+      setAllCardsExpanded(grid.classList.contains("hidden"));
+    });
+    document.getElementById("toggleFutureCardsBtn")?.addEventListener("click", () => {
+      const grid = document.getElementById("futureDestinationsGrid");
+      setFutureCardsExpanded(grid.classList.contains("hidden"));
+    });
+
     document.getElementById("openSidebarBtn").addEventListener("click", openLeftSidebar);
     document.getElementById("closeSidebarBtn").addEventListener("click", closeLeftSidebar);
     document.getElementById("mobNavStatesBtn").addEventListener("click", openLeftSidebar);
