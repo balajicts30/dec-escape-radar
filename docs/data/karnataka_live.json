@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-30T01:33:34+05:30",
+  "generated_at": "2026-12-30T12:09:42+05:30",
   "window": {
     "start_date": "2026-12-24",
     "end_date": "2026-12-31",
@@ -174,8 +174,8 @@
   },
   "connector_health": {
     "weather_openmeteo": {
-      "mode": "calibrated_climatology_fallback",
-      "live_clusters": 0,
+      "mode": "live_open_meteo",
+      "live_clusters": 12,
       "total_clusters": 12
     },
     "traffic_routes": {
@@ -216,15 +216,15 @@
       "Uttara Kannada",
       "Vijayanagara"
     ],
-    "lowest_dci": 16.7,
-    "highest_dci": 80.8,
-    "median_dci": 64.1,
-    "mean_dci": 47.6,
+    "lowest_dci": 16.4,
+    "highest_dci": 80.2,
+    "median_dci": 63.7,
+    "mean_dci": 47.3,
     "tier_counts": {
       "serene": 5,
       "pleasant": 1,
-      "busy": 3,
-      "gridlock": 3
+      "busy": 4,
+      "gridlock": 2
     },
     "top_3_serene_picks": [
       {
@@ -236,7 +236,7 @@
         "district": "Bidar",
         "city_town": "Bidar City",
         "category": "Heritage & Temple",
-        "dci_score": 16.7,
+        "dci_score": 16.4,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2400,
@@ -253,7 +253,7 @@
         "district": "Bagalkote",
         "city_town": "Badami",
         "category": "Heritage & Temple",
-        "dci_score": 20.1,
+        "dci_score": 19.8,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2900,
@@ -270,7 +270,7 @@
         "district": "Uttara Kannada",
         "city_town": "Honnavar",
         "category": "Coastal & Beach",
-        "dci_score": 21.1,
+        "dci_score": 20.5,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3100,
@@ -289,7 +289,7 @@
         "district": "Chikkamagaluru",
         "city_town": "Chikkamagaluru",
         "category": "Hill Station",
-        "dci_score": 80.8,
+        "dci_score": 80.2,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 12400,
@@ -306,7 +306,7 @@
         "district": "Kodagu",
         "city_town": "Madikeri / Kushalnagar",
         "category": "Hill Station",
-        "dci_score": 76.9,
+        "dci_score": 76.4,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 14400,
@@ -323,9 +323,9 @@
         "district": "Uttara Kannada",
         "city_town": "Gokarna",
         "category": "Coastal & Beach",
-        "dci_score": 73.0,
-        "tier_label": "Peak Gridlock — Avoid",
-        "tier_color": "#ef4444",
+        "dci_score": 72.5,
+        "tier_label": "Busy Holiday Zone",
+        "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 9600,
         "surge_multiplier": 3.0,
         "epass_required": false,
@@ -342,7 +342,7 @@
         "district": "Bidar",
         "city_town": "Bidar City",
         "category": "Heritage & Temple",
-        "dci_score": 16.7,
+        "dci_score": 16.4,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2400,
@@ -359,7 +359,7 @@
         "district": "Bagalkote",
         "city_town": "Badami",
         "category": "Heritage & Temple",
-        "dci_score": 20.1,
+        "dci_score": 19.8,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2900,
@@ -376,7 +376,7 @@
         "district": "Uttara Kannada",
         "city_town": "Honnavar",
         "category": "Coastal & Beach",
-        "dci_score": 21.1,
+        "dci_score": 20.5,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3100,
@@ -393,7 +393,7 @@
         "district": "Shivamogga",
         "city_town": "Agumbe / Thirthahalli",
         "category": "Hill Station",
-        "dci_score": 24.1,
+        "dci_score": 23.7,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2800,
@@ -410,7 +410,7 @@
         "district": "Chamarajanagar",
         "city_town": "Yelandur / BR Hills",
         "category": "Wildlife & Forest",
-        "dci_score": 28.9,
+        "dci_score": 29.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4600,
@@ -427,7 +427,7 @@
         "district": "Hassan",
         "city_town": "Belur / Hassan",
         "category": "Heritage & Temple",
-        "dci_score": 33.4,
+        "dci_score": 33.1,
         "tier_label": "Pleasant & Manageable",
         "tier_color": "#0ea5e9",
         "dec_peak_adr_inr": 3800,
@@ -444,7 +444,7 @@
         "district": "Mysuru",
         "city_town": "HD Kote / Gundlupet",
         "category": "Wildlife & Forest",
-        "dci_score": 64.1,
+        "dci_score": 63.7,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 21500,
@@ -461,7 +461,7 @@
         "district": "Vijayanagara",
         "city_town": "Hospet / Hampi",
         "category": "Heritage & Temple",
-        "dci_score": 65.2,
+        "dci_score": 64.9,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 9800,
@@ -478,7 +478,7 @@
         "district": "Mysuru",
         "city_town": "Mysuru City",
         "category": "Heritage & Temple",
-        "dci_score": 67.5,
+        "dci_score": 67.2,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 8900,
@@ -495,9 +495,9 @@
         "district": "Uttara Kannada",
         "city_town": "Gokarna",
         "category": "Coastal & Beach",
-        "dci_score": 73.0,
-        "tier_label": "Peak Gridlock — Avoid",
-        "tier_color": "#ef4444",
+        "dci_score": 72.5,
+        "tier_label": "Busy Holiday Zone",
+        "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 9600,
         "surge_multiplier": 3.0,
         "epass_required": false,
@@ -514,7 +514,7 @@
         "district": "Chikkamagaluru",
         "city_town": "Chikkamagaluru",
         "category": "Hill Station",
-        "dci_score": 80.8,
+        "dci_score": 80.2,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 12400,
@@ -531,7 +531,7 @@
         "district": "Kodagu",
         "city_town": "Madikeri / Kushalnagar",
         "category": "Hill Station",
-        "dci_score": 76.9,
+        "dci_score": 76.4,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 14400,
@@ -548,9 +548,9 @@
         "district": "Uttara Kannada",
         "city_town": "Gokarna",
         "category": "Coastal & Beach",
-        "dci_score": 73.0,
-        "tier_label": "Peak Gridlock — Avoid",
-        "tier_color": "#ef4444",
+        "dci_score": 72.5,
+        "tier_label": "Busy Holiday Zone",
+        "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 9600,
         "surge_multiplier": 3.0,
         "epass_required": false,
@@ -565,7 +565,7 @@
         "district": "Mysuru",
         "city_town": "Mysuru City",
         "category": "Heritage & Temple",
-        "dci_score": 67.5,
+        "dci_score": 67.2,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 8900,
@@ -582,7 +582,7 @@
         "district": "Vijayanagara",
         "city_town": "Hospet / Hampi",
         "category": "Heritage & Temple",
-        "dci_score": 65.2,
+        "dci_score": 64.9,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 9800,
@@ -599,7 +599,7 @@
         "district": "Mysuru",
         "city_town": "HD Kote / Gundlupet",
         "category": "Wildlife & Forest",
-        "dci_score": 64.1,
+        "dci_score": 63.7,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 21500,
@@ -616,7 +616,7 @@
         "district": "Hassan",
         "city_town": "Belur / Hassan",
         "category": "Heritage & Temple",
-        "dci_score": 33.4,
+        "dci_score": 33.1,
         "tier_label": "Pleasant & Manageable",
         "tier_color": "#0ea5e9",
         "dec_peak_adr_inr": 3800,
@@ -633,7 +633,7 @@
         "district": "Chamarajanagar",
         "city_town": "Yelandur / BR Hills",
         "category": "Wildlife & Forest",
-        "dci_score": 28.9,
+        "dci_score": 29.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4600,
@@ -650,7 +650,7 @@
         "district": "Shivamogga",
         "city_town": "Agumbe / Thirthahalli",
         "category": "Hill Station",
-        "dci_score": 24.1,
+        "dci_score": 23.7,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 2800,
@@ -667,7 +667,7 @@
         "district": "Uttara Kannada",
         "city_town": "Honnavar",
         "category": "Coastal & Beach",
-        "dci_score": 21.1,
+        "dci_score": 20.5,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3100,
@@ -685,9 +685,9 @@
         "cities": [
           "Bidar City"
         ],
-        "avg_dci": 16.7,
-        "min_dci": 16.7,
-        "max_dci": 16.7,
+        "avg_dci": 16.4,
+        "min_dci": 16.4,
+        "max_dci": 16.4,
         "best_location_id": "ka-bidar-mahmud-gawan",
         "best_location_name": "Bidar Bahmani Fort, Karez Aqueduct & Gurudwara Nanak Jhira",
         "worst_location_id": "ka-bidar-mahmud-gawan",
@@ -701,9 +701,9 @@
         "cities": [
           "Badami"
         ],
-        "avg_dci": 20.1,
-        "min_dci": 20.1,
-        "max_dci": 20.1,
+        "avg_dci": 19.8,
+        "min_dci": 19.8,
+        "max_dci": 19.8,
         "best_location_id": "ka-badami-pattadakal",
         "best_location_name": "Badami Sandstone Caves, Pattadakal & Aihole Cradle",
         "worst_location_id": "ka-badami-pattadakal",
@@ -717,9 +717,9 @@
         "cities": [
           "Agumbe / Thirthahalli"
         ],
-        "avg_dci": 24.1,
-        "min_dci": 24.1,
-        "max_dci": 24.1,
+        "avg_dci": 23.7,
+        "min_dci": 23.7,
+        "max_dci": 23.7,
         "best_location_id": "ka-agumbe-kundadri",
         "best_location_name": "Agumbe Rainforest Sunset Ridge & Kundadri Monolith",
         "worst_location_id": "ka-agumbe-kundadri",
@@ -733,9 +733,9 @@
         "cities": [
           "Yelandur / BR Hills"
         ],
-        "avg_dci": 28.9,
-        "min_dci": 28.9,
-        "max_dci": 28.9,
+        "avg_dci": 29.0,
+        "min_dci": 29.0,
+        "max_dci": 29.0,
         "best_location_id": "ka-br-hills-biligiriranga",
         "best_location_name": "BR Hills (Biligiriranga) Temple & Tiger Corridor",
         "worst_location_id": "ka-br-hills-biligiriranga",
@@ -749,9 +749,9 @@
         "cities": [
           "Belur / Hassan"
         ],
-        "avg_dci": 33.4,
-        "min_dci": 33.4,
-        "max_dci": 33.4,
+        "avg_dci": 33.1,
+        "min_dci": 33.1,
+        "max_dci": 33.1,
         "best_location_id": "ka-halebeedu-belur",
         "best_location_name": "Belur & Halebeedu UNESCO Hoysala Soapstone Circuit",
         "worst_location_id": "ka-halebeedu-belur",
@@ -766,9 +766,9 @@
           "Gokarna",
           "Honnavar"
         ],
-        "avg_dci": 47.0,
-        "min_dci": 21.1,
-        "max_dci": 73.0,
+        "avg_dci": 46.5,
+        "min_dci": 20.5,
+        "max_dci": 72.5,
         "best_location_id": "ka-honnavar-sharavathi",
         "best_location_name": "Honnavar Mangrove Boardwalk, Kasarkod Eco-Beach & Apsarakonda",
         "worst_location_id": "ka-gokarna-om-beach",
@@ -782,9 +782,9 @@
         "cities": [
           "Hospet / Hampi"
         ],
-        "avg_dci": 65.2,
-        "min_dci": 65.2,
-        "max_dci": 65.2,
+        "avg_dci": 64.9,
+        "min_dci": 64.9,
+        "max_dci": 64.9,
         "best_location_id": "ka-hampi-vijayanagara",
         "best_location_name": "Hampi UNESCO Boulder Ruins & Sanapur Coracle Basin",
         "worst_location_id": "ka-hampi-vijayanagara",
@@ -799,9 +799,9 @@
           "HD Kote / Gundlupet",
           "Mysuru City"
         ],
-        "avg_dci": 65.8,
-        "min_dci": 64.1,
-        "max_dci": 67.5,
+        "avg_dci": 65.5,
+        "min_dci": 63.7,
+        "max_dci": 67.2,
         "best_location_id": "ka-kabini-bandipur",
         "best_location_name": "Kabini Backwaters & Bandipur Tiger Reserve Corridor",
         "worst_location_id": "ka-mysuru-palace",
@@ -815,9 +815,9 @@
         "cities": [
           "Madikeri / Kushalnagar"
         ],
-        "avg_dci": 76.9,
-        "min_dci": 76.9,
-        "max_dci": 76.9,
+        "avg_dci": 76.4,
+        "min_dci": 76.4,
+        "max_dci": 76.4,
         "best_location_id": "ka-coorg-madikeri",
         "best_location_name": "Coorg (Madikeri, Raja's Seat, Abbey Falls & Dubare)",
         "worst_location_id": "ka-coorg-madikeri",
@@ -831,9 +831,9 @@
         "cities": [
           "Chikkamagaluru"
         ],
-        "avg_dci": 80.8,
-        "min_dci": 80.8,
-        "max_dci": 80.8,
+        "avg_dci": 80.2,
+        "min_dci": 80.2,
+        "max_dci": 80.2,
         "best_location_id": "ka-chikkamagaluru-mullayanagiri",
         "best_location_name": "Chikkamagaluru, Mullayanagiri Peak & Baba Budangiri",
         "worst_location_id": "ka-chikkamagaluru-mullayanagiri",
@@ -1149,20 +1149,21 @@
         "omnibus_fare_multiplier": 1.36
       },
       "weather_live": {
-        "source": "calibrated_climatology_fallback",
-        "live": false,
-        "temp_min_c": 19.5,
-        "temp_max_c": 29.0,
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 19.6,
+        "temp_max_c": 30.6,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 21,
-        "wind_max_kmh": 12.0,
+        "precip_prob_max_pct": 0,
+        "wind_max_kmh": 15.7,
+        "weather_code": 1,
         "fog_risk": "Low",
-        "condition_label": "Pleasant dry winter sunshine",
-        "weather_disruption_score": 10.0
+        "condition_label": "Mainly clear",
+        "weather_disruption_score": 6.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 16.7,
+        "dci_score": 16.4,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1174,7 +1175,7 @@
           "highway_gridlock": 16.0,
           "transit_squeeze": 25.0,
           "epass_friction": 0.0,
-          "weather_disruption": 10.0
+          "weather_disruption": 6.0
         },
         "weighted_contributions": {
           "crowd_pressure": 5.25,
@@ -1182,7 +1183,7 @@
           "highway_gridlock": 3.2,
           "transit_squeeze": 3.75,
           "epass_friction": 0.0,
-          "weather_disruption": 0.8
+          "weather_disruption": 0.48
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1353,20 +1354,21 @@
         "omnibus_fare_multiplier": 1.41
       },
       "weather_live": {
-        "source": "calibrated_climatology_fallback",
-        "live": false,
-        "temp_min_c": 19.5,
-        "temp_max_c": 29.0,
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 20.9,
+        "temp_max_c": 32.0,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 21,
-        "wind_max_kmh": 12.0,
+        "precip_prob_max_pct": 0,
+        "wind_max_kmh": 18.7,
+        "weather_code": 1,
         "fog_risk": "Low",
-        "condition_label": "Pleasant dry winter sunshine",
-        "weather_disruption_score": 10.0
+        "condition_label": "Mainly clear",
+        "weather_disruption_score": 6.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 20.1,
+        "dci_score": 19.8,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1378,7 +1380,7 @@
           "highway_gridlock": 19.0,
           "transit_squeeze": 28.0,
           "epass_friction": 0.0,
-          "weather_disruption": 10.0
+          "weather_disruption": 6.0
         },
         "weighted_contributions": {
           "crowd_pressure": 6.5,
@@ -1386,7 +1388,7 @@
           "highway_gridlock": 3.8,
           "transit_squeeze": 4.2,
           "epass_friction": 0.0,
-          "weather_disruption": 0.8
+          "weather_disruption": 0.48
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1555,20 +1557,21 @@
         "omnibus_fare_multiplier": 1.42
       },
       "weather_live": {
-        "source": "calibrated_climatology_fallback",
-        "live": false,
-        "temp_min_c": 22.5,
-        "temp_max_c": 29.5,
-        "rain_mm_3d_avg": 0.3,
-        "precip_prob_max_pct": 27,
-        "wind_max_kmh": 19.0,
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 22.7,
+        "temp_max_c": 36.7,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 0,
+        "wind_max_kmh": 14.9,
+        "weather_code": 3,
         "fog_risk": "Low",
-        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
-        "weather_disruption_score": 13.0
+        "condition_label": "Overcast",
+        "weather_disruption_score": 6.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 21.1,
+        "dci_score": 20.5,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1580,7 +1583,7 @@
           "highway_gridlock": 22.0,
           "transit_squeeze": 29.0,
           "epass_friction": 0.0,
-          "weather_disruption": 13.0
+          "weather_disruption": 6.0
         },
         "weighted_contributions": {
           "crowd_pressure": 6.25,
@@ -1588,7 +1591,7 @@
           "highway_gridlock": 4.4,
           "transit_squeeze": 4.35,
           "epass_friction": 0.0,
-          "weather_disruption": 1.04
+          "weather_disruption": 0.48
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1758,20 +1761,21 @@
         "omnibus_fare_multiplier": 1.44
       },
       "weather_live": {
-        "source": "calibrated_climatology_fallback",
-        "live": false,
-        "temp_min_c": 19.5,
-        "temp_max_c": 29.0,
-        "rain_mm_3d_avg": 0.7,
-        "precip_prob_max_pct": 29,
-        "wind_max_kmh": 12.0,
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 19.2,
+        "temp_max_c": 32.6,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 13,
+        "wind_max_kmh": 15.7,
+        "weather_code": 3,
         "fog_risk": "Low",
-        "condition_label": "Pleasant dry winter sunshine",
-        "weather_disruption_score": 14.0
+        "condition_label": "Overcast",
+        "weather_disruption_score": 8.9
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 24.1,
+        "dci_score": 23.7,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1783,7 +1787,7 @@
           "highway_gridlock": 26.0,
           "transit_squeeze": 30.0,
           "epass_friction": 10.0,
-          "weather_disruption": 14.0
+          "weather_disruption": 8.9
         },
         "weighted_contributions": {
           "crowd_pressure": 7.0,
@@ -1791,7 +1795,7 @@
           "highway_gridlock": 5.2,
           "transit_squeeze": 4.5,
           "epass_friction": 1.0,
-          "weather_disruption": 1.12
+          "weather_disruption": 0.71
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1802,7 +1806,7 @@
           "weather_disruption": 0.08
         },
         "dominant_chaos_driver": "crowd_pressure",
-        "calmest_factor": "epass_friction"
+        "calmest_factor": "weather_disruption"
       },
       "rank": 4,
       "state_rank": 4,
@@ -1960,20 +1964,21 @@
         "omnibus_fare_multiplier": 1.44
       },
       "weather_live": {
-        "source": "calibrated_climatology_fallback",
-        "live": false,
-        "temp_min_c": 14.5,
-        "temp_max_c": 24.0,
-        "rain_mm_3d_avg": 0.3,
-        "precip_prob_max_pct": 27,
-        "wind_max_kmh": 12.0,
-        "fog_risk": "Light early mist",
-        "condition_label": "Cool pleasant hill breeze",
-        "weather_disruption_score": 13.0
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 14.1,
+        "temp_max_c": 25.9,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 41,
+        "wind_max_kmh": 14.6,
+        "weather_code": 51,
+        "fog_risk": "Early mist likely",
+        "condition_label": "Light drizzle",
+        "weather_disruption_score": 15.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 28.9,
+        "dci_score": 29.0,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1985,7 +1990,7 @@
           "highway_gridlock": 28.0,
           "transit_squeeze": 30.0,
           "epass_friction": 25.0,
-          "weather_disruption": 13.0
+          "weather_disruption": 15.0
         },
         "weighted_contributions": {
           "crowd_pressure": 7.75,
@@ -1993,7 +1998,7 @@
           "highway_gridlock": 5.6,
           "transit_squeeze": 4.5,
           "epass_friction": 2.5,
-          "weather_disruption": 1.04
+          "weather_disruption": 1.2
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2164,20 +2169,21 @@
         "omnibus_fare_multiplier": 1.52
       },
       "weather_live": {
-        "source": "calibrated_climatology_fallback",
-        "live": false,
-        "temp_min_c": 14.5,
-        "temp_max_c": 24.0,
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 17.7,
+        "temp_max_c": 30.1,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 23,
-        "wind_max_kmh": 12.0,
-        "fog_risk": "Light early mist",
-        "condition_label": "Cool pleasant hill breeze",
-        "weather_disruption_score": 11.0
+        "precip_prob_max_pct": 2,
+        "wind_max_kmh": 20.5,
+        "weather_code": 3,
+        "fog_risk": "Low",
+        "condition_label": "Overcast",
+        "weather_disruption_score": 6.4
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 33.4,
+        "dci_score": 33.1,
         "tier_id": "pleasant",
         "tier_label": "Pleasant & Manageable",
         "tier_short_label": "Low-Moderate Chaos",
@@ -2189,7 +2195,7 @@
           "highway_gridlock": 39.0,
           "transit_squeeze": 36.0,
           "epass_friction": 0.0,
-          "weather_disruption": 11.0
+          "weather_disruption": 6.4
         },
         "weighted_contributions": {
           "crowd_pressure": 11.0,
@@ -2197,7 +2203,7 @@
           "highway_gridlock": 7.8,
           "transit_squeeze": 5.4,
           "epass_friction": 0.0,
-          "weather_disruption": 0.88
+          "weather_disruption": 0.51
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2218,8 +2224,8 @@
           "name": "Agumbe Rainforest Sunset Ridge & Kundadri Monolith",
           "district": "Shivamogga",
           "category": "Hill Station",
-          "dci_score": 24.1,
-          "dci_saved": 9.3,
+          "dci_score": 23.7,
+          "dci_saved": 9.4,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2800,
           "epass_required": false
@@ -2377,20 +2383,21 @@
         "omnibus_fare_multiplier": 1.87
       },
       "weather_live": {
-        "source": "calibrated_climatology_fallback",
-        "live": false,
-        "temp_min_c": 19.5,
-        "temp_max_c": 29.0,
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 19.6,
+        "temp_max_c": 31.2,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 25,
-        "wind_max_kmh": 12.0,
+        "precip_prob_max_pct": 2,
+        "wind_max_kmh": 20.4,
+        "weather_code": 3,
         "fog_risk": "Low",
-        "condition_label": "Pleasant dry winter sunshine",
-        "weather_disruption_score": 12.0
+        "condition_label": "Overcast",
+        "weather_disruption_score": 6.4
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 64.1,
+        "dci_score": 63.7,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -2402,7 +2409,7 @@
           "highway_gridlock": 68.0,
           "transit_squeeze": 60.0,
           "epass_friction": 45.0,
-          "weather_disruption": 12.0
+          "weather_disruption": 6.4
         },
         "weighted_contributions": {
           "crowd_pressure": 18.0,
@@ -2410,7 +2417,7 @@
           "highway_gridlock": 13.6,
           "transit_squeeze": 9.0,
           "epass_friction": 4.5,
-          "weather_disruption": 0.96
+          "weather_disruption": 0.51
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2431,8 +2438,8 @@
           "name": "BR Hills (Biligiriranga) Temple & Tiger Corridor",
           "district": "Chamarajanagar",
           "category": "Wildlife & Forest",
-          "dci_score": 28.9,
-          "dci_saved": 35.2,
+          "dci_score": 29.0,
+          "dci_saved": 34.7,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4600,
           "epass_required": false
@@ -2593,20 +2600,21 @@
         "omnibus_fare_multiplier": 2.13
       },
       "weather_live": {
-        "source": "calibrated_climatology_fallback",
-        "live": false,
-        "temp_min_c": 19.5,
-        "temp_max_c": 29.0,
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 21.7,
+        "temp_max_c": 33.5,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 21,
-        "wind_max_kmh": 12.0,
+        "precip_prob_max_pct": 0,
+        "wind_max_kmh": 19.0,
+        "weather_code": 3,
         "fog_risk": "Low",
-        "condition_label": "Pleasant dry winter sunshine",
-        "weather_disruption_score": 10.0
+        "condition_label": "Overcast",
+        "weather_disruption_score": 6.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 65.2,
+        "dci_score": 64.9,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -2618,7 +2626,7 @@
           "highway_gridlock": 72.0,
           "transit_squeeze": 78.0,
           "epass_friction": 10.0,
-          "weather_disruption": 10.0
+          "weather_disruption": 6.0
         },
         "weighted_contributions": {
           "crowd_pressure": 19.75,
@@ -2626,7 +2634,7 @@
           "highway_gridlock": 14.4,
           "transit_squeeze": 11.7,
           "epass_friction": 1.0,
-          "weather_disruption": 0.8
+          "weather_disruption": 0.48
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2637,7 +2645,7 @@
           "weather_disruption": 0.08
         },
         "dominant_chaos_driver": "crowd_pressure",
-        "calmest_factor": "epass_friction"
+        "calmest_factor": "weather_disruption"
       },
       "rank": 8,
       "state_rank": 8,
@@ -2647,7 +2655,7 @@
           "name": "Bidar Bahmani Fort, Karez Aqueduct & Gurudwara Nanak Jhira",
           "district": "Bidar",
           "category": "Heritage & Temple",
-          "dci_score": 16.7,
+          "dci_score": 16.4,
           "dci_saved": 48.5,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2400,
@@ -2658,7 +2666,7 @@
           "name": "Badami Sandstone Caves, Pattadakal & Aihole Cradle",
           "district": "Bagalkote",
           "category": "Heritage & Temple",
-          "dci_score": 20.1,
+          "dci_score": 19.8,
           "dci_saved": 45.1,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2900,
@@ -2819,20 +2827,21 @@
         "omnibus_fare_multiplier": 2.09
       },
       "weather_live": {
-        "source": "calibrated_climatology_fallback",
-        "live": false,
-        "temp_min_c": 19.5,
-        "temp_max_c": 29.0,
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 18.1,
+        "temp_max_c": 30.5,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 23,
-        "wind_max_kmh": 12.0,
+        "precip_prob_max_pct": 4,
+        "wind_max_kmh": 16.6,
+        "weather_code": 3,
         "fog_risk": "Low",
-        "condition_label": "Pleasant dry winter sunshine",
-        "weather_disruption_score": 11.0
+        "condition_label": "Overcast",
+        "weather_disruption_score": 6.9
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 67.5,
+        "dci_score": 67.2,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -2844,7 +2853,7 @@
           "highway_gridlock": 82.0,
           "transit_squeeze": 75.0,
           "epass_friction": 15.0,
-          "weather_disruption": 11.0
+          "weather_disruption": 6.9
         },
         "weighted_contributions": {
           "crowd_pressure": 20.75,
@@ -2852,7 +2861,7 @@
           "highway_gridlock": 16.4,
           "transit_squeeze": 11.25,
           "epass_friction": 1.5,
-          "weather_disruption": 0.88
+          "weather_disruption": 0.55
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2873,7 +2882,7 @@
           "name": "Badami Sandstone Caves, Pattadakal & Aihole Cradle",
           "district": "Bagalkote",
           "category": "Heritage & Temple",
-          "dci_score": 20.1,
+          "dci_score": 19.8,
           "dci_saved": 47.4,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2900,
@@ -2884,8 +2893,8 @@
           "name": "BR Hills (Biligiriranga) Temple & Tiger Corridor",
           "district": "Chamarajanagar",
           "category": "Wildlife & Forest",
-          "dci_score": 28.9,
-          "dci_saved": 38.6,
+          "dci_score": 29.0,
+          "dci_saved": 38.2,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4600,
           "epass_required": false
@@ -2895,7 +2904,7 @@
           "name": "Belur & Halebeedu UNESCO Hoysala Soapstone Circuit",
           "district": "Hassan",
           "category": "Heritage & Temple",
-          "dci_score": 33.4,
+          "dci_score": 33.1,
           "dci_saved": 34.1,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 3800,
@@ -3054,32 +3063,33 @@
         "omnibus_fare_multiplier": 2.16
       },
       "weather_live": {
-        "source": "calibrated_climatology_fallback",
-        "live": false,
-        "temp_min_c": 22.5,
-        "temp_max_c": 29.5,
-        "rain_mm_3d_avg": 0.3,
-        "precip_prob_max_pct": 27,
-        "wind_max_kmh": 19.0,
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 24.3,
+        "temp_max_c": 35.6,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 2,
+        "wind_max_kmh": 16.9,
+        "weather_code": 3,
         "fog_risk": "Low",
-        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
-        "weather_disruption_score": 13.0
+        "condition_label": "Overcast",
+        "weather_disruption_score": 6.4
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 73.0,
-        "tier_id": "gridlock",
-        "tier_label": "Peak Gridlock — Avoid",
-        "tier_short_label": "Extreme Chaos",
-        "tier_color": "#ef4444",
-        "recommendation": "Avoid Dec 24–31 — Severe ghat jams, 2.5x+ surge, E-Pass/parking saturation. Use Quiet Swap!",
+        "dci_score": 72.5,
+        "tier_id": "busy",
+        "tier_label": "Busy Holiday Zone",
+        "tier_short_label": "High Crowd Alert",
+        "tier_color": "#f59e0b",
+        "recommendation": "Plan Carefully — Expect 1.6x–2.1x hotel surge and peak temple/beach queues.",
         "components": {
           "crowd_pressure": 86.0,
           "hotel_surge": 88.0,
           "highway_gridlock": 83.0,
           "transit_squeeze": 80.0,
           "epass_friction": 0.0,
-          "weather_disruption": 13.0
+          "weather_disruption": 6.4
         },
         "weighted_contributions": {
           "crowd_pressure": 21.5,
@@ -3087,7 +3097,7 @@
           "highway_gridlock": 16.6,
           "transit_squeeze": 12.0,
           "epass_friction": 0.0,
-          "weather_disruption": 1.04
+          "weather_disruption": 0.51
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -3108,8 +3118,8 @@
           "name": "Honnavar Mangrove Boardwalk, Kasarkod Eco-Beach & Apsarakonda",
           "district": "Uttara Kannada",
           "category": "Coastal & Beach",
-          "dci_score": 21.1,
-          "dci_saved": 51.9,
+          "dci_score": 20.5,
+          "dci_saved": 52.0,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3100,
           "epass_required": false
@@ -3271,20 +3281,21 @@
         "omnibus_fare_multiplier": 2.13
       },
       "weather_live": {
-        "source": "calibrated_climatology_fallback",
-        "live": false,
-        "temp_min_c": 14.5,
-        "temp_max_c": 24.0,
-        "rain_mm_3d_avg": 0.3,
-        "precip_prob_max_pct": 27,
-        "wind_max_kmh": 12.0,
-        "fog_risk": "Light early mist",
-        "condition_label": "Cool pleasant hill breeze",
-        "weather_disruption_score": 13.0
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 16.3,
+        "temp_max_c": 28.1,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 2,
+        "wind_max_kmh": 24.0,
+        "weather_code": 3,
+        "fog_risk": "Early mist likely",
+        "condition_label": "Overcast",
+        "weather_disruption_score": 6.4
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 76.9,
+        "dci_score": 76.4,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -3296,7 +3307,7 @@
           "highway_gridlock": 88.0,
           "transit_squeeze": 78.0,
           "epass_friction": 15.0,
-          "weather_disruption": 13.0
+          "weather_disruption": 6.4
         },
         "weighted_contributions": {
           "crowd_pressure": 22.75,
@@ -3304,7 +3315,7 @@
           "highway_gridlock": 17.6,
           "transit_squeeze": 11.7,
           "epass_friction": 1.5,
-          "weather_disruption": 1.04
+          "weather_disruption": 0.51
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -3325,8 +3336,8 @@
           "name": "Agumbe Rainforest Sunset Ridge & Kundadri Monolith",
           "district": "Shivamogga",
           "category": "Hill Station",
-          "dci_score": 24.1,
-          "dci_saved": 52.8,
+          "dci_score": 23.7,
+          "dci_saved": 52.7,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2800,
           "epass_required": false
@@ -3336,8 +3347,8 @@
           "name": "BR Hills (Biligiriranga) Temple & Tiger Corridor",
           "district": "Chamarajanagar",
           "category": "Wildlife & Forest",
-          "dci_score": 28.9,
-          "dci_saved": 48.0,
+          "dci_score": 29.0,
+          "dci_saved": 47.4,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4600,
           "epass_required": false
@@ -3496,20 +3507,21 @@
         "omnibus_fare_multiplier": 2.07
       },
       "weather_live": {
-        "source": "calibrated_climatology_fallback",
-        "live": false,
-        "temp_min_c": 14.5,
-        "temp_max_c": 24.0,
-        "rain_mm_3d_avg": 0.3,
-        "precip_prob_max_pct": 27,
-        "wind_max_kmh": 12.0,
-        "fog_risk": "Light early mist",
-        "condition_label": "Cool pleasant hill breeze",
-        "weather_disruption_score": 13.0
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 17.3,
+        "temp_max_c": 28.8,
+        "rain_mm_3d_avg": 0.0,
+        "precip_prob_max_pct": 2,
+        "wind_max_kmh": 19.9,
+        "weather_code": 51,
+        "fog_risk": "Low",
+        "condition_label": "Light drizzle",
+        "weather_disruption_score": 6.4
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 80.8,
+        "dci_score": 80.2,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -3521,7 +3533,7 @@
           "highway_gridlock": 90.0,
           "transit_squeeze": 74.0,
           "epass_friction": 65.0,
-          "weather_disruption": 13.0
+          "weather_disruption": 6.4
         },
         "weighted_contributions": {
           "crowd_pressure": 22.25,
@@ -3529,7 +3541,7 @@
           "highway_gridlock": 18.0,
           "transit_squeeze": 11.1,
           "epass_friction": 6.5,
-          "weather_disruption": 1.04
+          "weather_disruption": 0.51
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -3550,8 +3562,8 @@
           "name": "Agumbe Rainforest Sunset Ridge & Kundadri Monolith",
           "district": "Shivamogga",
           "category": "Hill Station",
-          "dci_score": 24.1,
-          "dci_saved": 56.7,
+          "dci_score": 23.7,
+          "dci_saved": 56.5,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 2800,
           "epass_required": false
@@ -3561,8 +3573,8 @@
           "name": "Belur & Halebeedu UNESCO Hoysala Soapstone Circuit",
           "district": "Hassan",
           "category": "Heritage & Temple",
-          "dci_score": 33.4,
-          "dci_saved": 47.4,
+          "dci_score": 33.1,
+          "dci_saved": 47.1,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 3800,
           "epass_required": false

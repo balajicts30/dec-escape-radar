@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-30T01:33:34+05:30",
+  "generated_at": "2026-12-30T12:09:42+05:30",
   "window": {
     "start_date": "2026-12-24",
     "end_date": "2026-12-31",
@@ -174,8 +174,8 @@
   },
   "connector_health": {
     "weather_openmeteo": {
-      "mode": "calibrated_climatology_fallback",
-      "live_clusters": 0,
+      "mode": "live_open_meteo",
+      "live_clusters": 7,
       "total_clusters": 7
     },
     "traffic_routes": {
@@ -208,10 +208,10 @@
       "North Goa",
       "South Goa"
     ],
-    "lowest_dci": 22.0,
-    "highest_dci": 84.0,
-    "median_dci": 57.9,
-    "mean_dci": 52.0,
+    "lowest_dci": 21.6,
+    "highest_dci": 83.6,
+    "median_dci": 57.5,
+    "mean_dci": 51.6,
     "tier_counts": {
       "serene": 3,
       "pleasant": 0,
@@ -228,7 +228,7 @@
         "district": "South Goa",
         "city_town": "Margao / Loutolim",
         "category": "Heritage & Temple",
-        "dci_score": 22.0,
+        "dci_score": 21.6,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4500,
@@ -245,7 +245,7 @@
         "district": "North Goa",
         "city_town": "Ribandar / Old Goa",
         "category": "Backwaters & Wetland",
-        "dci_score": 24.4,
+        "dci_score": 24.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4900,
@@ -262,7 +262,7 @@
         "district": "South Goa",
         "city_town": "Canacona / Netravali",
         "category": "Coastal & Beach",
-        "dci_score": 26.9,
+        "dci_score": 26.5,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4600,
@@ -281,7 +281,7 @@
         "district": "North Goa",
         "city_town": "Calangute / Baga",
         "category": "Coastal & Beach",
-        "dci_score": 84.0,
+        "dci_score": 83.6,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 16800,
@@ -298,7 +298,7 @@
         "district": "North Goa",
         "city_town": "Vagator / Assagao",
         "category": "Coastal & Beach",
-        "dci_score": 82.1,
+        "dci_score": 81.7,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 18500,
@@ -315,7 +315,7 @@
         "district": "South Goa",
         "city_town": "Canacona",
         "category": "Coastal & Beach",
-        "dci_score": 66.5,
+        "dci_score": 66.1,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 13200,
@@ -334,7 +334,7 @@
         "district": "South Goa",
         "city_town": "Margao / Loutolim",
         "category": "Heritage & Temple",
-        "dci_score": 22.0,
+        "dci_score": 21.6,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4500,
@@ -351,7 +351,7 @@
         "district": "North Goa",
         "city_town": "Ribandar / Old Goa",
         "category": "Backwaters & Wetland",
-        "dci_score": 24.4,
+        "dci_score": 24.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4900,
@@ -368,7 +368,7 @@
         "district": "South Goa",
         "city_town": "Canacona / Netravali",
         "category": "Coastal & Beach",
-        "dci_score": 26.9,
+        "dci_score": 26.5,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4600,
@@ -385,7 +385,7 @@
         "district": "South Goa",
         "city_town": "Benaulim / Cavelossim",
         "category": "Coastal & Beach",
-        "dci_score": 57.9,
+        "dci_score": 57.5,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 14500,
@@ -402,7 +402,7 @@
         "district": "South Goa",
         "city_town": "Canacona",
         "category": "Coastal & Beach",
-        "dci_score": 66.5,
+        "dci_score": 66.1,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 13200,
@@ -419,7 +419,7 @@
         "district": "North Goa",
         "city_town": "Vagator / Assagao",
         "category": "Coastal & Beach",
-        "dci_score": 82.1,
+        "dci_score": 81.7,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 18500,
@@ -436,7 +436,7 @@
         "district": "North Goa",
         "city_town": "Calangute / Baga",
         "category": "Coastal & Beach",
-        "dci_score": 84.0,
+        "dci_score": 83.6,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 16800,
@@ -455,7 +455,7 @@
         "district": "North Goa",
         "city_town": "Calangute / Baga",
         "category": "Coastal & Beach",
-        "dci_score": 84.0,
+        "dci_score": 83.6,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 16800,
@@ -472,7 +472,7 @@
         "district": "North Goa",
         "city_town": "Vagator / Assagao",
         "category": "Coastal & Beach",
-        "dci_score": 82.1,
+        "dci_score": 81.7,
         "tier_label": "Peak Gridlock — Avoid",
         "tier_color": "#ef4444",
         "dec_peak_adr_inr": 18500,
@@ -489,7 +489,7 @@
         "district": "South Goa",
         "city_town": "Canacona",
         "category": "Coastal & Beach",
-        "dci_score": 66.5,
+        "dci_score": 66.1,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 13200,
@@ -506,7 +506,7 @@
         "district": "South Goa",
         "city_town": "Benaulim / Cavelossim",
         "category": "Coastal & Beach",
-        "dci_score": 57.9,
+        "dci_score": 57.5,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 14500,
@@ -523,7 +523,7 @@
         "district": "South Goa",
         "city_town": "Canacona / Netravali",
         "category": "Coastal & Beach",
-        "dci_score": 26.9,
+        "dci_score": 26.5,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4600,
@@ -540,7 +540,7 @@
         "district": "North Goa",
         "city_town": "Ribandar / Old Goa",
         "category": "Backwaters & Wetland",
-        "dci_score": 24.4,
+        "dci_score": 24.0,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4900,
@@ -557,7 +557,7 @@
         "district": "South Goa",
         "city_town": "Margao / Loutolim",
         "category": "Heritage & Temple",
-        "dci_score": 22.0,
+        "dci_score": 21.6,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4500,
@@ -578,9 +578,9 @@
           "Canacona / Netravali",
           "Margao / Loutolim"
         ],
-        "avg_dci": 43.3,
-        "min_dci": 22.0,
-        "max_dci": 66.5,
+        "avg_dci": 42.9,
+        "min_dci": 21.6,
+        "max_dci": 66.1,
         "best_location_id": "ga-chandor-loutolim",
         "best_location_name": "Chandor & Loutolim Indo-Portuguese Mansion Hinterland",
         "worst_location_id": "ga-palolem-agonda",
@@ -596,9 +596,9 @@
           "Ribandar / Old Goa",
           "Vagator / Assagao"
         ],
-        "avg_dci": 63.5,
-        "min_dci": 24.4,
-        "max_dci": 84.0,
+        "avg_dci": 63.1,
+        "min_dci": 24.0,
+        "max_dci": 83.6,
         "best_location_id": "ga-divar-chorao-islands",
         "best_location_name": "Divar & Chorao River Islands + Dr. Salim Ali Mangroves",
         "worst_location_id": "ga-baga-calangute-candolim",
@@ -915,20 +915,21 @@
         "omnibus_fare_multiplier": 1.41
       },
       "weather_live": {
-        "source": "calibrated_climatology_fallback",
-        "live": false,
-        "temp_min_c": 19.5,
-        "temp_max_c": 29.0,
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 21.4,
+        "temp_max_c": 37.1,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 21,
-        "wind_max_kmh": 12.0,
+        "precip_prob_max_pct": 0,
+        "wind_max_kmh": 16.2,
+        "weather_code": 1,
         "fog_risk": "Low",
-        "condition_label": "Pleasant dry winter sunshine",
-        "weather_disruption_score": 10.0
+        "condition_label": "Mainly clear",
+        "weather_disruption_score": 6.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 22.0,
+        "dci_score": 21.6,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -940,7 +941,7 @@
           "highway_gridlock": 24.0,
           "transit_squeeze": 28.0,
           "epass_friction": 0.0,
-          "weather_disruption": 10.0
+          "weather_disruption": 6.0
         },
         "weighted_contributions": {
           "crowd_pressure": 6.0,
@@ -948,7 +949,7 @@
           "highway_gridlock": 4.8,
           "transit_squeeze": 4.2,
           "epass_friction": 0.0,
-          "weather_disruption": 0.8
+          "weather_disruption": 0.48
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1117,20 +1118,21 @@
         "omnibus_fare_multiplier": 1.44
       },
       "weather_live": {
-        "source": "calibrated_climatology_fallback",
-        "live": false,
-        "temp_min_c": 22.5,
-        "temp_max_c": 29.5,
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 22.2,
+        "temp_max_c": 36.1,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 23,
-        "wind_max_kmh": 12.0,
+        "precip_prob_max_pct": 0,
+        "wind_max_kmh": 17.1,
+        "weather_code": 3,
         "fog_risk": "Low",
-        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
-        "weather_disruption_score": 11.0
+        "condition_label": "Overcast",
+        "weather_disruption_score": 6.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 24.4,
+        "dci_score": 24.0,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1142,7 +1144,7 @@
           "highway_gridlock": 25.0,
           "transit_squeeze": 30.0,
           "epass_friction": 0.0,
-          "weather_disruption": 11.0
+          "weather_disruption": 6.0
         },
         "weighted_contributions": {
           "crowd_pressure": 7.0,
@@ -1150,7 +1152,7 @@
           "highway_gridlock": 5.0,
           "transit_squeeze": 4.5,
           "epass_friction": 0.0,
-          "weather_disruption": 0.88
+          "weather_disruption": 0.48
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1320,20 +1322,21 @@
         "omnibus_fare_multiplier": 1.46
       },
       "weather_live": {
-        "source": "calibrated_climatology_fallback",
-        "live": false,
-        "temp_min_c": 22.5,
-        "temp_max_c": 29.5,
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 24.6,
+        "temp_max_c": 35.8,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 23,
-        "wind_max_kmh": 19.0,
+        "precip_prob_max_pct": 0,
+        "wind_max_kmh": 15.9,
+        "weather_code": 1,
         "fog_risk": "Low",
-        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
-        "weather_disruption_score": 11.0
+        "condition_label": "Mainly clear",
+        "weather_disruption_score": 6.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 26.9,
+        "dci_score": 26.5,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1345,7 +1348,7 @@
           "highway_gridlock": 26.0,
           "transit_squeeze": 32.0,
           "epass_friction": 10.0,
-          "weather_disruption": 11.0
+          "weather_disruption": 6.0
         },
         "weighted_contributions": {
           "crowd_pressure": 7.5,
@@ -1353,7 +1356,7 @@
           "highway_gridlock": 5.2,
           "transit_squeeze": 4.8,
           "epass_friction": 1.0,
-          "weather_disruption": 0.88
+          "weather_disruption": 0.48
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1364,7 +1367,7 @@
           "weather_disruption": 0.08
         },
         "dominant_chaos_driver": "crowd_pressure",
-        "calmest_factor": "epass_friction"
+        "calmest_factor": "weather_disruption"
       },
       "rank": 3,
       "state_rank": 3,
@@ -1523,20 +1526,21 @@
         "omnibus_fare_multiplier": 2.01
       },
       "weather_live": {
-        "source": "calibrated_climatology_fallback",
-        "live": false,
-        "temp_min_c": 22.5,
-        "temp_max_c": 29.5,
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 21.9,
+        "temp_max_c": 35.2,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 23,
-        "wind_max_kmh": 19.0,
+        "precip_prob_max_pct": 0,
+        "wind_max_kmh": 17.3,
+        "weather_code": 1,
         "fog_risk": "Low",
-        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
-        "weather_disruption_score": 11.0
+        "condition_label": "Mainly clear",
+        "weather_disruption_score": 6.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 57.9,
+        "dci_score": 57.5,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -1548,7 +1552,7 @@
           "highway_gridlock": 64.0,
           "transit_squeeze": 70.0,
           "epass_friction": 0.0,
-          "weather_disruption": 11.0
+          "weather_disruption": 6.0
         },
         "weighted_contributions": {
           "crowd_pressure": 17.0,
@@ -1556,7 +1560,7 @@
           "highway_gridlock": 12.8,
           "transit_squeeze": 10.5,
           "epass_friction": 0.0,
-          "weather_disruption": 0.88
+          "weather_disruption": 0.48
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1577,7 +1581,7 @@
           "name": "Chandor & Loutolim Indo-Portuguese Mansion Hinterland",
           "district": "South Goa",
           "category": "Heritage & Temple",
-          "dci_score": 22.0,
+          "dci_score": 21.6,
           "dci_saved": 35.9,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4500,
@@ -1588,7 +1592,7 @@
           "name": "Galgibaga Turtle Beach & Netravali Bubbling Lake",
           "district": "South Goa",
           "category": "Coastal & Beach",
-          "dci_score": 26.9,
+          "dci_score": 26.5,
           "dci_saved": 31.0,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4600,
@@ -1748,20 +1752,21 @@
         "omnibus_fare_multiplier": 2.1
       },
       "weather_live": {
-        "source": "calibrated_climatology_fallback",
-        "live": false,
-        "temp_min_c": 22.5,
-        "temp_max_c": 29.5,
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 24.5,
+        "temp_max_c": 35.7,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 23,
-        "wind_max_kmh": 19.0,
+        "precip_prob_max_pct": 0,
+        "wind_max_kmh": 15.9,
+        "weather_code": 1,
         "fog_risk": "Low",
-        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
-        "weather_disruption_score": 11.0
+        "condition_label": "Mainly clear",
+        "weather_disruption_score": 6.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 66.5,
+        "dci_score": 66.1,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -1773,7 +1778,7 @@
           "highway_gridlock": 75.0,
           "transit_squeeze": 76.0,
           "epass_friction": 0.0,
-          "weather_disruption": 11.0
+          "weather_disruption": 6.0
         },
         "weighted_contributions": {
           "crowd_pressure": 20.25,
@@ -1781,7 +1786,7 @@
           "highway_gridlock": 15.0,
           "transit_squeeze": 11.4,
           "epass_friction": 0.0,
-          "weather_disruption": 0.88
+          "weather_disruption": 0.48
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1802,7 +1807,7 @@
           "name": "Chandor & Loutolim Indo-Portuguese Mansion Hinterland",
           "district": "South Goa",
           "category": "Heritage & Temple",
-          "dci_score": 22.0,
+          "dci_score": 21.6,
           "dci_saved": 44.5,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4500,
@@ -1813,7 +1818,7 @@
           "name": "Galgibaga Turtle Beach & Netravali Bubbling Lake",
           "district": "South Goa",
           "category": "Coastal & Beach",
-          "dci_score": 26.9,
+          "dci_score": 26.5,
           "dci_saved": 39.6,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4600,
@@ -1973,20 +1978,21 @@
         "omnibus_fare_multiplier": 2.28
       },
       "weather_live": {
-        "source": "calibrated_climatology_fallback",
-        "live": false,
-        "temp_min_c": 22.5,
-        "temp_max_c": 29.5,
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 21.8,
+        "temp_max_c": 36.5,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 23,
-        "wind_max_kmh": 19.0,
+        "precip_prob_max_pct": 0,
+        "wind_max_kmh": 16.4,
+        "weather_code": 1,
         "fog_risk": "Low",
-        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
-        "weather_disruption_score": 11.0
+        "condition_label": "Mainly clear",
+        "weather_disruption_score": 6.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 82.1,
+        "dci_score": 81.7,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -1998,7 +2004,7 @@
           "highway_gridlock": 93.0,
           "transit_squeeze": 88.0,
           "epass_friction": 25.0,
-          "weather_disruption": 11.0
+          "weather_disruption": 6.0
         },
         "weighted_contributions": {
           "crowd_pressure": 23.5,
@@ -2006,7 +2012,7 @@
           "highway_gridlock": 18.6,
           "transit_squeeze": 13.2,
           "epass_friction": 2.5,
-          "weather_disruption": 0.88
+          "weather_disruption": 0.48
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2027,7 +2033,7 @@
           "name": "Divar & Chorao River Islands + Dr. Salim Ali Mangroves",
           "district": "North Goa",
           "category": "Backwaters & Wetland",
-          "dci_score": 24.4,
+          "dci_score": 24.0,
           "dci_saved": 57.7,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4900,
@@ -2038,7 +2044,7 @@
           "name": "Galgibaga Turtle Beach & Netravali Bubbling Lake",
           "district": "South Goa",
           "category": "Coastal & Beach",
-          "dci_score": 26.9,
+          "dci_score": 26.5,
           "dci_saved": 55.2,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4600,
@@ -2199,20 +2205,21 @@
         "omnibus_fare_multiplier": 2.3
       },
       "weather_live": {
-        "source": "calibrated_climatology_fallback",
-        "live": false,
-        "temp_min_c": 22.5,
-        "temp_max_c": 29.5,
+        "source": "open_meteo_live",
+        "live": true,
+        "temp_min_c": 22.8,
+        "temp_max_c": 35.6,
         "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 23,
-        "wind_max_kmh": 19.0,
+        "precip_prob_max_pct": 0,
+        "wind_max_kmh": 16.9,
+        "weather_code": 2,
         "fog_risk": "Low",
-        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
-        "weather_disruption_score": 11.0
+        "condition_label": "Partly cloudy",
+        "weather_disruption_score": 6.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 84.0,
+        "dci_score": 83.6,
         "tier_id": "gridlock",
         "tier_label": "Peak Gridlock — Avoid",
         "tier_short_label": "Extreme Chaos",
@@ -2224,7 +2231,7 @@
           "highway_gridlock": 96.0,
           "transit_squeeze": 90.0,
           "epass_friction": 25.0,
-          "weather_disruption": 11.0
+          "weather_disruption": 6.0
         },
         "weighted_contributions": {
           "crowd_pressure": 24.25,
@@ -2232,7 +2239,7 @@
           "highway_gridlock": 19.2,
           "transit_squeeze": 13.5,
           "epass_friction": 2.5,
-          "weather_disruption": 0.88
+          "weather_disruption": 0.48
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2253,7 +2260,7 @@
           "name": "Chandor & Loutolim Indo-Portuguese Mansion Hinterland",
           "district": "South Goa",
           "category": "Heritage & Temple",
-          "dci_score": 22.0,
+          "dci_score": 21.6,
           "dci_saved": 62.0,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4500,
@@ -2264,7 +2271,7 @@
           "name": "Divar & Chorao River Islands + Dr. Salim Ali Mangroves",
           "district": "North Goa",
           "category": "Backwaters & Wetland",
-          "dci_score": 24.4,
+          "dci_score": 24.0,
           "dci_saved": 59.6,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4900,
@@ -2275,7 +2282,7 @@
           "name": "Galgibaga Turtle Beach & Netravali Bubbling Lake",
           "district": "South Goa",
           "category": "Coastal & Beach",
-          "dci_score": 26.9,
+          "dci_score": 26.5,
           "dci_saved": 57.1,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4600,
