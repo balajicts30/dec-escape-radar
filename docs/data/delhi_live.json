@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-31T12:05:56+05:30",
+  "generated_at": "2027-01-01T01:26:42+05:30",
   "window": {
     "start_date": "2026-12-24",
     "end_date": "2026-12-31",
@@ -174,8 +174,8 @@
   },
   "connector_health": {
     "weather_openmeteo": {
-      "mode": "live_open_meteo",
-      "live_clusters": 8,
+      "mode": "calibrated_climatology_fallback",
+      "live_clusters": 0,
       "total_clusters": 8
     },
     "traffic_routes": {
@@ -211,10 +211,10 @@
       "South East Delhi",
       "South West Delhi"
     ],
-    "lowest_dci": 18.9,
-    "highest_dci": 71.4,
-    "median_dci": 52.2,
-    "mean_dci": 42.4,
+    "lowest_dci": 20.3,
+    "highest_dci": 72.8,
+    "median_dci": 53.5,
+    "mean_dci": 43.7,
     "tier_counts": {
       "serene": 3,
       "pleasant": 1,
@@ -231,7 +231,7 @@
         "district": "South West Delhi",
         "city_town": "Najafgarh / Wazirabad",
         "category": "Backwaters & Wetland",
-        "dci_score": 18.9,
+        "dci_score": 20.3,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3900,
@@ -248,7 +248,7 @@
         "district": "South Delhi",
         "city_town": "Tughlakabad / Surajkund Road",
         "category": "Wildlife & Forest",
-        "dci_score": 19.5,
+        "dci_score": 20.7,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4600,
@@ -265,7 +265,7 @@
         "district": "South Delhi",
         "city_town": "Mehrauli",
         "category": "Heritage & Temple",
-        "dci_score": 25.7,
+        "dci_score": 26.9,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 5400,
@@ -284,7 +284,7 @@
         "district": "New Delhi",
         "city_town": "Connaught Place",
         "category": "Heritage & Temple",
-        "dci_score": 71.4,
+        "dci_score": 72.8,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 16500,
@@ -301,7 +301,7 @@
         "district": "Central Delhi",
         "city_town": "Shahjahanabad",
         "category": "Heritage & Temple",
-        "dci_score": 62.4,
+        "dci_score": 63.7,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 7600,
@@ -318,7 +318,7 @@
         "district": "South Delhi",
         "city_town": "Hauz Khas / Saket",
         "category": "Heritage & Temple",
-        "dci_score": 58.8,
+        "dci_score": 60.0,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 10800,
@@ -337,7 +337,7 @@
         "district": "South West Delhi",
         "city_town": "Najafgarh / Wazirabad",
         "category": "Backwaters & Wetland",
-        "dci_score": 18.9,
+        "dci_score": 20.3,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3900,
@@ -354,7 +354,7 @@
         "district": "South Delhi",
         "city_town": "Tughlakabad / Surajkund Road",
         "category": "Wildlife & Forest",
-        "dci_score": 19.5,
+        "dci_score": 20.7,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4600,
@@ -371,7 +371,7 @@
         "district": "South Delhi",
         "city_town": "Mehrauli",
         "category": "Heritage & Temple",
-        "dci_score": 25.7,
+        "dci_score": 26.9,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 5400,
@@ -388,7 +388,7 @@
         "district": "New Delhi",
         "city_town": "Lodhi Colony",
         "category": "Heritage & Temple",
-        "dci_score": 30.3,
+        "dci_score": 31.5,
         "tier_label": "Pleasant & Manageable",
         "tier_color": "#0ea5e9",
         "dec_peak_adr_inr": 7400,
@@ -405,7 +405,7 @@
         "district": "South East Delhi",
         "city_town": "Nizamuddin",
         "category": "Heritage & Temple",
-        "dci_score": 52.2,
+        "dci_score": 53.5,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 9600,
@@ -422,7 +422,7 @@
         "district": "South Delhi",
         "city_town": "Hauz Khas / Saket",
         "category": "Heritage & Temple",
-        "dci_score": 58.8,
+        "dci_score": 60.0,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 10800,
@@ -439,7 +439,7 @@
         "district": "Central Delhi",
         "city_town": "Shahjahanabad",
         "category": "Heritage & Temple",
-        "dci_score": 62.4,
+        "dci_score": 63.7,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 7600,
@@ -456,7 +456,7 @@
         "district": "New Delhi",
         "city_town": "Connaught Place",
         "category": "Heritage & Temple",
-        "dci_score": 71.4,
+        "dci_score": 72.8,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 16500,
@@ -475,7 +475,7 @@
         "district": "New Delhi",
         "city_town": "Connaught Place",
         "category": "Heritage & Temple",
-        "dci_score": 71.4,
+        "dci_score": 72.8,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 16500,
@@ -492,7 +492,7 @@
         "district": "Central Delhi",
         "city_town": "Shahjahanabad",
         "category": "Heritage & Temple",
-        "dci_score": 62.4,
+        "dci_score": 63.7,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 7600,
@@ -509,7 +509,7 @@
         "district": "South Delhi",
         "city_town": "Hauz Khas / Saket",
         "category": "Heritage & Temple",
-        "dci_score": 58.8,
+        "dci_score": 60.0,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 10800,
@@ -526,7 +526,7 @@
         "district": "South East Delhi",
         "city_town": "Nizamuddin",
         "category": "Heritage & Temple",
-        "dci_score": 52.2,
+        "dci_score": 53.5,
         "tier_label": "Busy Holiday Zone",
         "tier_color": "#f59e0b",
         "dec_peak_adr_inr": 9600,
@@ -543,7 +543,7 @@
         "district": "New Delhi",
         "city_town": "Lodhi Colony",
         "category": "Heritage & Temple",
-        "dci_score": 30.3,
+        "dci_score": 31.5,
         "tier_label": "Pleasant & Manageable",
         "tier_color": "#0ea5e9",
         "dec_peak_adr_inr": 7400,
@@ -560,7 +560,7 @@
         "district": "South Delhi",
         "city_town": "Mehrauli",
         "category": "Heritage & Temple",
-        "dci_score": 25.7,
+        "dci_score": 26.9,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 5400,
@@ -577,7 +577,7 @@
         "district": "South Delhi",
         "city_town": "Tughlakabad / Surajkund Road",
         "category": "Wildlife & Forest",
-        "dci_score": 19.5,
+        "dci_score": 20.7,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 4600,
@@ -594,7 +594,7 @@
         "district": "South West Delhi",
         "city_town": "Najafgarh / Wazirabad",
         "category": "Backwaters & Wetland",
-        "dci_score": 18.9,
+        "dci_score": 20.3,
         "tier_label": "Serene Escape",
         "tier_color": "#10b981",
         "dec_peak_adr_inr": 3900,
@@ -612,9 +612,9 @@
         "cities": [
           "Najafgarh / Wazirabad"
         ],
-        "avg_dci": 18.9,
-        "min_dci": 18.9,
-        "max_dci": 18.9,
+        "avg_dci": 20.3,
+        "min_dci": 20.3,
+        "max_dci": 20.3,
         "best_location_id": "dl-sultanpur-najafgarh-wetlands",
         "best_location_name": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt",
         "worst_location_id": "dl-sultanpur-najafgarh-wetlands",
@@ -630,9 +630,9 @@
           "Mehrauli",
           "Tughlakabad / Surajkund Road"
         ],
-        "avg_dci": 34.7,
-        "min_dci": 19.5,
-        "max_dci": 58.8,
+        "avg_dci": 35.9,
+        "min_dci": 20.7,
+        "max_dci": 60.0,
         "best_location_id": "dl-asola-bhardwaj-lake",
         "best_location_name": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel",
         "worst_location_id": "dl-qutub-hauz-khas",
@@ -647,9 +647,9 @@
           "Connaught Place",
           "Lodhi Colony"
         ],
-        "avg_dci": 50.9,
-        "min_dci": 30.3,
-        "max_dci": 71.4,
+        "avg_dci": 52.1,
+        "min_dci": 31.5,
+        "max_dci": 72.8,
         "best_location_id": "dl-lodhi-art-safdarjung",
         "best_location_name": "Lodhi Art District Murals, Safdarjung Tomb & Amrita Sher-Gil Lane",
         "worst_location_id": "dl-india-gate-cp",
@@ -663,9 +663,9 @@
         "cities": [
           "Nizamuddin"
         ],
-        "avg_dci": 52.2,
-        "min_dci": 52.2,
-        "max_dci": 52.2,
+        "avg_dci": 53.5,
+        "min_dci": 53.5,
+        "max_dci": 53.5,
         "best_location_id": "dl-humayun-sunder-nursery",
         "best_location_name": "Sunder Nursery Heritage Park & Humayun's Tomb Complex",
         "worst_location_id": "dl-humayun-sunder-nursery",
@@ -679,9 +679,9 @@
         "cities": [
           "Shahjahanabad"
         ],
-        "avg_dci": 62.4,
-        "min_dci": 62.4,
-        "max_dci": 62.4,
+        "avg_dci": 63.7,
+        "min_dci": 63.7,
+        "max_dci": 63.7,
         "best_location_id": "dl-old-delhi-chandni-chowk",
         "best_location_name": "Old Delhi (Red Fort, Chandni Chowk, Jama Masjid & Dariba)",
         "worst_location_id": "dl-old-delhi-chandni-chowk",
@@ -996,21 +996,20 @@
         "omnibus_fare_multiplier": 1.29
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 6.7,
-        "temp_max_c": 18.4,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 0,
-        "wind_max_kmh": 11.5,
-        "weather_code": 3,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 22.5,
+        "temp_max_c": 29.5,
+        "rain_mm_3d_avg": 4.2,
+        "precip_prob_max_pct": 50,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.0
+        "condition_label": "Breezy coastal sun (late NE monsoon watch)",
+        "weather_disruption_score": 24.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 18.9,
+        "dci_score": 20.3,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1022,7 +1021,7 @@
           "highway_gridlock": 24.0,
           "transit_squeeze": 20.0,
           "epass_friction": 10.0,
-          "weather_disruption": 6.0
+          "weather_disruption": 24.0
         },
         "weighted_contributions": {
           "crowd_pressure": 4.75,
@@ -1030,7 +1029,7 @@
           "highway_gridlock": 4.8,
           "transit_squeeze": 3.0,
           "epass_friction": 1.0,
-          "weather_disruption": 0.48
+          "weather_disruption": 1.92
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1041,7 +1040,7 @@
           "weather_disruption": 0.08
         },
         "dominant_chaos_driver": "hotel_surge",
-        "calmest_factor": "weather_disruption"
+        "calmest_factor": "epass_friction"
       },
       "rank": 1,
       "state_rank": 1,
@@ -1199,21 +1198,20 @@
         "omnibus_fare_multiplier": 1.26
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 7.9,
-        "temp_max_c": 18.4,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 0,
-        "wind_max_kmh": 12.2,
-        "weather_code": 3,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 3.5,
+        "precip_prob_max_pct": 46,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.0
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 22.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 19.5,
+        "dci_score": 20.7,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1225,7 +1223,7 @@
           "highway_gridlock": 25.0,
           "transit_squeeze": 18.0,
           "epass_friction": 10.0,
-          "weather_disruption": 6.0
+          "weather_disruption": 22.0
         },
         "weighted_contributions": {
           "crowd_pressure": 5.0,
@@ -1233,7 +1231,7 @@
           "highway_gridlock": 5.0,
           "transit_squeeze": 2.7,
           "epass_friction": 1.0,
-          "weather_disruption": 0.48
+          "weather_disruption": 1.76
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1244,7 +1242,7 @@
           "weather_disruption": 0.08
         },
         "dominant_chaos_driver": "hotel_surge",
-        "calmest_factor": "weather_disruption"
+        "calmest_factor": "epass_friction"
       },
       "rank": 2,
       "state_rank": 2,
@@ -1403,21 +1401,20 @@
         "omnibus_fare_multiplier": 1.29
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 7.9,
-        "temp_max_c": 18.5,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 0,
-        "wind_max_kmh": 12.3,
-        "weather_code": 3,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 3.1,
+        "precip_prob_max_pct": 44,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.0
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 21.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 25.7,
+        "dci_score": 26.9,
         "tier_id": "serene",
         "tier_label": "Serene Escape",
         "tier_short_label": "Lowest Chaos",
@@ -1429,7 +1426,7 @@
           "highway_gridlock": 35.0,
           "transit_squeeze": 20.0,
           "epass_friction": 0.0,
-          "weather_disruption": 6.0
+          "weather_disruption": 21.0
         },
         "weighted_contributions": {
           "crowd_pressure": 7.75,
@@ -1437,7 +1434,7 @@
           "highway_gridlock": 7.0,
           "transit_squeeze": 3.0,
           "epass_friction": 0.0,
-          "weather_disruption": 0.48
+          "weather_disruption": 1.68
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1608,21 +1605,20 @@
         "omnibus_fare_multiplier": 1.32
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 7.9,
-        "temp_max_c": 18.5,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 0,
-        "wind_max_kmh": 10.3,
-        "weather_code": 3,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 3.1,
+        "precip_prob_max_pct": 44,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.0
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 21.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 30.3,
+        "dci_score": 31.5,
         "tier_id": "pleasant",
         "tier_label": "Pleasant & Manageable",
         "tier_short_label": "Low-Moderate Chaos",
@@ -1634,7 +1630,7 @@
           "highway_gridlock": 39.0,
           "transit_squeeze": 22.0,
           "epass_friction": 0.0,
-          "weather_disruption": 6.0
+          "weather_disruption": 21.0
         },
         "weighted_contributions": {
           "crowd_pressure": 9.5,
@@ -1642,7 +1638,7 @@
           "highway_gridlock": 7.8,
           "transit_squeeze": 3.3,
           "epass_friction": 0.0,
-          "weather_disruption": 0.48
+          "weather_disruption": 1.68
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1811,21 +1807,20 @@
         "omnibus_fare_multiplier": 1.51
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 7.9,
-        "temp_max_c": 18.4,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 0,
-        "wind_max_kmh": 10.6,
-        "weather_code": 3,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 3.5,
+        "precip_prob_max_pct": 46,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.0
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 22.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 52.2,
+        "dci_score": 53.5,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -1837,7 +1832,7 @@
           "highway_gridlock": 76.0,
           "transit_squeeze": 35.0,
           "epass_friction": 0.0,
-          "weather_disruption": 6.0
+          "weather_disruption": 22.0
         },
         "weighted_contributions": {
           "crowd_pressure": 18.5,
@@ -1845,7 +1840,7 @@
           "highway_gridlock": 15.2,
           "transit_squeeze": 5.25,
           "epass_friction": 0.0,
-          "weather_disruption": 0.48
+          "weather_disruption": 1.76
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -1866,8 +1861,8 @@
           "name": "Mehrauli Archaeological Park, Jamali Kamali & Sanjay Van",
           "district": "South Delhi",
           "category": "Heritage & Temple",
-          "dci_score": 25.7,
-          "dci_saved": 26.5,
+          "dci_score": 26.9,
+          "dci_saved": 26.6,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 5400,
           "epass_required": false
@@ -1877,8 +1872,8 @@
           "name": "Lodhi Art District Murals, Safdarjung Tomb & Amrita Sher-Gil Lane",
           "district": "New Delhi",
           "category": "Heritage & Temple",
-          "dci_score": 30.3,
-          "dci_saved": 21.9,
+          "dci_score": 31.5,
+          "dci_saved": 22.0,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 7400,
           "epass_required": false
@@ -2036,21 +2031,20 @@
         "omnibus_fare_multiplier": 1.61
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 7.9,
-        "temp_max_c": 18.5,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 0,
-        "wind_max_kmh": 12.3,
-        "weather_code": 3,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 3.1,
+        "precip_prob_max_pct": 44,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.0
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 21.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 58.8,
+        "dci_score": 60.0,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -2062,7 +2056,7 @@
           "highway_gridlock": 84.0,
           "transit_squeeze": 42.0,
           "epass_friction": 0.0,
-          "weather_disruption": 6.0
+          "weather_disruption": 21.0
         },
         "weighted_contributions": {
           "crowd_pressure": 20.25,
@@ -2070,7 +2064,7 @@
           "highway_gridlock": 16.8,
           "transit_squeeze": 6.3,
           "epass_friction": 0.0,
-          "weather_disruption": 0.48
+          "weather_disruption": 1.68
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2091,7 +2085,7 @@
           "name": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel",
           "district": "South Delhi",
           "category": "Wildlife & Forest",
-          "dci_score": 19.5,
+          "dci_score": 20.7,
           "dci_saved": 39.3,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4600,
@@ -2102,7 +2096,7 @@
           "name": "Mehrauli Archaeological Park, Jamali Kamali & Sanjay Van",
           "district": "South Delhi",
           "category": "Heritage & Temple",
-          "dci_score": 25.7,
+          "dci_score": 26.9,
           "dci_saved": 33.1,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 5400,
@@ -2262,21 +2256,20 @@
         "omnibus_fare_multiplier": 1.8
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 8.0,
-        "temp_max_c": 18.5,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 2,
-        "wind_max_kmh": 9.8,
-        "weather_code": 3,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 3.8,
+        "precip_prob_max_pct": 48,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.4
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 23.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 62.4,
+        "dci_score": 63.7,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -2288,7 +2281,7 @@
           "highway_gridlock": 89.0,
           "transit_squeeze": 55.0,
           "epass_friction": 0.0,
-          "weather_disruption": 6.4
+          "weather_disruption": 23.0
         },
         "weighted_contributions": {
           "crowd_pressure": 21.75,
@@ -2296,7 +2289,7 @@
           "highway_gridlock": 17.8,
           "transit_squeeze": 8.25,
           "epass_friction": 0.0,
-          "weather_disruption": 0.51
+          "weather_disruption": 1.84
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2317,8 +2310,8 @@
           "name": "Mehrauli Archaeological Park, Jamali Kamali & Sanjay Van",
           "district": "South Delhi",
           "category": "Heritage & Temple",
-          "dci_score": 25.7,
-          "dci_saved": 36.7,
+          "dci_score": 26.9,
+          "dci_saved": 36.8,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 5400,
           "epass_required": false
@@ -2328,8 +2321,8 @@
           "name": "Lodhi Art District Murals, Safdarjung Tomb & Amrita Sher-Gil Lane",
           "district": "New Delhi",
           "category": "Heritage & Temple",
-          "dci_score": 30.3,
-          "dci_saved": 32.1,
+          "dci_score": 31.5,
+          "dci_saved": 32.2,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 7400,
           "epass_required": false
@@ -2489,21 +2482,20 @@
         "omnibus_fare_multiplier": 1.75
       },
       "weather_live": {
-        "source": "open_meteo_live",
-        "live": true,
-        "temp_min_c": 7.9,
-        "temp_max_c": 18.6,
-        "rain_mm_3d_avg": 0.0,
-        "precip_prob_max_pct": 0,
-        "wind_max_kmh": 10.3,
-        "weather_code": 3,
+        "source": "calibrated_climatology_fallback",
+        "live": false,
+        "temp_min_c": 19.5,
+        "temp_max_c": 29.0,
+        "rain_mm_3d_avg": 3.8,
+        "precip_prob_max_pct": 48,
+        "wind_max_kmh": 12.0,
         "fog_risk": "Low",
-        "condition_label": "Overcast",
-        "weather_disruption_score": 6.0
+        "condition_label": "Pleasant dry winter sunshine",
+        "weather_disruption_score": 23.0
       },
       "live_advisory": "",
       "dci": {
-        "dci_score": 71.4,
+        "dci_score": 72.8,
         "tier_id": "busy",
         "tier_label": "Busy Holiday Zone",
         "tier_short_label": "High Crowd Alert",
@@ -2515,7 +2507,7 @@
           "highway_gridlock": 94.0,
           "transit_squeeze": 52.0,
           "epass_friction": 35.0,
-          "weather_disruption": 6.0
+          "weather_disruption": 23.0
         },
         "weighted_contributions": {
           "crowd_pressure": 23.25,
@@ -2523,7 +2515,7 @@
           "highway_gridlock": 18.8,
           "transit_squeeze": 7.8,
           "epass_friction": 3.5,
-          "weather_disruption": 0.48
+          "weather_disruption": 1.84
         },
         "normalized_weights": {
           "crowd_pressure": 0.25,
@@ -2544,7 +2536,7 @@
           "name": "Najafgarh Jheel & Yamuna Biodiversity Winter Birding Belt",
           "district": "South West Delhi",
           "category": "Backwaters & Wetland",
-          "dci_score": 18.9,
+          "dci_score": 20.3,
           "dci_saved": 52.5,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 3900,
@@ -2555,8 +2547,8 @@
           "name": "Asola Bhatti Aravalli Wildlife Sanctuary & Neeli Jheel",
           "district": "South Delhi",
           "category": "Wildlife & Forest",
-          "dci_score": 19.5,
-          "dci_saved": 51.9,
+          "dci_score": 20.7,
+          "dci_saved": 52.1,
           "tier_label": "Serene Escape",
           "dec_peak_adr_inr": 4600,
           "epass_required": false
@@ -2566,8 +2558,8 @@
           "name": "Lodhi Art District Murals, Safdarjung Tomb & Amrita Sher-Gil Lane",
           "district": "New Delhi",
           "category": "Heritage & Temple",
-          "dci_score": 30.3,
-          "dci_saved": 41.1,
+          "dci_score": 31.5,
+          "dci_saved": 41.3,
           "tier_label": "Pleasant & Manageable",
           "dec_peak_adr_inr": 7400,
           "epass_required": false
